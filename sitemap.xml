@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://heuremen.org/</loc></url>
+<url><loc>https://heuremen.org/findings.html</loc></url>
 <url><loc>https://heuremen.org/correlations.html</loc></url>
 <url><loc>https://heuremen.org/experiments/2026-09-24-temporal-spatial-correlations/</loc></url>
 <url><loc>https://heuremen.org/experiments/2026-10-04-three-positions/</loc></url>
