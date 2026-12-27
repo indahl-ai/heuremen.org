@@ -1,0 +1,20 @@
+Run files for finding 1.24: The shift comes back the next day
+
+Finding 1.24: the turn per pulse measured on 21 October, times eight, landed within two errors on 308 of 351 neighbors on 22 October, with nothing refitted. If the pulse did nothing, 93 would have. With the qubit names shuffled, 84 would have. The same printout gives finding 1.25's counts: run backward from eight pulses to four, 319 landed, against 115 with nothing undone.
+
+Raw data
+turns.py reads data/control_run/job_ibm_CHIP.json and raw_ibm_CHIP.npz, the 21 October run, which are posted at /experiments/2026-10-21-control-run/. It also reads data/flipcheck_run2/flipjob_ibm_CHIP.json and flipraw_ibm_CHIP.npz, the 22 October run. The job files are posted at /experiments/2026-10-22-flip-check-run2/. The raw shot files for 22 October are not posted yet.
+
+Calculated
+- turns.py: the script
+- turns_all.text: what "python3 turns.py all" printed (all 351 neighbors)
+- turns_held.text: what "python3 turns.py held" printed, our first count of 296 of 338, before we added 13 neighbors we had held for other tests
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 turns.py all
+python3 turns.py held
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.32</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-b8e017c1">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.32</h1><pre>Run files for finding 1.32: An entangled pair adds its qubits&#x27; shifts
+
+Finding 1.32: each qubit measured alone, then the pairs predicted. After eight pulses the typical miss was 2.9 degrees on fez, 3.0 on kingston and 5.4 on marrakesh. If the pulse did nothing, the misses would be 34.8, 82.6 and 59.5.
+
+Raw data
+rerun.py reads data/control_run/iqjob_ibm_CHIP.json and iqraw_ibm_CHIP.npz, and the pair runs in data/headline_run/ and data/entangle_run/. The iqjob files are posted at /experiments/2026-10-21-iq-run/. The iqraw shot files and the pair-run raw files under these names are not posted yet.
+
+Calculated
+- CALLS_1.md.text: the calls, written and hashed before the pairs were scored
+- HASHES_1.text: those hashes, over our original files. The first scorer it names, score.py, is not in this folder
+- rerun.py: prints the calls exactly as the first scoring did
+- printed_21_dec.text: what the first scoring printed on 21 December
+- out.text: what rerun.py prints now
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 rerun.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="CALLS_1.md.text">CALLS_1.md.text</a></li><li><a href="HASHES_1.text">HASHES_1.text</a></li><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="out.text">out.text</a></li><li><a href="printed_21_dec.text">printed_21_dec.text</a></li><li><a href="rerun.py">rerun.py</a></li></ul></body></html>

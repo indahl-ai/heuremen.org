@@ -1,0 +1,22 @@
+Run files for finding 1.31: A correction measured 27 days earlier still works
+
+Finding 1.31: on 17 November a correction table from 21 October gave back 82% of the shift on fez and 90% on kingston. A fresh table gave back 86% to 93% on three processors.
+
+Raw data
+The reader reads job_keystone_CHIP.json and raw_keystone_CHIP_A.npz and _B.npz from its own folder. Those raw files are not posted yet. The other correction run on the page is in our paper, with its own data: https://doi.org/10.5281/zenodo.24879355
+
+Calculated
+- code/: the reader (analyze_keystone.py) and what it imports
+- analyze_k1_ibm_CHIP.log.text: what was printed on the day
+- out_CHIP.text: what the reader prints now. Since the day, one line was changed so the brackets repeat exactly from run to run. On kingston and marrakesh that moved the bracket ends of the clock lines and of the K-CHG and K-PRED lines. No middle value and no verdict moved
+- The numbers: "S7 share given back MC" is the old table (fez 0.82, kingston 0.90) and "MF" the fresh one (fez 0.90, kingston 0.93, marrakesh 0.86)
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+(cd code && python3 analyze_keystone.py --real ibm_fez --k1)
+(cd code && python3 analyze_keystone.py --real ibm_kingston --k1)
+(cd code && python3 analyze_keystone.py --real ibm_marrakesh --k1)
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

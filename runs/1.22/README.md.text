@@ -1,0 +1,22 @@
+Run files for finding 1.22: The nearest qubits respond differently
+
+Finding 1.22: in the first layout, 3 of 28 nearest qubits shifted, against 39 of 84 farther out in the same patch. In the second, 10 of 24 against 59 of 81.
+
+Raw data
+next_door.py reads data/control_run/ (posted at /experiments/2026-10-21-control-run/), data/dose_repeat/ (posted at /experiments/2026-10-22-dose-repeat/), data/dd_run/ (posted at /experiments/2026-10-22-dd-run/) and data/pairs_repeat/pairs_backend_properties_ibm_CHIP.json. The pairs-repeat backend files are not posted yet.
+
+Calculated
+- next_door.py: the script
+- next_door_all.text: what "python3 next_door.py all" printed
+- next_door_held.text: what "python3 next_door.py held" printed, our first count for the second layout, 5 of 15 against 57 of 79
+- bars.py and bars_out.text: the same count with other bars for what counts as a shift
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 next_door.py all
+python3 next_door.py held
+python3 bars.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

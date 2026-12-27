@@ -1,0 +1,20 @@
+fez | turns frozen from job dbck9v424mrc73cjqiig | neighbors on file 117, used 114, left out [84, 86, 144] (on hold for other tests)
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 100 of 114 | if light did nothing 39 | names shuffled 35 | middle miss 2.3 deg, error 3.3 || undo 8 back to 4: land 106, not undone 48
+   added, fez q84: left out
+   added, fez q86: left out
+   added, fez q144: left out
+kingston | turns frozen from job dbck8c9gv2cc73eahbc0 | neighbors on file 117, used 114, left out [84, 86, 144] (on hold for other tests)
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 107 of 114 | if light did nothing 17 | names shuffled 19 | middle miss 1.9 deg, error 3.1 || undo 8 back to 4: land 106, not undone 21
+   added, kingston q84: left out
+   added, kingston q86: left out
+   added, kingston q144: left out
+marrakesh | turns frozen from job dbck95c24mrc73cjqgi0 | neighbors on file 117, used 110, left out [13, 15, 84, 86, 113, 115, 144] (on hold for other tests)
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 89 of 110 | if light did nothing 33 | names shuffled 27 | middle miss 3.7 deg, error 3.8 || undo 8 back to 4: land 95, not undone 41
+   added, marrakesh q13: left out
+   added, marrakesh q15: left out
+   added, marrakesh q84: left out
+   added, marrakesh q86: left out
+   added, marrakesh q113: left out
+   added, marrakesh q115: left out
+   added, marrakesh q144: left out
+ALL THREE CHIPS {'used': 338, 'land': 296, 'nolight': 89, 'shuffled': 81, 'back': 307, 'not_undone': 110}

@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.24</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-58fb37e0">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.24</h1><pre>Run files for finding 1.24: The shift comes back the next day
+
+Finding 1.24: the turn per pulse measured on 21 October, times eight, landed within two errors on 308 of 351 neighbors on 22 October, with nothing refitted. If the pulse did nothing, 93 would have. With the qubit names shuffled, 84 would have. The same printout gives finding 1.25&#x27;s counts: run backward from eight pulses to four, 319 landed, against 115 with nothing undone.
+
+Raw data
+turns.py reads data/control_run/job_ibm_CHIP.json and raw_ibm_CHIP.npz, the 21 October run, which are posted at /experiments/2026-10-21-control-run/. It also reads data/flipcheck_run2/flipjob_ibm_CHIP.json and flipraw_ibm_CHIP.npz, the 22 October run. The job files are posted at /experiments/2026-10-22-flip-check-run2/. The raw shot files for 22 October are not posted yet.
+
+Calculated
+- turns.py: the script
+- turns_all.text: what &quot;python3 turns.py all&quot; printed (all 351 neighbors)
+- turns_held.text: what &quot;python3 turns.py held&quot; printed, our first count of 296 of 338, before we added 13 neighbors we had held for other tests
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 turns.py all
+python3 turns.py held
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="turns.py">turns.py</a></li><li><a href="turns_all.text">turns_all.text</a></li><li><a href="turns_held.text">turns_held.text</a></li></ul></body></html>

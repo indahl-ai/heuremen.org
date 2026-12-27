@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.49</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-6c6bd1b1">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.49</h1><pre>Run files for finding 1.49: Each pulse takes about the same share of the energy
+
+Finding 1.49: on IQM Garnet, the loss fitted on 1, 2 and 4 pulses called the rest in advance. At 6 pulses the result was off by 0.007. At 8 it was off by 0.018, just outside the error.
+
+Raw data
+garnet_add.npz: the raw counts from our IQM Garnet run on 22 December 2026. It is in this folder.
+
+Calculated
+- CALLS.md.text: the calls, written before the run was sent
+- HASHES.text: the hashes of the calls and the scorer, written before the run, over our original files
+- garnet_add.py: the scorer. The part that sends the job is taken out
+- rerun.py: reads the data with the scorer and prints the result again
+- RESULT.text: the first scoring
+- out.text: what rerun.py prints now
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 rerun.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="CALLS.md.text">CALLS.md.text</a></li><li><a href="HASHES.text">HASHES.text</a></li><li><a href="README.md.text">README.md.text</a></li><li><a href="RESULT.text">RESULT.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="garnet_add.npz">garnet_add.npz</a></li><li><a href="garnet_add.py">garnet_add.py</a></li><li><a href="out.text">out.text</a></li><li><a href="rerun.py">rerun.py</a></li></ul></body></html>

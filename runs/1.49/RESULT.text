@@ -1,0 +1,4 @@
+CALLS 9a3d2271c4a43ce34af71e0db8fd7907742127d8424a330893f8b15092e4d517
+scorer 4b9ff03359b16266bd68beddca1e8de9a100201c82795274f6dbcda70f6dc9c5
+CALL ENERGY N=6 (P(1) from N <= 4): HIT | observed minus predicted, mean of 4 lit qubits: law r^N +0.007 [-0.006, +0.019]; no loss past 4 -0.098 [-0.111, -0.087]; straight line +0.047 [+0.033, +0.061] | line +-0.025
+CALL ENERGY N=8 (P(1) from N <= 4): CANNOT_TELL | observed minus predicted, mean of 4 lit qubits: law r^N +0.018 [+0.005, +0.031]; no loss past 4 -0.176 [-0.188, -0.164]; straight line +0.108 [+0.092, +0.124] | line +-0.025

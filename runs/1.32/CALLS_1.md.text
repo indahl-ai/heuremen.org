@@ -1,0 +1,15 @@
+# CALLS 1, for the paper "Disco"
+Written 2026-12-21T14:57:50Z, hashed before score.py opens any file named under "Called data".
+LAW: one pulse does to a qubit q = exp(-c + i kappa); after N pulses, q^N; a Bell pair is (q_a q_b)^N.
+Source of q: the 21 Oct 2026 ~21:10 EDT single-spectator jobs (N = 2, 4, 8), fez, kingston, marrakesh. Nothing is fitted to a pair.
+VIEWED BEFORE: F460 to F470; the 21 and 22 Oct pair jobs at N = 2 and 4 (known-good here). Called data: published medians of coherence and concurrence from the headline and entangle runs (idle paper), and the 31 Oct median pair turn (F343), were known to the house. No pair-by-pair turn from them had been compared with single qubits. Layouts and file shapes were read while writing this.
+## Called data and calls
+- CALL 1: headline runs, 21 Oct ~16:20, three chips, N = 8. Typical (median) turn miss under 15 deg.
+- CALL 2: the same, N = 16. Under 30 deg.
+- CALL 3: the same, N = 32. Under 60 deg. Expected NOT READABLE on some chips: the wait alone may have faded the pairs.
+- CALL 4: entangle run, marrakesh, 21 Oct 16:07, another account, N = 8 under 15, N = 16 under 30.
+- CALL 5: 31 Oct run, kingston and marrakesh: that day's qubits alone (N = 8) build that day's Bell pairs (N = 4). Under 12 deg.
+## Scoring, fixed
+Pairs kept: both qubits read alone, wait-arm coherence over 0.15 at that N, starting coherence over 0.6 where recorded. HIT: the upper end of the 95% interval (bootstrap over pairs, 2,000 draws, seed 1) is under the line AND under the best 2.5% of 500 random partner swaps. MISS: the lower end is over the line or over the typical swap. Under 15 pairs: NOT READABLE. Otherwise CANNOT_TELL.
+Planted worlds: the true law reads HIT 6 of 6; no turn reads MISS 6 of 6; a turn 20% too small reads CANNOT_TELL 6 of 6, so a HIT does not exclude errors well under 20%.
+Every outcome is printed in the paper, misses included.

@@ -1,0 +1,73 @@
+ibm_kingston: KNOWN-GOOD PASS: pooled median kick -2.508 [-3.709, -1.897] vs committed -2.864 (window x0.5..x2, upper end < 0)
+== S spectators (117 untouched, N = 8)
+  KG kick M (deg/readout)                              -2.5084 [-3.7094, -1.8975]  A BELOW       B BELOW       FINAL BELOW
+  S1 signed residual MC (deg/readout)                  +0.0259 [-0.0981, +0.1647]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S1 signed residual MF (deg/readout)                  +0.0536 [-0.0528, +0.1966]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S1 signed residual ME (deg/readout)                  +0.0304 [-0.0234, +0.0694]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S2 SPLIT slope M vs 0 (all given back)               +0.9876 [+0.9680, +0.9953]  A ABOVE       B ABOVE       FINAL ABOVE
+  S2b SPLIT slope M vs 1 (none given back)             +0.9876 [+0.9680, +0.9953]  A CONSISTENT  B BELOW       FINAL CANNOT_TELL
+  S2 SPLIT slope MC vs 0 (all given back)              -0.0191 [-0.0600, +0.0107]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S2b SPLIT slope MC vs 1 (none given back)            -0.0191 [-0.0600, +0.0107]  A BELOW       B BELOW       FINAL BELOW
+  S2 SPLIT slope MF vs 0 (all given back)              -0.0085 [-0.0363, +0.0075]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S2b SPLIT slope MF vs 1 (none given back)            -0.0085 [-0.0363, +0.0075]  A BELOW       B BELOW       FINAL BELOW
+  S2 SPLIT slope ME vs 0 (all given back)              -0.0089 [-0.0220, +0.0034]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S2b SPLIT slope ME vs 1 (none given back)            -0.0089 [-0.0220, +0.0034]  A BELOW       B BELOW       FINAL BELOW
+  S3 P(1) excess back-to-zero M                        +0.0552 [+0.0285, +0.0890]  A ABOVE       B ABOVE       FINAL ABOVE
+  S3 P(1) excess back-to-zero MC                       +0.0020 [-0.0023, +0.0065]  A CONSISTENT  B ABOVE       FINAL CANNOT_TELL
+  S3 P(1) excess back-to-zero MF                       +0.0013 [-0.0013, +0.0058]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S3 P(1) excess back-to-zero ME                       +0.0023 [+0.0003, +0.0040]  A CONSISTENT  B CONSISTENT  FINAL ABOVE
+  S4 coherence M minus none                            -0.0073 [-0.0133, -0.0012]  A CONSISTENT  B BELOW       FINAL CANNOT_TELL
+  S4 coherence MC minus none                           -0.0059 [-0.0129, +0.0018]  A BELOW       B CONSISTENT  FINAL CANNOT_TELL
+  S4 coherence MF minus none                           -0.0080 [-0.0167, +0.0007]  A CONSISTENT  B BELOW       FINAL CANNOT_TELL
+  S4 coherence ME minus none                           -0.0053 [-0.0096, +0.0008]  A BELOW       B CONSISTENT  FINAL CANNOT_TELL
+  S4b coherence MC minus M (frame only)                +0.0005 [-0.0045, +0.0080]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S5 SPLIT slope MC minus MF (old vs fresh table)      -0.0106 [-0.0507, +0.0236]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  S2c SPLIT slope MC vs 0.5 (BELOW = more than half given back) -0.0191 [-0.0600, +0.0107]  A BELOW       B BELOW       FINAL BELOW
+  S2d SPLIT slope M minus MC (ABOVE = clears the ruler ceiling) +1.0067 [+0.9724, +1.0449]  A ABOVE       B ABOVE       FINAL ABOVE
+  S7 share given back MC vs 0.5 (ABOVE = more than half) +0.9017 [+0.8341, +0.9370]  A ABOVE       B ABOVE       FINAL ABOVE
+  S2c SPLIT slope MF vs 0.5 (BELOW = more than half given back) -0.0085 [-0.0363, +0.0075]  A BELOW       B BELOW       FINAL BELOW
+  S2d SPLIT slope M minus MF (ABOVE = clears the ruler ceiling) +0.9961 [+0.9692, +1.0211]  A ABOVE       B ABOVE       FINAL ABOVE
+  S7 share given back MF vs 0.5 (ABOVE = more than half) +0.9274 [+0.8835, +0.9575]  A ABOVE       B ABOVE       FINAL ABOVE
+  S2c SPLIT slope ME vs 0.5 (BELOW = more than half given back) -0.0089 [-0.0220, +0.0034]  A BELOW       B BELOW       FINAL BELOW
+  S2d SPLIT slope M minus ME (ABOVE = clears the ruler ceiling) +0.9965 [+0.9775, +1.0107]  A ABOVE       B ABOVE       FINAL ABOVE
+  S7 share given back ME vs 0.5 (ABOVE = more than half) +0.9596 [+0.9267, +0.9748]  A ABOVE       B ABOVE       FINAL ABOVE
+  S6 |kick| M minus |residual| MC (given back)         +2.5455 [+1.6144, +3.6705]  A ABOVE       B ABOVE       FINAL ABOVE
+== P Bell pairs (48, N = 4)
+  P1 Bell fidelity M minus none                        -0.1482 [-0.2314, -0.0807]  A BELOW       B BELOW       FINAL BELOW
+  P1 Bell fidelity MC minus none                       -0.0030 [-0.0083, +0.0046]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  P1 Bell fidelity MF minus none                       -0.0044 [-0.0106, +0.0012]  A BELOW       B CONSISTENT  FINAL CANNOT_TELL
+  P1 Bell fidelity ME minus none                       -0.0058 [-0.0092, -0.0023]  A BELOW       B BELOW       FINAL BELOW
+  P2 X-part concurrence M minus none                   -0.0107 [-0.0236, -0.0015]  A BELOW       B CONSISTENT  FINAL CANNOT_TELL excluded 2
+  P2 X-part concurrence MC minus none                  -0.0070 [-0.0158, -0.0016]  A BELOW       B BELOW       FINAL BELOW excluded 2
+  P2 X-part concurrence MF minus none                  -0.0088 [-0.0164, +0.0048]  A BELOW       B CONSISTENT  FINAL CANNOT_TELL excluded 2
+  P2 X-part concurrence ME minus none                  -0.0115 [-0.0195, -0.0040]  A BELOW       B BELOW       FINAL BELOW excluded 3
+  P3 Bell fidelity MC minus M (given back)             +0.1393 [+0.0684, +0.2926]  A ABOVE       B ABOVE       FINAL ABOVE
+  P4a |pair phase| M minus copy floor (gate)           +8.7384 [+5.4941, +14.7743]  A ABOVE       B ABOVE       FINAL ABOVE
+  P5 signed pair-phase residual MC (deg/step)          +0.1771 [-0.2908, +0.5663]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  P4 pair-phase share given back MC vs 0.5             +0.9321 [+0.8475, +0.9683]  A ABOVE       B ABOVE       FINAL ABOVE
+  P5 signed pair-phase residual MF (deg/step)          -0.0098 [-0.3485, +0.2373]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  P4 pair-phase share given back MF vs 0.5             +0.9620 [+0.9138, +0.9801]  A ABOVE       B ABOVE       FINAL ABOVE
+  P5 signed pair-phase residual ME (deg/step)          +0.0196 [-0.0937, +0.1829]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  P4 pair-phase share given back ME vs 0.5             +0.9845 [+0.9703, +0.9913]  A ABOVE       B ABOVE       FINAL ABOVE
+  P3b X-part concurrence MC minus M (frame only)       +0.0000 [-0.0034, +0.0047]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  F per arm (pooled): {'D': 0.7824, 'DE': 0.861, 'M': 0.5318, 'MC': 0.77, 'MF': 0.7747, 'ME': 0.849, 'M_endcorr': 0.7312}
+== C clock c0, s, c1 = [3, 16, 23] (look in the middle, N = 4)
+  C1 dF M minus none                                   -0.2506 [-0.2702, -0.2300]  A BELOW       B BELOW       FINAL BELOW
+  C1 dF MC minus none                                  -0.0124 [-0.0364, +0.0074]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  C1 dF MF minus none                                  -0.0077 [-0.0276, +0.0103]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  C1 dF ME minus none                                  -0.0120 [-0.0325, +0.0066]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  C1 dF M with the total put back at the END minus D   -0.0511 [-0.0727, -0.0291]  A BELOW       B BELOW       FINAL BELOW
+  C2 F(MC) minus F(M) (given back)                     +0.2382 [+0.2126, +0.2580]  A ABOVE       B ABOVE       FINAL ABOVE
+  C3 F(MC) minus F(M put back at the end)              +0.0387 [+0.0167, +0.0613]  A ABOVE       B CONSISTENT  FINAL CANNOT_TELL
+  C2b recovered share (F(MC)-F(M))/(F(D)-F(M)) vs 0.5  +0.9505 [+0.8635, +1.0304]  A ABOVE       B ABOVE       FINAL ABOVE
+  C4a look distance |E_M - E_D|^2 minus copy floor (gate) +3.4082 [+3.1667, +3.6471]  A ABOVE       B ABOVE       FINAL ABOVE
+  C4 distance share given back MC vs 0.5               +0.9991 [+0.9894, +1.0133]  A ABOVE       B ABOVE       FINAL ABOVE
+  C4 distance share given back MF vs 0.5               +1.0016 [+0.9947, +1.0137]  A ABOVE       B ABOVE       FINAL ABOVE
+  C4 distance share given back ME vs 0.5               +0.9995 [+0.9891, +1.0126]  A ABOVE       B ABOVE       FINAL ABOVE
+  prediction after C: predictions_ibm_kingston_C.json sha256 ffab0580dc85f596c68d6da8ff231bc1286e0e0ef3a66ec9594037b7f37a3ad4 SCORED
+== K1 readings (Table A 2026-10-21T19:01:05-0400; prediction present)
+  K-CHG M kick today minus Table A (deg/readout)       +0.0533 [-0.0767, +0.1704]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  K-PRED MC residual minus job-C prediction (deg/readout) +0.0980 [-0.0240, +0.2023]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  K-OVER S1 MC in the direction of M (ABOVE = over-correction) +0.0259 [-0.0981, +0.1647]  A CONSISTENT  B CONSISTENT  FINAL CONSISTENT
+  K-CHG: no change resolved
+  K-PRED: the prediction holds

@@ -1,0 +1,22 @@
+Run files for finding 1.49: Each pulse takes about the same share of the energy
+
+Finding 1.49: on IQM Garnet, the loss fitted on 1, 2 and 4 pulses called the rest in advance. At 6 pulses the result was off by 0.007. At 8 it was off by 0.018, just outside the error.
+
+Raw data
+garnet_add.npz: the raw counts from our IQM Garnet run on 22 December 2026. It is in this folder.
+
+Calculated
+- CALLS.md.text: the calls, written before the run was sent
+- HASHES.text: the hashes of the calls and the scorer, written before the run, over our original files
+- garnet_add.py: the scorer. The part that sends the job is taken out
+- rerun.py: reads the data with the scorer and prints the result again
+- RESULT.text: the first scoring
+- out.text: what rerun.py prints now
+
+Run it
+Python 3 with numpy. Go into this folder first.
+
+python3 rerun.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

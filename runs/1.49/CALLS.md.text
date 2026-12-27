@@ -1,0 +1,25 @@
+# Garnet calls, hashed with the scorer before sending. Scored by garnet_add.py `open OPEN`, write-once. Nothing is fitted to a lit set it predicts.
+VIEWED BEFORE: our one-qubit probe (P(1)=0.49 after three measure_ff), Garnet's calibration record, IBM results F454, F467, F470, F471, F474. No Garnet turn or cost data of ours exists. No data of this task exists.
+UNITS: one task, one chip: ONE reading per call. Spectators and lit qubits are not independent units. Intervals are shot-resampling intervals (two seeds, both must agree); they do not carry drift.
+TIERS: energy = ENERGY only. scout = TURN + ENERGY. full = all below. A call whose arms were not bought is not made.
+
+## TURN (scout, full)
+Reading four Garnet qubits (4, 8, 10, 14) four times each turns the phase of their neighbors. Median |turn| of the 8 neighboring spectators minus that of the 7 non-neighbors, all-lit against a second no-light arm.
+HIT above 3 deg, MISS below 3 deg, else CANNOT_TELL.
+
+## ENERGY (all tiers)
+A lit qubit that starts in 1 loses it at a fixed factor per readout: fit r on N = 1, 2, 4, predict P(1) at N = 6 and 8. Mean of the 4 lit qubits, observed minus predicted within +-0.025.
+HIT also needs both rivals off zero: no loss past N = 4, and a straight line. MISS: wholly outside the line.
+
+## ADD (full only)
+The light adds up: on spectators next to two or more lit qubits (9, 3, 5, 13, 15), the all-lit turn at N=4 is the sum of the turns of its adjacent lit qubits lit one at a time.
+b = observed / sum, cross-fitted. HIT: b wholly in 0.8 to 1.2 with the largest-single and half-sum rivals outside. MISS: b wholly outside. Else CANNOT_TELL.
+KNOWN LIMIT, stated before: at 3,000 shots this call did not reach HIT in any planted world; it can MISS if the turn is 2 deg or more per readout.
+
+## S67-form (full only). Names taken out of the wording
+"S67-form: real measure_ff readouts on Garnet obey the law form: (a) per-readout mark compounds, ln coherence linear in N within the line, (b) a readout costs what the matched wait costs (the time leg). Read beside our Cepheus tone run, scored the same way. Form test only, not a same-chip S67 pair."
+Scored: (a) = 13a (lit keeps less) and 13c (a straight line beats a one-off fee and a quadratic), lengths N = 2, 4, 6; 13b prints and is NOT called. (b) = sqrt(mean p lit / mean p wait) within 0.97 to 1.03 at N = 4 and 6.
+The wait here is the same number of readouts of one far qubit (7): Garnet has no delay instruction. KNOWN LIMITS: (a) cannot MISS in a no-cost world; (b) reaches HIT rarely when true and MISSes reliably at 2% per readout. The two are reported separately.
+
+## Known-good, both tiers with arms
+Far spectators, all-lit against none, and the repeat no-light arm, within 3 deg; else ADD and S67(b) are NOT DECIDED.
