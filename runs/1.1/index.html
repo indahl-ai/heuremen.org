@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.1</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-dbbecabd">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.1</h1><pre>Run files for finding 1.1: A readout pulse shifts the phase of qubits that were not read
+
+Finding 1.1: the median shift per pulse is 1.62 degrees on fez, 2.88 on kingston, 2.30 on marrakesh and 1.82 on pittsburgh, leaving out the qubits we set aside.
+
+Raw data
+All of it is already posted on this site:
+- fez, kingston and marrakesh: /experiments/2026-10-21-control-run/ (job_ibm_CHIP.json, raw_ibm_CHIP.npz). Its plan, circuits and analysis are in the same folder.
+- pittsburgh: /experiments/2026-10-21-readout-vs-idle/ (job_ibm_pittsburgh.json, raw_ibm_pittsburgh.npz).
+
+Calculated
+- kick_1_1.py: recomputes the four medians from those raw files, with every qubit and without the held qubits. It uses the same arithmetic as each run&#x27;s own analysis (analyze.py in the control run, kick_analysis.py in the readout-vs-idle run). Written on 27 December 2026.
+- out.text: what it printed.
+With every qubit the medians are 1.62, 2.86, 2.39 and 1.79, as in our papers. Leaving out the held qubits gives the page&#x27;s 1.62, 2.88, 2.30 and 1.82. On pittsburgh the held qubits are taken to be q84, q86 and q144, the same three as on fez and kingston.
+
+Run it
+Python 3 with numpy, inside a copy of this site&#x27;s repository.
+
+python3 kick_1_1.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="kick_1_1.py">kick_1_1.py</a></li><li><a href="out.text">out.text</a></li></ul></body></html>
