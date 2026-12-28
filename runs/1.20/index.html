@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.20</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-2de89e6e">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.20</h1><pre>Run files for finding 1.20: The shift reaches qubits with no direct connection to the pulsed one
+
+Finding 1.20: in one layout, qubits three to four links away shifted 0.81 degrees a pulse on fez and 1.77 on kingston, on 15 qubits each, and 1.35 on marrakesh, on 14. In three other layouts, qubits four links away shifted 0.13 to 0.27.
+
+Saved output, held out. The files ending _0 have every qubit in. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- dist_1.text: &quot;R1.2 kick size, ball layout, d=3-4&quot;: fez +0.8068 on n=15, kingston +1.766 on n=15, marrakesh +1.353 on n=14.
+- reach_1.text: &quot;RR1 kick size at d=4&quot;: fez +0.1936, kingston +0.1333, marrakesh +0.2708.
+
+Raw data
+- The ball layout: /experiments/2026-10-22-deciding-runs/ (job_distance_ibm_CHIP.json, raw_distance_ibm_CHIP.npz).
+- The other layouts: /experiments/2026-10-22-reach-run/. Its job files are posted, its raw .npz files are not yet.
+
+The recount script that printed these files is not posted yet.
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="dist_0.text">dist_0.text</a></li><li><a href="dist_1.text">dist_1.text</a></li><li><a href="reach_0.text">reach_0.text</a></li><li><a href="reach_1.text">reach_1.text</a></li></ul></body></html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.15</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-76d3a180">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.15</h1><pre>Run files for finding 1.15: On marrakesh a shorter pulse gives a smaller shift
+
+Finding 1.15: on marrakesh a 1.884 microsecond pulse gave 0.58 (0.42 to 0.71) of the shift of a 2.684 microsecond pulse after four pulses, and 0.50 (0.36 to 0.65) after eight. On kingston a pulse 0.63 times as long gave 0.96 (0.78 to 1.29) after eight pulses, and 0.95 and 1.03 in two more runs.
+
+Saved output, held out. The files ending _0 have every qubit in. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- len_1.text: marrakesh &quot;R2 ratio ... N=4: 0.575 [0.419, 0.707]&quot; and &quot;N=8: 0.503 [0.355, 0.646]&quot;, and kingston &quot;N=8: 0.947&quot;.
+- lenr2_1.text: kingston, second run, &quot;N=8: 0.964 [0.777, 1.294]&quot;.
+- len2_1.text: kingston, the repeat, &quot;N=8: 1.026&quot;. The first part of this printout stopped because the length run&#x27;s raw files were not on the machine that ran it. That part is in len_1.text.
+
+Raw data
+/experiments/2026-10-22-length-run/ and /experiments/2026-10-22-length-repeat/, each with its plan and analyze_len.py.
+
+The recount script that printed these files is not posted yet.
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="len2_0.text">len2_0.text</a></li><li><a href="len2_1.text">len2_1.text</a></li><li><a href="len_0.text">len_0.text</a></li><li><a href="len_1.text">len_1.text</a></li><li><a href="lenr2_0.text">lenr2_0.text</a></li><li><a href="lenr2_1.text">lenr2_1.text</a></li></ul></body></html>

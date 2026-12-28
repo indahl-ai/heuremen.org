@@ -1,0 +1,14 @@
+
+=== ibm_kingston  job dbdc41ni0auc73cqr2c0  L1 2.180 us  L2 1.380 us  L2/L1 0.633  shots 2000
+  R1 kick N=4 L1: -3.384 [-4.242, -2.530] deg/readout  n=112  copy gap [-0.333, +0.007] -> BELOW
+  R1 kick N=4 L2: -3.136 [-4.076, -2.510] deg/readout  n=112  copy gap [-0.041, +0.212] -> BELOW
+  R2 ratio k(L2)/k(L1) N=4: 0.927 [0.776, 1.196]  (per readout 1, proportional 0.633) -> PER-READOUT
+  R3 split N=4: per-readout part a -2.707 [-5.048, -0.685] deg, per-us part b -0.311 [-1.137, +0.701] deg/us
+  R1 kick N=8 L1: -2.877 [-3.832, -2.063] deg/readout  n=108  copy gap [-0.126, +0.126] -> BELOW
+  R1 kick N=8 L2: -2.773 [-3.105, -2.242] deg/readout  n=108  copy gap [-0.080, +0.122] -> BELOW
+  R2 ratio k(L2)/k(L1) N=8: 0.964 [0.777, 1.294]  (per readout 1, proportional 0.633) -> PER-READOUT
+  R3 split N=8: per-readout part a -2.594 [-4.683, -0.579] deg, per-us part b -0.130 [-0.960, +0.770] deg/us
+  R4 measured qubit, P(1) idle minus readout, N=4 L1: +0.0240 [+0.0182, +0.0285] n=39 (idle 0.945, readout 0.919) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=4 L2: +0.0168 [+0.0122, +0.0240] n=39 (idle 0.961, readout 0.942) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0457 [+0.0383, +0.0585] n=39 (idle 0.909, readout 0.865) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L2: +0.0335 [+0.0243, +0.0422] n=39 (idle 0.936, readout 0.904) -> ABOVE

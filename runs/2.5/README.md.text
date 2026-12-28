@@ -1,0 +1,16 @@
+Run files for finding 2.5: Waiting alone predicts what pulses will cost
+
+Finding 2.5: fitting only the waits on pittsburgh, then calling the coherence after four pulses, the 83 neighbors kept 0.995 (0.986 to 1.006) of the predicted value. A cost of half a wait or of two waits is ruled out.
+
+Saved output
+- t3_1.text: held out, "spectators 83", "call (pulse = wait) seen/predicted 0.995 [0.986, 1.006] inside", with "pulse costs double" at 1.090 and "pulse costs half" at 0.945, both outside.
+- t3_0.text: every qubit in, 86 neighbors, 0.995 [0.986, 1.004].
+
+Script
+- reproduce3.py: reprints that block. It calls the scorer module from the same analysis, which is not posted here yet, so it does not run from this site alone.
+
+Raw data
+Pittsburgh runs 1271 to 1273, 7 October 2026. That day's runs are described in /experiments/2026-10-07-equal-idle/.
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

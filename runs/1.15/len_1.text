@@ -1,0 +1,42 @@
+
+=== ibm_fez  job dbd4pu0c77vs7387cihg  L1 1.660 us  L2 1.340 us  L2/L1 0.807  shots 5000
+  R1 kick N=4 L1: -1.584 [-1.863, -1.275] deg/readout  n=113  copy gap [-0.113, +0.063] -> BELOW
+  R1 kick N=4 L2: -1.331 [-2.108, -1.060] deg/readout  n=113  copy gap [-0.118, +0.158] -> BELOW
+  R2 ratio k(L2)/k(L1) N=4: 0.841 [0.710, 1.232]  (per readout 1, proportional 0.807) -> CANNOT_TELL (both 1 and L2/L1 inside)
+  R3 split N=4: per-readout part a -0.275 [-3.609, +0.824] deg, per-us part b -0.788 [-1.368, +1.132] deg/us
+  R1 kick N=8 L1: -1.614 [-2.014, -1.158] deg/readout  n=113  copy gap [-0.119, +0.017] -> BELOW
+  R1 kick N=8 L2: -1.347 [-1.978, -1.019] deg/readout  n=113  copy gap [-0.045, +0.092] -> BELOW
+  R2 ratio k(L2)/k(L1) N=8: 0.835 [0.725, 1.139]  (per readout 1, proportional 0.807) -> CANNOT_TELL (both 1 and L2/L1 inside)
+  R3 split N=8: per-readout part a -0.231 [-2.841, +0.720] deg, per-us part b -0.833 [-1.336, +0.816] deg/us
+  R4 measured qubit, P(1) idle minus readout, N=4 L1: +0.0218 [+0.0121, +0.0249] n=39 (idle 0.918, readout 0.895) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=4 L2: +0.0180 [+0.0107, +0.0213] n=39 (idle 0.928, readout 0.911) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0380 [+0.0317, +0.0522] n=39 (idle 0.863, readout 0.822) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L2: +0.0313 [+0.0239, +0.0384] n=39 (idle 0.883, readout 0.854) -> ABOVE
+
+=== ibm_kingston  job dbd4po1gv2cc738hc370  L1 2.180 us  L2 1.380 us  L2/L1 0.633  shots 5000
+  R1 kick N=4 L1: -3.287 [-4.151, -2.532] deg/readout  n=113  copy gap [-0.066, +0.194] -> BELOW
+  R1 kick N=4 L2: -3.021 [-4.299, -2.647] deg/readout  n=113  copy gap [-0.150, +0.102] -> BELOW
+  R2 ratio k(L2)/k(L1) N=4: 0.919 [0.762, 1.229]  (per readout 1, proportional 0.633) -> PER-READOUT
+  R3 split N=4: per-readout part a -2.562 [-5.210, -0.719] deg, per-us part b -0.333 [-1.112, +0.736] deg/us
+  R1 kick N=8 L1: -2.905 [-3.926, -2.048] deg/readout  n=111  copy gap [+0.006, +0.102] -> CANNOT_TELL (copies disagree)
+  R1 kick N=8 L2: -2.751 [-3.255, -2.232] deg/readout  n=111  copy gap [-0.055, +0.084] -> BELOW
+  R2 ratio k(L2)/k(L1) N=8: 0.947 [0.775, 1.310]  (per readout 1, proportional 0.633) -> CANNOT_TELL (copies disagree)
+  R3 split N=8: per-readout part a -2.485 [-4.777, -0.379] deg, per-us part b -0.193 [-1.007, +0.859] deg/us
+  R4 measured qubit, P(1) idle minus readout, N=4 L1: +0.0238 [+0.0143, +0.0291] n=39 (idle 0.946, readout 0.918) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=4 L2: +0.0148 [+0.0106, +0.0224] n=39 (idle 0.956, readout 0.944) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0459 [+0.0360, +0.0632] n=39 (idle 0.907, readout 0.855) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L2: +0.0270 [+0.0189, +0.0414] n=39 (idle 0.934, readout 0.904) -> ABOVE
+
+=== ibm_marrakesh  job dbd4pqvi0auc7394mpn0  L1 2.684 us  L2 1.884 us  L2/L1 0.702  shots 5000
+  R1 kick N=4 L1: -2.222 [-3.240, -1.829] deg/readout  n=109  copy gap [-0.058, +0.243] -> BELOW
+  R1 kick N=4 L2: -1.279 [-1.573, -1.047] deg/readout  n=109  copy gap [-0.077, +0.110] -> BELOW
+  R2 ratio k(L2)/k(L1) N=4: 0.575 [0.419, 0.707]  (per readout 1, proportional 0.702) -> PROPORTIONAL-TO-LENGTH
+  R3 split N=4: per-readout part a +0.944 [-0.702, +4.039] deg, per-us part b -1.180 [-2.266, -0.692] deg/us
+  R1 kick N=8 L1: -2.264 [-3.186, -1.730] deg/readout  n=103  copy gap [-0.059, +0.079] -> BELOW
+  R1 kick N=8 L2: -1.140 [-1.412, -0.781] deg/readout  n=103  copy gap [-0.095, +0.093] -> BELOW
+  R2 ratio k(L2)/k(L1) N=8: 0.503 [0.355, 0.646]  (per readout 1, proportional 0.702) -> NEITHER: outside both
+  R3 split N=8: per-readout part a +1.508 [-0.373, +4.398] deg, per-us part b -1.405 [-2.453, -0.858] deg/us
+  R4 measured qubit, P(1) idle minus readout, N=4 L1: +0.0243 [+0.0153, +0.0452] n=39 (idle 0.913, readout 0.865) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=4 L2: +0.0158 [+0.0105, +0.0226] n=39 (idle 0.932, readout 0.910) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0511 [+0.0310, +0.0757] n=39 (idle 0.847, readout 0.768) -> ABOVE
+  R4 measured qubit, P(1) idle minus readout, N=8 L2: +0.0381 [+0.0198, +0.0472] n=39 (idle 0.889, readout 0.842) -> ABOVE

@@ -1,0 +1,30 @@
+fez
+ layout ball: spectators at distance <=2 / 3-4 / 5+: [10, 15, 92]
+  R1.1 kick per readout, ball layout, all spectators         -0.07351 [-0.1545, -0.005795] deg n=117 -> BELOW   (copy gap -0.0107 [-0.1525, +0.05225])
+  sign of the kick (carried, never folded): -1; size = kick x sign
+  R1.2 kick size, ball layout, d<=2                          copies shifted +0.1978 [+0.05868, +0.3866] | copy0 +1.232 copy1 +0.97 -> CANNOT TELL
+  R1.2 kick size, ball layout, d=3-4                         +0.8068 [+0.404, +1.738] deg n=15 -> ABOVE   (copy gap -0.1717 [-0.3988, +0.1145])
+  R1.2 kick size, ball layout, d>=5                          +0.0007822 [-0.03997, +0.0665] deg n=92 -> CONSISTENT   (copy gap +0.01067 [-0.06598, +0.1912])
+  R1.3 size(d>=5) - size(d<=2) [ABOVE larger far, BELOW larger near] -1.095 [-4.232, -0.1861] deg -> BELOW
+  R1.4 slope of size on sum over measured of 1/d^2           +1.431 [+0.5022, +2.744] deg per unit -> ABOVE
+  R1.5 size(d<=2) spread layout - ball layout (same job)     +0.455 [-2.868, +1.422] deg -> CONSISTENT
+kingston
+ layout ball: spectators at distance <=2 / 3-4 / 5+: [10, 15, 92]
+  R1.1 kick per readout, ball layout, all spectators         -0.08332 [-0.1547, -0.007957] deg n=117 -> BELOW   (copy gap +0.02355 [-0.08537, +0.05235])
+  sign of the kick (carried, never folded): -1; size = kick x sign
+  R1.2 kick size, ball layout, d<=2                          +3.458 [+1.531, +4.626] deg n=10 -> ABOVE   (copy gap -0.115 [-0.2246, +0.02925])
+  R1.2 kick size, ball layout, d=3-4                         +1.766 [+1.109, +3.547] deg n=15 -> ABOVE   (copy gap -0.02982 [-0.1893, +0.1604])
+  R1.2 kick size, ball layout, d>=5                          +0.004896 [-0.05362, +0.07059] deg n=92 -> CONSISTENT   (copy gap +0.01103 [-0.05159, +0.1197])
+  R1.3 size(d>=5) - size(d<=2) [ABOVE larger far, BELOW larger near] -3.453 [-4.681, -1.525] deg -> BELOW
+  R1.4 slope of size on sum over measured of 1/d^2           +2.032 [+1.188, +3.301] deg per unit -> ABOVE
+  R1.5 size(d<=2) spread layout - ball layout (same job)     -0.6343 [-2.394, +1.352] deg -> CONSISTENT
+marrakesh
+ layout ball: spectators at distance <=2 / 3-4 / 5+: [10, 15, 92]
+  R1.1 kick per readout, ball layout, all spectators         -0.04342 [-0.1243, +0.02729] deg n=117 -> CONSISTENT   (copy gap -0.001619 [-0.1192, +0.09653])
+  sign of the kick (carried, never folded): -1; size = kick x sign
+  R1.2 kick size, ball layout, d<=2                          +0.9643 [-9.649, +1.779] deg n=10 -> CONSISTENT   (copy gap +0.008847 [-0.1594, +0.186])
+  R1.2 kick size, ball layout, d=3-4                         +1.298 [+0.539, +3.542] deg n=15 -> ABOVE   (copy gap +0.09889 [-0.1159, +0.2883])
+  R1.2 kick size, ball layout, d>=5                          +0.006988 [-0.06269, +0.05474] deg n=92 -> CONSISTENT   (copy gap -0.02447 [-0.1299, +0.1348])
+  R1.3 size(d>=5) - size(d<=2) [ABOVE larger far, BELOW larger near] -0.9573 [-2.045, +9.627] deg -> CONSISTENT
+  R1.4 slope of size on sum over measured of 1/d^2           -0.9787 [-3.937, +2.203] deg per unit -> CONSISTENT
+  R1.5 size(d<=2) spread layout - ball layout (same job)     +1.34 [+0.153, +11.73] deg -> ABOVE

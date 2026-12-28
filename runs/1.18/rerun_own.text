@@ -1,0 +1,31 @@
+HELD OUT rows 1014 seats 338 | each arm, chip: Counter({('f', '39'): 114, ('f', 'ten'): 114, ('f', 'q0'): 114, ('k', '39'): 114, ('k', 'ten'): 114, ('k', 'q0'): 114, ('m', '39'): 110, ('m', 'ten'): 110, ('m', 'q0'): 110})
+  all                    lit: 176 of 467 loud (37.7 in 100), middle 1.95 | dark: 1 of 466 loud (0.2 in 100), middle 0.26
+  fez                    lit: 33 of 157 loud (21.0 in 100), middle 1.14 | dark: 0 of 158 loud (0.0 in 100), middle 0.27
+  kingston               lit: 78 of 157 loud (49.7 in 100), middle 3.06 | dark: 0 of 158 loud (0.0 in 100), middle 0.22
+  marrakesh              lit: 65 of 153 loud (42.5 in 100), middle 2.41 | dark: 1 of 150 loud (0.7 in 100), middle 0.31
+  39                     lit: 126 of 311 loud (40.5 in 100), middle 2.35 | dark: 0 of 0 loud (0.0 in 100), middle 0.00
+  ten                    lit: 42 of 135 loud (31.1 in 100), middle 1.05 | dark: 1 of 176 loud (0.6 in 100), middle 0.25
+  q0                     lit: 8 of 21 loud (38.1 in 100), middle 1.25 | dark: 0 of 290 loud (0.0 in 100), middle 0.27
+  reach69                lit: 0 of 0 loud (0.0 in 100), middle 0.00 | dark: 0 of 0 loud (0.0 in 100), middle 0.00
+  reach71                lit: 0 of 0 loud (0.0 in 100), middle 0.00 | dark: 0 of 0 loud (0.0 in 100), middle 0.00
+  reach90                lit: 0 of 0 loud (0.0 in 100), middle 0.00 | dark: 0 of 0 loud (0.0 in 100), middle 0.00
+  dark and loud, by name: [('marrakesh', 'ten', 133, np.float64(-3.4), np.float64(0.4))]
+  dark, 3 degrees or more, inside the error: [('fez', 'ten', 155, np.float64(4.2), np.float64(1.7)), ('kingston', 'ten', 146, np.float64(-16.7), np.float64(9.9)), ('marrakesh', 'ten', 17, np.float64(-12.6), np.float64(11.1)), ('marrakesh', 'ten', 94, np.float64(4.4), np.float64(2.4)), ('marrakesh', 'q0', 17, np.float64(-13.5), np.float64(5.4)), ('marrakesh', 'q0', 81, np.float64(-3.2), np.float64(3.3))]
+  too faint to call loud at 3 (error over 1): lit 37, dark 32
+  wired across the line, own patch dark: 9 rows, 0 loud, seats [64, 104, 124], middle 0.49
+  SAME NEAREST DISTANCE, lit against dark
+  nearest 0.0 to 1.1     lit: 104 of 287 loud (36.2 in 100), middle 1.85 | dark: 0 of 9 loud (0.0 in 100), middle 0.49
+  nearest 1.1 to 2.1     lit: 59 of 123 loud (48.0 in 100), middle 2.87 | dark: 0 of 33 loud (0.0 in 100), middle 0.21
+  nearest 2.1 to 3.1     lit: 7 of 39 loud (17.9 in 100), middle 0.83 | dark: 1 of 45 loud (2.2 in 100), middle 0.31
+  nearest 3.1 to 4.3     lit: 6 of 18 loud (33.3 in 100), middle 1.16 | dark: 0 of 58 loud (0.0 in 100), middle 0.24
+  bridges between patches: 81 rows, 13 loud
+  SAME SEAT, SAME CHIP, patch lit in one layout and dark in another
+   290 seats: loud when lit 0.360, when dark 0.002
+  OTHER CUTS OF THE SAME SIZE
+  cols+1 rows+0          lit: 156 of 473 loud (33.0 in 100), middle 1.61 | dark: 21 of 460 loud (4.6 in 100), middle 0.29
+  cols+2 rows+0          lit: 160 of 470 loud (34.0 in 100), middle 1.65 | dark: 17 of 463 loud (3.7 in 100), middle 0.28
+  cols+3 rows+0          lit: 161 of 428 loud (37.6 in 100), middle 1.91 | dark: 16 of 505 loud (3.2 in 100), middle 0.29
+  cols+0 rows+1          lit: 148 of 422 loud (35.1 in 100), middle 1.85 | dark: 23 of 484 loud (4.8 in 100), middle 0.29
+  cols+1 rows+1          lit: 131 of 423 loud (31.0 in 100), middle 1.44 | dark: 40 of 483 loud (8.3 in 100), middle 0.33
+  cols+2 rows+1          lit: 110 of 389 loud (28.3 in 100), middle 1.37 | dark: 61 of 517 loud (11.8 in 100), middle 0.34
+  cols+3 rows+1          lit: 134 of 395 loud (33.9 in 100), middle 1.74 | dark: 37 of 511 loud (7.2 in 100), middle 0.32

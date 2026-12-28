@@ -1,0 +1,31 @@
+EVERYBODY rows 2106 seats 453 | each arm, chip: Counter({('f', 'reach69'): 117, ('f', 'reach71'): 117, ('f', 'reach90'): 117, ('f', '39'): 117, ('f', 'ten'): 117, ('f', 'q0'): 117, ('k', 'reach69'): 117, ('k', 'reach71'): 117, ('k', 'reach90'): 117, ('k', '39'): 117, ('k', 'ten'): 117, ('k', 'q0'): 117, ('m', 'reach69'): 117, ('m', 'reach71'): 117, ('m', 'reach90'): 117, ('m', '39'): 117, ('m', 'ten'): 117, ('m', 'q0'): 117})
+  all                    lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+  fez                    lit: 66 of 243 loud (27.2 in 100), middle 1.32 | dark: 0 of 407 loud (0.0 in 100), middle 0.17
+  kingston               lit: 126 of 243 loud (51.9 in 100), middle 3.35 | dark: 0 of 407 loud (0.0 in 100), middle 0.14
+  marrakesh              lit: 127 of 243 loud (52.3 in 100), middle 3.20 | dark: 3 of 407 loud (0.7 in 100), middle 0.21
+  39                     lit: 133 of 324 loud (41.0 in 100), middle 2.38 | dark: 0 of 0 loud (0.0 in 100), middle 0.00
+  ten                    lit: 42 of 135 loud (31.1 in 100), middle 1.05 | dark: 1 of 189 loud (0.5 in 100), middle 0.25
+  q0                     lit: 8 of 21 loud (38.1 in 100), middle 1.25 | dark: 0 of 303 loud (0.0 in 100), middle 0.26
+  reach69                lit: 44 of 81 loud (54.3 in 100), middle 3.20 | dark: 0 of 243 loud (0.0 in 100), middle 0.11
+  reach71                lit: 53 of 111 loud (47.7 in 100), middle 2.60 | dark: 0 of 216 loud (0.0 in 100), middle 0.14
+  reach90                lit: 39 of 57 loud (68.4 in 100), middle 4.25 | dark: 2 of 270 loud (0.7 in 100), middle 0.12
+  dark and loud, by name: [('marrakesh', 'reach90', 96, np.float64(18.0), np.float64(5.6)), ('marrakesh', 'reach90', 103, np.float64(-3.1), np.float64(0.3)), ('marrakesh', 'ten', 133, np.float64(-3.4), np.float64(0.4))]
+  dark, 3 degrees or more, inside the error: [('fez', 'reach69', 0, np.float64(4.4), np.float64(3.4)), ('fez', 'reach71', 0, np.float64(8.7), np.float64(4.7)), ('fez', 'reach90', 0, np.float64(-11.8), np.float64(11.4)), ('fez', 'ten', 155, np.float64(4.2), np.float64(1.7)), ('kingston', 'reach69', 121, np.float64(-4.6), np.float64(2.4)), ('kingston', 'reach69', 146, np.float64(-10.3), np.float64(24.9)), ('kingston', 'reach90', 146, np.float64(-18.2), np.float64(11.2)), ('kingston', 'ten', 146, np.float64(-16.7), np.float64(9.9)), ('marrakesh', 'reach69', 17, np.float64(-9.7), np.float64(12.0)), ('marrakesh', 'reach69', 96, np.float64(-4.9), np.float64(17.4)), ('marrakesh', 'reach71', 17, np.float64(-10.4), np.float64(15.2)), ('marrakesh', 'reach90', 17, np.float64(11.8), np.float64(5.5)), ('marrakesh', 'reach90', 56, np.float64(-15.8), np.float64(7.3)), ('marrakesh', 'reach90', 80, np.float64(6.6), np.float64(18.3)), ('marrakesh', 'ten', 17, np.float64(-12.6), np.float64(11.1)), ('marrakesh', 'ten', 94, np.float64(4.4), np.float64(2.4)), ('marrakesh', 'q0', 17, np.float64(-13.5), np.float64(5.4)), ('marrakesh', 'q0', 81, np.float64(-3.2), np.float64(3.3))]
+  too faint to call loud at 3 (error over 1): lit 44, dark 59
+  wired across the line, own patch dark: 18 rows, 0 loud, seats [27, 64, 83, 104, 124, 129], middle 0.22
+  SAME NEAREST DISTANCE, lit against dark
+  nearest 0.0 to 1.1     lit: 149 of 375 loud (39.7 in 100), middle 2.25 | dark: 0 of 18 loud (0.0 in 100), middle 0.22
+  nearest 1.1 to 2.1     lit: 132 of 228 loud (57.9 in 100), middle 3.59 | dark: 1 of 105 loud (1.0 in 100), middle 0.19
+  nearest 2.1 to 3.1     lit: 29 of 102 loud (28.4 in 100), middle 1.42 | dark: 2 of 165 loud (1.2 in 100), middle 0.19
+  nearest 3.1 to 4.3     lit: 9 of 24 loud (37.5 in 100), middle 1.16 | dark: 0 of 273 loud (0.0 in 100), middle 0.14
+  bridges between patches: 156 rows, 21 loud
+  SAME SEAT, SAME CHIP, patch lit in one layout and dark in another
+   342 seats: loud when lit 0.417, when dark 0.001
+  OTHER CUTS OF THE SAME SIZE
+  cols+1 rows+0          lit: 272 of 726 loud (37.5 in 100), middle 1.90 | dark: 50 of 1224 loud (4.1 in 100), middle 0.18
+  cols+2 rows+0          lit: 271 of 735 loud (36.9 in 100), middle 1.78 | dark: 51 of 1215 loud (4.2 in 100), middle 0.18
+  cols+3 rows+0          lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
+  cols+0 rows+1          lit: 221 of 660 loud (33.5 in 100), middle 1.56 | dark: 95 of 1230 loud (7.7 in 100), middle 0.22
+  cols+1 rows+1          lit: 187 of 636 loud (29.4 in 100), middle 1.17 | dark: 129 of 1254 loud (10.3 in 100), middle 0.23
+  cols+2 rows+1          lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
+  cols+3 rows+1          lit: 198 of 627 loud (31.6 in 100), middle 1.32 | dark: 118 of 1263 loud (9.3 in 100), middle 0.23

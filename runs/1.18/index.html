@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.18</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-d859ee41">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 1.18</h1><pre>Run files for finding 1.18: Most of the shift stays inside the patch the pulsed qubit sits in
+
+Finding 1.18: 301 of 698 readings shifted by 3 degrees or more per pulse with a qubit in their own patch pulsed, against 3 of 1,182 with their own patch dark. Eighteen dark readings sat on qubits wired straight to a pulsed one in the next patch, and none shifted. In a run not used to draw the patches it was 28 of 79 against 0 of 231.
+
+Raw data
+- The control run (the 39, ten and q0 arms): /experiments/2026-10-21-control-run/ (job_ibm_CHIP.json, raw_ibm_CHIP.npz).
+- The reach run (three more layouts): /experiments/2026-10-22-reach-run/. Its job files are posted, its raw .npz files are not yet.
+- The run not used to draw the patches: /experiments/2026-10-22-deciding-runs/ (job_distance_ibm_CHIP.json, raw_distance_ibm_CHIP.npz).
+
+Saved output, from the machine the finding was made on
+- ll87_own_1.text: held out. &quot;all lit: 301 of 698 loud&quot;, &quot;dark: 3 of 1182&quot;, and &quot;wired across the line, own patch dark: 18 rows, 0 loud&quot;.
+- ll87_own_0.text: the same with every qubit in.
+- ll87_ball.text: the run not used to draw the patches, &quot;lit 28 of 79 | dark 0 of 231&quot;.
+
+Scripts
+- own87.py and ball87.py: the scripts that printed those files. Two changes for posting: the file paths now point at this site&#x27;s experiments folder (set EXP to it, default ../../experiments), and the list of held qubits, which lived in a separate private file, is now hs.py in this folder. Nothing else in the arithmetic was changed. own87.py now skips the reach run when its raw files are missing.
+- hs.py: the held qubits. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+
+Rerun from what is posted (28 December 2026)
+- rerun_own.text: the control-run arms only, since the reach raw files are not posted. Each arm matches the saved output: 39 gives 126 of 311 lit, ten gives 42 of 135 lit and 1 of 176 dark, q0 gives 8 of 21 lit and 0 of 290 dark.
+- rerun_ball.text: lit 28 of 79, the same. Dark comes out 0 of 232 here against 0 of 231 in the saved output (338 rows here, 336 there). The machine that made the finding left out two more rows than hs.py does, and its full list is not in these files.
+
+Not in these files
+- The page&#x27;s sentence on other layouts, &quot;151 of 752 with the patch lit, and 14 of 487 with it dark ... on six processors&quot;, is not printed by these scripts. Its run files are not posted yet.
+
+Run it
+Python 3 with numpy, inside a copy of this site&#x27;s repository, from this folder.
+
+EXP=../../experiments python3 own87.py
+EXP=../../experiments python3 ball87.py
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ball87.py">ball87.py</a></li><li><a href="hs.py">hs.py</a></li><li><a href="ll87_ball.text">ll87_ball.text</a></li><li><a href="ll87_own_0.text">ll87_own_0.text</a></li><li><a href="ll87_own_1.text">ll87_own_1.text</a></li><li><a href="own87.py">own87.py</a></li><li><a href="rerun_ball.text">rerun_ball.text</a></li><li><a href="rerun_own.text">rerun_own.text</a></li></ul></body></html>

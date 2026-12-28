@@ -1,0 +1,16 @@
+Run files for finding 1.15: On marrakesh a shorter pulse gives a smaller shift
+
+Finding 1.15: on marrakesh a 1.884 microsecond pulse gave 0.58 (0.42 to 0.71) of the shift of a 2.684 microsecond pulse after four pulses, and 0.50 (0.36 to 0.65) after eight. On kingston a pulse 0.63 times as long gave 0.96 (0.78 to 1.29) after eight pulses, and 0.95 and 1.03 in two more runs.
+
+Saved output, held out. The files ending _0 have every qubit in. "Held out" means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- len_1.text: marrakesh "R2 ratio ... N=4: 0.575 [0.419, 0.707]" and "N=8: 0.503 [0.355, 0.646]", and kingston "N=8: 0.947".
+- lenr2_1.text: kingston, second run, "N=8: 0.964 [0.777, 1.294]".
+- len2_1.text: kingston, the repeat, "N=8: 1.026". The first part of this printout stopped because the length run's raw files were not on the machine that ran it. That part is in len_1.text.
+
+Raw data
+/experiments/2026-10-22-length-run/ and /experiments/2026-10-22-length-repeat/, each with its plan and analyze_len.py.
+
+The recount script that printed these files is not posted yet.
+
+The page: https://heuremen.org/findings.html
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
