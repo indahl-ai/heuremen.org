@@ -17,11 +17,12 @@ Saved output, from the machine the finding was made on
 
 Scripts
 - own87.py and ball87.py: the scripts that printed those files. Two changes for posting: the file paths now point at this site&#x27;s experiments folder (set EXP to it, default ../../experiments), and the list of held qubits, which lived in a separate private file, is now hs.py in this folder. Nothing else in the arithmetic was changed. own87.py now skips the reach run when its raw files are missing.
-- hs.py: the held qubits. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- hs.py: the held qubits. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q111, q113, q115, q119 and q144 on marrakesh. They were on hold for other tests when the finding was read. Until 29 December this list was missing marrakesh q111 and q119, which the saved output had always left out. Without those two on it, own87.py gives 303 of 700 with the patch lit and not 301 of 698. A reader&#x27;s rerun turned that up.
 
-Rerun from what is posted (28 December 2026)
+Rerun from what is posted (28 December 2026, and 29 December with the full list)
 - rerun_own.text: the control-run arms only, since the reach raw files are not posted. Each arm matches the saved output: 39 gives 126 of 311 lit, ten gives 42 of 135 lit and 1 of 176 dark, q0 gives 8 of 21 lit and 0 of 290 dark.
-- rerun_ball.text: lit 28 of 79, the same. Dark comes out 0 of 232 here against 0 of 231 in the saved output (338 rows here, 336 there). The machine that made the finding left out two more rows than hs.py does, and its full list is not in these files.
+- rerun_ball.text: the same as the saved output, line for line: lit 28 of 79, dark 0 of 231, 336 rows.
+- With the reach raw files as well (raw_reach_ibm_CHIP.npz, in Zenodo record 25304674), own87.py prints ll87_own_1.text line for line: 301 of 698 lit and 3 of 1,182 dark.
 
 Not in these files
 - The page&#x27;s sentence on other layouts, &quot;151 of 752 with the patch lit, and 14 of 487 with it dark ... on six processors&quot;, is not printed by these scripts. Its run files are not posted yet.
