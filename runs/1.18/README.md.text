@@ -1,6 +1,6 @@
 Run files for finding 1.18: Most of the shift stays inside the patch the pulsed qubit sits in
 
-Finding 1.18: 301 of 698 readings shifted by 3 degrees or more per pulse with a qubit in their own patch pulsed, against 3 of 1,182 with their own patch dark. Eighteen dark readings sat on qubits wired straight to a pulsed one in the next patch, and none shifted. In a run not used to draw the patches it was 28 of 79 against 0 of 231.
+Finding 1.18: 301 of 698 readings shifted by 3 degrees or more per pulse, and by more than three errors, with a qubit in their own patch pulsed, against 3 of 1,182 with their own patch dark. On the angle alone it is 21 of 1,182: the 3, plus the 18 listed in ll87_own_1.text under "dark, 3 degrees or more, inside the error". Eighteen dark readings sat on qubits wired straight to a pulsed one in the next patch, and none shifted. In a run not used to draw the patches it was 28 of 79 against 0 of 231.
 
 Raw data
 - The control run (the 39, ten and q0 arms): /experiments/2026-10-21-control-run/ (job_ibm_CHIP.json, raw_ibm_CHIP.npz).
