@@ -49,16 +49,19 @@ open(os.path.join(out,'run.py'),'wb').write(get('runs/run.py'))
 print('Files are in',out)
 def show(p,a=''): print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
 main=[(os.path.normpath(os.path.join(out,c[0][2:])),c[1]) for c in (l.split('\t') for l in (there('runs/%s/commands.text'%n) or '').splitlines()[1:])]; main=[m for m in main if m[0] in first]
-need=set(); own={os.path.basename(p)[:-3] for p in first}
-for p in first:
+REAL={'numpy':'numpy','scipy':'scipy','astropy':'astropy','matplotlib':'matplotlib','pandas':'pandas','numba':'numba','h5py':'h5py','qiskit':'qiskit','qiskit_ibm_runtime':'qiskit-ibm-runtime','qiskit_aer':'qiskit-aer','braket':'amazon-braket-sdk','boto3':'boto3','botocore':'botocore','iqm':'iqm-client','pypdf':'pypdf','pymupdf':'pymupdf','fitz':'pymupdf','yaml':'PyYAML','requests':'requests'}
+own={os.path.basename(p)[:-3] for p in first}
+def wants(p):   # what a script imports that is not here: real packages, and scripts of ours that are not posted
     try: T=ast.parse(open(p,encoding='utf8').read())
-    except SyntaxError: continue
-    for x in ast.walk(T):
-        for m in ([a.name for a in x.names] if isinstance(x,ast.Import) else [x.module] if isinstance(x,ast.ImportFrom) and x.module and not x.level else []):
-            m=m.split('.')[0]
-            if m not in own and m not in sys.stdlib_module_names and importlib.util.find_spec(m) is None: need.add(m)
+    except SyntaxError: return set(),set()
+    N={a.name.split('.')[0] for x in ast.walk(T) if isinstance(x,ast.Import) for a in x.names}|{x.module.split('.')[0] for x in ast.walk(T) if isinstance(x,ast.ImportFrom) and x.module and not x.level}
+    N={m for m in N if m not in own and importlib.util.find_spec(m) is None}
+    return {REAL[m] for m in N if m in REAL},{m for m in N if m not in REAL}
 if main: print('Start with:'); [show(*m) for m in main]
 rest=[p for p in first if p not in {m[0] for m in main}]
 if rest: print('Helpers and side scripts, some of which read files we do not post:' if main else 'Scripts:'); [show(p) for p in rest]
-if need: print('Not installed here, and imported by at least one script:',', '.join(sorted(need)))
-print('README.md.text on the finding\'s page says what we got when we ran it this way: https://heuremen.org/runs/%s/'%n)
+M=[m[0] for m in main]; A=set().union(*[wants(p)[0] for p in M]); B=set().union(*[wants(p)[0] for p in first])-A; O=set().union(*[wants(p)[1] for p in first])
+if A: print('Install these first, the start command needs them:',', '.join(sorted(A)))
+if B: print('Needed only by the other scripts:' if main else 'Needed by at least one script:',', '.join(sorted(B)))
+if O: print('Scripts of ours that are not posted:',', '.join(sorted(O))+'. Do not install a package by one of these names. A script that asks for one will stop.')
+print('The README says whether we ran it this way and what we got: https://heuremen.org/runs/%s/'%n)
