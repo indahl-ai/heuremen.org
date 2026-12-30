@@ -1,0 +1,44 @@
+VERDICT A pittsburgh 1271-1273 N=4: HIT | spectators 86 | known-good PASS D1=0.984 D2=0.988 D4=1.003 S01=0.984 S02=0.988 S04=1.003 S11=0.984 S12=0.988 S14=1.003
+     call (pulse = wait)    seen/predicted 0.995 [0.986, 1.004] seed2 [0.986, 1.004] inside
+     light costs no time    seen/predicted 0.883 [0.859, 0.903] seed2 [0.858, 0.904] OUTSIDE
+     pulse costs double     seen/predicted 1.088 [1.074, 1.104] seed2 [1.074, 1.104] OUTSIDE
+     pulse costs half       seen/predicted 0.945 [0.934, 0.956] seed2 [0.934, 0.956] OUTSIDE
+     call reading against [0.97, 1.03]: CONSISTENT
+     no call verdict on these: pulse/matched wait 0.992 [0.985, 0.998] CONSISTENT, time factor k 1.06, predicted coherence 0.89
+     per run: [0.989, 1.014] [0.979, 1.003] [0.978, 1.004]  overlap, combined with equal weight
+VERDICT B kingston 1211-1213 N=4: CANNOT_TELL | spectators 58 | known-good PASS D1=0.988 D2=0.981 D4=0.989 P01=0.987 P02=0.979 P04=0.984 P11=0.986 P12=0.985 P14=0.989 P21=0.987 P22=0.986 P24=0.987
+     call (pulse = wait)    seen/predicted 0.978 [0.965, 0.989] seed2 [0.966, 0.990] straddles
+     light costs no time    seen/predicted 0.856 [0.823, 0.886] seed2 [0.823, 0.884] OUTSIDE
+     pulse costs double     seen/predicted 1.108 [1.085, 1.132] seed2 [1.085, 1.134] OUTSIDE
+     pulse costs half       seen/predicted 0.917 [0.900, 0.933] seed2 [0.900, 0.933] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL STRADDLES_EDGE
+     no call verdict on these: pulse/matched wait 0.989 [0.979, 0.998] CONSISTENT, time factor k 1.18, predicted coherence 0.88
+     per run: [0.968, 1.003] [0.960, 0.986] [0.960, 0.990]  overlap, combined with equal weight
+VERDICT C marrakesh 121 (viewed) N=12: CANNOT_TELL | spectators 115 | known-good PASS D1=1.037 D4=0.984 D8=0.996 D12=1.003 D13=1.004 D14=1.010 D15=1.004 D16=1.008 D17=1.004 D18=1.006 D19=1.003 D20=0.999 D21=0.994 M1=1.037 M4=0.984 M8=0.996 M12=1.003 M13=1.004 M14=1.010 M15=1.004 M16=1.008 M17=1.004 M18=1.006 M19=1.003 M20=0.999 M21=0.994
+     call (pulse = wait)    seen/predicted 0.954 [0.923, 0.978] seed2 [0.924, 0.980] straddles
+     light costs no time    seen/predicted 0.514 [0.476, 0.547] seed2 [0.475, 0.547] OUTSIDE
+     pulse costs double     seen/predicted 1.740 [1.617, 1.872] seed2 [1.620, 1.868] OUTSIDE
+     pulse costs half       seen/predicted 0.703 [0.676, 0.728] seed2 [0.676, 0.728] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL STRADDLES_EDGE
+     no call verdict on these: pulse/matched wait 0.950 [0.920, 0.975] CANNOT_TELL STRADDLES_EDGE, time factor k 1.08, predicted coherence 0.48
+VERDICT E count fez (viewed) N=9: CANNOT_TELL | spectators 117 | known-good PASS D1=1.009 D3=1.037 D9=1.009 D27=0.858 M1=1.009 M3=1.037 M9=1.009 M27=0.858
+     call (pulse = wait)    seen/predicted 0.986 [0.949, 1.019] seed2 [0.948, 1.019] straddles
+     light costs no time    seen/predicted 0.647 [0.613, 0.677] seed2 [0.615, 0.677] OUTSIDE
+     pulse costs double     seen/predicted 1.332 [1.269, 1.400] seed2 [1.267, 1.400] OUTSIDE
+     pulse costs half       seen/predicted 0.827 [0.794, 0.857] seed2 [0.794, 0.856] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL TOO_WIDE_TO_RESOLVE
+     no call verdict on these: pulse/matched wait 0.977 [0.960, 0.991] CANNOT_TELL STRADDLES_EDGE, time factor k 1.04, predicted coherence 0.66
+VERDICT E count kingston (viewed) N=9: NOT DECIDED (known-good failed) | spectators 116 | known-good FAIL D1=0.998 D3=1.025 D9=1.105 D27=0.793 M1=0.998 M3=1.025 M9=1.105 M27=0.793
+     call (pulse = wait)    seen/predicted 1.072 [1.048, 1.095] seed2 [1.048, 1.094] OUTSIDE
+     light costs no time    seen/predicted 0.733 [0.705, 0.758] seed2 [0.706, 0.759] OUTSIDE
+     pulse costs double     seen/predicted 1.461 [1.412, 1.512] seed2 [1.412, 1.512] OUTSIDE
+     pulse costs half       seen/predicted 0.904 [0.879, 0.926] seed2 [0.880, 0.926] OUTSIDE
+     call reading against [0.97, 1.03]: ABOVE
+     no call verdict on these: pulse/matched wait 0.970 [0.952, 0.988] CANNOT_TELL STRADDLES_EDGE, time factor k 0.79, predicted coherence 0.68
+VERDICT E count marrakesh (viewed) N=9: NOT DECIDED (known-good failed) | spectators 116 | known-good FAIL D1=1.001 D3=1.024 D9=1.043 D27=0.761 M1=1.001 M3=1.024 M9=1.043 M27=0.761
+     call (pulse = wait)    seen/predicted 0.969 [0.934, 1.003] seed2 [0.934, 1.003] straddles
+     light costs no time    seen/predicted 0.535 [0.502, 0.565] seed2 [0.503, 0.566] OUTSIDE
+     pulse costs double     seen/predicted 1.401 [1.311, 1.510] seed2 [1.315, 1.511] OUTSIDE
+     pulse costs half       seen/predicted 0.772 [0.740, 0.798] seed2 [0.741, 0.800] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL TOO_WIDE_TO_RESOLVE
+     no call verdict on these: pulse/matched wait 0.929 [0.902, 0.953] BELOW, time factor k 1.08, predicted coherence 0.55

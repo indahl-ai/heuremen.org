@@ -1,0 +1,9 @@
+words on the page	where they come from	words in the printout, or the sum
+errors, in 54 of 89 pairs	pair_everyone.txt	off dark 16   35 | +0.0622, 54 / 0 of 89 | +0.0008, 2 / 1 | 1.09 (0.02), 0.
+54 of 89 pairs on kingston,	pair_everyone.txt	off dark 16   35 | +0.0622, 54 / 0 of 89 | +0.0008, 2 / 1 | 1.09 (0.02), 0.8
+on kingston, 34 of 90 on	pair_everyone.txt	off dark 16   27 | +0.0325, 34 / 0 of 90 | +0.0017, 0 / 0 | 1.01 (0.02), 0.
+34 of 90 on fez and	pair_everyone.txt	off dark 16   27 | +0.0325, 34 / 0 of 90 | +0.0017, 0 / 0 | 1.01 (0.02), 0.0
+fez and 22 of 87 on	pair_everyone.txt	off dark 16   43 | +0.0276, 22 / 0 of 87 | +0.0038, 0 / 0 | 1.09 (0.04), 0.
+22 of 87 on marrakesh. With	pair_everyone.txt	off dark 16   43 | +0.0276, 22 / 0 of 87 | +0.0038, 0 / 0 | 1.09 (0.04), 0.1
+wait of 27 to 43 microseconds,	1.53.txt	off dark 16   27 | +0.0320, 32 / 0 of 88 | +0.0031, 0 / 0 | 1
+27 to 43 microseconds, with no	1.53.txt	off dark 16   43 | +0.0276, 21 / 0 of 83 | +0.0026, 1 / 1 | 1

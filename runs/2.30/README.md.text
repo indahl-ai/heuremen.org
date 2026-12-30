@@ -12,8 +12,16 @@ What they printed
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Helper scripts these call
+- per_unit.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: per_unit.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.30 SOME_EMPTY_FOLDER
+We ran three_home.py open efd7bf1c62df52ca from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Raw files not posted
+- ~/repo/DISCO/holes: THREE_HOME_PLAN_clock.md. A plan or note of ours that the script checks before it starts.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

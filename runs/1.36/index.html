@@ -12,12 +12,23 @@ Scripts
 
 What they printed
 - rerun.text
-- own31.text
 - pairs_out.text
+- own31.text
 - pair_names_out.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- analyze.py
+- keystone.py
+- pooters.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: K, analyze_keystone, keystone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.36 SOME_EMPTY_FOLDER
+We ran ck5.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -25,4 +36,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-d658aaa1
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ck5.py">ck5.py</a></li><li><a href="own31.text">own31.text</a></li><li><a href="pair_names.py">pair_names.py</a></li><li><a href="pair_names_out.text">pair_names_out.text</a></li><li><a href="pairs.py">pairs.py</a></li><li><a href="pairs_out.text">pairs_out.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="ck5.py">ck5.py</a></li><li><a href="keystone.py">keystone.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="own31.text">own31.text</a></li><li><a href="pair_names.py">pair_names.py</a></li><li><a href="pair_names_out.text">pair_names_out.text</a></li><li><a href="pairs.py">pairs.py</a></li><li><a href="pairs_out.text">pairs_out.text</a></li><li><a href="pooters.py">pooters.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

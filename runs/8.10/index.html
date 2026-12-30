@@ -21,8 +21,41 @@ Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: h5py.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.10 SOME_EMPTY_FOLDER
+Run from the posted files alone, grs1915_dips.py read stops early. It also reads public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/10408-01-44-00: x10408014400.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-45-00: x20402014500.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-01: x20402015201.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-02: x20402015202.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-18-00: x40703011800.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-00: x40703011900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-01: x40703011901.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-35-00: x40703013500.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-29-00: x50703012900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-00G: x50703013600G.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-01: x50703013601.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-00: x50703013700.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-01: x50703013701.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-00: x50703013800.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-01: x50703013801.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-39-00: x50703013900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-00: x50703014700.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-02: x50703014702.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60701-01-07-01: x60701010701.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-27: x60702010127.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-28: x60702010128.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/70702-01-16-00: x70702011600.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-03: x90105030203.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-04: x90105030204.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-10-01: x90701011001.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-34-00: x90701013400.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-00: x91701013900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-01: x91701013901.xfl.gz. Public data from others, named in the finding&#x27;s source line.
 
 The finding: https://heuremen.org/findings.html#f-b4b87c97
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="grs1915_dips.py">grs1915_dips.py</a></li><li><a href="grs1915_dips_out.text">grs1915_dips_out.text</a></li><li><a href="grs1915_more.py">grs1915_more.py</a></li><li><a href="grs1915_more_out.text">grs1915_more_out.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.py">second_check.py</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_check_out.text">second_check_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="grs1915_dips.py">grs1915_dips.py</a></li><li><a href="grs1915_dips_out.text">grs1915_dips_out.text</a></li><li><a href="grs1915_more.py">grs1915_more.py</a></li><li><a href="grs1915_more_out.text">grs1915_more_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.py">second_check.py</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_check_out.text">second_check_out.text</a></li></ul></body></html>

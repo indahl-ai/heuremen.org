@@ -1,0 +1,19 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/grs1915_flip.py	grs1915_flip.py
+~/repo/DISCO/holes/light_line_check.py	light_line_check.py
+~/repo/DISCO/holes/fits_lite.py	fits_lite.py
+~/repo/DISCO/holes/grs1915_countdown.py	grs1915_countdown.py
+~/repo/DISCO/holes/grs1915_dips.py	grs1915_dips.py
+~/repo/DISCO/holes/grs1915_every.py	grs1915_every.py
+~/repo/DISCO/holes/grs1915_fired.py	grs1915_fired.py
+~/repo/DISCO/holes/grs1915_flares.py	grs1915_flares.py
+~/repo/DISCO/holes/grs1915_flat.py	grs1915_flat.py
+~/repo/DISCO/holes/grs1915_line.py	grs1915_line.py
+~/repo/DISCO/holes/grs1915_marks.py	grs1915_marks.py
+~/repo/DISCO/holes/grs1915_refill_every.py	grs1915_refill_every.py
+~/repo/DISCO/holes/grs1915_split.py	grs1915_split.py
+~/repo/DISCO/holes/grs1915_unseen.py	grs1915_unseen.py
+~/repo/DISCO/holes/grs1915_watch.py	grs1915_watch.py
+~/repo/DISCO/holes/grs1915_whole.py	grs1915_whole.py
+~/repo/DISCO/holes/nodrop.py	nodrop.py
+~/repo/DISCO/holes/xte_loader.py	xte_loader.py

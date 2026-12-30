@@ -16,8 +16,19 @@ Where the numbers come from
 
 Numbers on the page that these files do not print as such: 51, 25, 11. Some are sums, rounded sizes or settings.
 
+Helper scripts these call
+- score3_lamp.py
+- analyze.py
+- build.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: score3_lamp.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.22 SOME_EMPTY_FOLDER
+Run from the posted files alone, run3.py stops early. It also reads notes of ours that are not posted and raw files too large to post.
+
+Raw files not posted
+- ~/repo/DISCO/paper/time_hunt/check_l: ADDENDUM_3_LAMP.md, CALLS_3_LAMP.md. A plan or note of ours that the script checks before it starts.
+- ~/repo/arxiv_one_readout/control_run: iqraw_ibm_fez.npz, iqraw_ibm_kingston.npz, iqraw_ibm_marrakesh.npz. Too large to post here (89 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

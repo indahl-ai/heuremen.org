@@ -7,16 +7,30 @@ Source: Calculated. Our data, Rigetti Cepheus, December 2026. Run files.
 
 Scripts
 - clock.py
+- b46.py
 
 What they printed
 - rerun.text
+- b46_out.text
+- bar_out.text
 - clock_out.text
 
-Numbers on the page that these files do not print as such: 3.3. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.46 SOME_EMPTY_FOLDER
+Run from the posted files alone, clock.py stops early. It also reads public data from others, linked in the finding and working files of ours that are not posted.
+
+Raw files not posted
+- ~/repo/archive_private/temp_rescue_20261222/ACCOUNT/scratchpad: cap.json. A working file of ours.
+- ~/repo/experts/rigetti/kick_test/late/data/raw: 6 files. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/freezer/rounds/20261207T074818Z: result.json, round.json. A working file of ours.
+- ~/repo/freezer/rounds/20261207T132113Z: result.json, round.json. A working file of ours.
+- ~/repo/freezer/rounds/20261207T165152Z: result.json, round.json. A working file of ours.
+- ~/repo/freezer/rounds/20261207T204754Z: result.json, round.json. A working file of ours.
 
 The finding: https://heuremen.org/findings.html#f-5fba997c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="clock.py">clock.py</a></li><li><a href="clock_out.text">clock_out.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b46.py">b46.py</a></li><li><a href="b46_out.text">b46_out.text</a></li><li><a href="bar_out.text">bar_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="clock.py">clock.py</a></li><li><a href="clock_out.text">clock_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>

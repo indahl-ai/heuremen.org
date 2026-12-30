@@ -1,0 +1,50 @@
+## fit on 2,4,8 (as published) all
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 103 of 117 | if light did nothing 41 | names shuffled 36 | middle miss 2.3 deg, error 3.3 || undo 8 back to 4: land 109, not undone 50
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 110 of 117 | if light did nothing 17 | names shuffled 20 | middle miss 1.9 deg, error 3.1 || undo 8 back to 4: land 109, not undone 22
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 95 of 117 | if light did nothing 35 | names shuffled 28 | middle miss 3.7 deg, error 3.8 || undo 8 back to 4: land 101, not undone 43
+ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 115}
+## fit on 2 and 4 only all
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 113 of 117 | if light did nothing 55 | names shuffled 51 | middle miss 3.5 deg, error 5.6 || undo 8 back to 4: land 112, not undone 57
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 112 of 117 | if light did nothing 31 | names shuffled 30 | middle miss 3.4 deg, error 5.4 || undo 8 back to 4: land 110, not undone 37
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 108 of 117 | if light did nothing 46 | names shuffled 37 | middle miss 4.5 deg, error 6.2 || undo 8 back to 4: land 110, not undone 50
+ALL THREE CHIPS {'used': 351, 'land': 333, 'nolight': 132, 'shuffled': 118, 'back': 332, 'not_undone': 144}
+## fit on 2 only all
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 116 of 117 | if light did nothing 80 | names shuffled 80 | middle miss 6.9 deg, error 11.7 || undo 8 back to 4: land 116, not undone 81
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 113 of 117 | if light did nothing 56 | names shuffled 52 | middle miss 5.2 deg, error 11.5 || undo 8 back to 4: land 111, not undone 59
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 112 of 117 | if light did nothing 65 | names shuffled 56 | middle miss 7.7 deg, error 12.4 || undo 8 back to 4: land 112, not undone 67
+ALL THREE CHIPS {'used': 351, 'land': 341, 'nolight': 201, 'shuffled': 188, 'back': 339, 'not_undone': 207}
+## fit on 8 only (folds past 22.5) all
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 108 of 117 | if light did nothing 46 | names shuffled 40 | middle miss 2.3 deg, error 3.8 || undo 8 back to 4: land 56, not undone 52
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 109 of 117 | if light did nothing 21 | names shuffled 23 | middle miss 2.2 deg, error 3.5 || undo 8 back to 4: land 68, not undone 29
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 98 of 117 | if light did nothing 41 | names shuffled 32 | middle miss 4.6 deg, error 4.4 || undo 8 back to 4: land 55, not undone 48
+ALL THREE CHIPS {'used': 351, 'land': 315, 'nolight': 108, 'shuffled': 95, 'back': 179, 'not_undone': 129}
+2,4,8 called over 30: 104 land of 129 | clear calls 228 land of 262 | |z|>2: 43 of 351, middle |z| 0.71 (0.67 if errors are right), >3: 17, middle error 3.4
+2,4 called over 30: 118 land of 130 | clear calls 215 land of 229 | |z|>2: 18 of 351, middle |z| 0.61 (0.67 if errors are right), >3: 9, middle error 5.7
+2 called over 30: 119 land of 127 | clear calls 139 land of 147 | |z|>2: 10 of 351, middle |z| 0.53 (0.67 if errors are right), >3: 6, middle error 11.8
+8 called over 30: 315 land of 351 | clear calls 315 land of 351 | |z|>2: 36 of 351, middle |z| 0.66 (0.67 if errors are right), >3: 14, middle error 3.8
+share of the per-pulse number that comes from the 8-pulse circuits: [('fez', 0.72), ('kingston', 0.73), ('marrakesh', 0.7)]
+## fit on 2,4,8 (as published) held
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 100 of 114 | if light did nothing 39 | names shuffled 35 | middle miss 2.3 deg, error 3.3 || undo 8 back to 4: land 106, not undone 48
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 107 of 114 | if light did nothing 17 | names shuffled 19 | middle miss 1.9 deg, error 3.1 || undo 8 back to 4: land 106, not undone 21
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 89 of 110 | if light did nothing 33 | names shuffled 27 | middle miss 3.7 deg, error 3.8 || undo 8 back to 4: land 95, not undone 41
+ALL THREE CHIPS {'used': 338, 'land': 296, 'nolight': 89, 'shuffled': 81, 'back': 307, 'not_undone': 110}
+## fit on 2 and 4 only held
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 110 of 114 | if light did nothing 53 | names shuffled 50 | middle miss 3.5 deg, error 5.6 || undo 8 back to 4: land 109, not undone 55
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 109 of 114 | if light did nothing 30 | names shuffled 29 | middle miss 3.4 deg, error 5.4 || undo 8 back to 4: land 107, not undone 35
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 102 of 110 | if light did nothing 44 | names shuffled 35 | middle miss 4.5 deg, error 6.2 || undo 8 back to 4: land 104, not undone 47
+ALL THREE CHIPS {'used': 338, 'land': 321, 'nolight': 127, 'shuffled': 114, 'back': 320, 'not_undone': 137}
+## fit on 2 only held
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 113 of 114 | if light did nothing 78 | names shuffled 78 | middle miss 6.8 deg, error 11.6 || undo 8 back to 4: land 113, not undone 78
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 110 of 114 | if light did nothing 54 | names shuffled 50 | middle miss 4.9 deg, error 11.5 || undo 8 back to 4: land 108, not undone 57
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 105 of 110 | if light did nothing 62 | names shuffled 53 | middle miss 7.7 deg, error 12.4 || undo 8 back to 4: land 105, not undone 64
+ALL THREE CHIPS {'used': 338, 'land': 328, 'nolight': 194, 'shuffled': 181, 'back': 326, 'not_undone': 199}
+## fit on 8 only (folds past 22.5) held
+   8 pulses the next day (job dbd1fcfi0auc7394gstg): land 105 of 114 | if light did nothing 44 | names shuffled 39 | middle miss 2.2 deg, error 3.7 || undo 8 back to 4: land 54, not undone 50
+   8 pulses the next day (job dbd1cqfi0auc7394gq30): land 106 of 114 | if light did nothing 21 | names shuffled 22 | middle miss 2.2 deg, error 3.5 || undo 8 back to 4: land 67, not undone 27
+   8 pulses the next day (job dbd1e7424mrc73ckiic0): land 92 of 110 | if light did nothing 39 | names shuffled 30 | middle miss 4.7 deg, error 4.4 || undo 8 back to 4: land 51, not undone 46
+ALL THREE CHIPS {'used': 338, 'land': 303, 'nolight': 104, 'shuffled': 91, 'back': 172, 'not_undone': 123}
+2,4,8 called over 30: 98 land of 122 | clear calls 219 land of 252 | |z|>2: 42 of 338, middle |z| 0.71 (0.67 if errors are right), >3: 16, middle error 3.3
+2,4 called over 30: 113 land of 124 | clear calls 208 land of 221 | |z|>2: 17 of 338, middle |z| 0.61 (0.67 if errors are right), >3: 9, middle error 5.6
+2 called over 30: 114 land of 122 | clear calls 134 land of 142 | |z|>2: 10 of 338, middle |z| 0.53 (0.67 if errors are right), >3: 6, middle error 11.8
+8 called over 30: 303 land of 338 | clear calls 303 land of 338 | |z|>2: 35 of 338, middle |z| 0.66 (0.67 if errors are right), >3: 14, middle error 3.8
+share of the per-pulse number that comes from the 8-pulse circuits: [('fez', 0.72), ('kingston', 0.73), ('marrakesh', 0.7)]

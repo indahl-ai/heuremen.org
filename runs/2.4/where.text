@@ -1,0 +1,18 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.989	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
+0.991	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
+0.993	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
+0.986	rerun2.text	11	ibm_marrakesh | every seat in | seats 117 | runs 30 | kept 0.988 [0.986, 0.990] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+0.988	rerun2.text	11	ibm_marrakesh | every seat in | seats 117 | runs 30 | kept 0.988 [0.986, 0.990] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+0.990	rerun2.text	11	ibm_marrakesh | every seat in | seats 117 | runs 30 | kept 0.988 [0.986, 0.990] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+30	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
+29	rerun2.text	11	ibm_marrakesh | every seat in | seats 117 | runs 30 | kept 0.988 [0.986, 0.990] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+96	rerun2.text	3	share, 1 to 8, start from the same day's other run 24 days | by name 0.960 [0.952, 0.967] | middle losses 0.959 [0.954, 0.965] | middle neighbor 0.885 [0.864, 0.911]
+97	rerun2.text	12	share, 1 to 8, start from the same day's other run 24 days | by name 0.966 [0.959, 0.977] | middle losses 0.968 [0.959, 0.971] | middle neighbor 0.929 [0.891, 0.949]
+24	rerun2.text	3	share, 1 to 8, start from the same day's other run 24 days | by name 0.960 [0.952, 0.967] | middle losses 0.959 [0.954, 0.965] | middle neighbor 0.885 [0.864, 0.911]
+117	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
+0.6	c48_out.text	1	ibm_kingston | everyone in | neighbors 117 | runs 30 | after 4 kept 0.9944 [0.9936, 0.9951], cost 0.6% | after 8 kept 0.9885 [0.9872, 0.9915], cost 1.1% | eight lost more than four on 27 runs, middle extra 0.46% [0.25, 0.67]
+1.1	c48_out.text	1	ibm_kingston | everyone in | neighbors 117 | runs 30 | after 4 kept 0.9944 [0.9936, 0.9951], cost 0.6% | after 8 kept 0.9885 [0.9872, 0.9915], cost 1.1% | eight lost more than four on 27 runs, middle extra 0.46% [0.25, 0.67]
+27	c48_out.text	1	ibm_kingston | everyone in | neighbors 117 | runs 30 | after 4 kept 0.9944 [0.9936, 0.9951], cost 0.6% | after 8 kept 0.9885 [0.9872, 0.9915], cost 1.1% | eight lost more than four on 27 runs, middle extra 0.46% [0.25, 0.67]
+0.9	c48_out.text	3	ibm_marrakesh | everyone in | neighbors 117 | runs 30 | after 4 kept 0.9912 [0.9894, 0.9929], cost 0.9% | after 8 kept 0.9885 [0.9863, 0.9901], cost 1.1% | eight lost more than four on 17 runs, middle extra 0.24% [-0.11, 0.56]
+17	c48_out.text	3	ibm_marrakesh | everyone in | neighbors 117 | runs 30 | after 4 kept 0.9912 [0.9894, 0.9929], cost 0.9% | after 8 kept 0.9885 [0.9863, 0.9901], cost 1.1% | eight lost more than four on 17 runs, middle extra 0.24% [-0.11, 0.56]

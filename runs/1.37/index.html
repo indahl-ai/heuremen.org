@@ -11,13 +11,22 @@ Scripts
 What they printed
 - rerun.text
 - 2.32.text
+- pairs_vs_singles.text
 - second_check.text
 - bell_out.text
 
-Numbers on the page that these files do not print as such: 17, 19, 47, 49, 36, 72. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: mp.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.37 SOME_EMPTY_FOLDER
+Run from the posted files alone, bell.py stops early. It also reads raw files too large to post.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/control_run: 6 files. Too large to post here (143 MB).
+- ~/repo/arxiv_one_readout/pairs_repeat: 6 files. Too large to post here (143 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -25,4 +34,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-a18aa567
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="2.32.text">2.32.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="bell.py">bell.py</a></li><li><a href="bell_out.text">bell_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="2.32.text">2.32.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="bell.py">bell.py</a></li><li><a href="bell_out.text">bell_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="pairs_vs_singles.text">pairs_vs_singles.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

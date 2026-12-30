@@ -1,0 +1,13 @@
+where the scripts look for it	where it is
+~/repo/checks/claims_stack/rescued_holes_code_20261222/ck5.py	ck5.py
+~/work/clock/last_ride/s2/pairs.py	pairs.py
+~/work/second check/held_back_in/pair_names.py	pair_names.py
+~/repo/arxiv_one_readout/control_run/analyze.py	analyze.py
+~/repo/the_show/runs/2026-10-31-keystone/keystone.py	keystone.py
+~/repo/the_show/runs/2026-10-31-keystone/pooters.py	pooters.py
+~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_kingston.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_kingston.json
+~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_marrakesh.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_marrakesh.json
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_A.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_A.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz

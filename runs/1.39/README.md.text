@@ -4,16 +4,27 @@ Source: Our data, IBM kingston and marrakesh, daily runs, November and December 
 
 Scripts
 - cross_chip.py
+- b8.py
 
 What they printed
 - rerun.text
+- b8_out.text
 - second_check.text
 - f78_out.text
 
-Numbers on the page that these files do not print as such: 24, 0.59, 0.54, 0.18, 0.21. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Helper scripts these call
+- ibm_records.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: ibm_records, st.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.39 SOME_EMPTY_FOLDER
+Run from the posted files alone, cross_chip.py stops early. It also reads calibration records that IBM gives out itself.
+
+Raw files not posted
+- ~/repo/qia_mirror/records/ibm_kingston: 2026-11-02T18-37-11-05-00.json.gz. IBM's own calibration records, which IBM gives to account holders.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

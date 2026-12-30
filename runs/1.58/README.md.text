@@ -6,5 +6,9 @@ What they printed
 - gl_out.text
 - second_check.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
 The finding: https://heuremen.org/findings.html#f-a2a02b8c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,4 +1,4 @@
-Run files for finding 2.11: IBM's job times agree with the stated length of a pulse to within about 3%.
+Run files for finding 2.11: IBM's job times agree with the stated length of a pulse to within 1% on every processor we could time closely.
 
 Source: Our data, IBM job records. Run files.
 
@@ -11,10 +11,22 @@ What they printed
 - pulse_length_out.text
 - pulse_length_out_2.text
 
-Numbers on the page that these files do not print as such: 3. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.11 SOME_EMPTY_FOLDER
+Run from the posted files alone, pulse_length.py prints only part of our printout. It also reads our October runs, 14 GB and too large to post.
+
+Raw files not posted
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 72 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_boston: 72 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 69 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 222 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 165 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 60 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 255 files. Our October runs, 14 GB in all, too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

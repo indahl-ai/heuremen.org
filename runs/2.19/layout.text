@@ -1,0 +1,15 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/time_ledger.py	time_ledger.py
+~/work/clock/last_ride/s5/step.py	step.py
+~/repo/DISCO/holes/TIME_LEDGER_MAP.tsv	runs/raw/working_files.zip > repo/DISCO/holes/TIME_LEDGER_MAP.tsv
+~/repo/DISCO/holes/h2/ah30_det_out.txt	runs/raw/working_files.zip > repo/DISCO/holes/h2/ah30_det_out.txt
+~/repo/DISCO/holes/h2/ah30_select_out.txt	runs/raw/working_files.zip > repo/DISCO/holes/h2/ah30_select_out.txt
+~/repo/DISCO/holes/h2/ruler_xray_held_out.txt	runs/raw/working_files.zip > repo/DISCO/holes/h2/ruler_xray_held_out.txt
+~/repo/DISCO/holes/h2/xphase_read_out.txt	runs/raw/working_files.zip > repo/DISCO/holes/h2/xphase_read_out.txt
+~/repo/DISCO/holes/h2/xray_bykind_out.txt	runs/raw/working_files.zip > repo/DISCO/holes/h2/xray_bykind_out.txt
+~/repo/arxiv_one_readout/length_repeat/r2/fez/results_fez_r2.text	experiments/2026-10-22-length-repeat/results_fez_r2.text
+~/repo/arxiv_one_readout/length_repeat/r2/kingston/results_kingston_r2.text	experiments/2026-10-22-length-repeat/results_kingston_r2.text
+~/repo/arxiv_one_readout/length_repeat/results_kingston_repeat.text	experiments/2026-10-22-length-repeat/results_kingston_repeat.text
+~/repo/arxiv_one_readout/length_run/results_fez.text	experiments/2026-10-22-length-run/results_fez.text
+~/repo/arxiv_one_readout/length_run/results_kingston.text	experiments/2026-10-22-length-run/results_kingston.text
+~/repo/arxiv_one_readout/length_run/results_marrakesh.text	experiments/2026-10-22-length-run/results_marrakesh.text

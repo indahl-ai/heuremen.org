@@ -1,0 +1,7 @@
+VERDICT E count marrakesh (viewed) N=9: NOT DECIDED (known-good failed) | spectators 116 | known-good FAIL D1=1.001 D3=1.024 D9=1.043 D27=0.761 M1=1.001 M3=1.024 M9=1.043 M27=0.761
+     call (pulse = wait)    seen/predicted 0.969 [0.934, 1.003] seed2 [0.934, 1.003] straddles
+     light costs no time    seen/predicted 0.535 [0.502, 0.565] seed2 [0.503, 0.566] OUTSIDE
+     pulse costs double     seen/predicted 1.401 [1.311, 1.510] seed2 [1.315, 1.511] OUTSIDE
+     pulse costs half       seen/predicted 0.772 [0.740, 0.798] seed2 [0.741, 0.800] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL TOO_WIDE_TO_RESOLVE
+     no call verdict on these: pulse/matched wait 0.929 [0.902, 0.953] BELOW, time factor k 1.08, predicted coherence 0.55

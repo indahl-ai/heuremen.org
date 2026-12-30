@@ -1,0 +1,13 @@
+words on the page	where they come from	words in the printout, or the sum
+phase by 12.3° on kingston	1.36.txt	0.001] s2[-0.014,-0.001] | fbell -0.115 [-0.252,-0.064] | pair phase -12.33 deg/readout [-14.02,-7.36]
+46 of 48 pairs on kingston	1.36.txt	ibm_kingston pairs 48
+and −0.003 (−0.014 to 0.000)	1.36.txt	M  -D   conc -0.003 s1[-0.014,+0.000] s2[-0.015,+0.000] | fbell
+(−0.014 to 0.000) on marrakesh.	1.36.txt	M  -D   conc -0.003 s1[-0.014,+0.000] s2[-0.015,+0.000] | fbell -0.035 [-0.066,-0
+kingston and 5.1° on marrakesh.	own31.txt	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364
+0.007, from 0.71 and 0.44 with	own31.txt	kingston turn a pulse -12.329 [-14.017, -7.360] n48 | no light 0.714 [0.659, 0.756] n46 | fell 0.009 [0.004, 0.01
+0.71 and 0.44 with no light.	own31.txt	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.01
+for the 46 of 48 pairs	own31.txt	pulse -12.329 [-14.017, -7.360] n48 | no light 0.714 [0.659, 0.756] n46 | fell 0.009 [0.004, 0.015] n46 | pairs with
+kingston and 42 of 48 on	own31.txt	a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with
+0.009 and 0.007, from 0.71	own31.txt	5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with some 42 of 4
+by only 0.009 and 0.007, from	pairs_out.txt	by pair (all) 0.0075 [0.0012, 0.0144] n48 | only pairs that had some 0.0085 [0.0035, 0.0147] n46 | gap of medians 0.0222
+q113 from 0.34 to none. Over	pair_names_out.txt	q112 q113 no light 0.344, four pulses 0.000, change -0.344

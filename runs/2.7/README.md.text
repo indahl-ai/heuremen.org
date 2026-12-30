@@ -5,6 +5,9 @@ Source: Takeshi Okuda, Zenodo 24680554, IBM kingston; our analysis. Run files.
 What they printed
 - 2.7_zeno_out.text
 
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/

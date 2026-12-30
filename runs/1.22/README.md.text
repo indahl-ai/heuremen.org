@@ -20,3 +20,13 @@ python3 bars.py
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
+
+Added 30 December 2026
+- 1.22a.text
+- 1.22h.text
+- checks.text
+- layout.text
+- next_door_2.py
+- rerun.text
+next_door_2.py is the same program as next_door.py with its notes taken out, set up for get.py.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.22 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.

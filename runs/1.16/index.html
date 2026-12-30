@@ -11,16 +11,28 @@ Scripts
 
 What they printed
 - rerun.text
+- results_excitation.text
 - a_more_out.text
 - rig2_out.text
 - second_check.text
 - rigetti_energy_currency_out.text
 
-Numbers on the page that these files do not print as such: 2.5. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- rigetti_look_triangle.py
+- rigetti_look_tune.py
+- rigetti_time.py
+- rigetti_triangle_c.py
+- rigetti_triangles.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: L, rigetti_look_triangle, rigetti_triangle_c.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.16 SOME_EMPTY_FOLDER
+We ran rigetti_energy_currency.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-07e2cbef
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="a_more_out.text">a_more_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rig2.py">rig2.py</a></li><li><a href="rig2_out.text">rig2_out.text</a></li><li><a href="rigetti_energy_currency.py">rigetti_energy_currency.py</a></li><li><a href="rigetti_energy_currency_out.text">rigetti_energy_currency_out.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="a_more_out.text">a_more_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="results_excitation.text">results_excitation.text</a></li><li><a href="rig2.py">rig2.py</a></li><li><a href="rig2_out.text">rig2_out.text</a></li><li><a href="rigetti_energy_currency.py">rigetti_energy_currency.py</a></li><li><a href="rigetti_energy_currency_out.text">rigetti_energy_currency_out.text</a></li><li><a href="rigetti_look_triangle.py">rigetti_look_triangle.py</a></li><li><a href="rigetti_look_tune.py">rigetti_look_tune.py</a></li><li><a href="rigetti_time.py">rigetti_time.py</a></li><li><a href="rigetti_triangle_c.py">rigetti_triangle_c.py</a></li><li><a href="rigetti_triangles.py">rigetti_triangles.py</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

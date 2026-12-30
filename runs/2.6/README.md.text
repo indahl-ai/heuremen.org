@@ -2,11 +2,24 @@ Run files for finding 2.6: Another author's run shows a pulse costing an entangl
 
 Source: Bernd Westrick, Zenodo 23642025, IBM kingston; our analysis. Run files.
 
+Scripts
+- nondum_raw.py
+
 What they printed
-- nondum.text
 - nondum_raw_20261230_out.text
+- nondum.text
+- nondum_raw_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Numbers on the page that these files do not print as such: 5,, 7,, 9, 11, 0.03, 0.04. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.6 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

@@ -12,8 +12,18 @@ What they printed
 - step_out.text
 - time_ledger_out.text
 
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: K, analyze_keystone, keystone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.19 SOME_EMPTY_FOLDER
+Run from the posted files alone, time_ledger.py stops early. It also reads notes of ours that are not posted.
+
+Raw files not posted
+- ~/repo/DISCO/holes: 12 files. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/h2: RESULT_AH22_MERGER.md. A plan or note of ours that the script checks before it starts.
+- ~/repo/index: FINDINGS_INDEX.md. A plan or note of ours that the script checks before it starts.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

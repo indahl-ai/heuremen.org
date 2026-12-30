@@ -12,8 +12,31 @@ What they printed
 - second_check.text
 - q77_walk_out.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- qubit_columns.py
+- above_lights.py
+- above_neighbor.py
+- above_piles.py
+- calib.py
+- climb_flash.py
+- climb_lights.py
+- first_lights.py
+- pair_match.py
+- shut_runs.py
+- touch_match.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: A, AL, F, X, above_lights, above_neighbor, climb_flash, climb_lights, first_lights, shut_runs.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.55 SOME_EMPTY_FOLDER
+Run from the posted files alone, q77_walk.py open stops early. It also reads raw files too large to post.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/flipcheck_run: flipraw_ibm_kingston.npz. Too large to post here (138 MB).
+- ~/repo/arxiv_one_readout/flipcheck_run2: flipraw_ibm_kingston.npz. Too large to post here (138 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

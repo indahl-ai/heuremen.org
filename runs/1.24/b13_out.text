@@ -1,0 +1,20 @@
+===== all
+fez | turns frozen from job dbck9v424mrc73cjqiig | neighbors on file 117, used 117, left out nobody
+   CLEAR called over 15: day two land 41 of 48, no light 1 | undo 4: land 24 of 27, not undone 0 | faint (error 20 or more) 1 | miss over 10 deg among clear 3
+   CLEAR called over 30: day two land 21 of 27, no light 0 | undo 4: land 3 of 4, not undone 0 | faint (error 20 or more) 1 | miss over 10 deg among clear 3
+kingston | turns frozen from job dbck8c9gv2cc73eahbc0 | neighbors on file 117, used 117, left out nobody
+   CLEAR called over 15: day two land 75 of 79, no light 1 | undo 4: land 51 of 54, not undone 1 | faint (error 20 or more) 2 | miss over 10 deg among clear 6
+   CLEAR called over 30: day two land 50 of 54, no light 1 | undo 4: land 26 of 28, not undone 1 | faint (error 20 or more) 2 | miss over 10 deg among clear 6
+marrakesh | turns frozen from job dbck95c24mrc73cjqgi0 | neighbors on file 117, used 117, left out nobody
+   CLEAR called over 15: day two land 52 of 67, no light 3 | undo 4: land 33 of 43, not undone 1 | faint (error 20 or more) 7 | miss over 10 deg among clear 12
+   CLEAR called over 30: day two land 30 of 43, no light 1 | undo 4: land 21 of 27, not undone 1 | faint (error 20 or more) 7 | miss over 10 deg among clear 10
+===== held
+fez | turns frozen from job dbck9v424mrc73cjqiig | neighbors on file 117, used 114, left out [84, 86, 144] (on hold for other tests)
+   CLEAR called over 15: day two land 40 of 47, no light 1 | undo 4: land 23 of 26, not undone 0 | faint (error 20 or more) 1 | miss over 10 deg among clear 3
+   CLEAR called over 30: day two land 20 of 26, no light 0 | undo 4: land 3 of 4, not undone 0 | faint (error 20 or more) 1 | miss over 10 deg among clear 3
+kingston | turns frozen from job dbck8c9gv2cc73eahbc0 | neighbors on file 117, used 114, left out [84, 86, 144] (on hold for other tests)
+   CLEAR called over 15: day two land 73 of 77, no light 1 | undo 4: land 50 of 53, not undone 1 | faint (error 20 or more) 2 | miss over 10 deg among clear 6
+   CLEAR called over 30: day two land 49 of 53, no light 1 | undo 4: land 26 of 28, not undone 1 | faint (error 20 or more) 2 | miss over 10 deg among clear 6
+marrakesh | turns frozen from job dbck95c24mrc73cjqgi0 | neighbors on file 117, used 110, left out [13, 15, 84, 86, 113, 115, 144] (on hold for other tests)
+   CLEAR called over 15: day two land 49 of 63, no light 3 | undo 4: land 30 of 39, not undone 1 | faint (error 20 or more) 6 | miss over 10 deg among clear 11
+   CLEAR called over 30: day two land 27 of 39, no light 1 | undo 4: land 20 of 25, not undone 1 | faint (error 20 or more) 6 | miss over 10 deg among clear 9

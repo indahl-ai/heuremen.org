@@ -1,0 +1,23 @@
+== 1.24, the next day at eight pulses
+  everyone in          ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 115} | called over 30: land 104 of 129; and clear: 101 of 124 | misses by chip [14, 7, 22]
+  q146 and q130 out    ALL THREE CHIPS {'used': 349, 'land': 306, 'nolight': 91, 'shuffled': 82, 'back': 317, 'not_undone': 113} | called over 30: land 103 of 128; and clear: 101 of 124 | misses by chip [14, 7, 22]
+  all six weak out     ALL THREE CHIPS {'used': 346, 'land': 305, 'nolight': 89, 'shuffled': 79, 'back': 314, 'not_undone': 110} | called over 30: land 103 of 127; and clear: 101 of 124 | misses by chip [13, 7, 21]
+    fez q72: called -0, read -20, error 9, misses | wait arrow 21 Oct 0.72, 22 Oct 0.58, pulsed 0.55
+    kingston q146: called -415, read +180, error 137, lands | wait arrow 21 Oct 0.03, 22 Oct 0.72, pulsed 0.81
+    marrakesh q76: called -57, read -5, error 21, misses | wait arrow 21 Oct 0.28, 22 Oct 0.33, pulsed 0.24
+    marrakesh q82: a pulsed qubit, not one of the 351
+    marrakesh q94: called -13, read -16, error 18, lands | wait arrow 21 Oct 0.10, 22 Oct 0.83, pulsed 0.86
+    marrakesh q130: called -0, read +88, error 92, lands | wait arrow 21 Oct 0.37, 22 Oct 0.75, pulsed 0.37
+== 1.10, turn more than the cap (turns from the 21 Oct run, read by IBM, held seats out as on the page)
+   fez as on the page 62 of 114 |   fez q146/q130 out 62 of 114 |   fez weak out 62 of 113 |
+   kingston as on the page 88 of 114 |   kingston q146/q130 out 87 of 113 |   kingston weak out 87 of 113 |
+   marrakesh as on the page 67 of 110 |   marrakesh q146/q130 out 67 of 109 |   marrakesh weak out 66 of 107 |
+== 1.34, single-qubit loss called from 21 Oct for eight pulses on 22 Oct (root mean square miss)
+  all 351                          n 351 | share kept: no loss 0.154, called 0.168 | signal: no loss 0.092, called 0.103, called held at zero 0.055 | average-size miss in share 0.075 0.072
+  q146 and q130 out                n 349 | share kept: no loss 0.152, called 0.164 | signal: no loss 0.090, called 0.100, called held at zero 0.049 | average-size miss in share 0.073 0.070
+  all weak out                     n 346 | share kept: no loss 0.152, called 0.163 | signal: no loss 0.090, called 0.100, called held at zero 0.049 | average-size miss in share 0.073 0.069
+  fez q148 and kingston q146 out   n 349 | share kept: no loss 0.154, called 0.165 | signal: no loss 0.093, called 0.102, called held at zero 0.053 | average-size miss in share 0.075 0.070
+== 1.12, started excited less started low, per pulse, middle of all (its own run, 21 Oct late, read by IBM)
+   fez all: at 8 +0.178, at 4 +0.148 (n 117) | two out: at 8 +0.178, at 4 +0.148 (n 117) | weak out: at 8 +0.186, at 4 +0.161 (n 116) | wait arrows at 4: [(72, 0.49)]
+   kingston all: at 8 +0.065, at 4 -0.082 (n 117) | two out: at 8 +0.062, at 4 -0.082 (n 116) | weak out: at 8 +0.062, at 4 -0.082 (n 116) | wait arrows at 4: [(146, 0.02)]
+   marrakesh all: at 8 +0.881, at 4 +0.856 (n 117) | two out: at 8 +0.870, at 4 +0.867 (n 116) | weak out: at 8 +0.870, at 4 +0.867 (n 114) | wait arrows at 4: [(76, 0.61), (94, 0.1), (130, 0.11)]

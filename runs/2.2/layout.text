@@ -1,0 +1,12 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/look_up_jumps/split.py	split.py
+~/repo/papers/findings/gaps/everyone_2_2.py	everyone_2_2.py
+~/repo/checks/reads_seat/look_up_jumps/split_rows.json	split_rows.json
+~/work/second check/untraced/trap.py	trap.py
+~/repo/checks/reads_seat/look_up_jumps/attack.py	attack.py
+~/repo/checks/reads_seat/look_up_jumps/equation.py	equation.py
+~/repo/checks/reads_seat/look_up_jumps/turn_equation.py	turn_equation.py
+~/repo/checks/tools/true_looks.py	true_looks.py
+~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json
+~/repo/checks/reads_seat/look_up_jumps/turn_equation_rows.json	runs/1.26/turn_equation_rows.json
+~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_ibm_fez.json	experiments/2026-10-04-three-positions/data/reads/countwide_roles_ibm_fez.json

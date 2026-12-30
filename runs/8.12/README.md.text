@@ -1,6 +1,6 @@
 Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light at a steady rate.
 
-Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. Run files.
+Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. The five-year campaign: arXiv:2601.13360. Run files.
 
 Scripts
 - ah35.py
@@ -16,8 +16,20 @@ What they printed
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Helper scripts these call
+- ah33.py
+- coverage.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.12 SOME_EMPTY_FOLDER
+Run from the posted files alone, ah35.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes: 14 files. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35: past_band.npz, pitch.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-b5c60b4a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

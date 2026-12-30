@@ -1,0 +1,3 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/peg_crawl.py	peg_crawl.py
+~/repo/lib/ibm_records.py	ibm_records.py

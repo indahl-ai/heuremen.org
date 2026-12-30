@@ -1,0 +1,22 @@
+1.11, every run in: the filed count's own reader (checks/reads_seat/look_up_jumps/full_empty.py, lev), first with runs 901 to 903 out as filed, then with everybody. ".2 to 1 in 100" is counted as filed, on the rounded share: .15 to 1.05; the exact .2 to 1 is beside it. Defined after the data.
+REPRODUCE: ~/repo/qvenv/bin/python -W ignore -B empty_all.py > empty_all_out.txt
+
+901 to 903 OUT, as filed: runs read 166, no first-pulse arm or turn 0 | under 5 in 100: 160 | .2 to 1 in 100, rounded: 126; exact: 124
+   turned the usual way: 143 of 145 under 5 in 100 | 147 of 149 with every run | the others: [('marrakesh', '1121', 0.2), ('pittsburgh', '1063', 0.47)]
+   no turn to check: [('aachen', '1091'), ('aachen', '1092'), ('fez', '1081'), ('fez', '1082'), ('fez', '1083'), ('kingston', '1201'), ('kingston', '1202'), ('kingston', '1203'), ('kingston', '1291'), ('kingston', '1292'), ('kingston', '1293'), ('pittsburgh', '1031'), ('pittsburgh', '1032'), ('pittsburgh', '1033'), ('pittsburgh', '1281'), ('pittsburgh', '1282'), ('pittsburgh', '1283')]
+   5 in 100 or more: [('aachen', '1011', 64.2), ('aachen', '1091', 5.7), ('aachen', '1092', 5.7), ('marrakesh', '996', 72.2), ('pittsburgh', '1001', 80.1), ('pittsburgh', '991', 64.4)]
+   among the .2 to 1 runs alone: usual way 109 of 111
+
+EVERY RUN IN: runs read 172, no first-pulse arm or turn 0 | under 5 in 100: 166 | .2 to 1 in 100, rounded: 132; exact: 130
+   turned the usual way: 149 of 151 under 5 in 100 | 153 of 155 with every run | the others: [('marrakesh', '1121', 0.2), ('pittsburgh', '1063', 0.47)]
+   no turn to check: [('aachen', '1091'), ('aachen', '1092'), ('fez', '1081'), ('fez', '1082'), ('fez', '1083'), ('kingston', '1201'), ('kingston', '1202'), ('kingston', '1203'), ('kingston', '1291'), ('kingston', '1292'), ('kingston', '1293'), ('pittsburgh', '1031'), ('pittsburgh', '1032'), ('pittsburgh', '1033'), ('pittsburgh', '1281'), ('pittsburgh', '1282'), ('pittsburgh', '1283')]
+   5 in 100 or more: [('aachen', '1011', 64.2), ('aachen', '1091', 5.7), ('aachen', '1092', 5.7), ('marrakesh', '996', 72.2), ('pittsburgh', '1001', 80.1), ('pittsburgh', '991', 64.4)]
+   among the .2 to 1 runs alone: usual way 115 of 117
+
+THE SIX, by name
+   fez 901 first pulse reads 1 on 0.82 in 100 | next-door turn a pulse -0.8715629235277002
+   fez 902 first pulse reads 1 on 0.71 in 100 | next-door turn a pulse -0.8961516038959698
+   fez 903 first pulse reads 1 on 0.90 in 100 | next-door turn a pulse -0.5598233869794746
+   pittsburgh 901 first pulse reads 1 on 0.34 in 100 | next-door turn a pulse -0.9337149363087159
+   pittsburgh 902 first pulse reads 1 on 0.30 in 100 | next-door turn a pulse -1.6175969186950365
+   pittsburgh 903 first pulse reads 1 on 0.32 in 100 | next-door turn a pulse -0.822755108928836

@@ -1,0 +1,8 @@
+words on the page	where they come from	words in the printout, or the sum
+1.672 microseconds (1.664 to 1.707)	2.11.txt	per pulse 1.672 [1.664, 1.707]
+2.196 on pittsburgh	2.11.txt	per pulse 2.196
+2.181 on boston	2.11.txt	per pulse 2.181
+1.941 on phoenix	2.11.txt	per pulse 1.941
+2.257 (1.959 to 2.378)	2.11.txt	per pulse 2.257 [1.959, 2.378]
+within 1% on every processor		sum: (2.196/2.18-1)*100==0.73
+within 1% on every processor		sum: (1.672/1.66-1)*100==0.72

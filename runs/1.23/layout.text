@@ -1,0 +1,11 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/tone_power.py	tone_power.py
+~/repo/DISCO/holes/per_unit.py	per_unit.py
+~/repo/DISCO/holes/shut_runs.py	shut_runs.py
+~/repo/DISCO/holes/shut_runs.txt	runs/raw/working_files.zip > repo/DISCO/holes/shut_runs.txt
+~/repo/DISCO/holes/tone_power_pass.txt	runs/raw/working_files.zip > repo/DISCO/holes/tone_power_pass.txt
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/lookT.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/lookT.npz
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/read1.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/read1.npz
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/read2.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/read2.npz
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/sealA.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/sealA.npz

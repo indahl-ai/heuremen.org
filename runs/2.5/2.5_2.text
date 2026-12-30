@@ -1,0 +1,7 @@
+VERDICT C marrakesh 121 (viewed) N=12: CANNOT_TELL | spectators 115 | known-good PASS D1=1.037 D4=0.984 D8=0.996 D12=1.003 D13=1.004 D14=1.010 D15=1.004 D16=1.008 D17=1.004 D18=1.006 D19=1.003 D20=0.999 D21=0.994 M1=1.037 M4=0.984 M8=0.996 M12=1.003 M13=1.004 M14=1.010 M15=1.004 M16=1.008 M17=1.004 M18=1.006 M19=1.003 M20=0.999 M21=0.994
+     call (pulse = wait)    seen/predicted 0.954 [0.923, 0.978] seed2 [0.924, 0.980] straddles
+     light costs no time    seen/predicted 0.514 [0.476, 0.547] seed2 [0.475, 0.547] OUTSIDE
+     pulse costs double     seen/predicted 1.740 [1.617, 1.872] seed2 [1.620, 1.868] OUTSIDE
+     pulse costs half       seen/predicted 0.703 [0.676, 0.728] seed2 [0.676, 0.728] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL STRADDLES_EDGE
+     no call verdict on these: pulse/matched wait 0.950 [0.920, 0.975] CANNOT_TELL STRADDLES_EDGE, time factor k 1.08, predicted coherence 0.48

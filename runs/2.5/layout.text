@@ -1,0 +1,5 @@
+where the scripts look for it	where it is
+~/repo/DISCO/paper/time_hunt/clock/reproduce3.py	reproduce3_2.py
+~/repo/DISCO/paper/time_hunt/clock/score3_time.py	score3_time.py
+~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_reach_ibm_pittsburgh.json	experiments/2026-10-04-three-positions/data/reads/lookwide_roles_reach_ibm_pittsburgh.json
+~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_wirepaint_ibm_kingston.json	experiments/2026-10-04-three-positions/data/reads/lookwide_roles_wirepaint_ibm_kingston.json

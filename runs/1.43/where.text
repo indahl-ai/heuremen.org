@@ -1,0 +1,5 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.10	rerun.text	14	q96: kept median 0.096 (min 0.004, max 0.309); fires kept>1.05: 0, kept<0.70: 24; turn median +36.0 deg/readout (range +3.7 to +57.9)
+0.40	b14_out.text	1	picked on odd days: [('96', 'odd 0.10 even 0.10'), ('113', 'odd 0.27 even 0.16'), ('136', 'odd 0.37 even 0.40'), ('88', 'odd 0.48 even 0.50'), ('104', 'odd 0.82 even 0.82'), ('131', 'odd 0.86 even 0.87')]
+0.50	b14_out.text	1	picked on odd days: [('96', 'odd 0.10 even 0.10'), ('113', 'odd 0.27 even 0.16'), ('136', 'odd 0.37 even 0.40'), ('88', 'odd 0.48 even 0.50'), ('104', 'odd 0.82 even 0.82'), ('131', 'odd 0.86 even 0.87')]
+0.25	b14_out.text	6	names under .9 at the middle: [('88', 0.49), ('96', 0.1), ('104', 0.82), ('113', 0.25), ('127', 0.89), ('131', 0.86), ('136', 0.38)]

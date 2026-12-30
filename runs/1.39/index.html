@@ -7,16 +7,27 @@ Source: Our data, IBM kingston and marrakesh, daily runs, November and December 
 
 Scripts
 - cross_chip.py
+- b8.py
 
 What they printed
 - rerun.text
+- b8_out.text
 - second_check.text
 - f78_out.text
 
-Numbers on the page that these files do not print as such: 24, 0.59, 0.54, 0.18, 0.21. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Helper scripts these call
+- ibm_records.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: ibm_records, st.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.39 SOME_EMPTY_FOLDER
+Run from the posted files alone, cross_chip.py stops early. It also reads calibration records that IBM gives out itself.
+
+Raw files not posted
+- ~/repo/qia_mirror/records/ibm_kingston: 2026-11-02T18-37-11-05-00.json.gz. IBM&#x27;s own calibration records, which IBM gives to account holders.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -24,4 +35,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-604a662e
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="cross_chip.py">cross_chip.py</a></li><li><a href="f78_out.text">f78_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b8.py">b8.py</a></li><li><a href="b8_out.text">b8_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="cross_chip.py">cross_chip.py</a></li><li><a href="f78_out.text">f78_out.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>

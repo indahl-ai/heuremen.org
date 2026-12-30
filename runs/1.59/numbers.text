@@ -1,0 +1,13 @@
+words on the page	where they come from	words in the printout, or the sum
+was −0.2% of the	out_all.txt	matched waits, stated length      37 neighbors   -0.2% [-1.6, +1.2]   lifetime waiting 197 us
+kingston (−1.6 to 1.2), 0.7%	out_all.txt	matched waits, stated length      37 neighbors   -0.2% [-1.6, +1.2]   lifetime waiting 197 us
+(−1.6 to 1.2), 0.7% on	out_all.txt	matched waits, stated length      37 neighbors   -0.2% [-1.6, +1.2]   lifetime waiting 197 us
+to 1.2), 0.7% on pittsburgh	out_all.txt	matched waits, stated length      39 neighbors   +0.7% [-1.2, +2.7]   lifetime waiting 241 us
+(−1.2 to 2.7), −0.6% on	out_all.txt	matched waits, stated length      39 neighbors   +0.7% [-1.2, +2.7]   lifetime waiting 241 us
+2.7), −0.6% on fez	out_all.txt	matched waits, stated length      36 neighbors   -0.6% [-2.8, +1.8]   lifetime waiting 113 us
+fez (−2.8 to 1.8) and	out_all.txt	matched waits, stated length      36 neighbors   -0.6% [-2.8, +1.8]   lifetime waiting 113 us
+(−2.8 to 1.8) and 1.0%	out_all.txt	matched waits, stated length      36 neighbors   -0.6% [-2.8, +1.8]   lifetime waiting 113 us
+1.8) and 1.0% on aachen	out_all.txt	matched waits, stated length      33 neighbors   +1.0% [-2.0, +4.0]   lifetime waiting 197 us
+aachen (−2.0 to 4.0). Together	out_all.txt	matched waits, stated length      33 neighbors   +1.0% [-2.0, +4.0]   lifetime waiting 197 us
+(−2.0 to 4.0). Together that	out_all.txt	matched waits, stated length      33 neighbors   +1.0% [-2.0, +4.0]   lifetime waiting 197 us
+up to 128 readouts in a	out_fez128.txt	120, 240] us  readouts [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128]

@@ -1,0 +1,13 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+12.3	rerun.text	8	M -D conc -0.007 s1[-0.014,-0.001] s2[-0.014,-0.001] | fbell -0.115 [-0.252,-0.064] | pair phase -12.33 deg/readout [-14.02,-7.36]
+48	rerun.text	1	ibm_kingston pairs 48
+0.003	rerun.text	19	M -D conc -0.003 s1[-0.014,+0.000] s2[-0.015,+0.000] | fbell -0.035 [-0.066,-0.014] | pair phase -5.15 deg/readout [-8.12,-3.97]
+0.000	rerun.text	19	M -D conc -0.003 s1[-0.014,+0.000] s2[-0.015,+0.000] | fbell -0.035 [-0.066,-0.014] | pair phase -5.15 deg/readout [-8.12,-3.97]
+5.1	own31.text	4	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with some 42 of 48
+0.71	own31.text	2	kingston turn a pulse -12.329 [-14.017, -7.360] n48 | no light 0.714 [0.659, 0.756] n46 | fell 0.009 [0.004, 0.015] n46 | pairs with some 46 of 48
+0.44	own31.text	4	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with some 42 of 48
+46	own31.text	2	kingston turn a pulse -12.329 [-14.017, -7.360] n48 | no light 0.714 [0.659, 0.756] n46 | fell 0.009 [0.004, 0.015] n46 | pairs with some 46 of 48
+42	own31.text	4	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with some 42 of 48
+0.007	own31.text	4	marrakesh turn a pulse -5.146 [-8.118, -3.973] n48 | no light 0.438 [0.364, 0.535] n42 | fell 0.007 [0.002, 0.018] n42 | pairs with some 42 of 48
+0.009	pairs_out.text	5	loss, pair by pair (all) 0.0075 [0.0012, 0.0144] n48 | only pairs that had some 0.0085 [0.0035, 0.0147] n46 | gap of medians 0.0222 | fell in 31 rose in 15
+0.34	pair_names_out.text	52	q112 q113 no light 0.344, four pulses 0.000, change -0.344

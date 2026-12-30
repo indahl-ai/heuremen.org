@@ -1,0 +1,148 @@
+PLAN_J1820_2019 and its addendum 1, steps 4 and 5. MAXI J1820+070's two 2019 brightenings: does the beat follow days or brightness?
+step4: reads each visit's beat into a file and prints its ERROR only, then the share of planted worlds the sealed rule calls right. step5: beats by name, the answer, everything beside it. Refuses to run unless step 4's printout is saved and its hash matches.
+Read out of the seal's words before any beat: a visit AT OR UNDER background gets a tenth of the background as its light; one a hair above keeps its own (336, 384), and the answer with both on the floor is beside. BACKGROUND HEAVY: light with background still in is under twice the background; beside it, light less background under twice it.
+Planted worlds: 2018's slopes and leftovers, as in holes/rule_check.py.
+REPRODUCE: PY="$HOME/repo/qvenv/bin/python -I -W ignore"; $PY scripts/ride.py step4 > run/step4_out.txt; shasum -a 256 run/step4_out.txt > run/step4.sha256; $PY scripts/ride.py step5 > run/step5_out.txt
+code sha256 ea9a15229dd649934a70dd2d88398cbfa81ddccfbaad74f7a54b933ec65b3aa3
+beats.npy sha256 ab1ee49859df287e26dd7c0b72227a7f955ca63f3709e289ff99f97b6619a7a1 (not printed)
+2018, as a check of the reader: 91 visits, days x1.27, brightness x1.78 (page 1.28, 1.75)
+
+EACH VISIT'S ERROR ONLY (one sigma, as a factor), whole pieces
+  2200120301 x/ 3.65, 11 pieces
+  2200120302 x/ 3.36,  1 pieces
+  2200120303 x/ 1.19,  3 pieces
+  2200120304 x/ 1.24,  5 pieces
+  2200120305 x/ 1.24,  9 pieces
+  2200120306 x/ 1.20, 22 pieces
+  2200120307 x/ 1.20, 18 pieces
+  2200120308 x/ 1.20, 11 pieces
+  2200120309 x/ 1.19, 20 pieces
+  2200120310 x/ 1.20, 40 pieces
+  2200120311 x/ 1.20, 16 pieces
+  2200120312 x/ 1.19, 23 pieces
+  2200120313 x/ 1.22, 27 pieces
+  2200120314 x/ 1.21, 12 pieces
+  2200120317 x/ 1.44,  1 pieces
+  2200120320 x/ 1.42,  3 pieces
+  2200120321 x/ 1.39,  1 pieces
+  2200120322 x/ 1.35,  5 pieces
+  2200120323 x/ 1.25, 19 pieces
+  2200120324 x/ 1.31, 10 pieces
+  2200120325 x/ 1.47,  7 pieces
+  2200120326 x/ 1.42,  8 pieces
+  2200120327 x/ 1.64,  3 pieces
+  2200120328 x/ 1.56,  8 pieces
+  2200120329 x/ 3.97,  8 pieces
+  2200120330 x/ 2.12,  4 pieces
+  2200120331 x/ 5.92,  4 pieces
+  2200120332 x/ 4.17,  5 pieces
+  2200120333 x/ 2.84,  3 pieces
+  2200120334 x/ 2.31,  1 pieces
+  2200120335 x/ 2.24,  2 pieces
+  2200120336 x/ 1.40,  7 pieces
+  2200120337 x/ 1.87,  1 pieces
+  2200120344 x/ 1.70,  6 pieces
+  2200120345 x/ 3.15,  1 pieces
+  2200120346 x/ 2.13,  3 pieces
+  2200120347 x/ 1.30, 11 pieces
+  2200120348 x/ 1.25, 12 pieces
+  2200120349 x/ 1.21, 14 pieces
+  2200120350 x/ 1.22, 10 pieces
+  2200120351 x/ 1.18, 11 pieces
+  2200120352 x/ 1.28,  4 pieces
+  2200120356 x/ 1.29,  2 pieces
+  2200120357 x/ 1.35,  2 pieces
+  2200120358 x/ 1.34,  3 pieces
+  2200120359 x/ 1.36,  2 pieces
+  2200120360 x/ 1.28,  4 pieces
+  2200120361 x/ 1.42,  2 pieces
+  2200120362 x/ 1.42,  1 pieces
+  2200120363 x/ 1.24,  8 pieces
+  2200120364 x/ 1.29,  5 pieces
+  2200120366 x/ 1.53,  2 pieces
+  2200120367 x/ 1.46,  2 pieces
+  2200120368 x/ 1.31,  6 pieces
+  2200120369 x/ 1.33,  9 pieces
+  2200120370 x/ 1.36,  4 pieces
+  2200120371 x/ 1.42,  4 pieces
+  2200120372 x/ 1.32,  4 pieces
+  2200120373 x/ 1.39,  1 pieces
+  2200120374 x/ 1.44,  4 pieces
+  2200120375 x/ 1.41,  2 pieces
+  2200120377 x/ 1.64,  6 pieces
+  2200120379 x/ 3.12,  1 pieces
+  2200120380 x/ 3.34,  1 pieces
+  2200120381 x/ 3.12,  6 pieces
+  2200120382 x/ 3.36,  3 pieces
+  2200120383 x/ 2.10,  5 pieces
+  2200120384 x/ 6.29,  1 pieces
+
+NO WHOLE PIECE, NOT TIMED:
+  2200120315 MJD 58571.7463, 4-9 keV with background 0.26412 a detector
+  2200120316 MJD 58572.8892, 4-9 keV with background 0.18935 a detector
+  2200120318 MJD 58575.0460, 4-9 keV with background 0.13913 a detector
+  2200120319 MJD 58582.7727, 4-9 keV with background 0.09995 a detector
+  2200120338 MJD 58633.5698, 4-9 keV with background 0.00956 a detector
+  2200120339 MJD 58639.1454, 4-9 keV with background 0.01077 a detector
+  2200120340 MJD 58640.3702, 4-9 keV with background 0.00363 a detector
+  2200120341 MJD 58641.7887, 4-9 keV with background 0.00224 a detector
+  2200120342 MJD 58642.4014, 4-9 keV with background 0.01109 a detector
+  2200120343 MJD 58643.0140, 4-9 keV with background 0.00986 a detector
+  2200120353 MJD 58716.0128, 4-9 keV with background 0.00000 a detector
+  2200120354 MJD 58717.7736, 4-9 keV with background 0.27410 a detector
+  2200120355 MJD 58719.5902, 4-9 keV with background 0.23683 a detector
+  2200120365 MJD 58730.7411, 4-9 keV with background 0.12167 a detector
+  2200120376 MJD 58741.0496, 4-9 keV with background 0.00000 a detector
+  2200120378 MJD 58751.8310, 4-9 keV with background 0.01451 a detector
+  2200120385 MJD 58785.1140, 4-9 keV with background 0.00000 a detector
+  2200120386 MJD 58786.7909, 4-9 keV with background 0.00000 a detector
+
+SHARE CALLED RIGHT: for a planted world, days / brightness / cannot tell, in 100. Needs 80 both ways, seeds 1 and 2
+
+SPRING, March to June
+  EVERY VISIT, plain (decides)         33 visits, pace x1   seed 1 | days laid  27   5  68 | brightness laid   4  28  67 | CANNOT SEE
+  EVERY VISIT, plain (decides)         33 visits, pace x1   seed 2 | days laid  32   5  63 | brightness laid   6  26  68 | CANNOT SEE
+  EVERY VISIT, plain (decides)         33 visits, pace x0.5 seed 1 | days laid  11   5  84 | brightness laid   5  12  83 | CANNOT SEE
+  EVERY VISIT, plain (decides)         33 visits, pace x0.5 seed 2 | days laid  13   6  82 | brightness laid   6  13  82 | CANNOT SEE
+  every visit, weighed by own error    33 visits, pace x1   seed 1 | days laid  14   5  81 | brightness laid   4  19  77 | CANNOT SEE
+  every visit, weighed by own error    33 visits, pace x1   seed 2 | days laid  23   3  74 | brightness laid   6  19  74 | CANNOT SEE
+  over 300 bytes a second              22 visits, pace x1   seed 1 | days laid   3   5  92 | brightness laid   6   8  86 | CANNOT SEE
+  over 300 bytes a second              22 visits, pace x1   seed 2 | days laid   4   5  90 | brightness laid   6   8  85 | CANNOT SEE
+  without BACKGROUND HEAVY             21 visits, pace x1   seed 1 | days laid   3   6  91 | brightness laid   5  11  85 | CANNOT SEE
+  without BACKGROUND HEAVY             21 visits, pace x1   seed 2 | days laid   3   4  93 | brightness laid   6   9  85 | CANNOT SEE
+  light less background over twice it  19 visits, pace x1   seed 1 | days laid   3   5  91 | brightness laid   6   9  84 | CANNOT SEE
+  light less background over twice it  19 visits, pace x1   seed 2 | days laid   3   6  91 | brightness laid   6  10  84 | CANNOT SEE
+  336 and 384 on the floor too         33 visits, pace x1   seed 1 | days laid  29   5  67 | brightness laid   5  26  69 | CANNOT SEE
+  336 and 384 on the floor too         33 visits, pace x1   seed 2 | days laid  33   5  62 | brightness laid   6  24  70 | CANNOT SEE
+  background at .0052                  33 visits, pace x1   seed 1 | days laid  35   5  60 | brightness laid   5  34  61 | CANNOT SEE
+  background at .0052                  33 visits, pace x1   seed 2 | days laid  38   6  57 | brightness laid   5  33  61 | CANNOT SEE
+  background at .0208                  33 visits, pace x1   seed 1 | days laid  28   4  68 | brightness laid   5  24  72 | CANNOT SEE
+  background at .0208                  33 visits, pace x1   seed 2 | days laid  36   4  60 | brightness laid   6  22  72 | CANNOT SEE
+  BACKGROUND HEAVY alone               12 visits, pace x1   seed 1 | days laid  13   7  80 | brightness laid   5  10  85 | CANNOT SEE
+  BACKGROUND HEAVY alone               12 visits, pace x1   seed 2 | days laid  15   6  80 | brightness laid   6  10  84 | CANNOT SEE
+  March to May                         33 visits, pace x1   seed 1 | days laid  27   5  68 | brightness laid   4  28  67 | CANNOT SEE
+  March to May                         33 visits, pace x1   seed 2 | days laid  32   5  63 | brightness laid   6  26  68 | CANNOT SEE
+  without 301 and 302                  31 visits, pace x1   seed 1 | days laid  10   4  86 | brightness laid   4  10  86 | CANNOT SEE
+  without 301 and 302                  31 visits, pace x1   seed 2 | days laid  10   5  85 | brightness laid   4   9  87 | CANNOT SEE
+
+AUTUMN, August to October
+  EVERY VISIT, plain (decides)         35 visits, pace x1   seed 1 | days laid  27   5  68 | brightness laid   5  47  49 | CANNOT SEE
+  EVERY VISIT, plain (decides)         35 visits, pace x1   seed 2 | days laid  27   4  69 | brightness laid   5  44  51 | CANNOT SEE
+  EVERY VISIT, plain (decides)         35 visits, pace x0.5 seed 1 | days laid   9   3  88 | brightness laid   5  14  81 | CANNOT SEE
+  EVERY VISIT, plain (decides)         35 visits, pace x0.5 seed 2 | days laid   8   4  88 | brightness laid   4  14  81 | CANNOT SEE
+  every visit, weighed by own error    35 visits, pace x1   seed 1 | days laid  25   6  69 | brightness laid   5  46  49 | CANNOT SEE
+  every visit, weighed by own error    35 visits, pace x1   seed 2 | days laid  28   5  67 | brightness laid   5  46  49 | CANNOT SEE
+  over 300 bytes a second              27 visits, pace x1   seed 1 | days laid  11   4  85 | brightness laid   5  24  71 | CANNOT SEE
+  over 300 bytes a second              27 visits, pace x1   seed 2 | days laid  12   6  82 | brightness laid   6  25  69 | CANNOT SEE
+  without BACKGROUND HEAVY             25 visits, pace x1   seed 1 | days laid   4   6  91 | brightness laid   5  25  71 | CANNOT SEE
+  without BACKGROUND HEAVY             25 visits, pace x1   seed 2 | days laid   3   6  91 | brightness laid   5  25  70 | CANNOT SEE
+  light less background over twice it  24 visits, pace x1   seed 1 | days laid   3   5  92 | brightness laid   4  20  76 | CANNOT SEE
+  light less background over twice it  24 visits, pace x1   seed 2 | days laid   3   4  93 | brightness laid   5  18  77 | CANNOT SEE
+  336 and 384 on the floor too         35 visits, pace x1   seed 1 | days laid  29   5  66 | brightness laid   5  47  48 | CANNOT SEE
+  336 and 384 on the floor too         35 visits, pace x1   seed 2 | days laid  27   4  68 | brightness laid   5  45  50 | CANNOT SEE
+  background at .0052                  35 visits, pace x1   seed 1 | days laid  32   4  64 | brightness laid   5  48  47 | CANNOT SEE
+  background at .0052                  35 visits, pace x1   seed 2 | days laid  31   4  64 | brightness laid   5  46  49 | CANNOT SEE
+  background at .0208                  35 visits, pace x1   seed 1 | days laid  29   5  66 | brightness laid   5  47  48 | CANNOT SEE
+  background at .0208                  35 visits, pace x1   seed 2 | days laid  29   4  66 | brightness laid   5  45  50 | CANNOT SEE
+  BACKGROUND HEAVY alone               10 visits, pace x1   seed 1 | days laid  12   5  83 | brightness laid   5  11  84 | CANNOT SEE
+  BACKGROUND HEAVY alone               10 visits, pace x1   seed 2 | days laid  10   4  86 | brightness laid   6   8  87 | CANNOT SEE

@@ -6,6 +6,10 @@ What they printed
 - fresh_0.text
 - wear_receipt.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
 Numbers on the page that these files do not print as such: 5. Some are sums, rounded sizes or settings.
 
 The finding: https://heuremen.org/findings.html#f-52d23fb3

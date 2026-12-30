@@ -6,12 +6,18 @@ Scripts
 - dark.py
 
 What they printed
-- dark_out.text
 - out_all.text
 - out_fez128.text
+- dark_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: fall.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.59 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

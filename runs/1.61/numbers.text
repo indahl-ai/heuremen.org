@@ -1,0 +1,7 @@
+words on the page	where they come from	words in the printout, or the sum
+1% on fez (−23 to 25) over 45 neighbors	updown_names_out.txt	two links, none wired: 45 names, b +0.009, 95% [[-0.23, 0.25]
+12% on kingston (0 to 36) over 21	updown_names_kingston_out.txt	two links, none wired: 21 names, b +0.116, 95% [[-0.0, 0.36]
+−5% on marrakesh (−20 to 1) over 81	updown_names_marrakesh_out.txt	two links, none wired: 81 names, b -0.054, 95% [[-0.2, 0.01]
+80% of the shift was still there (60 to 90)	b61_out.txt	marrakesh two links, no wire n 29 | size-weighted share left when started excited 0.80 (0.60 to 0.90)
+about 0.9° a pulse less	b61_out.txt	middle change 0.92 (0.63 to 2.08)
+q17 and q18 shift about 40% more	updown_names_kingston_out.txt	q17 20% (own b +0.39

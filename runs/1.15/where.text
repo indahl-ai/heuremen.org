@@ -1,0 +1,9 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.44	len_0.text	33	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732] (per readout 1, proportional 0.702) -> PROPORTIONAL-TO-LENGTH
+0.73	len_0.text	33	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732] (per readout 1, proportional 0.702) -> PROPORTIONAL-TO-LENGTH
+0.51	len_0.text	37	R2 ratio k(L2)/k(L1) N=8: 0.508 [0.364, 0.650] (per readout 1, proportional 0.702) -> NEITHER: outside both
+0.99	len_0.text	23	R2 ratio k(L2)/k(L1) N=8: 0.986 [0.784, 1.283] (per readout 1, proportional 0.633) -> CANNOT_TELL (copies disagree)
+0.98	lenr2_0.text	9	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284] (per readout 1, proportional 0.633) -> PER-READOUT
+0.77	lenr2_0.text	9	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284] (per readout 1, proportional 0.633) -> PER-READOUT
+1.28	lenr2_0.text	9	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284] (per readout 1, proportional 0.633) -> PER-READOUT
+1.01	lenrep_0.text	9	R2 ratio k(L2)/k(L1) N=8: 1.008 [0.799, 1.372] (per readout 1, proportional 0.633) -> PER-READOUT

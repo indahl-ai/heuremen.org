@@ -1,0 +1,26 @@
+file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
+~/repo/DISCO/holes/grs1915_flip.py	59d211e29927f87a44cbc10f2dc621aa3a47868ba76423f48e0b315cd4f52138	
+~/repo/DISCO/holes/light_line_check_out.txt	41895b90012d32f9b09f08d5be72ffc7024dfb03cba4cbfb6170c0c064eda306	
+~/repo/DISCO/holes/grs1915_flip_back_out.txt	f8b7faac7432f4c4a05a755e79f9ded4f93e6fa0cb1d62eb1ba838e62fcc102f	
+~/repo/DISCO/holes/grs1915_flip_line_out.txt	dd6e89f2cc10d55ac31086ea5752d17de410c674c232e4de8e4712555de303e2	
+~/repo/DISCO/holes/grs1915_flip_odd_out.txt	e54155d149ed8a9388f26acfbb7b9efceec8bb4731516681eb480ae31f2961b9	
+~/repo/DISCO/holes/grs1915_flip_rulers_out.txt	d3683f1cc9f8cedc7a9d51e7d4a84865cc30dac3ad87a4577e45b064f4f019cc	
+~/repo/DISCO/holes/grs1915_flip_shape_out.txt	e82536bdf8bad02663d8c273c9a8fdcf8985b59aaa37d50c35c6b85216b59731	
+~/repo/DISCO/holes/grs1915_flip_split_out.txt	5950c44bdb8cc519e0c9c58aa79ac03719c28920f654232df28d54afbdaaa031	
+~/repo/DISCO/holes/light_line_check.py	18d993c0bb703b91717e48e4adcaf30a53d4c228f9416fdd76568151e0384cd3	
+~/repo/DISCO/holes/fits_lite.py	71fc8242706b01c92edd5d5cd931da7e7e75047c950bc9d4cdf45095712e48d7	
+~/repo/DISCO/holes/grs1915_countdown.py	01ff7d4d75989fcae835ffee1c2a6b3000336aa4eddc4d46e488cdca27a8b32f	
+~/repo/DISCO/holes/grs1915_dips.py	e46edb44b5a30d585a65573e76dce4739df5c0762f2b0cdc7a9be7066cb6c5b9	
+~/repo/DISCO/holes/grs1915_every.py	5d46b8e4f33f56b8827a4ea687ba8ce3abe754659d86f506dd3173f4dbb6b3aa	
+~/repo/DISCO/holes/grs1915_fired.py	8374652726e0c6ac908b78e13aff37e316a73e47890c05215b0317410a57602c	
+~/repo/DISCO/holes/grs1915_flares.py	59a80cad8530e4ec8616ce1a4d31615c5c22eb4f74769dd596b3999ae0ad22e9	
+~/repo/DISCO/holes/grs1915_flat.py	635ee57a19a57681bd12deead72a85d25ec17c2d6aa0ac7b4c95798c95f600c1	
+~/repo/DISCO/holes/grs1915_line.py	3cc78e8b9b68c9c89f45db45fcc7774b5ef5f5b02a895c919eae5c2bc6f7c055	
+~/repo/DISCO/holes/grs1915_marks.py	3781c9922fac3f4617c7b90d3039d3fb38ddd0f587eb982ec779f9a511519248	
+~/repo/DISCO/holes/grs1915_refill_every.py	1bf084cb2383d059311fa1e540db65c67ce0677092713a8f5cd1fb7385c93619	
+~/repo/DISCO/holes/grs1915_split.py	ae9c0ad67907a923c0405c612646cce6875b5dcaa27524822d2859c7524bd855	
+~/repo/DISCO/holes/grs1915_unseen.py	770ebfcac57ba428b90c155306d97953ff12ece721526f168914854855d6fb07	
+~/repo/DISCO/holes/grs1915_watch.py	b11eb1936a4e43fc6b95fb64c5512d96ff6d7ac9fd96172673115dde0152852f	
+~/repo/DISCO/holes/grs1915_whole.py	cbebf35a3a32c9488b1eed8986f300bdd8ee729de8f7952f008bd20343b5e904	
+~/repo/DISCO/holes/nodrop.py	44a0732f210ac69d5847e1649ef5cc037ca3ca45f1c5964aca2ac3986a17a8b5	
+~/repo/DISCO/holes/xte_loader.py	fbc677a17f47c2e2fb39d1d5b19808b203f5ecb4d51827d9a28ac1feea078db3	

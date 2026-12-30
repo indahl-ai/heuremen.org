@@ -12,10 +12,17 @@ What they printed
 - second_check.text
 - solve_chain_out.text
 
-Numbers on the page that these files do not print as such: 89, 116. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- shut_seats.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: shut_seats.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.10 SOME_EMPTY_FOLDER
+We ran solve_chain.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

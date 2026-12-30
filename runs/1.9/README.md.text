@@ -8,8 +8,19 @@ Scripts
 What they printed
 - rerun.text
 
+Helper scripts these call
+- qubit_columns.py
+- four.py
+- map.py
+- shut_runs.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: F, four.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.9 SOME_EMPTY_FOLDER
+Run from the posted files alone, add.py stops early. It also reads a raw file held back for now.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/length_run: raw_ibm_marrakesh.npz. Held back for now: our own name check stops on it.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

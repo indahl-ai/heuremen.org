@@ -11,10 +11,17 @@ What they printed
 - hebrew_out.text
 - second_check.text
 
-Numbers on the page that these files do not print as such: 3.8. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- hebrew.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.18 SOME_EMPTY_FOLDER
+We ran analyze_hebrew.py from the posted files alone on 30 December 2026. Every reading it printed is the same as in our own run. The seconds each job took are left out of the posted files, so those two figures are blank.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

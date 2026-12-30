@@ -1,0 +1,13 @@
+where the scripts look for it	where it is
+~/repo/arxiv_one_readout/deciding_runs/analyze_excitation.py	analyze_excitation.py
+~/work/second check/turn_loss/audit.py	audit.py
+~/repo/arxiv_one_readout/deciding_runs/analyze.py	analyze.py
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_fez.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_kingston.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/props_excitation_ibm_fez.json	experiments/2026-10-22-deciding-runs/props_count_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/props_excitation_ibm_kingston.json	experiments/2026-10-22-deciding-runs/props_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/props_excitation_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/props_excitation_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_fez.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_kingston.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_marrakesh.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_marrakesh.npz

@@ -1,0 +1,10 @@
+words on the page	where they come from	words in the printout, or the sum
+pulse is 1.62° on fez,	meds.txt	4.1 fez 1.618 [1.198, 2.085] n117
+on fez, 2.86° on kingston,	meds.txt	4.1 kingston 2.864 [2.061, 3.441] n117
+on kingston, 2.39° on marrakesh	meds.txt	4.1 marrakesh 2.393 [1.716, 2.995] n117
+marrakesh and 1.79° on pittsburgh.	meds.txt	4.1 pittsburgh 1.790 [1.221, 2.738] n117
+ranges are 1.20° to 2.09°	meds.txt	4.1 fez 1.618 [1.198, 2.085] n117
+on fez, 2.06° to 3.44°	meds.txt	4.1 kingston 2.864 [2.061, 3.441] n117
+2.06° to 3.44° on kingston	meds.txt	4.1 kingston 2.864 [2.061, 3.441] n117
+kingston and 1.72° to 3.00°	meds.txt	4.1 marrakesh 2.393 [1.716, 2.995] n117
+1.72° to 3.00° on marrakesh.	meds.txt	4.1 marrakesh 2.393 [1.716, 2.995] n117

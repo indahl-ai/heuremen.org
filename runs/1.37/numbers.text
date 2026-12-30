@@ -1,0 +1,7 @@
+words on the page	where they come from	words in the printout, or the sum
+−0.1° to 0.8° over the	2.32.txt	r by pair corr 0.99, slope 0.99, typical miss 2.0; one far qubit lit +0.8 | TIME ln beyond clock: 2 -0.0203, 4 -0.0298
+17° to 19° on fez	1.37.txt	4 predicted +18.9, seen +18.9 [10.105, 22.342]
+47° to 49° on kingston	1.37.txt	4 predicted +46.7, seen +46.6
+36° to 39° on marrakesh	1.37.txt	4 predicted +38.9, seen +36.2
+turned 10° to 72° every time	pairs_vs_singles.txt	pair (23, 24) four readings [70.0, 72.4, 71.4, 71.7]
+turned 10° to 72° every time	pairs_vs_singles.txt	pair (3, 16) four readings [10.9, 12.4, 10.5, 9.6]

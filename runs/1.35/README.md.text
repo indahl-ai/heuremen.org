@@ -15,3 +15,15 @@ The job list for this finding names the 21 October single-qubit jobs in /experim
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
+
+Added 30 December 2026
+- b5.py
+- b5_out.text
+- build.py
+- checks.text
+- layout.text
+- numbers.text
+- rerun2.text
+- score_2.py
+score_2.py is the same program as score.py with its notes taken out, set up for get.py.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.35 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.

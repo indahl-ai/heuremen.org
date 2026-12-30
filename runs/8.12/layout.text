@@ -1,0 +1,8 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/ah35.py	ah35.py
+~/repo/papers/findings/holes_butwhat/their_slope.py	their_slope.py
+~/repo/DISCO/holes/ah33.py	ah33.py
+~/repo/DISCO/holes/h2/coverage.py	coverage.py
+~/repo/DISCO/holes/ah35_set.json	runs/raw/working_files.zip > repo/DISCO/holes/ah35_set.json
+~/repo/DISCO/holes/h2/COVERAGE.tsv	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv
+~/repo/DISCO/holes/h2/COVERAGE.tsv.count	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv.count

@@ -1,6 +1,6 @@
 Run files for finding 8.2: GX 339-4 gives up its infrared light at one flicker rate and takes it back at a slower one.
 
-Source: Our analysis of public RXTE X-ray data and published infrared dates, outbursts of 2002 to 2011. Run files.
+Source: Our analysis of public RXTE X-ray data and published infrared dates (arXiv:1310.5482), outbursts of 2002 to 2011. Run files.
 
 Scripts
 - ah46_drift.py
@@ -16,8 +16,17 @@ What they printed
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Helper scripts these call
+- ah37_pitch.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.2 SOME_EMPTY_FOLDER
+Run from the posted files alone, ah46_drift.py stops early. It also reads public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes/raw/ah37/1912.07625: 1912.07625.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah37: half.tsv. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-ac565518
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

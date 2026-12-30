@@ -1,0 +1,10 @@
+where the scripts look for it	where it is
+~/work/second check/climbs/shape1118.py	shape1118.py
+~/repo/DISCO/holes/ah35_pitch.py	ah35_pitch.py
+~/repo/DISCO/holes/h2/coverage.py	coverage.py
+~/work/second check/climbs/climbs.py	climbs.py
+~/work/second check/climbs/show.py	show.py
+~/repo/DISCO/holes/ah35_pitch_widen.json	runs/raw/working_files.zip > repo/DISCO/holes/ah35_pitch_widen.json
+~/work/second check/climbs/beats.json	runs/raw/working_files.zip > work/second check/climbs/beats.json
+~/work/second check/climbs/pick.tsv	runs/raw/working_files.zip > work/second check/climbs/pick.tsv
+~/work/second check/climbs/spec.npz	runs/raw/working_files.zip > work/second check/climbs/spec.npz

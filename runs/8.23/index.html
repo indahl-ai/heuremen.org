@@ -3,23 +3,37 @@
 <p><a href="/findings.html#f-ed060529">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.23</h1><pre>Run files for finding 8.23: The flicker of MAXI J1820+070 sped up with time and with the color of its light, and brightness told us less.
 
-Source: Public data from NASA&#x27;s NICER telescope, March to July 2018. Our analysis. Run files.
+Source: Public data from NASA&#x27;s NICER telescope, March to July 2018, and 2019. Our analysis. Run files.
 
 Scripts
 - four.py
 - after_color.py
 - span.py
+- step2.py
+- step3.py
+- after.py
+- particles.py
 
 What they printed
+- particles_out.text
+- span_out.text
+- after_out.text
 - four_out.text
 - after_color_out.text
-- span_out.text
+- step4_out.text
+- step5_out.text
 
-Numbers on the page that these files do not print as such: 112, 64, 1.18, 1.29, 1.85. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.23 SOME_EMPTY_FOLDER
+Run from the posted files alone, after.py stops early. It also reads working files of ours that are not posted.
+
+Raw files not posted
+- ~/work/second check/j1820_2019/run: beats.npy. A working file of ours.
 
 The finding: https://heuremen.org/findings.html#f-ed060529
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="after_color.py">after_color.py</a></li><li><a href="after_color_out.text">after_color_out.text</a></li><li><a href="four.py">four.py</a></li><li><a href="four_out.text">four_out.text</a></li><li><a href="span.py">span.py</a></li><li><a href="span_out.text">span_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="after.py">after.py</a></li><li><a href="after_color.py">after_color.py</a></li><li><a href="after_color_out.text">after_color_out.text</a></li><li><a href="after_out.text">after_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="four.py">four.py</a></li><li><a href="four_out.text">four_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="particles.py">particles.py</a></li><li><a href="particles_out.text">particles_out.text</a></li><li><a href="span.py">span.py</a></li><li><a href="span_out.text">span_out.text</a></li><li><a href="step2.py">step2.py</a></li><li><a href="step3.py">step3.py</a></li><li><a href="step4_out.text">step4_out.text</a></li><li><a href="step5_out.text">step5_out.text</a></li></ul></body></html>

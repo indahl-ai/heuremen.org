@@ -1,0 +1,6 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+8	b1_out.text	11	fez: 18 pairs {'minus': 8, 'unclear': 10}, clear ones from 7 pulsed qubits; unclear ones lean {'q25>q26': '-0.52 (-2.0 err)', 'q42>q44': '-0.32 (-2.5 err)', 'q53>q51': '+0.33 (+1.4 err)', 'q70>q71': '-0.43 (-1.7 err)', 'q74>q75': '-0.42 (-2.4 err)', 'q82>q81': '-0.58 (-2.3 err)', 'q92>q93': '-0.61 (
+18	b1_out.text	11	fez: 18 pairs {'minus': 8, 'unclear': 10}, clear ones from 7 pulsed qubits; unclear ones lean {'q25>q26': '-0.52 (-2.0 err)', 'q42>q44': '-0.32 (-2.5 err)', 'q53>q51': '+0.33 (+1.4 err)', 'q70>q71': '-0.43 (-1.7 err)', 'q74>q75': '-0.42 (-2.4 err)', 'q82>q81': '-0.58 (-2.3 err)', 'q92>q93': '-0.61 (
+11	b1_out.text	12	kingston: 18 pairs {'minus': 17, 'unclear': 1}, clear ones from 11 pulsed qubits; unclear ones lean {'q111>q110': '-0.33 (-2.6 err)'}
+9	b1_out.text	13	marrakesh: 18 pairs {'minus': 12, 'unclear': 6}, clear ones from 9 pulsed qubits; unclear ones lean {'q25>q26': '-2.52 (-0.8 err)', 'q53>q51': '+0.25 (+1.2 err)', 'q70>q71': '-0.12 (-0.8 err)', 'q82>q81': '+1.98 (+0.5 err)', 'q97>q108': '-0.70 (-2.9 err)', 'q111>q110': '-0.31 (-3.0 err)'}
+14	rerun2.text	24	edge pulsed qubit readings 53: minus 53 plus 0, middle -2.85 | pairs 17: clear minus 14, clear plus 0

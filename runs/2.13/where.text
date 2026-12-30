@@ -1,0 +1,8 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+90	2.13k.text	11	R2 delivered/stated T2 median 0.928 [0.873, 1.003] n 90 -> CONSISTENT
+89	2.13m.text	10	R1 delivered/stated T1 median 0.892 [0.840, 0.985] n 89 -> BELOW
+44	2.13k.text	17	R4 T2(CPMG16)/(2 T1) per qubit median 0.440 [0.364, 0.550] n 90 -> BELOW
+55	2.13k.text	17	R4 T2(CPMG16)/(2 T1) per qubit median 0.440 [0.364, 0.550] n 90 -> BELOW
+38	2.13k.text	15	R4 T2(HAHN)/(2 T1) per qubit median 0.382 [0.308, 0.443] n 90 -> BELOW
+31	2.13k.text	15	R4 T2(HAHN)/(2 T1) per qubit median 0.382 [0.308, 0.443] n 90 -> BELOW
+55	2.13k.text	17	R4 T2(CPMG16)/(2 T1) per qubit median 0.440 [0.364, 0.550] n 90 -> BELOW

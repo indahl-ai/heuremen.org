@@ -11,8 +11,22 @@ What they printed
 - f652_out.text
 - arrow_out.text
 
+Helper scripts these call
+- per_unit.py
+- shut_runs.py
+- true_looks.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: per_unit, shut_runs, true_looks.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.56 SOME_EMPTY_FOLDER
+Run from the posted files alone, arrow.py real stops early. It also reads notes of ours that are not posted and our October runs, 14 GB and too large to post.
+
+Raw files not posted
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 27 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 26 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 95 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 94 files. Our October runs, 14 GB in all, too large to post here.
+- ~/work/check_m/build45: ARROW_PLAN.md. A plan or note of ours that the script checks before it starts.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

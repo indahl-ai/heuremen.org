@@ -18,3 +18,22 @@ python3 turns.py held
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
+
+Added 30 December 2026
+- 1.24_all.text
+- 1.24_held.text
+- a24_out.text
+- audit.py
+- audit_out.text
+- audit_rms.py
+- audit_rms_out.text
+- b13.py
+- b13_out.text
+- checks.text
+- layout.text
+- numbers.text
+- second_check.text
+- turns_2.py
+- where.text
+turns_2.py is the same program as turns.py with its notes taken out, set up for get.py.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.24 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.

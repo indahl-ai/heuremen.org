@@ -14,6 +14,9 @@ What they printed
 - two_1.text
 - two_instruments_len_out.text
 
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
+
 Numbers on the page that these files do not print as such: 15. Some are sums, rounded sizes or settings.
 
 Counts with qubits left out
@@ -21,7 +24,18 @@ Counts with qubits left out
 We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.9 SOME_EMPTY_FOLDER
+Run from the posted files alone, two_instruments_len.py prints only part of our printout. It also reads our October runs, 14 GB and too large to post.
+
+Raw files not posted
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 24 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_boston: 24 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 23 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 74 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 55 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 20 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 85 files. Our October runs, 14 GB in all, too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -29,4 +43,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-86cf9228
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="two_1.text">two_1.text</a></li><li><a href="two_instruments_len.py">two_instruments_len.py</a></li><li><a href="two_instruments_len_out.text">two_instruments_len_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="two_1.text">two_1.text</a></li><li><a href="two_instruments_len.py">two_instruments_len.py</a></li><li><a href="two_instruments_len_out.text">two_instruments_len_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

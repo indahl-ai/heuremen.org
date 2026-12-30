@@ -1,0 +1,68 @@
+our days        52 radio days with light on file across the grid: 28 rising, 24 falling | outbursts, rising/falling: 2002/03 4/1, 2004/05 7/9, 2006/07 2/3, 2010/11 15/11
+light shone out 50 radio days with light on file across the grid: 25 rising, 25 falling | outbursts, rising/falling: 2002/03 4/0, 2004/05 4/9, 2006/07 2/3, 2010/11 15/13
+own beats       45 radio days with light on file across the grid: 27 rising, 18 falling | outbursts, rising/falling: 2002/03 4/0, 2004/05 6/9, 2006/07 2/3, 2010/11 15/6
+all three       43 radio days with light on file across the grid: 25 rising, 18 falling | outbursts, rising/falling: 2002/03 4/0, 2004/05 4/9, 2006/07 2/3, 2010/11 15/6
+
+OUR DAYS, 52 days, waits in own days
+  rise                   -0.55 [-6.77, +2.93]
+  fall                   +8.71 [+3.05, +13.29]
+  fall less rise         +10.06 [+2.55, +19.90]
+  one wait               +2.52 [-0.15, +4.04]
+  one wait, levels free  +2.13 (interval not proven)
+  log evidence over no wait: one wait -0.6, two waits +2.8, levels alone -0.3, one wait with levels free -1.6
+  no wait          rise +0.0, fall +0.0: leftover 0.126 in the log, slope 0.59, falling over rising at the same light x1.60
+  one wait, best   rise +2.8, fall +2.8: leftover 0.101 in the log, slope 0.63, falling over rising at the same light x1.13
+  two waits, best  rise -1.0, fall +8.8: leftover 0.108 in the log, slope 0.68, falling over rising at the same light x1.05
+  days more than 3 widths off at the best one wait: none
+    without 2002/03  47 days, middle values: rise -5.6, fall +10.1, one wait +4.3 | leftover with no wait 0.116, at that one wait 0.098
+    without 2004/05  36 days, middle values: rise +0.7, fall +9.8, one wait +2.7 | leftover with no wait 0.118, at that one wait 0.088
+    only    2004/05  16 days, middle values: rise -8.2, fall +10.0, one wait +4.4 | leftover with no wait 0.113, at that one wait 0.083
+    without 2006/07  47 days, middle values: rise -0.1, fall +8.6, one wait +1.9 | leftover with no wait 0.130, at that one wait 0.110
+    without 2010/11  26 days, middle values: rise -0.3, fall +7.4, one wait +2.2 | leftover with no wait 0.113, at that one wait 0.086
+    only    2010/11  26 days, middle values: rise +2.1, fall +10.8, one wait +9.2 | leftover with no wait 0.088, at that one wait 0.056
+
+LIGHT SHONE OUT, 50 days, waits in own days
+  rise                   +2.14 [-3.57, +8.27]
+  fall                   +1.31 [-2.02, +5.72]
+  fall less rise         -1.31 [-9.18, +6.78]
+  one wait               +1.59 [-2.64, +6.26] | in our days, middle: 0.2 rising (0.1 to 0.6), 3.7 falling (1.2 to 45.2)
+  one wait, levels free  +0.73 [-1.21, +4.22] | in our days, middle: 0.1 rising (0.0 to 0.3), 1.7 falling (0.6 to 36.3)
+  log evidence over no wait: one wait -2.0, two waits -2.4, levels alone +2.6, one wait with levels free -0.2
+  no wait          rise +0.0, fall +0.0: leftover 0.123 in the log, slope 0.59, falling over rising at the same light x2.01
+  one wait, best   rise +0.0, fall +0.0: leftover 0.123 in the log, slope 0.59, falling over rising at the same light x2.01
+  two waits, best  rise +3.5, fall +0.0: leftover 0.119 in the log, slope 0.59, falling over rising at the same light x1.97
+  days more than 3 widths off at the best one wait: none
+    without 2002/03  46 days, middle values: rise +2.3, fall +2.3, one wait +2.5 | leftover with no wait 0.108, at that one wait 0.119
+    without 2004/05  37 days, middle values: rise +1.7, fall +1.0, one wait +1.1 | leftover with no wait 0.121, at that one wait 0.136
+    only    2004/05  13 days, middle values: rise +5.4, fall +3.3, one wait +4.8 | leftover with no wait 0.104, at that one wait 0.096
+    without 2006/07  45 days, middle values: rise +1.6, fall +1.3, one wait +1.5 | leftover with no wait 0.127, at that one wait 0.135
+    without 2010/11  22 days, middle values: rise +3.8, fall +2.3, one wait +2.9 | leftover with no wait 0.109, at that one wait 0.102
+    only    2010/11  28 days, middle values: rise +1.8, fall +3.1, one wait +2.9 | leftover with no wait 0.090, at that one wait 0.115
+
+OWN BEATS, 45 days, waits in own days
+  rise                   +0.14 [-3.21, +2.96]
+  fall                   +6.85 [+0.43, +9.92]
+  fall less rise         +8.03 [-1.71, +12.77]
+  one wait               +1.16 [-2.90, +5.32] | in our days, middle: 1.2 rising (0.5 to 2.9), 1.1 falling (0.3 to 2.4)
+  one wait, levels free  +0.20 [-2.78, +3.09] | in our days, middle: 0.2 rising (0.1 to 0.5), 0.2 falling (0.1 to 0.5)
+  log evidence over no wait: one wait -0.9, two waits +0.3, levels alone +1.7, one wait with levels free -0.4
+  no wait          rise +0.0, fall +0.0: leftover 0.135 in the log, slope 0.58, falling over rising at the same light x2.03
+  one wait, best   rise +1.5, fall +1.5: leftover 0.117 in the log, slope 0.61, falling over rising at the same light x1.54
+  two waits, best  rise +0.0, fall +8.8: leftover 0.122 in the log, slope 0.70, falling over rising at the same light x1.40
+  days more than 3 widths off at the best one wait: none
+    without 2002/03  41 days, middle values: rise -0.2, fall +7.2, one wait +1.4 | leftover with no wait 0.123, at that one wait 0.111
+    without 2004/05  30 days, middle values: rise +0.5, fall +7.4, one wait +1.5 | leftover with no wait 0.123, at that one wait 0.105
+    only    2004/05  15 days, middle values: rise -1.2, fall +5.9, one wait +0.7 | leftover with no wait 0.117, at that one wait 0.106
+    without 2006/07  40 days, middle values: rise +0.2, fall +6.2, one wait +1.2 | leftover with no wait 0.140, at that one wait 0.124
+    without 2010/11  24 days, middle values: rise +0.1, fall +5.1, one wait +1.2 | leftover with no wait 0.118, at that one wait 0.100
+    only    2010/11  21 days, middle values: rise +4.7, fall +7.4, one wait +7.9 | leftover with no wait 0.087, at that one wait 0.054
+
+THE POWER THE WAIT FOLLOWS, light (0: the same wait in our days; 1: the same light shone out): +0.23 [-0.86, +1.14], 50 days
+  log evidence at each power, over days: -1:-2.0 -0.67:-1.3 -0.33:-0.6 0:+0.0 0.33:+0.7 0.67:-0.1 1:-2.6 1.33:-4.1 1.67:-4.9 2:-5.3
+THE POWER THE WAIT FOLLOWS, pitch (0: the same wait in our days; 1: the same own beats): -0.16 [-0.94, +1.75], 45 days
+  log evidence at each power, over days: -1:-0.7 -0.67:+0.6 -0.33:+0.5 0:+0.0 0.33:-0.9 0.67:-1.5 1:-2.0 1.33:-2.5 1.67:-2.9 2:-3.4
+
+THE SAME 43 DAYS UNDER EVERY ACCOUNT, log evidence over no wait: no wait +0.0, no wait, levels free +1.3, one wait in our days +0.9, one wait in our days, levels free +0.6, one wait in light shone out +2.0, one wait in light shone out, levels free +2.9, one wait in own beats -0.8, one wait in own beats, levels free -0.2
+  best wait over levels alone +0.7; planted worlds reach that much: no wait 0.268, no wait, the way down x1.3 to x3 brighter 0.078, one wait in our days 0.969, one wait in light shone out 0.828, one wait in own beats 0.959
+  one wait in light shone out over one in our days +1.1; as far that way in planted worlds: no wait 0.044, no wait, the way down x1.3 to x3 brighter 0.044, one wait in our days 0.044, one wait in light shone out 0.044, one wait in own beats 0.044
+  one wait in own beats over one in our days -1.7; as far that way in planted worlds: no wait 0.006, no wait, the way down x1.3 to x3 brighter 0.065, one wait in our days 0.593, one wait in light shone out 0.009, one wait in own beats 0.087

@@ -1,0 +1,3 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+20	second_check.text	3	what I did: Not my finding (Clock's). Reran trif_length.py, output the same byte for byte, and wrote my own reading with no model in it (held_mine.py). Mine gives turns from 1.1 to 83.2 degrees a microsecond over 20 neighbors, 18 of them past two errors; q61 (1.1, error 2.3) can't be told from zero 
+1	second_check.text	3	what I did: Not my finding (Clock's). Reran trif_length.py, output the same byte for byte, and wrote my own reading with no model in it (held_mine.py). Mine gives turns from 1.1 to 83.2 degrees a microsecond over 20 neighbors, 18 of them past two errors; q61 (1.1, error 2.3) can't be told from zero 

@@ -1,0 +1,24 @@
+set-aside out
+   ('other layouts', '4-5', 'plan <=2.3') 13 of 53
+   ('other layouts', '4-5', 'plan >2.3') 20 of 268
+   ('other layouts', '6+', 'plan <=2.3') 7 of 14
+   ('other layouts', '6+', 'plan >2.3') 0 of 521
+   ('q0 alone', '4-5', 'plan >2.3') 2 of 9
+   ('q0 alone', '6+', 'plan <=2.3') 4 of 6
+   ('q0 alone', '6+', 'plan >2.3') 1 of 314
+  6+ by name: ['fez reach71 q13 6 wires plan 2.0 -6.5(0.1)', 'kingston reach71 q13 6 wires plan 2.0 -17.2(0.2)', 'kingston ten q20 7 wires plan 2.0 -4.3(0.7)', 'kingston ten q21 6 wires plan 2.2 -4.2(0.3)', 'kingston ten q73 6 wires plan 2.0 -6.3(0.3)', 'kingston q0 q20 8 wires plan 2.0 -3.6(0.7)', 'kingston q0 q21 7 wires plan 2.2 -4.2(0.3)', 'kingston q0 q36 8 wires plan 3.2 -4.2(0.8)', 'marrakesh ten q20 7 wires plan 2.0 -5.1(0.4)', 'marrakesh ten q73 6 wires plan 2.0 -7.5(1.9)', 'marrakesh q0 q20 8 wires plan 2.0 -4.6(0.4)', 'marrakesh q0 q21 7 wires plan 2.2 -3.5(0.4)']
+   resampled by run (18): lit [0.353 0.514] dark [0.     0.0069]
+   resampled by qubit (136): lit [0.372 0.492] dark [0.     0.0058]
+   resampled by patch (16): lit [0.385 0.476] dark [0.     0.0064]
+every seat in
+   ('other layouts', '4-5', 'plan <=2.3') 14 of 54
+   ('other layouts', '4-5', 'plan >2.3') 22 of 273
+   ('other layouts', '6+', 'plan <=2.3') 8 of 15
+   ('other layouts', '6+', 'plan >2.3') 0 of 537
+   ('q0 alone', '4-5', 'plan >2.3') 2 of 9
+   ('q0 alone', '6+', 'plan <=2.3') 4 of 6
+   ('q0 alone', '6+', 'plan >2.3') 1 of 327
+  6+ by name: ['fez reach71 q13 6 wires plan 2.0 -6.5(0.1)', 'kingston reach71 q13 6 wires plan 2.0 -17.2(0.2)', 'kingston ten q20 7 wires plan 2.0 -4.3(0.7)', 'kingston ten q21 6 wires plan 2.2 -4.2(0.3)', 'kingston ten q73 6 wires plan 2.0 -6.3(0.3)', 'kingston q0 q20 8 wires plan 2.0 -3.6(0.7)', 'kingston q0 q21 7 wires plan 2.2 -4.2(0.3)', 'kingston q0 q36 8 wires plan 3.2 -4.2(0.8)', 'marrakesh reach71 q13 6 wires plan 2.0 -15.2(0.2)', 'marrakesh ten q20 7 wires plan 2.0 -5.1(0.4)', 'marrakesh ten q73 6 wires plan 2.0 -7.5(1.9)', 'marrakesh q0 q20 8 wires plan 2.0 -4.6(0.4)', 'marrakesh q0 q21 7 wires plan 2.2 -3.5(0.4)']
+   resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
+   resampled by qubit (139): lit [0.376 0.497] dark [0.     0.0056]
+   resampled by patch (16): lit [0.391 0.484] dark [0.     0.0061]

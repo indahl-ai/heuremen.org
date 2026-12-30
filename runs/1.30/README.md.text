@@ -6,5 +6,9 @@ What they printed
 - key_marrakesh_0.text
 - live_read.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
 The finding: https://heuremen.org/findings.html#f-4bf1605f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

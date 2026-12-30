@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+5.1	dark_two_out.text	18	q102 1 links: turn +12.14 dark +3.02 lit +8.11 light's own +5.09 (width 0.43), shortest arrow 0.85 <-- over 4 widths runs [4.7, 5.4, 5.6, 3.8, 5.3, 5.8]
+2.9	dark_two_out.text	13	q153 2 links: turn +24.26 dark +0.24 lit +3.18 light's own +2.94 (width 0.42), shortest arrow 0.81 <-- over 4 widths runs [3.7, 3.4, 3.0, 2.4, 3.4, 1.7]
+3.0	dark_two_out.text	14	q91 2 links: turn +23.26 dark -0.08 lit -3.09 light's own -3.01 (width 0.45), shortest arrow 0.73 <-- over 4 widths runs [-3.7, -3.7, -2.3, -3.7, -2.1, -2.6]

@@ -15,9 +15,15 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- shut_runs.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: shut_runs.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.35 SOME_EMPTY_FOLDER
+Run from the posted files alone, t2t1_hold.py real stops early. It also reads our map of the processors, a database of 7.8 GB.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

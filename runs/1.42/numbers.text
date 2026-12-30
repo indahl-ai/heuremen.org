@@ -1,0 +1,6 @@
+words on the page	where they come from	words in the printout, or the sum
+figures were 0.919 after four and	FLOOR_8B.txt	N=4 tone/no tone  seed1 0.919 [0.877, 0.959]  seed2 0.919 [0.878, 0.962]
+four and 0.875 after six. Measured	FLOOR_8B.txt	N=6 tone/no tone  seed1 0.875 [0.825, 0.921]  seed2 0.875 [0.826, 0.919]
+The middle neighbor kept 1.046	lean18_moves_out.txt	middle now tone/no tone amplitude N=6: +1.046 [+0.860, +1.127]
+2.4° larger on the frequency (0.1 to 4.4)	b42_out.txt	middle on less off 2.43 [0.06, 4.37]
+16 of the 22 turned more there	b42_out.txt	larger on the frequency 16 of 22

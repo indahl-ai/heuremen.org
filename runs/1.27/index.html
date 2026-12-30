@@ -14,10 +14,21 @@ What they printed
 - t81_out.text
 - 2.15.text
 
-Numbers on the page that these files do not print as such: 93, 105, 246, 351, 74. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- held.py
+
+Counts with qubits left out
+- held.py
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: held.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.27 SOME_EMPTY_FOLDER
+We ran t81.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -25,4 +36,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-7e310145
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="2.15.text">2.15.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="t81.py">t81.py</a></li><li><a href="t81_everyone.text">t81_everyone.text</a></li><li><a href="t81_out.text">t81_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="2.15.text">2.15.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="held.py">held.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="t81.py">t81.py</a></li><li><a href="t81_everyone.text">t81_everyone.text</a></li><li><a href="t81_out.text">t81_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

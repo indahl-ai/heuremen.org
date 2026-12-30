@@ -1,0 +1,7 @@
+words on the page	where they come from	words in the printout, or the sum
+on fez, 93% on kingston,	three_held.txt	ibm_kingston RVI_ibm_kingston all in 109 of 117 = 0.932 | held out 107 of 114 = 0.939
+on kingston, 81% on marrakesh	three_held.txt	ibm_marrakesh RVI_ibm_marrakesh all in 95 of 117 = 0.812 | held out 90 of 110 = 0.818
+marrakesh and 91% on pittsburgh	three_held.txt	ibm_pittsburgh RVI_ibm_pittsburgh all in 106 of 117 = 0.906 | held out 103 of 114 = 0.904
+out of 117 qubits on each	three_held.txt	ibm_fez RVI_ibm_fez all in 108 of 117 = 0.923 | held out 105 of 114 = 0.921
+two pulses, 196 of the 198	two_pulses_out.txt	all four: everyone 196 of 198, left out 189 of 190
+of the 198 turns past three	two_pulses_out.txt	all four: everyone 196 of 198, left out 189 of 190

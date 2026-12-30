@@ -15,8 +15,33 @@ What they printed
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Helper scripts these call
+- ah33.py
+- ah33_time.py
+- ah46_data.py
+- ah46_ledger.py
+- fall_days.py
+- coverage.py
+- nodrop.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.1 SOME_EMPTY_FOLDER
+Run from the posted files alone, ah55_joules.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes: 8 files. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv, j1820_visible.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah37: half.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah46/1303.2551: 1303.2551.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah46/beats: beat.tsv, every.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah46: j1348_nicer.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah46/radio/2103.12190: 2103.12190.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah49/vizier: buxton2012_table3.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah55: j1820_xray_2_10.tsv. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-017b88ce
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

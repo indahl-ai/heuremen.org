@@ -16,13 +16,21 @@ What they printed
 - cost81_everyone.text
 - cost81_out.text
 
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- analyze.py
+
 Counts with qubits left out
 - count_held_out_out.text
 - count_held_out.py
 We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: analyze, held.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.15 SOME_EMPTY_FOLDER
+We ran count81_repro.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -30,4 +38,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-e7a41b9a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="cost81.py">cost81.py</a></li><li><a href="cost81_everyone.text">cost81_everyone.text</a></li><li><a href="cost81_out.text">cost81_out.text</a></li><li><a href="count81_repro.py">count81_repro.py</a></li><li><a href="count_held_out.py">count_held_out.py</a></li><li><a href="count_held_out_out.text">count_held_out_out.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="cost81.py">cost81.py</a></li><li><a href="cost81_everyone.text">cost81_everyone.text</a></li><li><a href="cost81_out.text">cost81_out.text</a></li><li><a href="count81_repro.py">count81_repro.py</a></li><li><a href="count_held_out.py">count_held_out.py</a></li><li><a href="count_held_out_out.text">count_held_out_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

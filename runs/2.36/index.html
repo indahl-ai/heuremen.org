@@ -13,10 +13,19 @@ What they printed
 - second_check.text
 - peg_crawl_out.text
 
-Numbers on the page that these files do not print as such: 0.7, 3.6. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Helper scripts these call
+- ibm_records.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: ibm_records.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.36 SOME_EMPTY_FOLDER
+Run from the posted files alone, peg_crawl.py prints only part of our printout. It also reads calibration records that IBM gives out itself.
+
+Raw files not posted
+- ~/repo/qia_cal/data: 2909 files. IBM&#x27;s own calibration records, which IBM gives to account holders.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -24,4 +33,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-1c7bbabe
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="peg_crawl.py">peg_crawl.py</a></li><li><a href="peg_crawl_out.text">peg_crawl_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="peg_crawl.py">peg_crawl.py</a></li><li><a href="peg_crawl_out.text">peg_crawl_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>

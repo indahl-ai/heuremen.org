@@ -1,0 +1,19 @@
+where the scripts look for it	where it is
+~/work/seat/findings_public/H-09/next_door.py	next_door_2.py
+~/work/seat/findings_public/H-09/data/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/work/seat/findings_public/H-09/data/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/work/seat/findings_public/H-09/data/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/work/seat/findings_public/H-09/data/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/work/seat/findings_public/H-09/data/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/work/seat/findings_public/H-09/data/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/work/seat/findings_public/H-09/data/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/work/seat/findings_public/H-09/data/dd_run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/work/seat/findings_public/H-09/data/dd_run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/work/seat/findings_public/H-09/data/dd_run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/work/seat/findings_public/H-09/data/dd_run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/work/seat/findings_public/H-09/data/dd_run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz
+~/work/seat/findings_public/H-09/data/dose_repeat/job_ibm_fez.json	experiments/2026-10-22-dose-repeat/job_ibm_fez.json
+~/work/seat/findings_public/H-09/data/dose_repeat/raw_ibm_fez.npz	experiments/2026-10-22-dose-repeat/raw_ibm_fez.npz
+~/work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_fez.json	runs/raw/control_repeat.zip > work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_fez.json
+~/work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_kingston.json	runs/raw/control_repeat.zip > work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_kingston.json
+~/work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	runs/raw/control_repeat.zip > work/seat/findings_public/H-09/data/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json

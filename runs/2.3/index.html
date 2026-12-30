@@ -15,10 +15,14 @@ What they printed
 - daily3_out.text
 - daily_first_leg_out.text
 
-Numbers on the page that these files do not print as such: 48, 92, 91, 94, 96, 85, 90, 1,, 0.7. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.3 SOME_EMPTY_FOLDER
+We ran daily_first_leg.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -26,4 +30,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-b9274fb5
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="daily3.py">daily3.py</a></li><li><a href="daily3_out.text">daily3_out.text</a></li><li><a href="daily_first_leg.py">daily_first_leg.py</a></li><li><a href="daily_first_leg_out.text">daily_first_leg_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="share_two_ways_all.text">share_two_ways_all.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="daily3.py">daily3.py</a></li><li><a href="daily3_out.text">daily3_out.text</a></li><li><a href="daily_first_leg.py">daily_first_leg.py</a></li><li><a href="daily_first_leg_out.text">daily_first_leg_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="share_two_ways_all.text">share_two_ways_all.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

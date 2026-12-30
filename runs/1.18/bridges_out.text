@@ -1,0 +1,5 @@
+1.18's 12 qubits that sit between patches, read alone, every row in. Loud = 3 degrees a pulse or more and past three errors, as in own87.py. Defined after the data.
+156 rows, 21 loud
+  wired to a pulsed qubit: 9 of 39 loud | fez reach90 q119 -11.1 (0.1), fez 39 q78 -3.2 (0.4), kingston reach71 q77 -3.6 (0.1), kingston reach90 q119 -7.7 (0.1), kingston 39 q77 -3.1 (0.5), kingston 39 q78 -9.7 (0.4), marrakesh reach71 q77 -8.0 (0.2), marrakesh reach90 q119 -12.7 (0.4), marrakesh 39 q77 -3.5 (0.9)
+  not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud | fez 39 q36 -6.2 (0.3), fez 39 q76 -5.2 (0.3), fez 39 q79 -4.1 (0.4), kingston reach90 q117 -3.4 (0.1), kingston 39 q36 -7.2 (0.8), kingston 39 q76 -5.0 (0.4), kingston 39 q116 -5.4 (0.3), kingston ten q116 -6.1 (0.3), kingston q0 q36 -4.2 (0.8), marrakesh reach69 q117 -6.9 (0.9), marrakesh reach90 q117 -4.4 (1.5), marrakesh 39 q76 -6.8 (0.8)
+  no pulsed qubit in either patch: 0 of 51 loud | 

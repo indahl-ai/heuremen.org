@@ -10,11 +10,14 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 2, 75. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 2. Some are sums, rounded sizes or settings.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: G, T, gx_worlds, gx_worlds3, gx_worlds5, shut_runs.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.11 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone.
 
 The finding: https://heuremen.org/findings.html#f-eaf45175
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

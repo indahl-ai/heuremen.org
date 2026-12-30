@@ -1,0 +1,10 @@
+where the scripts look for it	where it is
+~/repo/arxiv_one_readout/ladder_run/ladder.py	ladder.py
+~/repo/arxiv_one_readout/hahn_t2/hahn.py	hahn.py
+~/repo/arxiv_one_readout/hahn_t2/hahn_pool.py	hahn_pool.py
+~/repo/arxiv_one_readout/ladder_run/job_ladder_ibm_kingston.json	experiments/2026-10-23-coherence-ladder/job_ladder_ibm_kingston.json
+~/repo/arxiv_one_readout/ladder_run/props_ladder_ibm_kingston.json	runs/raw/ladder_run.zip > repo/arxiv_one_readout/ladder_run/props_ladder_ibm_kingston.json
+~/repo/arxiv_one_readout/ladder_run/raw_ladder_ibm_kingston.npz	runs/raw/ladder_run.zip > repo/arxiv_one_readout/ladder_run/raw_ladder_ibm_kingston.npz
+~/repo/arxiv_one_readout/ladder_run/job_ladder_ibm_marrakesh.json	experiments/2026-10-23-coherence-ladder/job_ladder_ibm_marrakesh.json
+~/repo/arxiv_one_readout/ladder_run/props_ladder_ibm_marrakesh.json	runs/raw/ladder_run.zip > repo/arxiv_one_readout/ladder_run/props_ladder_ibm_marrakesh.json
+~/repo/arxiv_one_readout/ladder_run/raw_ladder_ibm_marrakesh.npz	runs/raw/ladder_run.zip > repo/arxiv_one_readout/ladder_run/raw_ladder_ibm_marrakesh.npz

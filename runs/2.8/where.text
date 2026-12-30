@@ -1,0 +1,9 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+1.001	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside
+0.984	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside
+1.017	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside
+0.971	rerun2.text	2	call (all elapsed time counts) seen/predicted 0.971 [0.941, 0.997] seed2 [0.942, 0.997] straddles
+0.941	rerun2.text	2	call (all elapsed time counts) seen/predicted 0.971 [0.941, 0.997] seed2 [0.942, 0.997] straddles
+0.997	rerun2.text	2	call (all elapsed time counts) seen/predicted 0.971 [0.941, 0.997] seed2 [0.942, 0.997] straddles
+0.93	rerun2.text	6	call reading: CANNOT_TELL STRADDLES_EDGE | per run [0.928, 0.995] [0.935, 0.995] [0.950, 1.011] overlap
+1.01	rerun2.text	6	call reading: CANNOT_TELL STRADDLES_EDGE | per run [0.928, 0.995] [0.935, 0.995] [0.950, 1.011] overlap

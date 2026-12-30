@@ -1,0 +1,15 @@
+where the scripts look for it	where it is
+~/work/seat/slow/bulb/raw_seats.py	raw_seats.py
+~/work/second check/butwhat/b7.py	b7.py
+~/work/seat/ladder/shut_seats.py	shut_seats.py
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/dose_repeat/job_ibm_fez.json	experiments/2026-10-22-dose-repeat/job_ibm_fez.json
+~/repo/arxiv_one_readout/dose_repeat/raw_ibm_fez.npz	experiments/2026-10-22-dose-repeat/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json
+~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json

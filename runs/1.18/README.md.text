@@ -32,3 +32,28 @@ EXP=../../experiments python3 ball87.py
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
+
+Added 30 December 2026
+- after.py
+- after_out.text
+- b7.py
+- b7_out.text
+- ball87_everyone.text
+- bridges.py
+- bridges_out.text
+- checks.text
+- hs_2.py
+- layout.text
+- ll88_everyone.text
+- numbers.text
+- own87_2.py
+- own87_held0.text
+- patch_own.py
+- patch_reconcile.py
+- patch_reconcile_out.text
+- q0far_everyone.text
+- rerun.text
+- where.text
+own87_2.py is the same program as own87.py with its notes taken out, set up for get.py.
+hs_2.py is the same program as hs.py with its notes taken out, set up for get.py.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.18 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.

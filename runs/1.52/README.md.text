@@ -7,14 +7,30 @@ Scripts
 
 What they printed
 - rerun.text
+- tshare_pool_everyone.text
 - second_check.text
 - energy_pool.text
 - tshare_pool_out.text
 
-Numbers on the page that these files do not print as such: 4, 68, 61, 75, 60, 77, 56, 64, 62, 49. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 4, 61, 75, 56, 64, 62, 49. Some are sums, rounded sizes or settings.
+
+Helper scripts these call
+- held.py
+
+Counts with qubits left out
+- held.py
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: held.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.52 SOME_EMPTY_FOLDER
+Run from the posted files alone, tshare_pool.py stops early. It also reads a raw file held back for now.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/length_run: raw_ibm_marrakesh.npz. Held back for now: our own name check stops on it.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

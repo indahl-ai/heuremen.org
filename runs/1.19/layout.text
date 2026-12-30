@@ -1,0 +1,4 @@
+where the scripts look for it	where it is
+~/repo/qia_leads/replies/evidence/sight_confirm/read_confirm.py	read_confirm.py
+~/repo/heuremen.org/experiments/2026-10-22-dose-repeat/backend_properties_ibm_fez.json	experiments/2026-10-22-dose-repeat/backend_properties_ibm_fez.json
+~/repo/qia_leads/replies/evidence/ishibashi_distance/results_single_read_distance.json	runs/raw/working_files.zip > repo/qia_leads/replies/evidence/ishibashi_distance/results_single_read_distance.json

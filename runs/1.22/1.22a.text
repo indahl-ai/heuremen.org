@@ -1,0 +1,14 @@
+FIRST LAYOUT, 10 lit: next door 3 of 28 turn | farther in the patch 39 of 84
+   by wires: 1: 3 of 28, 2: 13 of 28, 3: 2 of 4, 4: 6 of 12, 5: 7 of 24, 6: 7 of 8, 7: 2 of 4, 8: 2 of 4
+SECOND LAYOUT, 39 lit: next door 10 of 24 turn | farther in the patch 59 of 81 | left out 0: nobody
+   added, fez q84, light q85, 1 wire(s): turn -4.7, error 1.1: quiet
+   added, fez q86, light q85, 1 wire(s): turn -24.2, error 1.5: TURNS
+   added, fez q144, light q145, 1 wire(s): turn -2.4, error 1.0: quiet
+   added, kingston q84, light q85, 1 wire(s): turn -30.6, error 1.3: TURNS
+   added, kingston q86, light q85, 1 wire(s): turn -17.2, error 4.0: TURNS
+   added, kingston q144, light q145, 1 wire(s): turn -9.8, error 1.1: quiet
+   added, marrakesh q84, light q85, 1 wire(s): turn -13.6, error 1.4: TURNS
+   added, marrakesh q86, light q85, 1 wire(s): turn -36.7, error 2.1: TURNS
+   added, marrakesh q113, light q92, 5 wire(s): turn -19.0, error 3.0: TURNS
+   added, marrakesh q115, light q92, 5 wire(s): turn -98.4, error 1.5: TURNS
+   added, marrakesh q144, light q145, 1 wire(s): turn +1.1, error 6.4: quiet

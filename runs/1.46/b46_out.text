@@ -1,0 +1,2 @@
+15-16: damage at 10 layers 0.61, at 45 layers 0.63 | 45 over 10: 1.0 (1 is stopped, 4.5 is never stopping) | lit signal at 45 0.365, floor .250
+95-104: damage at 10 layers 1.22, at 45 layers 4.07 | 45 over 10: 3.3 (1 is stopped, 4.5 is never stopping) | lit signal at 45 0.219, floor .250 | AT THE FLOOR, so the 45 damage is only the most this ruler can read

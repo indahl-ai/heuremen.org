@@ -1,0 +1,33 @@
+file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
+~/work/check_c/last_ride/logic/ll87/own87.py	191811c8b9f02cb739e181caabdb17725381b6405dc8503435bade84874c50d8	
+~/repo/papers/findings/reruns/1.18.txt	607c38dd073af8b304da33dd73f365c37d1c18c4120ba05cd510bfee169560cd	
+~/work/second check/butwhat/b7_out.txt	e80a36b8266c3f9434886c6951335284b33072e6f3766d6592356db5cf6eed97	
+~/work/second check/butwhat/own87_held0.txt	607c38dd073af8b304da33dd73f365c37d1c18c4120ba05cd510bfee169560cd	
+~/work/second check/held_back_in/twelve/ball87_everyone.txt	4a6618aa056acee197898cd736076961ac987f244f637c698b85d58b332a683c	
+~/work/second check/held_back_in/twelve/ll88_everyone.txt	026581e8f9b02fa76e7c19a09db94f1a9d2ef2d7efdb21ee8decc5384375fd1d	
+~/work/second check/held_back_in/twelve/q0far_everyone.txt	980532cde4fb8995ca7656bda4e8fcda276eabedfea68cf84c6caef89d6e973b	
+~/work/second check/left_out_s1/bridges_out.txt	a4213353cae7b4a2db9eaac41d38729b9cc08296acc75394d941541d5a03bbad	
+~/work/second check/left_out_s1/patch_all/patch_reconcile_out.txt	9312515aa5c55dc07045e96ab48e23f94ad224303c74c607d1846e68ed956893	
+~/work/second check/left_out_s1/bridges.py	24908b991e34a48c1ce981306f13de070a89ff685eaa581dc284144f876b81df	
+~/work/second check/left_out_s1/patch_all/patch_reconcile.py	a4ed0ddb0afbf6017f11b622d9174ba6b0bddbb5dceb5611f1f4b81c5d0c5204	
+~/work/check_f/last_ride/ll88/after_out.txt	69394dad2cf55f64b1b8f90debe6fba1383ed039bb8d3745a144d9ddfbc7399c	
+~/work/second check/butwhat/b7.py	d4403d65a5bb29f0982bdef8b8f5295a0a3222d3cadd2e3a4844297a5a31fe2c	
+~/work/check_f/last_ride/ll88/after.py	fea285c520f763ebb63250f8d559fcaec7b1b75480f190b237f6649550b19427	
+~/work/check_c/last_ride/logic/sweep/hs.py	cc52c21c0c6880ae2215aa5b7ce23c9d7c235a12d17afeb53393d00e363db7d2	
+~/work/second check/left_out_s1/patch_all/patch_own.py	316c7d076b7bd1a3228297c4ea910c56c411dc61e15b228d83d016629a1a9525	
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	bafd555820e44993b67ff6c52d7e82bb523bacb15bd8a393e79c4e694623612d	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_fez.json	e91134521127269f655df503835df622a1fd6d150ff60f9c83d3854d34b49aab	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_kingston.json	dc6f0012ab9eb0df32edf8fdd92a232fbe2b86420babfe0be6289954c6ec0fa7	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	07cd5ec37c19b05218c85d94288777e30a5bc78eb4617e26294639302cbfa543	
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_marrakesh.json	bafd555820e44993b67ff6c52d7e82bb523bacb15bd8a393e79c4e694623612d	
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_fez.json	222b483de4a9b11de9e8b89d577b6b2a8ab2f4d7fa96a83e3a4457e6ee4bd308	
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_kingston.json	c0120c2f86d8145c992f2b49d3ad0045edfcc288e182f717e521cb792231cab0	
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_marrakesh.json	406ceb9406df6826b82244e9b831219edfdba2a879dee4850e5e45e89700b04a	
+~/work/seat/patch/exp/2026-10-22-dose-repeat/job_ibm_fez.json	dd59754e429a469c15d9f0e45eee9332b3010a29ff250d4d104e6cdc9bc119bf	
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_fez.json	e91134521127269f655df503835df622a1fd6d150ff60f9c83d3854d34b49aab	
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_kingston.json	dc6f0012ab9eb0df32edf8fdd92a232fbe2b86420babfe0be6289954c6ec0fa7	
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_marrakesh.json	07cd5ec37c19b05218c85d94288777e30a5bc78eb4617e26294639302cbfa543	

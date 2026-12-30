@@ -1,0 +1,13 @@
+jobs Counter({('pittsburgh', 'read'): 34, ('kingston', 'read'): 22, ('marrakesh', 'read'): 22, ('aachen', 'read'): 15, ('fez', 'read'): 13, ('boston', 'read'): 6, ('phoenix', 'read'): 6})
+  three new chips            even: 61 pairs, 11 loud, middle 1.03 | odd: 83 pairs, 6 loud, middle 0.44 | gap +0.59, dealt 0.0006 | lit ones 31
+  without aachen             even: 102 pairs, 23 loud, middle 1.04 | odd: 129 pairs, 15 loud, middle 0.43 | gap +0.61, dealt 0.0002 | lit ones 51
+  fez kingston marrakesh     even: 63 pairs, 17 loud, middle 1.21 | odd: 77 pairs, 12 loud, middle 0.51 | gap +0.70, dealt 0.0076 | lit ones 32
+loud in EVERY job of a layout (two jobs or more), one sign:
+  aachen     lit in patch 21 of 104 | patch dark 3 of 114
+  boston     lit in patch 9 of 71 | patch dark 0 of 13
+  fez        lit in patch 13 of 99 | patch dark 5 of 111
+  kingston   lit in patch 35 of 130 | patch dark 1 of 71
+  marrakesh  lit in patch 44 of 167 | patch dark 1 of 48
+  pittsburgh lit in patch 30 of 204 | patch dark 4 of 141
+  all: lit 152 of 775, dark 14 of 498
+  dark ones: marrakesh q65 70.3 (33 lit, nearest 2.2, 3 jobs), fez q19 53.8 (25 lit, nearest 6.4, 6 jobs), pittsburgh q121 36.0 (12 lit, nearest 9.0, 3 jobs), kingston q130 12.6 (31 lit, nearest 2.0, 4 jobs), pittsburgh q57 11.5 (12 lit, nearest 4.2, 3 jobs), aachen q148 11.4 (12 lit, nearest 12.6, 2 jobs), pittsburgh q83 8.9 (12 lit, nearest 5.4, 3 jobs), fez q139 7.9 (12 lit, nearest 15.6, 3 jobs), fez q15 7.0 (25 lit, nearest 7.2, 6 jobs), pittsburgh q96 5.9 (12 lit, nearest 6.3, 3 jobs), fez q15 5.6 (12 lit, nearest 11.0, 3 jobs), fez q19 4.6 (12 lit, nearest 11.0, 3 jobs), aachen q34 4.2 (12 lit, nearest 10.0, 2 jobs), aachen q143 3.4 (12 lit, nearest 11.2, 2 jobs)

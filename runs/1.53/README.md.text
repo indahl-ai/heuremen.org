@@ -12,8 +12,21 @@ What they printed
 - four_c.text
 - pair_out.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- qubit_columns.py
+- fade.py
+- shut_runs.py
+- sound_lag.py
+- edge.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: E, QC, edge, fade, qubit_columns, shut_runs.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.53 SOME_EMPTY_FOLDER
+We ran pair.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-c92f4e66
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

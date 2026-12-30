@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.92	rerun.text	17	RJ.3 G = kick in 1 minus kick in 0 +0.9226 [+0.5332, +1.195] deg/step n=117 -> ABOVE (copy gap -0.03231 [-0.3341, +0.1016])
+0.18	rerun.text	5	RJ.3 G = kick in 1 minus kick in 0 +0.178 [+0.02467, +0.2611] deg/step n=117 -> ABOVE (copy gap -0.02749 [-0.2308, +0.1498])
+0.07	rerun.text	11	RJ.3 G = kick in 1 minus kick in 0 +0.06599 [-0.005397, +0.229] deg/step n=117 -> CONSISTENT (copy gap +0.09185 [-0.03219, +0.2053])

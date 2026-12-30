@@ -1,0 +1,8 @@
+words on the page	where they come from	words in the printout, or the sum
+14 of 117 neighbors on kingston	names_out.txt	neighbors keeping under 0.95 at four pulses: 14 of 117
+q81 (0.53)	names_out.txt	q81  kept 0.528 at 4
+q86 (0.77)	names_out.txt	q86  kept 0.765 at 4
+q93 (0.86)	names_out.txt	q93  kept 0.858 at 4
+q96 (0.11)	names_out.txt	q96  kept 0.105 at 4
+q113 (0.29)	names_out.txt	q113 kept 0.286 at 4
+typically kept 99.8%	names_out.txt	the other 101 typical kept 0.9980

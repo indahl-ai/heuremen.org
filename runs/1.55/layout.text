@@ -1,0 +1,24 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/q77_walk.py	q77_walk.py
+~/repo/checks/tools/qubit_columns.py	qubit_columns.py
+~/repo/DISCO/holes/above_lights.py	above_lights.py
+~/repo/DISCO/holes/above_neighbor.py	above_neighbor.py
+~/repo/DISCO/holes/above_piles.py	above_piles.py
+~/repo/DISCO/holes/calib.py	calib.py
+~/repo/DISCO/holes/climb_flash.py	climb_flash.py
+~/repo/DISCO/holes/climb_lights.py	climb_lights.py
+~/repo/DISCO/holes/first_lights.py	first_lights.py
+~/repo/DISCO/holes/pair_match.py	pair_match.py
+~/repo/DISCO/holes/shut_runs.py	shut_runs.py
+~/repo/DISCO/holes/touch_match.py	touch_match.py
+~/repo/DISCO/holes/shut_runs.txt	runs/raw/working_files.zip > repo/DISCO/holes/shut_runs.txt
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/flipcheck_run/flipjob_ibm_kingston.json	experiments/2026-10-22-flip-check/flipjob_ibm_kingston.json
+~/repo/arxiv_one_readout/flipcheck_run2/flipjob_ibm_kingston.json	experiments/2026-10-22-flip-check-run2/flipjob_ibm_kingston.json
+~/repo/checks/tools/columns_tested.tsv	runs/raw/working_files.zip > repo/checks/tools/columns_tested.tsv
+~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	runs/raw/working_files.zip > repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json
+~/work/clock/above_spots.json	runs/raw/working_files.zip > work/clock/above_spots.json
+~/work/clock/light_up_shares.json	runs/raw/working_files.zip > work/clock/light_up_shares.json
+~/work/clock/q77_walk_pass.txt	runs/raw/working_files.zip > work/clock/q77_walk_pass.txt

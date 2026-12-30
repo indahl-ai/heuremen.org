@@ -1,0 +1,9 @@
+where the scripts look for it	where it is
+~/repo/DISCO/holes/three_home.py	three_home.py
+~/repo/DISCO/holes/per_unit.py	per_unit.py
+~/repo/arxiv_one_readout/zz_revival/job_zz_ibm_fez.json	experiments/2026-10-22-one-neighbour-revival/job_zz_ibm_fez.json
+~/repo/arxiv_one_readout/zz_revival/job_zz_ibm_phoenix.json	experiments/2026-10-22-one-neighbour-revival/job_zz_ibm_phoenix.json
+~/repo/arxiv_one_readout/zz_revival/props_zz_ibm_fez.json	experiments/2026-10-22-dd-run/props_dd_ibm_fez.json
+~/repo/arxiv_one_readout/zz_revival/props_zz_ibm_phoenix.json	experiments/2026-10-22-flat-beat/props_flat_ibm_phoenix.json
+~/repo/arxiv_one_readout/zz_revival/raw_zz_ibm_fez.npz	experiments/2026-10-22-one-neighbour-revival/raw_zz_ibm_fez.npz
+~/repo/arxiv_one_readout/zz_revival/raw_zz_ibm_phoenix.npz	experiments/2026-10-22-one-neighbour-revival/raw_zz_ibm_phoenix.npz

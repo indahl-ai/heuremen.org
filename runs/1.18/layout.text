@@ -1,0 +1,40 @@
+where the scripts look for it	where it is
+~/work/check_c/last_ride/logic/ll87/own87.py	own87_2.py
+~/work/second check/left_out_s1/bridges.py	bridges.py
+~/work/second check/left_out_s1/patch_all/patch_reconcile.py	patch_reconcile.py
+~/work/second check/butwhat/b7.py	b7.py
+~/work/check_f/last_ride/ll88/after.py	after.py
+~/work/check_c/last_ride/logic/sweep/hs.py	hs_2.py
+~/work/second check/left_out_s1/patch_all/patch_own.py	patch_own.py
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_fez.json	experiments/2026-10-22-reach-run/job_reach_ibm_fez.json
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_kingston.json	experiments/2026-10-22-reach-run/job_reach_ibm_kingston.json
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_fez.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/job_ibm_fez.json
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_kingston.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/job_ibm_kingston.json
+~/work/seat/patch/exp/2026-10-21-control-run/job_ibm_marrakesh.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/job_ibm_marrakesh.json
+~/work/seat/patch/exp/2026-10-21-control-run/raw_ibm_fez.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/raw_ibm_fez.npz
+~/work/seat/patch/exp/2026-10-21-control-run/raw_ibm_kingston.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/raw_ibm_kingston.npz
+~/work/seat/patch/exp/2026-10-21-control-run/raw_ibm_marrakesh.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_fez.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_fez.json
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_kingston.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_kingston.json
+~/work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_marrakesh.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/job_distance_ibm_marrakesh.json
+~/work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_fez.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_fez.npz
+~/work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_kingston.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_kingston.npz
+~/work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_marrakesh.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-deciding-runs/raw_distance_ibm_marrakesh.npz
+~/work/seat/patch/exp/2026-10-22-dose-repeat/job_ibm_fez.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-dose-repeat/job_ibm_fez.json
+~/work/seat/patch/exp/2026-10-22-dose-repeat/raw_ibm_fez.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-dose-repeat/raw_ibm_fez.npz
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_fez.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_fez.json
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_kingston.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_kingston.json
+~/work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_marrakesh.json	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
+~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_fez.npz
+~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_kingston.npz
+~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz

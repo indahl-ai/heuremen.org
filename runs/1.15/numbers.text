@@ -1,0 +1,9 @@
+words on the page	where they come from	words in the printout, or the sum
+0.58 (0.44 to 0.73) of	len_0.txt	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732]  (per readout 1, proportional 0.702)
+(0.44 to 0.73) of the	len_0.txt	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732]  (per readout 1, proportional 0.702) -> PRO
+pulses, and 0.51 (0.36 to 0.65)	len_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.508 [0.364, 0.650]  (per readout 1, proportional
+pulses, and 0.99 and 1.01 in	len_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.986 [0.784, 1.283]  (per readout 1, proportional
+long gave 0.98 of the shift	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284]  (per readout 1, proportional
+shift (0.77 to 1.28) after	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284]  (per readout 1, proportional 0.633)
+(0.77 to 1.28) after eight	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284]  (per readout 1, proportional 0.633) -> PER
+0.99 and 1.01 in two more	lenrep_0.txt	R2 ratio k(L2)/k(L1) N=8: 1.008 [0.799, 1.372]  (per readout 1, proportional

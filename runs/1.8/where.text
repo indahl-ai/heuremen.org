@@ -1,0 +1,6 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+1.0	checkl_0.text	4	raw-readout run forward (n=21) -0.960 [-1.815, -0.586] -> BELOW | backward (n=87) -1.827 [-2.474, -1.206] -> BELOW | backward - forward -0.867 [-1.716, +0.341] | backward same sign as forward: RESOLVED
+3.4	checkl_0.text	11	control run forward (n=36) -3.367 [-5.200, -1.643] -> BELOW | backward (n=70) -2.278 [-3.686, -1.593] -> BELOW | backward - forward +1.089 [-0.856, +3.058] | backward same sign as forward: RESOLVED
+21	checkl_0.text	4	raw-readout run forward (n=21) -0.960 [-1.815, -0.586] -> BELOW | backward (n=87) -1.827 [-2.474, -1.206] -> BELOW | backward - forward -0.867 [-1.716, +0.341] | backward same sign as forward: RESOLVED
+36	checkl_0.text	11	control run forward (n=36) -3.367 [-5.200, -1.643] -> BELOW | backward (n=70) -2.278 [-3.686, -1.593] -> BELOW | backward - forward +1.089 [-0.856, +3.058] | backward same sign as forward: RESOLVED
+3.2	a08_out.text	9	picked on raw, read on control 23: -2.98 (-4.57 to -2.63) | picked on control, read on raw 26: -3.19 (-4.45 to -1.81) | forward in both, control 20: -2.96 (-4.16 to -2.27) raw 20: -2.72 (-4.11 to -1.81)

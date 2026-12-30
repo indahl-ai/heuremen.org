@@ -1,0 +1,6 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+95	nondum.text	1	batch N | C02 delay C02 look | c look/delay 95% boot s1 s2 | shots
+0.979	nondum_raw_20261230_out.text	4	full 20261025_133100 N5 | -0.3633 -0.3507 | 0.979 [0.930,1.031] [0.930,1.031] | 4000/3000
+1.009	nondum_raw_20261230_out.text	5	full 20261025_133100 N7 | -0.2983 -0.3030 | 1.009 [0.954,1.069] [0.954,1.069] | 4000/3000
+0.999	nondum_raw_20261230_out.text	6	full 20261025_133100 N9 | -0.2480 -0.2477 | 0.999 [0.937,1.065] [0.937,1.065] | 4000/3000
+1.017	nondum_raw_20261230_out.text	7	full 20261025_133100 N11 | -0.2162 -0.2243 | 1.017 [0.948,1.091] [0.951,1.090] | 4000/3000

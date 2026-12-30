@@ -1,0 +1,11 @@
+words on the page	where they come from	words in the printout, or the sum
+5.9° on fez	b5_out.txt	headline_run fez every pair in | readable 28 pairs, middle 5.9 [3.2, 10.5]
+6.2°, 5.5°, 14.3° and 15.9°	b5_out.txt	all 41 pairs, middle 6.2 [4.6, 11.0]
+44° to 86°	b5_out.txt	dealt partners 44.3
+44° to 86°	b5_out.txt	dealt partners 85.8
+6.2°, 5.5°, 14.3° and 15.9°	b5_out.txt	all 38 pairs, middle 14.3 [6.9, 19.2]
+6.2°, 5.5°, 14.3° and 15.9°	b5_out.txt	all 38 pairs, middle 15.9 [12.5, 27.0]
+5.2° to 16.2°	b5_out.txt	readable 21 pairs, middle 7.5 [5.2, 16.2]
+with 14.7° in a second marrakesh run	b5_out.txt	readable 17 pairs, middle 14.7 [9.5, 18.9]
+71.5° to 111.7°	b5_out.txt	no turn 71.5
+71.5° to 111.7°	1.35.txt	pairs 35, turn miss 4.9 deg [3.1, 6.7], swapped partners 57.1 (best 2.5% 34.0), light does nothing 111.7

@@ -1,0 +1,22 @@
+where the scripts look for it	where it is
+~/repo/DISCO/paper/score.py	score_2.py
+~/work/second check/butwhat/b5.py	b5.py
+~/repo/checks/reads_seat/bell_witness/build.py	build.py
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_fez.json	experiments/2026-10-21-iq-run/iqjob_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_kingston.json	experiments/2026-10-21-iq-run/iqjob_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_marrakesh.json	experiments/2026-10-21-iq-run/iqjob_ibm_marrakesh.json
+~/repo/arxiv_one_readout/entangle_run/job_ibm_marrakesh.json	experiments/2026-10-21-entanglement-marrakesh/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/entangle_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-entanglement-marrakesh/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/headline_run/job_ibm_fez.json	experiments/2026-10-21-superposition-entanglement/job_ibm_fez.json
+~/repo/arxiv_one_readout/headline_run/job_ibm_kingston.json	experiments/2026-10-21-superposition-entanglement/job_ibm_kingston.json
+~/repo/arxiv_one_readout/headline_run/job_ibm_marrakesh.json	experiments/2026-10-21-superposition-entanglement/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/headline_run/raw_ibm_fez.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/headline_run/raw_ibm_kingston.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/headline_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_marrakesh.npz
+~/repo/checks/reads_seat/bell_witness/bell_rows.json	runs/raw/working_files.zip > repo/checks/reads_seat/bell_witness/bell_rows.json
+~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_kingston.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_kingston.json
+~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_marrakesh.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_marrakesh.json
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_A.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_A.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz

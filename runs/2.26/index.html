@@ -16,8 +16,13 @@ What they printed
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Helper scripts these call
+- tb_common.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: tb_common.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.26 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -25,4 +30,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-ba563d91
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="5.28_threebox.text">5.28_threebox.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze_threebox.py">analyze_threebox.py</a></li><li><a href="results_threebox_ibm_fez.text">results_threebox_ibm_fez.text</a></li><li><a href="results_threebox_marrakesh.text">results_threebox_marrakesh.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="5.28_threebox.text">5.28_threebox.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze_threebox.py">analyze_threebox.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="results_threebox_ibm_fez.text">results_threebox_ibm_fez.text</a></li><li><a href="results_threebox_marrakesh.text">results_threebox_marrakesh.text</a></li><li><a href="tb_common.py">tb_common.py</a></li></ul></body></html>

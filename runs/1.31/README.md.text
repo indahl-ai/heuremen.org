@@ -20,3 +20,14 @@ Python 3 with numpy. Go into this folder first.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
+
+Added 30 December 2026
+- analyze.py
+- analyze_keystone.py
+- checks.text
+- keystone.py
+- layout.text
+- numbers.text
+- pooters.py
+- rerun2.text
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.31 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.

@@ -1,0 +1,17 @@
+words on the page	where they come from	words in the printout, or the sum
+names shuffled, 84 would have. Two	1.24_all.txt	ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 115}
+next day, 308 of the 351	1.24_all.txt	ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319,
+did nothing, 93 would have. With	1.24_all.txt	ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 1
+306 of 349, against 91 and 82	audit_out.txt	{'used': 349, 'land': 306, 'nolight': 91, 'shuffled': 82
+Among the 124 called to turn by more than 30°, 101 landed	audit_out.txt	clear: 101 of 124 | misses by chip [14, 7, 22]
+and 2 would have if the pulse did nothing		sum: 0+1+1==2
+at 30 of 43	b13_out.txt	CLEAR called over 30: day two land 30 of 43, no light 1
+and 43 were		sum: 351-308==43
+22 of the 43	audit_out.txt	misses by chip [14, 7, 22]
+about 16 of the 351		sum: 351*0.0455==15.97
+118 of the 130	a24_out.txt	2,4 called over 30: 118 land of 130
+14.8°	audit_rms_out.txt	our numbers 14.8 degrees
+52.8°	audit_rms_out.txt	pulse did nothing 52.8 degrees
+43 were	a24_out.txt	|z|>2: 43 of 351
+22 of the 43 are on marrakesh	audit_out.txt	misses by chip [14, 7, 22]
+about 16 of the 351	a24_out.txt	sum: 351*0.0455==15.97

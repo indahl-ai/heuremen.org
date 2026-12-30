@@ -1,0 +1,8 @@
+15-16 nobar layers 10 lit 0.505 unlit 0.720 gap -0.215 sequences 6
+15-16 nobar layers 45 lit 0.365 unlit 0.467 gap -0.102 sequences 6
+15-16 bar layers 10 lit 0.698 unlit 0.701 gap -0.003 sequences 6
+15-16 bar layers 45 lit 0.486 unlit 0.471 gap +0.015 sequences 6
+95-104 nobar layers 10 lit 0.397 unlit 0.750 gap -0.353 sequences 6
+95-104 nobar layers 45 lit 0.219 unlit 0.542 gap -0.322 sequences 6
+95-104 bar layers 10 lit 0.756 unlit 0.759 gap -0.003 sequences 6
+95-104 bar layers 45 lit 0.525 unlit 0.545 gap -0.020 sequences 6

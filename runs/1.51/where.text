@@ -1,0 +1,5 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.051	lenE_0.text	27	R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0511 [+0.0310, +0.0757] n=39 (idle 0.847, readout 0.768) -> ABOVE
+39	lenE_0.text	27	R4 measured qubit, P(1) idle minus readout, N=8 L1: +0.0511 [+0.0310, +0.0757] n=39 (idle 0.847, readout 0.768) -> ABOVE
+34	1.51_both_out.text	1	L1 all 39 0.0511 | without q111 q119 37 0.0534 | q111 -0.0540 q119 -0.0414 | lost more than the wait 34 of 39
+35	1.51_both_out.text	2	L2 all 39 0.0381 | without q111 q119 37 0.0388 | q111 -0.0168 q119 -0.0092 | lost more than the wait 35 of 39

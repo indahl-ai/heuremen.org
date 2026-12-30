@@ -1,0 +1,12 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/light_on_gates/clock.py	clock.py
+~/work/second check/number_ties/s1/b46.py	b46.py
+~/repo/experts/rigetti/kick_test/tasks/task_15-16_0.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_0.json
+~/repo/experts/rigetti/kick_test/tasks/task_15-16_1.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_1.json
+~/repo/experts/rigetti/kick_test/tasks/task_15-16_2.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_2.json
+~/repo/experts/rigetti/kick_test/tasks/task_65-74_0.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_65-74_0.json
+~/repo/experts/rigetti/kick_test/tasks/task_65-74_1.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_65-74_1.json
+~/repo/experts/rigetti/kick_test/tasks/task_65-74_2.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_65-74_2.json
+~/repo/experts/rigetti/kick_test/tasks/task_95-104_0.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_0.json
+~/repo/experts/rigetti/kick_test/tasks/task_95-104_1.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_1.json
+~/repo/experts/rigetti/kick_test/tasks/task_95-104_2.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_2.json

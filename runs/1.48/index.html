@@ -12,14 +12,26 @@ What they printed
 - rerun.text
 - held4.text
 
-Numbers on the page that these files do not print as such: 156. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Helper scripts these call
+- score3_lamp.py
+- analyze.py
+- build.py
 
 Counts with qubits left out
 - held4.text
 We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: score3_lamp.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.48 SOME_EMPTY_FOLDER
+Run from the posted files alone, run3.py stops early. It also reads notes of ours that are not posted and raw files too large to post.
+
+Raw files not posted
+- ~/repo/DISCO/paper/time_hunt/check_l: ADDENDUM_3_LAMP.md, CALLS_3_LAMP.md. A plan or note of ours that the script checks before it starts.
+- ~/repo/arxiv_one_readout/control_run: iqraw_ibm_fez.npz, iqraw_ibm_kingston.npz, iqraw_ibm_marrakesh.npz. Too large to post here (89 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -27,4 +39,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-0afaea9d
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="held4.text">held4.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="run3.py">run3.py</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="build.py">build.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="held4.text">held4.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="run3.py">run3.py</a></li><li><a href="score3_lamp.py">score3_lamp.py</a></li></ul></body></html>

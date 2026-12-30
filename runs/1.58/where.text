@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+4	gl_out.text	14	tau(T1-alone) = 10.42 us; 13 moments ~ 1 cycle ~ 1 us (paper, approximate); n = 5 treated initial states (paired); windows early m<=40 (cycles 0-3), mid 53-131 (4-10), late >=144 (11-30)
+10	gl_out.text	14	tau(T1-alone) = 10.42 us; 13 moments ~ 1 cycle ~ 1 us (paper, approximate); n = 5 treated initial states (paired); windows early m<=40 (cycles 0-3), mid 53-131 (4-10), late >=144 (11-30)
+16	gl_out.text	19	R4 early -0.0000 [-0.0000, +0.0000] s=0.01 CONSISTENT | CONSISTENT | n_needed - M2 dark other 16 qubits closure deficit

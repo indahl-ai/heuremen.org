@@ -1,0 +1,5 @@
+where the scripts look for it	where it is
+~/work/check_l/light3/iron/nights.py	nights.py
+~/work/check_l/light3/iron/refit_hold.py	refit_hold.py
+~/work/check_l/light3/iron/j1550_iron.py	j1550_iron.py
+~/work/check_l/light3/iron/j1550_read.py	j1550_read.py

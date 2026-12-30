@@ -11,8 +11,22 @@ What they printed
 - trif_out.text
 - trif_length_out.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- trif_lights.py
+- readrigetti_time.py
+- rigetti_gamble.py
+- rigetti_time.py
+- rigetti_triangle_c.py
+- rigetti_triangles.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: trif_lights.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.54 SOME_EMPTY_FOLDER
+We ran trif_length.py open from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-7a51da88
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

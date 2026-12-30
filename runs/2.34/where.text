@@ -1,0 +1,6 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+1.49	second_check.text	4	strength 0.0 middle 1.4937 middle half [1.376 1.54 ] within 5 in 100 of 1.5: 51 of 100
+1.49	second_check.text	5	strength 0.03 middle 1.4911 middle half [1.351 1.552] within 5 in 100 of 1.5: 47 of 100
+1.51	second_check.text	6	strength 0.045 middle 1.5114 middle half [1.286 1.575] within 5 in 100 of 1.5: 42 of 100
+1.45	second_check.text	7	strength 0.06 middle 1.4518 middle half [0.71 1.574] within 5 in 100 of 1.5: 28 of 100
+100	second_check.text	3	clocks 100 pulsed 7 turn a microsecond, middle -38.5

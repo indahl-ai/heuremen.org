@@ -16,8 +16,36 @@ What they printed
 - grs1915_hump_three_out.text
 - grs1915_hump_tie_out.text
 
+Helper scripts these call
+- fits_lite.py
+- grs1915_after.py
+- grs1915_balance.py
+- grs1915_dips.py
+- grs1915_every.py
+- grs1915_fired.py
+- grs1915_flares.py
+- grs1915_flat.py
+- grs1915_line.py
+- grs1915_lineup.py
+- grs1915_marks.py
+- grs1915_refill.py
+- grs1915_silent.py
+- grs1915_split.py
+- grs1915_unseen.py
+- grs1915_watch.py
+- grs1915_whole.py
+- nodrop.py
+- xte_loader.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.5 SOME_EMPTY_FOLDER
+Run from the posted files alone, grs1915_hump.py pitch stops early. It also reads public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes/raw/grs1915/xte/pieces: index.npz, power.npy, slow.npz, tie.npy. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-f3c9a3be
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

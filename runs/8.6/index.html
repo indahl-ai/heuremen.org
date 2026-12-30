@@ -18,9 +18,33 @@ What they printed
 - grs1915_flip_shape_out.text
 - grs1915_flip_split_out.text
 
+Helper scripts these call
+- fits_lite.py
+- grs1915_countdown.py
+- grs1915_dips.py
+- grs1915_every.py
+- grs1915_fired.py
+- grs1915_flares.py
+- grs1915_flat.py
+- grs1915_line.py
+- grs1915_marks.py
+- grs1915_refill_every.py
+- grs1915_split.py
+- grs1915_unseen.py
+- grs1915_watch.py
+- grs1915_whole.py
+- nodrop.py
+- xte_loader.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.6 SOME_EMPTY_FOLDER
+Run from the posted files alone, grs1915_flip.py line stops early. It also reads public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding&#x27;s source line.
 
 The finding: https://heuremen.org/findings.html#f-78c1ecf6
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="grs1915_flip.py">grs1915_flip.py</a></li><li><a href="grs1915_flip_back_out.text">grs1915_flip_back_out.text</a></li><li><a href="grs1915_flip_line_out.text">grs1915_flip_line_out.text</a></li><li><a href="grs1915_flip_odd_out.text">grs1915_flip_odd_out.text</a></li><li><a href="grs1915_flip_rulers_out.text">grs1915_flip_rulers_out.text</a></li><li><a href="grs1915_flip_shape_out.text">grs1915_flip_shape_out.text</a></li><li><a href="grs1915_flip_split_out.text">grs1915_flip_split_out.text</a></li><li><a href="light_line_check.py">light_line_check.py</a></li><li><a href="light_line_check_out.text">light_line_check_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="fits_lite.py">fits_lite.py</a></li><li><a href="grs1915_countdown.py">grs1915_countdown.py</a></li><li><a href="grs1915_dips.py">grs1915_dips.py</a></li><li><a href="grs1915_every.py">grs1915_every.py</a></li><li><a href="grs1915_fired.py">grs1915_fired.py</a></li><li><a href="grs1915_flares.py">grs1915_flares.py</a></li><li><a href="grs1915_flat.py">grs1915_flat.py</a></li><li><a href="grs1915_flip.py">grs1915_flip.py</a></li><li><a href="grs1915_flip_back_out.text">grs1915_flip_back_out.text</a></li><li><a href="grs1915_flip_line_out.text">grs1915_flip_line_out.text</a></li><li><a href="grs1915_flip_odd_out.text">grs1915_flip_odd_out.text</a></li><li><a href="grs1915_flip_rulers_out.text">grs1915_flip_rulers_out.text</a></li><li><a href="grs1915_flip_shape_out.text">grs1915_flip_shape_out.text</a></li><li><a href="grs1915_flip_split_out.text">grs1915_flip_split_out.text</a></li><li><a href="grs1915_line.py">grs1915_line.py</a></li><li><a href="grs1915_marks.py">grs1915_marks.py</a></li><li><a href="grs1915_refill_every.py">grs1915_refill_every.py</a></li><li><a href="grs1915_split.py">grs1915_split.py</a></li><li><a href="grs1915_unseen.py">grs1915_unseen.py</a></li><li><a href="grs1915_watch.py">grs1915_watch.py</a></li><li><a href="grs1915_whole.py">grs1915_whole.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="light_line_check.py">light_line_check.py</a></li><li><a href="light_line_check_out.text">light_line_check_out.text</a></li><li><a href="nodrop.py">nodrop.py</a></li><li><a href="xte_loader.py">xte_loader.py</a></li></ul></body></html>

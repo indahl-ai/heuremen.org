@@ -1,0 +1,6 @@
+words on the page	where they come from	words in the printout, or the sum
+shift by 0.92° per pulse	1.12.txt	RJ.3 G = kick in 1 minus kick in 0                         +0.9226 [+0.5332, +1.195] deg/step n=117 -> ABOVE
+marrakesh and 0.18° on fez.	1.12.txt	RJ.3 G = kick in 1 minus kick in 0                         +0.178 [+0.02467, +0.2611] deg/step n=117 -> ABOVE
+change was 0.07°, within the	1.12.txt	RJ.3 G = kick in 1 minus kick in 0                         +0.06599 [-0.005397, +0.229] deg/step n=117 -> CONSIS
+0.07°, within the error	audit_out.txt	kingston all: at 8 +0.065
+about 1° a pulse	b61_out.txt	marrakesh no wire n 29

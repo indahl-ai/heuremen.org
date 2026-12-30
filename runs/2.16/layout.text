@@ -1,0 +1,14 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/rigetti_first_leg.py	rigetti_first_leg.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_look_triangle.py	rigetti_look_triangle.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_look_tune.py	rigetti_look_tune.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_time.py	rigetti_time.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_triangle_c.py	rigetti_triangle_c.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_triangles.py	rigetti_triangles.py
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/cepheus_props_20260928.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/cepheus_props_20260928.json
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/cepheus_edges.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/cepheus_edges.json
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/lookT.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/lookT.npz
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/lookTri.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/lookTri.npz
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/lookTri2.npz	runs/2.34/lookTri2.npz
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/tune_fit.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/tune_fit.json
+~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/wit_roles.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/wit_roles.json

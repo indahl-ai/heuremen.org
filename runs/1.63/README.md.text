@@ -15,7 +15,9 @@ What they printed
 Numbers on the page that these files do not print as such: 57, 56. Some are sums, rounded sizes or settings.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.63 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

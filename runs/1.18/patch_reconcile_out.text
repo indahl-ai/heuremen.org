@@ -1,0 +1,55 @@
+mine as sent : readings lit 26/79 dark 0/67 | pairs lit 28/96 dark 0/96 | sets 57
+without the 22 Oct Fez repeat : readings lit 26/63 dark 0/57 | pairs lit 26/63 dark 0/63 | sets 57
+without it, with the ball run (Seat inputs) : readings lit 34/78 dark 0/72 | pairs lit 34/78 dark 0/78 | sets 72
+everything : readings lit 34/94 dark 0/83 | pairs lit 36/112 dark 0/112 | sets 72
+
+BALL PAIRS, own reader
+   fez q60 links 5 lit -1.1(0.2)  | dark +0.0(0.2) reach 1
+   fez q61 links 4 lit -3.6(0.2) LOUD | dark -0.3(0.1) reach 1
+   fez q62 links 3 lit -2.1(0.2)  | dark -0.0(0.2) reach 1
+   fez q63 links 2 lit -2.9(0.2)  | dark -0.2(0.3) reach 1
+   fez q68 links 3 lit -1.1(0.2)  | dark +0.0(0.4) 10-21 10 lit, +0.2(0.4) 10-22 10 lit
+   kingston q60 links 5 lit -11.8(0.2) LOUD | dark +0.1(0.2) reach 1
+   kingston q61 links 4 lit -19.4(0.1) LOUD | dark -0.1(0.1) reach 1
+   kingston q62 links 3 lit -3.5(0.1) LOUD | dark +0.1(0.1) reach 1
+   kingston q63 links 2 lit -5.9(0.1) LOUD | dark -0.4(0.1) reach 1
+   kingston q68 links 3 lit -3.6(0.1) LOUD | dark -0.3(0.3) 10-21 10 lit
+   marrakesh q60 links 5 lit -3.2(0.2) LOUD | dark +0.3(0.4) reach 1
+   marrakesh q61 links 4 lit +17.6(0.5) LOUD | dark -0.0(0.3) reach 1
+   marrakesh q62 links 3 lit -1.4(0.4)  | dark -0.4(0.3) reach 1
+   marrakesh q63 links 2 lit +0.1(0.0)  | dark -0.5(0.1) reach 1
+   marrakesh q68 links 3 lit -1.3(0.4)  | dark -1.3(0.8) 10-21 10 lit
+any ball reading dark in a set: []
+
+22 OCT FEZ READINGS IN SETS
+   fez q20 links 7 [('lit', '+0.5(0.7) 10-22 10 lit')]
+   fez q20 links 8 [('lit', '-0.0(0.8) 10-22 1 lit')]
+   fez q21 links 6 [('lit', '-0.9(0.3) 10-22 10 lit')]
+   fez q21 links 7 [('lit', '-0.7(0.4) 10-22 1 lit')]
+   fez q23 links 5 [('lit', '-0.4(0.3) 10-22 1 lit'), ('lit', '-0.7(0.3) 10-22 10 lit')]
+   fez q44 links 3 [('dark', '+0.6(0.3) 10-22 10 lit')]
+   fez q51 links 2 [('lit', '+0.5(1.0) 10-22 39 lit'), ('dark', '-0.1(1.0) 10-22 10 lit')]
+   fez q64 links 1 [('lit', '+0.8(0.4) 10-22 39 lit'), ('dark', '+0.6(0.3) 10-22 10 lit')]
+   fez q68 links 3 [('dark', '+0.2(0.4) 10-22 10 lit')]
+   fez q80 links 5 [('lit', '-3.0(0.3) 10-22 10 lit')]
+   fez q81 links 4 [('lit', '-0.8(0.5) 10-22 10 lit')]
+   fez q83 links 1 [('lit', '-0.1(0.5) 10-22 39 lit')]
+   fez q83 links 2 [('lit', '-1.0(0.6) 10-22 10 lit')]
+   fez q84 links 3 [('dark', '-0.2(0.3) 10-22 10 lit')]
+   fez q104 links 1 [('lit', '-1.5(0.2) 10-22 39 lit'), ('dark', '+0.3(0.3) 10-22 10 lit')]
+   fez q105 links 2 [('dark', '-0.7(0.6) 10-22 10 lit')]
+   fez q106 links 3 [('dark', '-1.0(0.5) 10-22 10 lit')]
+   fez q124 links 1 [('lit', '-2.1(0.3) 10-22 39 lit'), ('dark', '-0.3(0.3) 10-22 10 lit')]
+   fez q132 links 2 [('lit', '-0.1(0.3) 10-22 39 lit'), ('dark', '+0.4(0.3) 10-22 10 lit')]
+   fez q152 links 2 [('lit', '-0.9(0.3) 10-22 39 lit'), ('dark', '-0.0(0.3) 10-22 10 lit')]
+
+HOW MANY PULSED WITHIN 4.3 PLACES: dark has as many or more
+   fez q81 links 4 LIT -0.9(0.6) 10-21 10 lit n3  | DARK +0.5(0.3) reach 0 n4 
+   fez q81 links 4 LIT -0.8(0.5) 10-22 10 lit n3  | DARK +0.5(0.3) reach 0 n4 
+   fez q83 links 2 LIT -0.0(0.4) 10-21 10 lit n4  | DARK +0.3(0.3) reach 0 n9 
+   fez q83 links 2 LIT -1.0(0.6) 10-22 10 lit n4  | DARK +0.3(0.3) reach 0 n9 
+   kingston q81 links 4 LIT -5.4(0.4) 10-21 10 lit n3 LOUD | DARK -2.6(0.4) reach 0 n4 
+   kingston q83 links 2 LIT -3.7(0.3) 10-21 10 lit n4 LOUD | DARK -0.4(0.2) reach 0 n9 
+   marrakesh q81 links 4 LIT +2.1(1.8) 10-21 10 lit n3  | DARK +0.2(0.7) reach 0 n4 
+   marrakesh q83 links 2 LIT -0.5(0.3) 10-21 10 lit n4  | DARK -0.2(0.2) reach 0 n9 
+pairs 112 dark as many or more 8 exactly equal 0

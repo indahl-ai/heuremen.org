@@ -1,0 +1,8 @@
+where the scripts look for it	where it is
+~/repo/papers/findings/turn_drop/everyone.py	everyone.py
+~/repo/papers/findings/turn_drop/strength_need_64.py	strength_need_64.py
+~/repo/papers/findings/cutoff/step.py	step.py
+~/work/second check/turn_loss/main.py	main.py
+~/work/clock/last_ride/r4/step.py	step_2.py
+~/repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_marrakesh.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_marrakesh.json
+~/repo/the_show/runs/2026-10-31-keystone/fresh_kicks_ibm_marrakesh.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/fresh_kicks_ibm_marrakesh.json

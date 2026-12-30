@@ -1,0 +1,12 @@
+where the scripts look for it	where it is
+~/work/check_c/census_raw.py	census_raw.py
+~/repo/checks/claims_stack/shot_jumps/shot_jumps.py	shot_jumps.py
+~/repo/checks/tools/qubit_columns.py	qubit_columns.py
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz
+~/repo/checks/claims_stack/shot_jumps/echo_hops.tsv	runs/raw/working_files.zip > repo/checks/claims_stack/shot_jumps/echo_hops.tsv
+~/repo/checks/tools/columns_tested.tsv	runs/raw/working_files.zip > repo/checks/tools/columns_tested.tsv

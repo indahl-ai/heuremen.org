@@ -1,0 +1,22 @@
+== EVERYBODY
+4.1 fez 1.618 [1.198, 2.085] n117
+4.1 kingston 2.864 [2.061, 3.441] n117
+4.1 marrakesh 2.393 [1.716, 2.995] n117
+4.1 pittsburgh 1.790 [1.221, 2.738] n117
+4.8 none 0.068 [-0.055, 0.167] n69
+4.8 one 0.285 [0.057, 0.401] n40
+4.8 two+ 3.379 [1.079, 4.396] n8
+4.38 deg_per_readout 0.760 117
+4.38 coherence_kept 0.015 117
+4.39 typical marrakesh qubit kept 0.995 117
+== HELD OUT
+4.1 fez 1.622 [1.224, 2.102] n114
+4.1 kingston 2.875 [2.061, 3.496] n114
+4.1 marrakesh 2.301 [1.644, 2.962] n110
+4.1 pittsburgh 1.818 [1.233, 2.738] n114
+4.8 none 0.062 [-0.065, 0.203] n66
+4.8 one 0.285 [0.057, 0.401] n40
+4.8 two+ 3.379 [1.079, 4.396] n8
+4.38 deg_per_readout 0.764 110
+4.38 coherence_kept 0.048 110
+4.39 typical marrakesh qubit kept 0.995 110

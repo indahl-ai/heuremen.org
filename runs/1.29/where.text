@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+1.50	rerun.text	17	R1 kick per readout, DD off (slope of phase_M - phase_D on N) [all] -1.504 [-2, -0.9481] deg n=108 -> BELOW (copy gap +0.008012 [-0.04868, +0.09625])
+2.50	rerun.text	171	R1 kick per readout, DD off (slope of phase_M - phase_D on N) [all] -2.496 [-3.492, -1.757] deg n=106 -> BELOW (copy gap -0.04483 [-0.1559, +0.002827])
+0.27	rerun.text	174	R2 kick per readout, DD on [all] -0.2691 [-0.3853, -0.2084] deg n=114 -> BELOW (copy gap +0.02324 [-0.08467, +0.1026])

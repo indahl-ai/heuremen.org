@@ -13,7 +13,13 @@ What they printed
 Numbers on the page that these files do not print as such: 3. Some are sums, rounded sizes or settings.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: mp.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.38 SOME_EMPTY_FOLDER
+Run from the posted files alone, bell.py stops early. It also reads raw files too large to post.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/control_run: 6 files. Too large to post here (143 MB).
+- ~/repo/arxiv_one_readout/pairs_repeat: 6 files. Too large to post here (143 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

@@ -1,0 +1,16 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/bell_witness/bell.py	bell.py
+~/work/second check/decker_blind/recount.py	recount.py
+~/work/second check/turn_loss/loo34.py	loo34.py
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy1.json

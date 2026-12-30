@@ -1,0 +1,5 @@
+where the scripts look for it	where it is
+~/repo/checks/reads_seat/first_leg_hoard.py	first_leg_hoard.py
+~/work/second check/held_back_in/hoard_everyone.py	hoard_everyone.py
+~/repo/checks/tools/true_looks.py	true_looks.py
+~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json

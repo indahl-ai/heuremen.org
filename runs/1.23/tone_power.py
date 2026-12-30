@@ -5,7 +5,7 @@ from concurrent.futures import ProcessPoolExecutor
 H_ = os.path.expanduser('~/repo/DISCO/holes'); sys.path.insert(0, H_)
 import shut_runs
 import numpy as np, per_unit
-D4 = os.path.expanduser('~/repo/parallax/darkwave_disco/for_indahl_ai/data/rigetti_20261004/'); EM = [7, 22, 27, 57, 62, 72, 104]; AM = np.array([0, .03, .06, .12, .25, .5]); SH = 900
+D4 = os.path.expanduser('~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/'); EM = [7, 22, 27, 57, 62, 72, 104]; AM = np.array([0, .03, .06, .12, .25, .5]); SH = 900
 QS = sorted({q for e in json.load(open(D4 + 'cepheus_edges.json'))['edges'] for q in e})
 CL = [q for q in QS if q not in EM]; ci = [QS.index(q) for q in CL]; N = len(CL)
 POW = np.round(np.arange(.2, 3.01, .1), 1); XS = np.array([.04, .06, .09, .12, .18, .25, .4]); P1, P2 = 8, 18; LEV = slice(len(POW), len(POW) + len(XS))

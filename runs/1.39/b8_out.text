@@ -1,0 +1,12 @@
+kingston 24 fields ['deg_per_readout', 'band95', 'outcome', 'deg_per_readout_n1', 'coherence_kept', 'coherence_idle']
+marrakesh 24 fields ['deg_per_readout', 'band95', 'outcome', 'deg_per_readout_n1', 'coherence_kept', 'coherence_idle']
+  every seat in coherence_kept: n 117 | odd against even days, kingston 0.59 marrakesh 0.54 | between processors +0.01 [-0.18, +0.20] | most it could read 0.72
+  every seat in deg_per_readout: n 117 | odd against even days, kingston 0.95 marrakesh 0.98 | between processors +0.76 [+0.66, +0.84] | most it could read 0.98
+  set-aside out coherence_kept: n 110 | odd against even days, kingston 0.55 marrakesh 0.52 | between processors +0.05 [-0.15, +0.25] | most it could read 0.70
+  set-aside out deg_per_readout: n 110 | odd against even days, kingston 0.94 marrakesh 0.97 | between processors +0.76 [+0.66, +0.84] | most it could read 0.98
+  set-aside out, a pulsed qubit within two places coherence_kept: n 110 | odd against even days, kingston 0.55 marrakesh 0.52 | between processors +0.05 [-0.15, +0.24] | most it could read 0.70
+  set-aside out, a pulsed qubit within two places deg_per_readout: n 110 | odd against even days, kingston 0.94 marrakesh 0.97 | between processors +0.76 [+0.66, +0.84] | most it could read 0.98
+kingston kept least [(81, 0.524), (88, 0.742), (86, 0.754), (146, 0.779), (93, 0.866), (96, 0.873), (98, 0.884), (139, 0.898)]
+marrakesh kept least [(96, 0.096), (113, 0.245), (136, 0.375), (88, 0.494), (104, 0.821), (131, 0.862), (127, 0.885), (133, 0.927)]
+q147 kingston, each day [1.06 1.05 1.04 1.02 0.97 0.98 0.98 0.96 0.87 0.87 0.89 0.88 0.89 0.89
+ 0.81 0.88 1.   0.9  0.92 0.89 0.94 0.98 0.89 0.93]

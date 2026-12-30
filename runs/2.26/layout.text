@@ -1,0 +1,3 @@
+where the scripts look for it	where it is
+~/repo/arxiv_one_readout/threebox_run/analyze_threebox.py	analyze_threebox.py
+~/repo/arxiv_one_readout/threebox_run/tb_common.py	tb_common.py

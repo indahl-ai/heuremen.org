@@ -1,0 +1,6 @@
+check_l, first or second check: 58fb37e0
+verdict: HOLDS
+what I did: BLIND SECOND CHECK. Reran turns.py from the raw shots, same output: 308 of 351, 93, 84. Three chips, 117 neighbors each, nobody left out. The 13 seats that had been held are in, on the 26 Dec ruling written under LL451. Marrakesh q113 lands only because its error is 24.5 degrees.
+
+SOURCE ~/work/check_l/ride/r/turns_rerun.txt  87b72753596a70c9
+  lines 22-24: every miss: q5 +55 (error 3.1), q9 -31 (error 5.2), q16 -29 (error 4.6), q18 -9 (error 3.8), q27 +11 (error 3.2), q30 -25 (error 4.2), q31 -12 (error 4.8), q36 -21 (error 7.4), q44 -12 (error 5.7), q50 -9 (error 3.4), q57 -9 (error 3.4), q65 -20 (error 4.7), q76 +52 (error 21.4), q91 +17 (error 7.3), q96 +104 (error 28.8), q104 +11 (error 5.2), q112 -16 (error 3.1), q114 -9 (error 3.4), q115 -11 ( / ALL THREE CHIPS {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 115} / 

@@ -1,0 +1,45 @@
+1.26, second count: which runs stand alone, and the same count when repeats are matched by which qubits were pulsed, on the neighbors both runs could read. Defined after the data.
+901 to 903: [('pittsburgh', '901', 82, '9 pulses fit in 30 us', True), ('pittsburgh', '902', 82, '9 pulses fit in 30 us', True), ('pittsburgh', '903', 81, '9 pulses fit in 30 us', True)]
+used by the page count: 65 runs of 118
+alone: aachen 801, aachen 1011, boston 431, boston 432, boston 433, boston 701, fez 413, fez 671, fez 921, fez 922, fez 923, fez 1081, fez 1082, fez 1083, fez 1113, kingston 333, kingston 661, marrakesh 313, marrakesh 623, marrakesh 691, marrakesh 692, marrakesh 693, marrakesh 911, marrakesh 951, marrakesh 996, marrakesh 1121, marrakesh 1122, marrakesh 1123, marrakesh 1231, marrakesh 1232, marrakesh 1233, pittsburgh 351, pittsburgh 352, pittsburgh 353, pittsburgh 511, pittsburgh 521, pittsburgh 613, pittsburgh 901, pittsburgh 902, pittsburgh 903, pittsburgh 931, pittsburgh 932, pittsburgh 933, pittsburgh 991, pittsburgh 1001, pittsburgh 1021, pittsburgh 1022, pittsburgh 1023, pittsburgh 1031, pittsburgh 1041, pittsburgh 1044, pittsburgh 1045, pittsburgh 1046
+layouts by pulsed qubits: 22, with a repeat 19, runs in those 115; no layout on file []; still alone [('aachen', '1011'), ('marrakesh', '996'), ('pittsburgh', '1001')]
+
+901 to 903 out, signal cut 5 | low at nine: 3 to 20 | 3 and up
+  fez          1.3 [ -2.6, 24.6] n  76 q 16 |   1.3 [ -2.6, 24.6] n  76 q 16
+  kingston     0.8 [ -1.8,  4.7] n 200 q 30 |  -2.3 [ -6.4,  0.6] n 260 q 33
+  pittsburgh   2.0 [ -0.4,  5.1] n 283 q 40 |   1.2 [ -0.5,  3.6] n 336 q 42
+  boston       0.7 [ -2.2,  3.8] n  65 q 14 |   0.7 [ -2.2,  3.8] n  65 q 14
+  aachen      -0.0 [ -8.1,  0.4] n 140 q 23 |   0.1 [ -8.1,  0.5] n 154 q 24
+  marrakesh    6.3 [  1.3, 13.5] n 256 q 42 |   2.7 [  0.6,  6.1] n 339 q 49
+  phoenix      6.2 [  1.9, 15.1] n 102 q 20 |   5.1 [  2.0, 11.5] n 110 q 22
+  ALL SEVEN    2.7 [  1.1,  4.6] n1122 q185 |   1.0 [ -0.2,  2.4] n1340 q200
+
+901 to 903 out, signal cut 0 | low at nine: 3 to 20 | 3 and up
+  fez         -2.2 [ -9.3,  7.6] n  89 q 18 |  -2.2 [ -9.3,  7.6] n  89 q 18
+  kingston     0.9 [ -1.9,  5.6] n 218 q 32 |  -1.9 [ -5.6,  0.9] n 285 q 35
+  pittsburgh   7.0 [  0.9, 20.2] n 355 q 47 |   3.8 [  0.4, 11.2] n 412 q 49
+  boston      -0.6 [-11.0,  6.5] n  70 q 15 |  -0.6 [-11.0,  6.5] n  70 q 15
+  aachen       1.7 [ -1.0, 76.3] n 149 q 24 |   1.4 [ -0.6, 76.3] n 163 q 25
+  marrakesh    7.6 [ -2.8, 25.7] n 334 q 51 |   3.4 [ -1.3, 11.7] n 430 q 58
+  phoenix      2.5 [ -3.2,  7.4] n 131 q 25 |   2.9 [ -2.3,  7.1] n 145 q 27
+  ALL SEVEN    4.0 [  0.6,  8.9] n1346 q212 |   1.8 [ -0.3,  4.8] n1594 q227
+
+every run in, signal cut 5 | low at nine: 3 to 20 | 3 and up
+  fez          1.3 [ -2.6, 24.6] n  76 q 16 |   1.3 [ -2.6, 24.6] n  76 q 16
+  kingston     0.8 [ -1.8,  4.7] n 200 q 30 |  -2.3 [ -6.4,  0.6] n 260 q 33
+  pittsburgh   1.5 [ -0.5,  4.1] n 343 q 43 |   1.0 [ -0.6,  3.0] n 396 q 45
+  boston       0.7 [ -2.2,  3.8] n  65 q 14 |   0.7 [ -2.2,  3.8] n  65 q 14
+  aachen      -0.0 [ -8.1,  0.4] n 140 q 23 |   0.1 [ -8.1,  0.5] n 154 q 24
+  marrakesh    6.3 [  1.3, 13.5] n 256 q 42 |   2.7 [  0.6,  6.1] n 339 q 49
+  phoenix      6.2 [  1.9, 15.1] n 102 q 20 |   5.1 [  2.0, 11.5] n 110 q 22
+  ALL SEVEN    2.5 [  1.0,  4.3] n1182 q188 |   1.0 [ -0.2,  2.3] n1400 q203
+
+every run in, signal cut 0 | low at nine: 3 to 20 | 3 and up
+  fez         -2.2 [ -9.3,  7.6] n  89 q 18 |  -2.2 [ -9.3,  7.6] n  89 q 18
+  kingston     0.9 [ -1.9,  5.6] n 218 q 32 |  -1.9 [ -5.6,  0.9] n 285 q 35
+  pittsburgh   3.8 [ -5.5, 17.4] n 422 q 50 |   2.1 [ -5.6,  5.5] n 479 q 52
+  boston      -0.6 [-11.0,  6.5] n  70 q 15 |  -0.6 [-11.0,  6.5] n  70 q 15
+  aachen       1.7 [ -1.0, 76.3] n 149 q 24 |   1.4 [ -0.6, 76.3] n 163 q 25
+  marrakesh    7.6 [ -2.8, 25.7] n 334 q 51 |   3.4 [ -1.3, 11.7] n 430 q 58
+  phoenix      2.5 [ -3.2,  7.4] n 131 q 25 |   2.9 [ -2.3,  7.1] n 145 q 27
+  ALL SEVEN    3.3 [  0.2,  7.6] n1413 q215 |   1.4 [ -0.9,  3.9] n1661 q230

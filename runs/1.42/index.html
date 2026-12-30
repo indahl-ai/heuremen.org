@@ -7,19 +7,30 @@ Source: Our data, Rigetti Cepheus, 22 December 2026; direction of the loss calle
 
 Scripts
 - like8.py
+- b42.py
 - cepheus22.py
 
 What they printed
 - rerun.text
+- lean18_moves_out.text
 - FLOOR_8B.text
+- b42_out.text
 - RESULT.text
 - cepheus22_out.text
 
-Numbers on the page that these files do not print as such: 1.046, 60, 4.4. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- p0_floor.py
+- tone8.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: F, p0_floor, tone8.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.42 SOME_EMPTY_FOLDER
+We ran like8.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-dcb0a3ab
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="FLOOR_8B.text">FLOOR_8B.text</a></li><li><a href="RESULT.text">RESULT.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="cepheus22.py">cepheus22.py</a></li><li><a href="cepheus22_out.text">cepheus22_out.text</a></li><li><a href="like8.py">like8.py</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="FLOOR_8B.text">FLOOR_8B.text</a></li><li><a href="RESULT.text">RESULT.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b42.py">b42.py</a></li><li><a href="b42_out.text">b42_out.text</a></li><li><a href="cepheus22.py">cepheus22.py</a></li><li><a href="cepheus22_out.text">cepheus22_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="lean18_moves_out.text">lean18_moves_out.text</a></li><li><a href="like8.py">like8.py</a></li><li><a href="p0_floor.py">p0_floor.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="tone8.py">tone8.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

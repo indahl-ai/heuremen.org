@@ -1,0 +1,5 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+0.997	rerun.text	3	0.50 | 0.997 [0.992,1.004] / 0.999 / 0.997 / 0.996 | 0.998 [0.991,1.011] / 1.000 / 1.000 / 0.996
+1.013	rerun.text	6	4.00 | 1.013 [0.983,1.030] / 1.008 / 1.022 / 1.003 | 0.979 [0.959,0.995] / 0.880 / 0.999 / 0.984
+0.990	a_more_out.text	14	fez all steps 8 wired n 81 0.985 (0.978 to 0.990)
+0.88	rig2_out.text	11	two 4 one link away: n 21 middle 0.880 [0.813, 0.928] down on 19

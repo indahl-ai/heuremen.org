@@ -1,0 +1,20 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+319	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+729	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+3	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+1221	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+30	own87_held0.text	27	cols+3 rows+0 lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
+152	own87_held0.text	30	cols+2 rows+1 lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
+36	b7_out.text	22	resampled by run (18): lit [0.36 0.521] dark [0. 0.0066]
+52	b7_out.text	22	resampled by run (18): lit [0.36 0.521] dark [0. 0.0066]
+0.7	b7_out.text	22	resampled by run (18): lit [0.36 0.521] dark [0. 0.0066]
+28	ball87_everyone.text	2	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+81	ball87_everyone.text	2	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+0	ball87_everyone.text	2	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+243	ball87_everyone.text	2	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+152	ll88_everyone.text	12	all: lit 152 of 775, dark 14 of 498
+775	ll88_everyone.text	12	all: lit 152 of 775, dark 14 of 498
+14	ll88_everyone.text	12	all: lit 152 of 775, dark 14 of 498
+498	ll88_everyone.text	12	all: lit 152 of 775, dark 14 of 498
+21	q0far_everyone.text	2	dark 1221 at 3 degrees or more 21 past three errors too 3 | bridge qubits 12
+12	q0far_everyone.text	2	dark 1221 at 3 degrees or more 21 past three errors too 3 | bridge qubits 12

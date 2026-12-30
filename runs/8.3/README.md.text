@@ -1,21 +1,41 @@
 Run files for finding 8.3: The radio light of MAXI J1820+070 trails its X-rays longer on the way back.
 
-Source: Our analysis of public Swift BAT X-ray data and published radio readings, 2018. Run files.
+Source: Our analysis of public Swift BAT and RXTE X-ray data and published radio readings (arXiv:2507.11303, 1211.1600). The other team's delays, and MAXI J1348-630: arXiv:2605.19473. Run files.
 
 Scripts
 - ah33_time.py
+- ah37_gxwait2.py
 - ah33_time_diff.py
 
 What they printed
 - rerun.text
 - ah33_time_out.text
+- ah37_gxwait2_out.text
 - ah33_time_diff_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
+Numbers on the page that these files do not print as such: 3.58, 7.43, 630. Some are sums, rounded sizes or settings.
+
+Helper scripts these call
+- coverage.py
+- ah33.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.3 SOME_EMPTY_FOLDER
+Run from the posted files alone, ah33_time.py stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding. Run from the posted files alone, ah37_gxwait2.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes: 8 files. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/raw/ah33_time/2507.11303/src: J1820_full_outburst.tex. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah37: gx_worlds2.npz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah37/more: beat.tsv. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-9d044f51
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

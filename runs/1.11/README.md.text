@@ -2,11 +2,38 @@ Run files for finding 1.11: Neighbors shift even when the pulsed qubits start in
 
 Source: Our data, IBM processors, October 2026. Run files.
 
+Scripts
+- empty_all.py
+
 What they printed
 - hit_state_out.text
+- empty_all_out.text
 - second_check.text
 
-Numbers on the page that these files do not print as such: 0.2. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- full_empty.py
+- attack.py
+- equation.py
+- turn_equation.py
+- true_looks.py
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.11 SOME_EMPTY_FOLDER
+Run from the posted files alone, empty_all.py stops early. It also reads our October runs, 14 GB and too large to post.
+
+Raw files not posted
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 36 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_boston: 18 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 38 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 80 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 52 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 28 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 92 files. Our October runs, 14 GB in all, too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

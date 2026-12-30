@@ -2,7 +2,7 @@
 
 
 import json,os,sys,numpy as np
-CODE=os.path.expanduser('~/repo/parallax/darkwave_disco/for_indahl_ai/data/code_20261004'); sys.path.insert(0,CODE); os.chdir(CODE)
+CODE=os.path.expanduser('~/repo/parallax/darkwave_disco/pack/data/code_20261004'); sys.path.insert(0,CODE); os.chdir(CODE)
 import rigetti_look_triangle as L, rigetti_triangle_c as C
 QS=L.QS; idx={q:i for i,q in enumerate(QS)}; CL=[idx[q] for q in C.CL]
 LINK={k:[idx[q] for q in C.CL if C.D[q] and min(C.D[q],3)==k] for k in (1,2,3)}

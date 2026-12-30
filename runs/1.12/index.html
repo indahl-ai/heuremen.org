@@ -7,14 +7,26 @@ Source: Our data, 22 October 2026. Run files.
 
 Scripts
 - analyze_excitation.py
+- audit.py
 
 What they printed
 - rerun.text
+- b61_out.text
+- audit_out.text
 - results_excitation.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- analyze.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: analyze.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.12 SOME_EMPTY_FOLDER
+We ran analyze_excitation.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-335cbd41
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze_excitation.py">analyze_excitation.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="results_excitation.text">results_excitation.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="analyze_excitation.py">analyze_excitation.py</a></li><li><a href="audit.py">audit.py</a></li><li><a href="audit_out.text">audit_out.text</a></li><li><a href="b61_out.text">b61_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="results_excitation.text">results_excitation.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

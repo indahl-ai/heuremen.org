@@ -1,0 +1,33 @@
+DEFINED AFTER THE 2019 BEATS WERE SEEN. Which way did the beat go? Slope of log beat with days and with light, in each brightening, against 2018's. Every timed visit first, then those whose light less background is over half the background, then the ones left out, alone.
+Range: 95%, whole 5-day stretches redrawn, 4,000 draws, plain and weighed by each visit's own error. Three rulers of the beat: all the power, 1/256 to 64 a second (8.23's); in the reader's own band; lower hump.
+REPRODUCE: ~/repo/qvenv/bin/python -I -W ignore scripts/after.py > run/after_out.txt
+
+ALL THE POWER | beat times per 10 days (2018, all the power: x1.16) | beat times for ten times the light (2018: x0.66)
+  spring, every timed visit                33 visits, 13 stretches | days plain x0.86 [0.66, 1.28], weighed x0.74 [0.67, 0.94] | light plain x0.89 [0.37, 1.56], weighed x1.80 [0.80, 2.16]
+  spring, light over half the background   22 visits,  8 stretches | days plain x0.68 [0.58, 0.79], weighed x0.68 [0.61, 0.79] | light plain x2.38 [1.56, 2.80], weighed x2.47 [1.38, 3.01]
+  spring, the rest alone                   11 visits,  6 stretches | days plain x0.67 [0.35, 1.06], weighed x0.58 [0.40, 1.16] | light plain x71.54 [8.67, 144.56], weighed x15.93 [3.44, 41.31]
+  autumn, every timed visit                35 visits, 13 stretches | days plain x1.06 [0.87, 1.42], weighed x0.90 [0.75, 1.09] | light plain x0.93 [0.49, 1.39], weighed x1.38 [0.85, 1.95]
+  autumn, light over half the background   27 visits,  8 stretches | days plain x0.78 [0.62, 0.90], weighed x0.82 [0.59, 0.97] | light plain x1.22 [0.72, 3.17], weighed x1.52 [1.03, 3.60]
+  autumn, the rest alone                    8 visits,  6 stretches | days plain x1.19 [0.16, 1.75], weighed x1.24 [0.13, 1.88] | light plain x8.72 [0.98, 69.78], weighed x1.58 [0.33, 21.71]
+  autumn, light rising, to 357              9 visits,  3 stretches | days plain x1.22 [0.00, 1.76], weighed x1.74 [0.00, 1.96] | light plain x0.93 [0.00, 27.20], weighed x1.42 [0.00, 38.18]
+  autumn, light falling, from 357          19 visits,  5 stretches | days plain x0.69 [0.60, 0.84], weighed x0.68 [0.56, 0.94] | light plain x1.97 [1.36, 3.03], weighed x2.06 [1.14, 3.28]
+
+IN THE BAND | beat times per 10 days (2018, all the power: x1.16) | beat times for ten times the light (2018: x0.66)
+  spring, every timed visit                33 visits, 13 stretches | days plain x0.86 [0.68, 1.24], weighed x0.79 [0.68, 1.09] | light plain x0.91 [0.41, 1.54], weighed x1.48 [0.59, 1.97]
+  spring, light over half the background   22 visits,  8 stretches | days plain x0.70 [0.60, 0.82], weighed x0.70 [0.63, 0.82] | light plain x2.24 [1.49, 2.62], weighed x2.29 [1.29, 2.78]
+  spring, the rest alone                   11 visits,  6 stretches | days plain x0.69 [0.37, 1.03], weighed x0.63 [0.34, 1.14] | light plain x55.30 [7.95, 102.79], weighed x40.37 [4.53, 111.09]
+  autumn, every timed visit                35 visits, 13 stretches | days plain x1.06 [0.87, 1.40], weighed x0.94 [0.79, 1.17] | light plain x0.93 [0.50, 1.36], weighed x1.18 [0.68, 1.68]
+  autumn, light over half the background   27 visits,  8 stretches | days plain x0.78 [0.64, 0.89], weighed x0.82 [0.61, 0.96] | light plain x1.17 [0.71, 2.94], weighed x1.42 [0.98, 3.31]
+  autumn, the rest alone                    8 visits,  6 stretches | days plain x1.18 [0.18, 1.70], weighed x1.31 [0.15, 1.80] | light plain x7.96 [0.99, 57.42], weighed x3.72 [0.42, 45.60]
+  autumn, light rising, to 357              9 visits,  3 stretches | days plain x1.17 [0.00, 1.76], weighed x1.63 [0.00, 1.86] | light plain x0.91 [0.00, 26.36], weighed x1.33 [0.00, 35.36]
+  autumn, light falling, from 357          19 visits,  5 stretches | days plain x0.71 [0.63, 0.85], weighed x0.70 [0.58, 0.96] | light plain x1.87 [1.33, 2.77], weighed x1.94 [1.10, 3.01]
+
+LOWER HUMP | beat times per 10 days (2018, all the power: x1.16) | beat times for ten times the light (2018: x0.66)
+  spring, every timed visit                33 visits, 13 stretches | days plain x0.93 [0.67, 1.45], weighed x0.83 [0.68, 1.32] | light plain x0.68 [0.28, 1.24], weighed x1.31 [0.44, 1.82]
+  spring, light over half the background   22 visits,  8 stretches | days plain x0.75 [0.52, 0.91], weighed x0.75 [0.61, 0.88] | light plain x2.04 [1.41, 3.03], weighed x2.09 [1.46, 2.59]
+  spring, the rest alone                   11 visits,  6 stretches | days plain x0.66 [0.23, 1.16], weighed x0.43 [0.23, 1.99] | light plain x64.33 [6.10, 130.09], weighed x4.85 [0.92, 12.44]
+  autumn, every timed visit                35 visits, 13 stretches | days plain x1.27 [1.14, 1.45], weighed x1.42 [0.93, 1.66] | light plain x0.61 [0.44, 0.80], weighed x1.18 [0.40, 1.88]
+  autumn, light over half the background   27 visits,  8 stretches | days plain x1.00 [0.74, 1.19], weighed x1.08 [0.67, 1.38] | light plain x1.33 [0.88, 2.20], weighed x2.16 [1.30, 2.97]
+  autumn, the rest alone                    8 visits,  6 stretches | days plain x1.21 [0.57, 1.35], weighed x1.78 [0.44, 1.82] | light plain x0.39 [0.12, 1.21], weighed x0.03 [0.00, 2.66]
+  autumn, light rising, to 357              9 visits,  3 stretches | days plain x1.49 [0.33, 1.56], weighed x2.48 [0.71, 6.65] | light plain x1.03 [0.00, 1.10], weighed x2.13 [0.00, 2.20]
+  autumn, light falling, from 357          19 visits,  5 stretches | days plain x0.75 [0.64, 0.86], weighed x0.70 [0.49, 0.98] | light plain x1.66 [1.28, 2.51], weighed x2.00 [1.04, 3.50]

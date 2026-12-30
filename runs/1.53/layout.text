@@ -1,0 +1,18 @@
+where the scripts look for it	where it is
+~/work/clock/sound/q147/pair.py	pair.py
+~/repo/checks/tools/qubit_columns.py	qubit_columns.py
+~/work/clock/sound/q147/fade.py	fade.py
+~/repo/DISCO/holes/shut_runs.py	shut_runs.py
+~/repo/DISCO/holes/sound_lag.py	sound_lag.py
+~/work/clock/sound/edge.py	edge.py
+~/repo/DISCO/holes/shut_runs.txt	runs/raw/working_files.zip > repo/DISCO/holes/shut_runs.txt
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_fez.json	experiments/2026-10-22-dd-run/props_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/props_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/props_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz
+~/repo/checks/tools/columns_tested.tsv	runs/raw/working_files.zip > repo/checks/tools/columns_tested.tsv

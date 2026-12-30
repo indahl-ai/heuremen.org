@@ -1,0 +1,12 @@
+where the scripts look for it	where it is
+~/repo/arxiv_one_readout/dd_run/analyze_dd.py	analyze_dd.py
+~/repo/arxiv_one_readout/deciding_runs/analyze.py	analyze.py
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_fez.json	experiments/2026-10-22-dd-run/props_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/props_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/props_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/props_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz

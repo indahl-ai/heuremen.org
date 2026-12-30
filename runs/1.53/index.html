@@ -15,9 +15,22 @@ What they printed
 - four_c.text
 - pair_out.text
 
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- qubit_columns.py
+- fade.py
+- shut_runs.py
+- sound_lag.py
+- edge.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: E, QC, edge, fade, qubit_columns, shut_runs.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.53 SOME_EMPTY_FOLDER
+We ran pair.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-c92f4e66
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="four_c.text">four_c.text</a></li><li><a href="pair.py">pair.py</a></li><li><a href="pair_everyone.text">pair_everyone.text</a></li><li><a href="pair_out.text">pair_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="edge.py">edge.py</a></li><li><a href="fade.py">fade.py</a></li><li><a href="four_c.text">four_c.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="pair.py">pair.py</a></li><li><a href="pair_everyone.text">pair_everyone.text</a></li><li><a href="pair_out.text">pair_out.text</a></li><li><a href="qubit_columns.py">qubit_columns.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="shut_runs.py">shut_runs.py</a></li><li><a href="sound_lag.py">sound_lag.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

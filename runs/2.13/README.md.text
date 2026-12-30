@@ -10,13 +10,22 @@ What they printed
 - 2.13_m.text
 - 2.13k.text
 - 2.13m.text
-- second_check.text
+- ibm_marrakesh.text
 - ibm_marrakesh_r2.text
+- second_check.text
 
-Numbers on the page that these files do not print as such: 31, 44, 22, 32, 29, 34, 55. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- hahn.py
+- hahn_pool.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: hahn, hahn_pool, qiskit_ibm_runtime.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.13 SOME_EMPTY_FOLDER
+We ran ladder.py --analyze ibm_kingston from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran ladder.py --analyze ibm_marrakesh from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

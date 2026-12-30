@@ -1,0 +1,8 @@
+VERDICT B kingston 1211-1213 N=4: CANNOT_TELL | spectators 58 | known-good PASS D1=0.988 D2=0.981 D4=0.989 P01=0.987 P02=0.979 P04=0.984 P11=0.986 P12=0.985 P14=0.989 P21=0.987 P22=0.986 P24=0.987
+     call (pulse = wait)    seen/predicted 0.978 [0.965, 0.989] seed2 [0.966, 0.990] straddles
+     light costs no time    seen/predicted 0.856 [0.823, 0.886] seed2 [0.823, 0.884] OUTSIDE
+     pulse costs double     seen/predicted 1.108 [1.085, 1.132] seed2 [1.085, 1.134] OUTSIDE
+     pulse costs half       seen/predicted 0.917 [0.900, 0.933] seed2 [0.900, 0.933] OUTSIDE
+     call reading against [0.97, 1.03]: CANNOT_TELL STRADDLES_EDGE
+     no call verdict on these: pulse/matched wait 0.989 [0.979, 0.998] CONSISTENT, time factor k 1.18, predicted coherence 0.88
+     per run: [0.968, 1.003] [0.960, 0.986] [0.960, 0.990]  overlap, combined with equal weight

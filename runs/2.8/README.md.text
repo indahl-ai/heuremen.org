@@ -14,9 +14,20 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- score3_time.py
+- score4.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: score4.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.8 SOME_EMPTY_FOLDER
+Run from the posted files alone, reproduce4.py 0 6 stops early. It also reads our October runs, 14 GB and too large to post. Run from the posted files alone, reproduce4.py 2 6 stops early. It also reads our October runs, 14 GB and too large to post.
+
+Raw files not posted
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 6 files. Our October runs, 14 GB in all, too large to post here.
+- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 6 files. Our October runs, 14 GB in all, too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

@@ -13,13 +13,22 @@ What they printed
 - 2.13_m.text
 - 2.13k.text
 - 2.13m.text
-- second_check.text
+- ibm_marrakesh.text
 - ibm_marrakesh_r2.text
+- second_check.text
 
-Numbers on the page that these files do not print as such: 31, 44, 22, 32, 29, 34, 55. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
+
+Helper scripts these call
+- hahn.py
+- hahn_pool.py
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: hahn, hahn_pool, qiskit_ibm_runtime.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.13 SOME_EMPTY_FOLDER
+We ran ladder.py --analyze ibm_kingston from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran ladder.py --analyze ibm_marrakesh from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -27,4 +36,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-e2603dc9
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="2.13_k.text">2.13_k.text</a></li><li><a href="2.13_m.text">2.13_m.text</a></li><li><a href="2.13k.text">2.13k.text</a></li><li><a href="2.13m.text">2.13m.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ibm_marrakesh_r2.text">ibm_marrakesh_r2.text</a></li><li><a href="ladder.py">ladder.py</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="2.13_k.text">2.13_k.text</a></li><li><a href="2.13_m.text">2.13_m.text</a></li><li><a href="2.13k.text">2.13k.text</a></li><li><a href="2.13m.text">2.13m.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="hahn.py">hahn.py</a></li><li><a href="hahn_pool.py">hahn_pool.py</a></li><li><a href="ibm_marrakesh.text">ibm_marrakesh.text</a></li><li><a href="ibm_marrakesh_r2.text">ibm_marrakesh_r2.text</a></li><li><a href="ladder.py">ladder.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

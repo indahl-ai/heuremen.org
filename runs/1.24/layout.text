@@ -1,0 +1,14 @@
+where the scripts look for it	where it is
+~/work/check_m/last_ride/h03/turns.py	turns_2.py
+~/work/second check/butwhat/b13.py	b13.py
+~/work/second check/left_out_s1/audit_rms.py	audit_rms.py
+~/work/second check/turn_loss/audit.py	audit.py
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/work/check_m/last_ride/h03/data/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/work/check_m/last_ride/h03/data/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/work/check_m/last_ride/h03/data/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_fez.json	experiments/2026-10-22-flip-check-run2/flipjob_ibm_fez.json
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_kingston.json	experiments/2026-10-22-flip-check-run2/flipjob_ibm_kingston.json
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_marrakesh.json	experiments/2026-10-22-flip-check-run2/flipjob_ibm_marrakesh.json

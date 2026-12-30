@@ -1,0 +1,351 @@
+tone8 time calls, every spectator: 92 neighbours on file
+
+==================== AS FILED (the cut on): 90 spectators on tone8, 91 on the 4 Oct fit of c
+--- RESULT_TIME.txt
+=== CALLED: TONE ON against the wait of the same elapsed time | spectators 90 | known-good NO TONE slot / wait N=4 1.001 N=6 0.993 PASS
+  also    N=1 (1.5 us): CANNOT_TELL
+      all elapsed time counts    0.977 [0.963, 0.992] seed2 [0.963, 0.992]
+      light costs no time        0.760 [0.726, 0.791] seed2 [0.728, 0.790]
+      pulse costs half           no wait of that length run
+      pulse costs double         1.363 [1.291, 1.440] seed2 [1.292, 1.440]
+  also    N=2 (3.0 us): CANNOT_TELL
+      all elapsed time counts    0.953 [0.924, 0.981] seed2 [0.923, 0.980]
+      light costs no time        0.532 [0.495, 0.565] seed2 [0.495, 0.566]
+      pulse costs half           0.683 [0.641, 0.728] seed2 [0.641, 0.727]
+      pulse costs double         1.207 [1.092, 1.336] seed2 [1.088, 1.332]
+  also    N=3 (4.5 us): CANNOT_TELL
+      all elapsed time counts    0.986 [0.942, 1.028] seed2 [0.941, 1.028]
+      light costs no time        0.425 [0.390, 0.461] seed2 [0.389, 0.459]
+      pulse costs half           no wait of that length run
+      pulse costs double         1.073 [0.968, 1.190] seed2 [0.972, 1.198]
+  VERDICT N=4 (6.0 us): CANNOT_TELL
+      all elapsed time counts    1.011 [0.970, 1.070] seed2 [0.970, 1.066]
+      light costs no time        0.445 [0.401, 0.492] seed2 [0.400, 0.492]
+      pulse costs half           0.799 [0.713, 0.888] seed2 [0.714, 0.895]
+      pulse costs double         1.238 [1.134, 1.365] seed2 [1.139, 1.365]
+  VERDICT N=6 (9.0 us): CANNOT_TELL
+      all elapsed time counts    0.956 [0.918, 0.988] seed2 [0.919, 0.989]
+      light costs no time        0.379 [0.334, 0.421] seed2 [0.335, 0.420]
+      pulse costs half           0.879 [0.781, 0.977] seed2 [0.781, 0.977]
+      pulse costs double         1.163 [1.059, 1.305] seed2 [1.053, 1.307]
+  also    N=8 (12.0 us): CANNOT_TELL
+      all elapsed time counts    0.969 [0.940, 1.005] seed2 [0.941, 1.001]
+      light costs no time        0.349 [0.303, 0.393] seed2 [0.303, 0.394]
+      pulse costs half           0.792 [0.723, 0.856] seed2 [0.724, 0.854]
+      pulse costs double         no wait of that length run
+=== printed, not the call: curve exp(-(t/tau)^b) from waits, tau 11.50 us b 0.51 | held-out 4.5 us 0.801 7.5 us 0.983 FAIL: curve NOT DECIDED
+  tone seen / curve: N=1 1.083 N=2 0.880 N=3 0.790 N=4 0.913 N=6 0.916 N=8 0.969
+slot length from the no-tone slot turn against the wait turn: 1.507 us (63 spectators); laid 1.5
+--- RESULT_TIME2.txt
+c from 4 Oct 0.02327 [0.01595, 0.03174]
+=== CALLED: the full law | spectators 90 | known-good NO TONE slot / wait N=6 0.993 N=8 0.968 FAIL
+  also    N=1: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.000 [0.986, 1.015] seed2 [0.986, 1.015]
+      seen / predicted, no cost (c = 0)          0.977 [0.963, 0.992] seed2 [0.963, 0.992]
+      seen / predicted, c doubled                1.023 [1.009, 1.039] seed2 [1.009, 1.039]
+      seen / predicted, c halved                 0.988 [0.974, 1.003] seed2 [0.974, 1.003]
+  also    N=2: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   0.999 [0.969, 1.028] seed2 [0.967, 1.027]
+      seen / predicted, no cost (c = 0)          0.953 [0.924, 0.981] seed2 [0.923, 0.980]
+      seen / predicted, c doubled                1.046 [1.015, 1.077] seed2 [1.013, 1.076]
+      seen / predicted, c halved                 0.976 [0.946, 1.004] seed2 [0.945, 1.004]
+  also    N=3: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.057 [1.010, 1.102] seed2 [1.009, 1.103]
+      seen / predicted, no cost (c = 0)          0.986 [0.942, 1.028] seed2 [0.941, 1.028]
+      seen / predicted, c doubled                1.133 [1.083, 1.182] seed2 [1.082, 1.182]
+      seen / predicted, c halved                 1.021 [0.975, 1.065] seed2 [0.974, 1.065]
+  also    N=4: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.110 [1.064, 1.174] seed2 [1.065, 1.170]
+      seen / predicted, no cost (c = 0)          1.011 [0.970, 1.070] seed2 [0.970, 1.066]
+      seen / predicted, c doubled                1.218 [1.168, 1.289] seed2 [1.169, 1.284]
+      seen / predicted, c halved                 1.059 [1.016, 1.121] seed2 [1.017, 1.116]
+  VERDICT N=6: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.100 [1.056, 1.136] seed2 [1.057, 1.137]
+      seen / predicted, no cost (c = 0)          0.956 [0.918, 0.988] seed2 [0.919, 0.989]
+      seen / predicted, c doubled                1.265 [1.214, 1.307] seed2 [1.215, 1.308]
+      seen / predicted, c halved                 1.026 [0.984, 1.060] seed2 [0.985, 1.061]
+  VERDICT N=8: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.168 [1.132, 1.210] seed2 [1.133, 1.206]
+      seen / predicted, no cost (c = 0)          0.969 [0.940, 1.005] seed2 [0.941, 1.001]
+      seen / predicted, c doubled                1.406 [1.364, 1.458] seed2 [1.365, 1.453]
+      seen / predicted, c halved                 1.064 [1.031, 1.103] seed2 [1.032, 1.099]
+--- printed, not the call: the same with the 4 Oct interval on c carried into every draw
+=== CALLED: the full law | spectators 90 | known-good NO TONE slot / wait N=6 0.993 N=8 0.968 FAIL
+  also    N=1: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.000 [0.983, 1.017] seed2 [0.983, 1.017]
+      seen / predicted, no cost (c = 0)          0.977 [0.962, 0.992] seed2 [0.963, 0.992]
+      seen / predicted, c doubled                1.023 [1.001, 1.046] seed2 [1.001, 1.046]
+      seen / predicted, c halved                 0.988 [0.973, 1.004] seed2 [0.973, 1.004]
+  also    N=2: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   0.999 [0.965, 1.034] seed2 [0.965, 1.033]
+      seen / predicted, no cost (c = 0)          0.953 [0.924, 0.984] seed2 [0.924, 0.982]
+      seen / predicted, c doubled                1.046 [1.002, 1.095] seed2 [1.002, 1.095]
+      seen / predicted, c halved                 0.976 [0.945, 1.008] seed2 [0.945, 1.006]
+  also    N=3: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.057 [1.006, 1.109] seed2 [1.007, 1.111]
+      seen / predicted, no cost (c = 0)          0.986 [0.942, 1.027] seed2 [0.940, 1.027]
+      seen / predicted, c doubled                1.133 [1.064, 1.207] seed2 [1.066, 1.212]
+      seen / predicted, c halved                 1.021 [0.975, 1.066] seed2 [0.974, 1.065]
+  also    N=4: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.110 [1.054, 1.187] seed2 [1.052, 1.180]
+      seen / predicted, no cost (c = 0)          1.011 [0.970, 1.069] seed2 [0.969, 1.066]
+      seen / predicted, c doubled                1.218 [1.132, 1.333] seed2 [1.127, 1.325]
+      seen / predicted, c halved                 1.059 [1.014, 1.125] seed2 [1.012, 1.119]
+  VERDICT N=6: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.100 [1.037, 1.169] seed2 [1.036, 1.170]
+      seen / predicted, no cost (c = 0)          0.956 [0.918, 0.990] seed2 [0.920, 0.989]
+      seen / predicted, c doubled                1.265 [1.144, 1.403] seed2 [1.145, 1.412]
+      seen / predicted, c halved                 1.026 [0.980, 1.071] seed2 [0.981, 1.070]
+  VERDICT N=8: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.168 [1.092, 1.258] seed2 [1.090, 1.264]
+      seen / predicted, no cost (c = 0)          0.969 [0.940, 1.003] seed2 [0.942, 1.002]
+      seen / predicted, c doubled                1.406 [1.240, 1.608] seed2 [1.244, 1.631]
+      seen / predicted, c halved                 1.064 [1.019, 1.116] seed2 [1.020, 1.116]
+--- RESULT_TIMEF.txt
+beside the hashed verdicts, floor 0.0063: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+beside the hashed verdicts, floor 0.0137: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+--- RESULT_TIMEX.txt
+NO TONE twice, ln(OFF2/OFF) by N: +0.0061 +0.0016 +0.0262 +0.0037 +0.0059 -0.0006 | floor used 0.0137
+THE VERDICT, floor 0.0137: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+printed, not the call, floor 0.0063: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+known-good: all four filed RESULT files reproduce line for line
+
+==================== EVERY SPECTATOR: 92 spectators on tone8, 92 on the 4 Oct fit of c
+--- RESULT_TIME.txt
+=== CALLED: TONE ON against the wait of the same elapsed time | spectators 92 | known-good NO TONE slot / wait N=4 1.000 N=6 0.999 PASS
+  also    N=1 (1.5 us): CANNOT_TELL
+      all elapsed time counts    0.976 [0.963, 0.990] seed2 [0.963, 0.990]
+      light costs no time        0.765 [0.731, 0.793] seed2 [0.732, 0.793]
+      pulse costs half           no wait of that length run
+      pulse costs double         1.388 [1.306, 1.472] seed2 [1.305, 1.475]
+  also    N=2 (3.0 us): CANNOT_TELL
+      all elapsed time counts    0.957 [0.928, 0.983] seed2 [0.931, 0.983]
+      light costs no time        0.528 [0.496, 0.562] seed2 [0.494, 0.561]
+      pulse costs half           0.673 [0.632, 0.719] seed2 [0.634, 0.719]
+      pulse costs double         1.220 [1.102, 1.346] seed2 [1.105, 1.347]
+  also    N=3 (4.5 us): CANNOT_TELL
+      all elapsed time counts    0.988 [0.944, 1.029] seed2 [0.942, 1.030]
+      light costs no time        0.412 [0.370, 0.452] seed2 [0.370, 0.451]
+      pulse costs half           no wait of that length run
+      pulse costs double         1.009 [0.873, 1.164] seed2 [0.869, 1.160]
+  VERDICT N=4 (6.0 us): CANNOT_TELL
+      all elapsed time counts    1.015 [0.974, 1.068] seed2 [0.974, 1.067]
+      light costs no time        0.439 [0.396, 0.486] seed2 [0.396, 0.483]
+      pulse costs half           0.796 [0.718, 0.882] seed2 [0.715, 0.885]
+      pulse costs double         1.218 [1.123, 1.349] seed2 [1.126, 1.340]
+  VERDICT N=6 (9.0 us): CANNOT_TELL
+      all elapsed time counts    0.958 [0.924, 0.989] seed2 [0.923, 0.991]
+      light costs no time        0.390 [0.345, 0.432] seed2 [0.343, 0.430]
+      pulse costs half           0.937 [0.807, 1.077] seed2 [0.804, 1.084]
+      pulse costs double         1.164 [1.068, 1.288] seed2 [1.065, 1.288]
+  also    N=8 (12.0 us): CANNOT_TELL
+      all elapsed time counts    0.978 [0.946, 1.010] seed2 [0.947, 1.011]
+      light costs no time        0.352 [0.309, 0.395] seed2 [0.310, 0.393]
+      pulse costs half           0.815 [0.740, 0.887] seed2 [0.735, 0.891]
+      pulse costs double         no wait of that length run
+=== printed, not the call: curve exp(-(t/tau)^b) from waits, tau 11.68 us b 0.50 | held-out 4.5 us 0.774 7.5 us 0.983 FAIL: curve NOT DECIDED
+  tone seen / curve: N=1 1.093 N=2 0.875 N=3 0.765 N=4 0.898 N=6 0.939 N=8 0.971
+slot length from the no-tone slot turn against the wait turn: 1.508 us (92 spectators); laid 1.5
+--- RESULT_TIME2.txt
+c from 4 Oct 0.02324 [0.01613, 0.03121]
+=== CALLED: the full law | spectators 92 | known-good NO TONE slot / wait N=6 0.999 N=8 0.975 PASS
+  also    N=1: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   0.999 [0.985, 1.013] seed2 [0.986, 1.013]
+      seen / predicted, no cost (c = 0)          0.976 [0.963, 0.990] seed2 [0.963, 0.990]
+      seen / predicted, c doubled                1.023 [1.008, 1.037] seed2 [1.009, 1.037]
+      seen / predicted, c halved                 0.988 [0.974, 1.001] seed2 [0.974, 1.001]
+  also    N=2: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   1.003 [0.972, 1.029] seed2 [0.975, 1.030]
+      seen / predicted, no cost (c = 0)          0.957 [0.928, 0.983] seed2 [0.931, 0.983]
+      seen / predicted, c doubled                1.050 [1.018, 1.078] seed2 [1.021, 1.079]
+      seen / predicted, c halved                 0.980 [0.949, 1.006] seed2 [0.952, 1.006]
+  also    N=3: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   1.059 [1.012, 1.103] seed2 [1.010, 1.105]
+      seen / predicted, no cost (c = 0)          0.988 [0.944, 1.029] seed2 [0.942, 1.030]
+      seen / predicted, c doubled                1.136 [1.086, 1.183] seed2 [1.083, 1.185]
+      seen / predicted, c halved                 1.023 [0.978, 1.065] seed2 [0.975, 1.067]
+  also    N=4: MISS
+      seen / predicted, full law, c from 4 Oct   1.114 [1.069, 1.172] seed2 [1.069, 1.170]
+      seen / predicted, no cost (c = 0)          1.015 [0.974, 1.068] seed2 [0.974, 1.067]
+      seen / predicted, c doubled                1.222 [1.173, 1.286] seed2 [1.173, 1.285]
+      seen / predicted, c halved                 1.063 [1.020, 1.118] seed2 [1.020, 1.117]
+  VERDICT N=6: MISS
+      seen / predicted, full law, c from 4 Oct   1.101 [1.063, 1.137] seed2 [1.062, 1.139]
+      seen / predicted, no cost (c = 0)          0.958 [0.924, 0.989] seed2 [0.923, 0.991]
+      seen / predicted, c doubled                1.265 [1.222, 1.308] seed2 [1.220, 1.310]
+      seen / predicted, c halved                 1.027 [0.991, 1.061] seed2 [0.990, 1.062]
+  VERDICT N=8: MISS
+      seen / predicted, full law, c from 4 Oct   1.178 [1.139, 1.217] seed2 [1.141, 1.218]
+      seen / predicted, no cost (c = 0)          0.978 [0.946, 1.010] seed2 [0.947, 1.011]
+      seen / predicted, c doubled                1.419 [1.372, 1.466] seed2 [1.374, 1.466]
+      seen / predicted, c halved                 1.073 [1.038, 1.109] seed2 [1.039, 1.110]
+--- printed, not the call: the same with the 4 Oct interval on c carried into every draw
+=== CALLED: the full law | spectators 92 | known-good NO TONE slot / wait N=6 0.999 N=8 0.975 PASS
+  also    N=1: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   0.999 [0.984, 1.015] seed2 [0.984, 1.016]
+      seen / predicted, no cost (c = 0)          0.976 [0.963, 0.990] seed2 [0.963, 0.990]
+      seen / predicted, c doubled                1.023 [1.002, 1.044] seed2 [1.002, 1.045]
+      seen / predicted, c halved                 0.988 [0.974, 1.002] seed2 [0.974, 1.002]
+  also    N=2: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   1.003 [0.970, 1.035] seed2 [0.972, 1.035]
+      seen / predicted, no cost (c = 0)          0.957 [0.927, 0.985] seed2 [0.929, 0.983]
+      seen / predicted, c doubled                1.050 [1.009, 1.097] seed2 [1.010, 1.096]
+      seen / predicted, c halved                 0.980 [0.949, 1.008] seed2 [0.951, 1.007]
+  also    N=3: CANNOT_TELL
+      seen / predicted, full law, c from 4 Oct   1.059 [1.008, 1.112] seed2 [1.004, 1.115]
+      seen / predicted, no cost (c = 0)          0.988 [0.945, 1.028] seed2 [0.941, 1.029]
+      seen / predicted, c doubled                1.136 [1.068, 1.211] seed2 [1.062, 1.213]
+      seen / predicted, c halved                 1.023 [0.978, 1.067] seed2 [0.973, 1.069]
+  also    N=4: MISS
+      seen / predicted, full law, c from 4 Oct   1.114 [1.059, 1.184] seed2 [1.058, 1.184]
+      seen / predicted, no cost (c = 0)          1.015 [0.973, 1.070] seed2 [0.973, 1.069]
+      seen / predicted, c doubled                1.222 [1.136, 1.328] seed2 [1.137, 1.325]
+      seen / predicted, c halved                 1.063 [1.018, 1.123] seed2 [1.018, 1.122]
+  VERDICT N=6: MISS
+      seen / predicted, full law, c from 4 Oct   1.101 [1.044, 1.165] seed2 [1.040, 1.165]
+      seen / predicted, no cost (c = 0)          0.958 [0.925, 0.989] seed2 [0.924, 0.988]
+      seen / predicted, c doubled                1.265 [1.156, 1.400] seed2 [1.149, 1.400]
+      seen / predicted, c halved                 1.027 [0.986, 1.070] seed2 [0.984, 1.069]
+  VERDICT N=8: MISS
+      seen / predicted, full law, c from 4 Oct   1.178 [1.100, 1.268] seed2 [1.100, 1.266]
+      seen / predicted, no cost (c = 0)          0.978 [0.946, 1.011] seed2 [0.947, 1.011]
+      seen / predicted, c doubled                1.419 [1.253, 1.628] seed2 [1.257, 1.615]
+      seen / predicted, c halved                 1.073 [1.026, 1.123] seed2 [1.025, 1.124]
+--- RESULT_TIMEF.txt
+beside the hashed verdicts, floor 0.0063: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 MISS | call 2 (full law) N=8 MISS
+beside the hashed verdicts, floor 0.0137: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 MISS | call 2 (full law) N=8 MISS
+--- RESULT_TIMEX.txt
+NO TONE twice, ln(OFF2/OFF) by N: +0.0061 +0.0050 +0.0249 +0.0061 +0.0026 -0.0007 | floor used 0.0137
+THE VERDICT, floor 0.0137: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 MISS | call 2 (full law) N=8 MISS
+printed, not the call, floor 0.0063: call 1 (pulse = wait) N=4 CANNOT_TELL | call 1 (pulse = wait) N=6 CANNOT_TELL | call 2 (full law) N=6 MISS | call 2 (full law) N=8 MISS
+
+==================== THE LEFT-OUT ONES ALONE: 2 spectators on tone8, 91 on the 4 Oct fit of c
+--- RESULT_TIME.txt
+=== CALLED: TONE ON against the wait of the same elapsed time | spectators 2 | known-good NO TONE slot / wait N=4 0.971 N=6 1.036 FAIL
+  also    N=1 (1.5 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    0.973 [0.380, 0.985] seed2 [0.380, 0.985]
+      light costs no time        0.823 [0.292, 0.836] seed2 [0.292, 0.836]
+      pulse costs half           no wait of that length run
+      pulse costs double         1.787 [1.786, 2.069] seed2 [1.786, 2.069]
+  also    N=2 (3.0 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    1.024 [1.011, 3.025] seed2 [1.011, 3.025]
+      light costs no time        0.472 [0.427, 0.473] seed2 [0.427, 0.473]
+      pulse costs half           0.557 [0.556, 0.557] seed2 [0.556, 0.557]
+      pulse costs double         1.518 [1.503, 2.593] seed2 [1.503, 2.593]
+  also    N=3 (4.5 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    1.256 [1.244, 1.642] seed2 [1.244, 1.642]
+      light costs no time        0.166 [0.165, 0.185] seed2 [0.165, 0.185]
+      pulse costs half           no wait of that length run
+      pulse costs double         0.311 [0.304, 971.228] seed2 [0.304, 971.228]
+  VERDICT N=4 (6.0 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    1.105 [0.001, 1.111] seed2 [0.001, 1.111]
+      light costs no time        0.343 [0.000, 0.350] seed2 [0.000, 0.350]
+      pulse costs half           0.745 [0.001, 0.747] seed2 [0.001, 0.747]
+      pulse costs double         0.939 [0.002, 0.941] seed2 [0.002, 0.941]
+  VERDICT N=6 (9.0 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    0.965 [0.933, 3571.991] seed2 [0.933, 3571.991]
+      light costs no time        0.515 [0.508, 0.681] seed2 [0.508, 0.681]
+      pulse costs half           3.895 [3.821, 6.040] seed2 [3.821, 6.040]
+      pulse costs double         1.172 [1.136, 5.984] seed2 [1.136, 5.984]
+  also    N=8 (12.0 us): NOT DECIDED (no-tone slot does not match its wait)
+      all elapsed time counts    1.081 [1.077, 1.859] seed2 [1.077, 1.859]
+      light costs no time        0.395 [0.212, 0.401] seed2 [0.212, 0.401]
+      pulse costs half           1.272 [1.272, 1.286] seed2 [1.272, 1.286]
+      pulse costs double         no wait of that length run
+=== printed, not the call: curve exp(-(t/tau)^b) from waits, tau 13.96 us b 0.41 | held-out 4.5 us 0.249 7.5 us 0.996 FAIL: curve NOT DECIDED
+  tone seen / curve: N=1 1.234 N=2 0.806 N=3 0.312 N=4 0.698 N=6 1.190 N=8 1.013
+slot length from the no-tone slot turn against the wait turn: nan us (1 spectators); laid 1.5
+--- RESULT_TIME2.txt
+c from 4 Oct 0.02327 [0.01595, 0.03174]
+=== CALLED: the full law | spectators 2 | known-good NO TONE slot / wait N=6 1.036 N=8 1.054 FAIL
+  also    N=1: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   0.995 [0.389, 1.008] seed2 [0.389, 1.008]
+      seen / predicted, no cost (c = 0)          0.973 [0.380, 0.985] seed2 [0.380, 0.985]
+      seen / predicted, c doubled                1.019 [0.398, 1.032] seed2 [0.398, 1.032]
+      seen / predicted, c halved                 0.984 [0.385, 0.997] seed2 [0.385, 0.997]
+  also    N=2: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.073 [1.059, 3.170] seed2 [1.059, 3.170]
+      seen / predicted, no cost (c = 0)          1.024 [1.011, 3.025] seed2 [1.011, 3.025]
+      seen / predicted, c doubled                1.124 [1.109, 3.320] seed2 [1.109, 3.320]
+      seen / predicted, c halved                 1.048 [1.034, 3.097] seed2 [1.034, 3.097]
+  also    N=3: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.347 [1.334, 1.761] seed2 [1.334, 1.761]
+      seen / predicted, no cost (c = 0)          1.256 [1.244, 1.642] seed2 [1.244, 1.642]
+      seen / predicted, c doubled                1.444 [1.430, 1.888] seed2 [1.430, 1.888]
+      seen / predicted, c halved                 1.300 [1.288, 1.701] seed2 [1.288, 1.701]
+  also    N=4: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.213 [0.001, 1.219] seed2 [0.001, 1.219]
+      seen / predicted, no cost (c = 0)          1.105 [0.001, 1.111] seed2 [0.001, 1.111]
+      seen / predicted, c doubled                1.331 [0.001, 1.338] seed2 [0.001, 1.338]
+      seen / predicted, c halved                 1.158 [0.001, 1.164] seed2 [0.001, 1.164]
+  VERDICT N=6: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.109 [1.073, 4107.174] seed2 [1.073, 4107.174]
+      seen / predicted, no cost (c = 0)          0.965 [0.933, 3571.991] seed2 [0.933, 3571.991]
+      seen / predicted, c doubled                1.276 [1.234, 4722.542] seed2 [1.234, 4722.542]
+      seen / predicted, c halved                 1.035 [1.001, 3830.247] seed2 [1.001, 3830.247]
+  VERDICT N=8: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.302 [1.298, 2.239] seed2 [1.298, 2.239]
+      seen / predicted, no cost (c = 0)          1.081 [1.077, 1.859] seed2 [1.077, 1.859]
+      seen / predicted, c doubled                1.568 [1.563, 2.698] seed2 [1.563, 2.698]
+      seen / predicted, c halved                 1.186 [1.182, 2.040] seed2 [1.182, 2.040]
+--- printed, not the call: the same with the 4 Oct interval on c carried into every draw
+=== CALLED: the full law | spectators 2 | known-good NO TONE slot / wait N=6 1.036 N=8 1.054 FAIL
+  also    N=1: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   0.995 [0.387, 1.014] seed2 [0.387, 1.014]
+      seen / predicted, no cost (c = 0)          0.973 [0.380, 0.985] seed2 [0.380, 0.985]
+      seen / predicted, c doubled                1.019 [0.395, 1.043] seed2 [0.395, 1.043]
+      seen / predicted, c halved                 0.984 [0.384, 0.999] seed2 [0.384, 0.999]
+  also    N=2: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.073 [1.048, 3.205] seed2 [1.049, 3.206]
+      seen / predicted, no cost (c = 0)          1.024 [1.011, 3.025] seed2 [1.011, 3.025]
+      seen / predicted, c doubled                1.124 [1.086, 3.395] seed2 [1.086, 3.397]
+      seen / predicted, c halved                 1.048 [1.029, 3.114] seed2 [1.030, 3.114]
+  also    N=3: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.347 [1.312, 1.791] seed2 [1.312, 1.791]
+      seen / predicted, no cost (c = 0)          1.256 [1.244, 1.642] seed2 [1.244, 1.642]
+      seen / predicted, c doubled                1.444 [1.378, 1.952] seed2 [1.381, 1.954]
+      seen / predicted, c halved                 1.300 [1.278, 1.715] seed2 [1.279, 1.715]
+  also    N=4: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.213 [0.001, 1.254] seed2 [0.001, 1.253]
+      seen / predicted, no cost (c = 0)          1.105 [0.001, 1.111] seed2 [0.001, 1.111]
+      seen / predicted, c doubled                1.331 [0.001, 1.417] seed2 [0.001, 1.418]
+      seen / predicted, c halved                 1.158 [0.001, 1.179] seed2 [0.001, 1.180]
+  VERDICT N=6: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.109 [1.040, 4246.242] seed2 [1.043, 4249.068]
+      seen / predicted, no cost (c = 0)          0.965 [0.933, 3571.991] seed2 [0.933, 3571.991]
+      seen / predicted, c doubled                1.276 [1.154, 5047.765] seed2 [1.154, 5054.485]
+      seen / predicted, c halved                 1.035 [0.986, 3894.553] seed2 [0.987, 3895.848]
+  VERDICT N=8: NOT DECIDED (no-tone slot does not match its wait)
+      seen / predicted, full law, c from 4 Oct   1.302 [1.229, 2.341] seed2 [1.230, 2.343]
+      seen / predicted, no cost (c = 0)          1.081 [1.077, 1.859] seed2 [1.077, 1.859]
+      seen / predicted, c doubled                1.568 [1.398, 2.948] seed2 [1.404, 2.953]
+      seen / predicted, c halved                 1.186 [1.152, 2.086] seed2 [1.153, 2.087]
+--- RESULT_TIMEF.txt
+beside the hashed verdicts, floor 0.0063: call 1 (pulse = wait) N=4 NOT DECIDED | call 1 (pulse = wait) N=6 NOT DECIDED | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+beside the hashed verdicts, floor 0.0137: call 1 (pulse = wait) N=4 NOT DECIDED | call 1 (pulse = wait) N=6 NOT DECIDED | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+--- RESULT_TIMEX.txt
+NO TONE twice, ln(OFF2/OFF) by N: +0.0054 +0.0545 -0.0907 +0.0652 -0.0189 -0.0015 | floor used 0.0514
+THE VERDICT, floor 0.0514: call 1 (pulse = wait) N=4 NOT DECIDED | call 1 (pulse = wait) N=6 NOT DECIDED | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+printed, not the call, floor 0.0063: call 1 (pulse = wait) N=4 NOT DECIDED | call 1 (pulse = wait) N=6 NOT DECIDED | call 2 (full law) N=6 NOT DECIDED | call 2 (full law) N=8 NOT DECIDED
+left-out spectators (filed cut: readout visibility > 0.5 AND |wait H at 0| > 0.15):
+  q65, 2 links from the lit qubits: visibility 0.325 (cut: <= 0.5), |wait H| 2.715
+     alone, power of h after shot noise, tone / wait / no-tone, by N: N=4 0.901/0.730/0.675 N=6 1.900/2.181/2.308 N=8 1.181/1.018/1.071
+  q69, 3 links from the lit qubits: visibility 0.137 (cut: <= 0.5), |wait H| 0.532
+     alone, power of h after shot noise, tone / wait / no-tone, by N: N=4 -0.000/0.007/0.020 N=6 0.128/-0.004/0.030 N=8 0.012/0.004/0.064
+known-good (no-tone slot / wait) N=6: filed 90 spectators 0.9931; plus one left-out each: q65 0.9976 q69 0.9942; all 92 0.9986 (band 0.97 to 1.03)
+  leave one of 92 out: known-good from 0.9930 (without q102) to 1.0040 (without q32); 0 of 92 land outside the band
+  leave one of 92 out: full-law seen/predicted N=6 from 1.095 to 1.110 (all 92: 1.101; filed 90: 1.100)
+known-good (no-tone slot / wait) N=8: filed 90 spectators 0.9679; plus one left-out each: q65 0.9724 q69 0.9704; all 92 0.9747 (band 0.97 to 1.03)
+  leave one of 92 out: known-good from 0.9696 (without q28) to 0.9784 (without q21); 1 of 92 land outside the band
+  leave one of 92 out: full-law seen/predicted N=8 from 1.168 to 1.184 (all 92: 1.178; filed 90: 1.168)
+LEDGER tone8 spectators (left out by the filed cut, read above): 92 on file = 90 used + 2 kept apart (readout or coherence under the filed cut 2)
+    kept apart, readout or coherence under the filed cut: 65 reads visibility 0.325, |wait H| 2.715, no-tone/wait power at N=8 1.071/1.018
+    kept apart, readout or coherence under the filed cut: 69 reads visibility 0.137, |wait H| 0.532, no-tone/wait power at N=8 0.064/0.004
+second ruler (defined after the data): sqrt of the MEDIAN power over spectators, in place of the mean:
+  as filed         known-good N=4 1.024 N=6 0.948 N=8 1.052 | tone/wait N=4 1.080 N=6 0.924 N=8 1.073 | full law predicts N=4 0.911 N=6 0.870 N=8 0.830
+  every spectator  known-good N=4 1.024 N=6 0.948 N=8 1.052 | tone/wait N=4 1.080 N=6 0.928 N=8 1.073 | full law predicts N=4 0.911 N=6 0.870 N=8 0.830
+known-good: the turn ruler reads 1.499 us on a planted world whose slot is 1.5 us
+slot length from turn against turn, no cut on turn size (sum of products), every spectator   : 1.423 us on 92; laid 1.5
+slot length from turn against turn, no cut on turn size (sum of products), as filed          : 1.491 us on 90; laid 1.5
+slot length from turn against turn, no cut on turn size (sum of products), the left-out ones : -0.326 us on 2; laid 1.5
+ROWS: 92 on file = 90 in the filed cut + 2 left out (read above on their own and with all)

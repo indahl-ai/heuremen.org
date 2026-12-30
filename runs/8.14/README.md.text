@@ -1,6 +1,6 @@
 Run files for finding 8.14: Gamma rays and X-rays from two galaxies match best on the same day.
 
-Source: Our analysis of public HAWC gamma-ray data (above 2 and 3 TeV) and Swift BAT X-ray data (15 to 50 keV), November 2014 to April 2016. Run files.
+Source: Our analysis of public HAWC gamma-ray data (above 2 and 3 TeV) and Swift BAT X-ray data (15 to 50 keV), November 2014 to April 2016 (arXiv:1703.06968). Run files.
 
 Scripts
 - ah73_braid.py
@@ -14,8 +14,17 @@ Where the numbers come from
 
 Numbers on the page that these files do not print as such: 501, 479. Some are sums, rounded sizes or settings.
 
+Helper scripts these call
+- ah73_phase.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.14 SOME_EMPTY_FOLDER
+Run from the posted files alone, ah73_braid.py read 421 stops early. It also reads public data from others, linked in the finding.
+
+Raw files not posted
+- ~/repo/DISCO/holes/raw/ah73: bat421w.txt, fermi_421_weekly.json, pairs_421.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah73/visible: 12 files. Public data from others, named in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-a7fa6c22
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

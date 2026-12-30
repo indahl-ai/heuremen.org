@@ -12,11 +12,18 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Numbers on the page that these files do not print as such: 7, 11. Some are sums, rounded sizes or settings.
 
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: mp.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.32 SOME_EMPTY_FOLDER
+Run from the posted files alone, bell.py stops early. It also reads raw files too large to post.
+
+Raw files not posted
+- ~/repo/arxiv_one_readout/control_run: 6 files. Too large to post here (143 MB).
+- ~/repo/arxiv_one_readout/pairs_repeat: 6 files. Too large to post here (143 MB).
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

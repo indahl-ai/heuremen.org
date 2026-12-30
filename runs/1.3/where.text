@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+32	rerun.text	50	comparisons 32 beyond 2 errors 2
+0.99	b1_out.text	2	21 Oct kingston: turn with ten over turn with one, all eight fitted together 0.994 +- 0.043 | q23 1.007 +- 0.048 | largest change by name q36 -1.60 | chi2 5.2 on 8
+1.00	b1_out.text	4	21 Oct marrakesh: turn with ten over turn with one, all eight fitted together 0.999 +- 0.069 | q23 1.034 +- 0.082 | largest change by name q21 -1.11 | chi2 9.4 on 8

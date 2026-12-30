@@ -9,8 +9,16 @@ What they printed
 - rerun2.text
 - 4.29_bar.text
 
+Helper scripts these call
+- kick_lib.py
+
 Running it
-The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: boto3, kick_lib.
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.45 SOME_EMPTY_FOLDER
+Run from the posted files alone, bar21.py analyze stops early. It also reads working files of ours that are not posted.
+
+Raw files not posted
+- ~/repo/experts/rigetti/kick_test/barrier21: sent.json. A working file of ours.
 
 The finding: https://heuremen.org/findings.html#f-29c05158
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

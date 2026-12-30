@@ -1,0 +1,18 @@
+file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
+~/work/check_m/last_ride/h03/turns.py	4ec018417ffea12464c6244adcda2028bb2963bf752d0c86208addee0122f206	
+~/repo/papers/findings/reruns/1.24_all.txt	87b72753596a70c90071ae15909cd847dc9d83f85a3abe6f3f7a1efd0de0c715	
+~/repo/papers/findings/reruns/1.24_held.txt	31c80e966bb1f860bed0e1133bb56e26cd7b93f480eec3b8640d9561253703d4	
+~/work/second check/butwhat/b13_out.txt	04a2c4a778a13f811253fa15a111d3d63f051689e72f8cc88a6675f034519e2b	
+~/work/second check/butwhat_second/a24_out.txt	1ef9c2c5743e6f17e6415207859ea8de4c1e41ca955054a72bba222ead64ad85	
+~/work/second check/left_out_s1/audit_rms_out.txt	d16a9b23b9ba3f87254ea1e05f252aba70aeb8dd16e4458c845683f4bf2c9d65	
+~/work/second check/turn_loss/audit_out.txt	58ce034dacaa7f1830d8dd897879094c0e3bc56d5e913c905f7fb331523a50a0	
+~/work/check_l/ride/r/58fb37e0.txt	5853066ca3b8e85d024d026a19362439abc12b004d2041246d680ab4527fa6be	
+~/work/second check/butwhat/b13.py	d2d51688edbd655c8f4a961dc32e5b18aee8730223e38e65fdd287ca2d387a50	
+~/work/second check/left_out_s1/audit_rms.py	296fb359eb1760bad2cb356413bec88875123b8b9e82b5f5ba14110342bc5ccc	
+~/work/second check/turn_loss/audit.py	f3123720675b26956766b41a23c866b43f556d2f2f76ab14241fb9d0ce926d10	
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
+~/work/check_m/last_ride/h03/data/control_run/job_ibm_marrakesh.json	bafd555820e44993b67ff6c52d7e82bb523bacb15bd8a393e79c4e694623612d	
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_fez.json	41c265ef33e4677f4f37ba3110cf5d772f0b648b9eba4c39414df89bdfb6204c	
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_kingston.json	2e55bab2a81fd4d86056736d57294a17bee53279197bb8c73379da78caa567a9	
+~/work/check_m/last_ride/h03/data/flipcheck_run2/flipjob_ibm_marrakesh.json	a09f1d49c8b5f8632eaa9868c069283e6e41d40ad7655556f925b847e18c2e67	

@@ -1,0 +1,7 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+93	three_held.text	4	ibm_kingston RVI_ibm_kingston all in 109 of 117 = 0.932 | held out 107 of 114 = 0.939
+81	three_held.text	5	ibm_marrakesh RVI_ibm_marrakesh all in 95 of 117 = 0.812 | held out 90 of 110 = 0.818
+91	three_held.text	6	ibm_pittsburgh RVI_ibm_pittsburgh all in 106 of 117 = 0.906 | held out 103 of 114 = 0.904
+117	three_held.text	3	ibm_fez RVI_ibm_fez all in 108 of 117 = 0.923 | held out 105 of 114 = 0.921
+196	two_pulses_out.text	9	all four: everyone 196 of 198, left out 189 of 190
+198	two_pulses_out.text	9	all four: everyone 196 of 198, left out 189 of 190

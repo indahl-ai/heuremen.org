@@ -1,0 +1,23 @@
+words on the page	where they come from	words in the printout, or the sum
+and marrakesh, 319 of 729 readings	own87_held0.txt	all                    lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dar
+319 of 729 readings shifted by	own87_held0.txt	all                    lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of
+shifted by 3° or more	own87_held0.txt	lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
+positions lets 30 to 152 dark	own87_held0.txt	ws+0          lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
+30 to 152 dark readings through,	own87_held0.txt	ws+1          lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
+it is 36% to 52%	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
+36% to 52% with the	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
+at most 0.7% with it	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
+it was 28 of 81 against	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+28 of 81 against 0 of	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+81 against 0 of 243. Nearly	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+0 of 243. Nearly all	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
+30 to 152 dark readings through,	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+152 of 775 with the patch	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+lit, and 14 of 498 with	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+14 of 498 with it dark,	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+angle alone, 21 of the 1,221	q0far_everyone.txt	dark 1221 at 3 degrees or more 21 past three errors too 3 | bridge qubits 12
+3 of 1,221	own87_held0.txt	3 of 1221 loud
+8 of 112 comparisons	patch_reconcile_out.txt	pairs 112 dark as many or more 8
+in none of 51 with both dark	bridges_out.txt	no pulsed qubit in either patch: 0 of 51 loud
+21 of 105 readings	bridges_out.txt	not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud
+21 of 105 readings	bridges_out.txt	wired to a pulsed qubit: 9 of 39 loud
