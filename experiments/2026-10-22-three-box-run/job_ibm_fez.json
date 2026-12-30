@@ -1,5 +1,5 @@
 {
- "job": "dbd49n424mrc73cknd30",
+ "job": "dbd96jvi0auc7394vk40",
  "chip": "ibm_fez",
  "keyfile": ".ibm_quantum_key",
  "instance": "open-instance",
@@ -1163,6 +1163,6 @@
    0
   ]
  ],
- "fired_utc": "2026-10-22T17:16:12Z",
+ "fired_utc": "2026-10-22T22:50:55Z",
  "plan_sha256": "391e020da05e1874668b4db5d3eb63e415eb99d0bc17848b18b00a2b03b25141"
 }

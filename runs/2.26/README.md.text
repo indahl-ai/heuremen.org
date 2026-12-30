@@ -19,7 +19,7 @@ Helper scripts these call
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.26 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+We ran analyze_threebox.py for both processors from the posted files alone on 30 December 2026 (raw_ibm_fez.npz model_ibm_fez.json, then raw_ibm_marrakesh.npz model_ibm_marrakesh.json). Both printouts are identical to ours.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

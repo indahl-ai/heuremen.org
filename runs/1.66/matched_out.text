@@ -1,0 +1,11 @@
+33 qubits up on both hands in all three jobs, 18 comparisons each
+  q47 +3.5 points, error 0.6, 18 of 18 kept | by job +3.4 +4.1 +2.9
+  q99 +2.5 points, error 0.7, 14 of 18 kept | by job +1.8 +3.0 +2.7
+  q97 +1.7 points, error 0.6, 13 of 18 kept | by job +1.8 +1.3 +2.1
+  q92 +1.4 points, error 0.6, 15 of 18 kept | by job +1.3 +1.1 +1.9
+  q53 +1.1 points, error 0.7, 11 of 18 kept | by job +1.9 +1.0 +0.5
+  q145 -0.2 points, error 0.6, 9 of 18 kept | by job -0.6 -1.2 +1.3
+  q117 -1.2 points, error 0.6, 7 of 18 kept | by job -1.4 +0.1 -2.1
+  q32 -1.2 points, error 0.6, 4 of 18 kept | by job +0.5 -2.0 -2.0
+  q154 -1.6 points, error 0.7, 4 of 18 kept | by job -2.2 -1.9 -0.6
+  more left / less left: 19 14 | spread of the others 0.85 points

@@ -1,0 +1,28 @@
+Run files for finding 1.66: One qubit kept more of its energy while others nearby were being read.
+
+Source: Our data, IBM kingston, 7 October 2026. Run files.
+
+Scripts
+- matched.py
+- shorter.py
+- cut.py
+- matched_2.py
+
+What they printed
+- matched_out.text
+- shorter_out.text
+- matched_out_2.text
+
+Numbers on the page that these files do not print as such: 47, 32. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.66 SOME_EMPTY_FOLDER
+We ran matched.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own printout. shorter.py, cut.py and matched_2.py read the full run files, about 80 MB each, which are too large to post here.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-348f8e7a
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
