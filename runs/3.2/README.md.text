@@ -3,6 +3,7 @@ Run files for finding 3.2: Two outside groups' readout data on fez match our hou
 Source: Data: Zenodo 24404529 and 24408969; our comparison. Run files.
 
 Scripts
+- wo_data.py
 - r3_2.py
 
 What they printed
@@ -18,7 +19,7 @@ Numbers on the page that these files do not print as such: 7. Some are sums, rou
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 3.2 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+Run from the posted files alone, r3_2.py stops. It reads other people's data, which are at https://zenodo.org/records/24404529 and https://zenodo.org/records/24408969.
 
 The finding: https://heuremen.org/findings.html#f-99381b5e
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

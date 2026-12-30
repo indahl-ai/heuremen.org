@@ -8,6 +8,8 @@ Scripts
 - updown_pittsburgh.py
 - updown_marrakesh.py
 - updown_names.py
+- fall.py
+- recount.py
 - updown_names_kingston.py
 - updown_names_marrakesh.py
 
@@ -20,16 +22,20 @@ What they printed
 - updown_kingston_out.text
 - updown_pittsburgh_out.text
 - updown_marrakesh_out.text
+- fall_out.text
+
+Data the reading uses
+- layout_156_family.json
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
-Numbers on the page that these files do not print as such: 100, 35, 79. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 35, 79. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.61 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+Run from the posted files alone, the scripts stop. They read the raw files of our October runs, about 100 MB a run, which are too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

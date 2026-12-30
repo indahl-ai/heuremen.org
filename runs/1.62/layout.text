@@ -2,3 +2,6 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/disco_901/link.py	link.py
 ~/repo/papers/findings/disco_901/links_daily.py	links_daily.py
 ~/repo/papers/findings/disco_901/together.py	together.py
+~/repo/papers/findings/disco_901/fall.py	fall.py
+~/repo/papers/findings/recount_1.59/recount.py	recount.py
+~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	layout_156_family.json

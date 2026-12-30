@@ -3,3 +3,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.59/reviewer/out_fez128.txt	10a31e1f04b95e3126c36f2d119586ce4ccd402ab677a27048ccdead9fa8c059	
 ~/repo/papers/findings/disco_901/dark.py	2156c3663f331317c8a0b9d0608ed73613931d14e187c6dd8a2064b1ab964e1a	
 ~/repo/papers/findings/disco_901/dark_out.txt	b7c29fa891afb386cd9a5fa317b6ddcc6ae48091cb1ea65fff6bfd4bccf3d69a	
+~/repo/papers/findings/disco_901/fall.py	a7489d47a09506ed21456b8bb188ef7aa6d0cc6513ed74092525da404d337a11	
+~/repo/papers/findings/recount_1.59/recount.py	97c74df9100fc58e6259e90ad1dfa876009bb6366e2d642208adcb75878919bd	
+~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	c8b859e6dedeb829bb0e8e8bb9f759d0f8626a84a3d7de1ea691ab7d13b1504b	
+~/repo/papers/findings/disco_901/fall_out.txt	13fd73cde0515d2a2129a51ff74536da4b0e7c1c363bdbfdce08db838f6304e8	

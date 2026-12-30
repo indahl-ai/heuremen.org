@@ -10,6 +10,10 @@ What they printed
 - results_keystone_ibm_marrakesh.text
 - key_kingston_0.text
 
+Data the reading uses
+- committed_kicks_ibm_kingston.json
+- fresh_kicks_ibm_kingston.json
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
@@ -17,7 +21,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.20 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+We ran worked_out.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own printout.
 
 The finding: https://heuremen.org/findings.html#f-bdba03b7
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

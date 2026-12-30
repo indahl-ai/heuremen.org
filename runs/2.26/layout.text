@@ -1,3 +1,8 @@
 where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/threebox_run/analyze_threebox.py	analyze_threebox.py
 ~/repo/arxiv_one_readout/threebox_run/tb_common.py	tb_common.py
+~/repo/arxiv_one_readout/three_box_run/raw_ibm_fez.npz	experiments/2026-10-22-three-box-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/three_box_run/raw_split_ibm_fez.npz	experiments/2026-10-22-three-box-run/raw_split_ibm_fez.npz
+~/repo/arxiv_one_readout/three_box_run/raw_split_ibm_marrakesh.npz	experiments/2026-10-22-three-box-run/raw_split_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/three_box_run/model_ibm_fez.json	experiments/2026-10-22-three-box-run/model_ibm_fez.json
+~/repo/arxiv_one_readout/three_box_run/model_ibm_marrakesh.json	experiments/2026-10-22-three-box-run/model_ibm_marrakesh.json

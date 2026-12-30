@@ -1,0 +1,98 @@
+readings 1379, reach rows too faint to read 25
+LOUD 298 QUIET 881 between 200
+
+TEST 1, hidden pattern: 242 rows, 63 seats
+  all chips              a suspect lit: 163 rows, middle 3.4, loud 94 | every suspect dark: 79 rows, middle 0.9, loud 20 | gap +2.6, dealt as big 0.0004
+  fez                    a suspect lit: 45 rows, middle 1.2, loud 21 | every suspect dark: 19 rows, middle 0.6, loud 2 | gap +0.7, dealt as big 0.3727
+  kingston               a suspect lit: 56 rows, middle 3.9, loud 34 | every suspect dark: 30 rows, middle 0.7, loud 6 | gap +3.1, dealt as big 0.0038
+  marrakesh              a suspect lit: 62 rows, middle 4.2, loud 39 | every suspect dark: 30 rows, middle 1.2, loud 12 | gap +3.0, dealt as big 0.0380
+  without 5 biggest      a suspect lit: 158 rows, middle 3.4, loud 89 | every suspect dark: 79 rows, middle 0.9, loud 20 | gap +2.5, dealt as big 0.0010
+  balls only             a suspect lit: 107 rows, middle 3.6, loud 67 | every suspect dark: 57 rows, middle 0.4, loud 11 | gap +3.2, dealt as big 0.0004
+  without seen names     a suspect lit: 139 rows, middle 3.4, loud 80 | every suspect dark: 73 rows, middle 1.0, loud 20 | gap +2.4, dealt as big 0.0020
+  PLANT ONE CULPRIT  dealt under .05 in 200 of 200 worlds, middle gap +1.4
+  PLANT HABIT        dealt under .05 in 0 of 200 worlds, middle gap -1.4
+
+NAMES: suspects from all four patterns, loud on two or more chips
+  q3   k: loud in [0], q4 q22 | m: loud in [0], q4 q22
+  q5   f: loud in [0], q4 q7 q25 | k: loud in [0], q4 q7 q25 | m: loud in [0], q4 q7 q25
+  q8   k: loud in [2], q28 q29 | m: loud in [2], q28 q29
+  q9   k: loud in [0, 2], NOBODY ALONE | m: loud in [0, 2], NOBODY ALONE
+  q12  f: loud in [0], q11 q14 q32 | k: loud in [0], q11 q14 q32 | m: loud in [0, 2], NOBODY ALONE
+  q13  f: loud in [2], q33 | k: loud in [0, 2], NOBODY ALONE | m: loud in [0, 2], NOBODY ALONE
+  q15  k: loud in [0], q14 q35 | m: loud in [0], q14 q35
+  q16  f: loud in [0], q4 q22 q25 | k: loud in [0], q4 q22 q25 | m: loud in [0], q4 q22 q25
+  q19  f: loud in [0], q14 q35 | m: loud in [0, 2], NOBODY ALONE
+  q20  k: loud in [0], q0 q22 | m: loud in [0], q0 q22
+  q21  k: loud in [0], q0 q22 q42 | m: loud in [0], q0 q22 q42
+  q23  k: loud in [0], q4 q22 q25 q42 | m: loud in [0], q4 q22 q25 q42
+  q27  f: loud in [0], q7 q25 | k: loud in [0], q7 q25 | m: loud in [0], q7 q25
+  q30  k: loud in [2], q28 q29 q38 | m: loud in [0, 2], q38
+  q31  k: loud in [2], q29 q33 q38 q39 | m: loud in [0, 2], q38
+  q32  f: loud in [2], q33 q39 | m: loud in [2], q33 q39
+  q33  f: loud in [0], q14 q32 q35 | k: loud in [0], q14 q32 q35 | m: loud in [0], q14 q32 q35
+  q34  f: loud in [0, 2], NOBODY ALONE | k: loud in [2], q33 q39 q54 q55 | m: loud in [2], q33 q39 q54 q55
+  q35  f: loud in [2], q33 q39 q54 q55 | k: loud in [2], q33 q39 q54 q55 | m: loud in [2], q33 q39 q54 q55
+  q36  f: loud in [0], q22 q42 | k: loud in [0], q22 q42 | m: loud in [0], q22 q42
+  q40  f: loud in [0], q42 q60 | k: loud in [0], q42 q60 | m: loud in [0], q42 q60
+  q41  k: loud in [0], q22 q42 q60 | m: loud in [0], q22 q42 q60
+  q43  k: loud in [0, 1], q63 | m: loud in [0, 1], q63
+  q44  f: loud in [1, 2], q65 | k: loud in [1, 2], q65 | m: loud in [1, 2], q65
+  q45  f: loud in [2], q47 q65 | k: loud in [0, 2, 3], q66 | m: loud in [0, 2, 3], q66
+  q46  f: loud in [2, 3], q57 q67 | k: loud in [2, 3], q57 q66 q67 | m: loud in [2, 3], q57 q66 q67
+  q48  f: loud in [3], q57 q67 q68 q69 | k: loud in [3], q57 q67 q68 q69
+  q49  k: loud in [3], q57 q58 q68 q69 | m: loud in [3], q57 q58 q68 q69
+  q50  f: loud in [3], q58 q69 q71 | k: loud in [0, 3], q70 | m: loud in [3], q58 q69 q71
+  q51  k: loud in [3], q58 q71 q72 | m: loud in [3], q58 q71 q72
+  q53  f: loud in [3], q58 q72 q73 q74 | k: loud in [3], q58 q72 q73 q74 | m: loud in [3], q58 q72 q73 q74
+  q54  f: loud in [1, 3], q73 q74 | m: loud in [1], q52 q73 q75
+  q55  k: loud in [0, 1, 3], q74 | m: loud in [1, 3], q74
+  q56  f: loud in [0], q42 | k: loud in [0], q42 | m: loud in [0], q42 q63
+  q57  k: loud in [0], q47 q66 | m: loud in [0], q47 q66
+  q58  f: loud in [0], q53 q70 | k: loud in [0], q53 q70
+  q59  f: loud in [0, 1, 3], q74 | k: loud in [0, 1, 3], q74
+  q61  f: loud in [0, 1], q63 | k: loud in [0, 1], q63 | m: loud in [1], q63
+  q62  f: loud in [0], q42 q60 q82 | m: loud in [0], q42 q60 q82
+  q64  k: loud in [3], q77 q84 | m: loud in [2, 3], NOBODY ALONE
+  q65  k: loud in [3], q57 q66 q67 q77 q84 q85 q86 | m: loud in [3], q57 q66 q67 q77 q84 q85 q86
+  q73  k: loud in [0], q53 q74 q92 | m: loud in [0], q53 q74 q92
+  q76  f: loud in [0], q60 q82 | k: loud in [0], q60 q82 | m: loud in [0], q60 q82
+  q77  k: loud in [2], q65 q66 q67 q87 | m: loud in [0, 2], q66
+  q80  k: loud in [0], q60 q82 q100 | m: loud in [0], q60 q82 q100
+  q84  k: loud in [0, 1], q63 q85 | m: loud in [1], q63 q64 q65 q77 q85 q86
+  q85  k: loud in [2], q65 q66 q87 | m: loud in [2], q65 q66 q87
+  q86  f: loud in [0], q85 q97 | k: loud in [0], q85 q97 | m: loud in [0], q85 q97
+  q87  k: loud in [0], q66 q85 q89 q97 | m: loud in [0], q66 q85 q89 q97
+  q88  k: loud in [0], q89 q97 | m: loud in [0], q89 q97
+  q91  k: loud in [0], q70 q89 q92 q111 | m: loud in [0], q70 q89 q92 q111
+  q93  k: loud in [0], q74 q92 q99 | m: loud in [0], q74 q92 q99
+  q95  f: loud in [1], q75 q79 q93 | k: loud in [1], q74 q75 q79 q93 | m: loud in [1], q74 q75 q79 q93
+  q96  f: loud in [0], q82 q103 | k: loud in [0], q82 q103 | m: loud in [0], q82 q85 q103
+  q101 f: loud in [0], q82 q100 q103 q120 | k: loud in [0], q82 q100 q103 q120 | m: loud in [0], q82 q100 q103 q120
+  q104 k: loud in [0], q85 q103 q117 q123 | m: loud in [0, 1, 3], q85
+  q105 f: loud in [0, 1, 3], q85 q97 | k: loud in [0, 1, 3], q85 q97 | m: loud in [0, 1, 3], q85 q97
+  q106 k: loud in [0, 1], q85 q97 | m: loud in [0, 1], q85 q97
+  q107 k: loud in [0], q97 q117 | m: loud in [2], q87 q88
+  q109 f: loud in [0, 1, 2], q89 | k: loud in [0, 1, 2], q89 | m: loud in [0, 1, 2], q89
+  q110 f: loud in [1], q90 q91 q98 | m: loud in [1], q90 q91 q98
+  q111 k: loud in [1, 2], q90 q91 q92 | m: loud in [1, 2], q90 q91 q92
+  q112 f: loud in [0], q111 q119 | k: loud in [0, 1, 2], q92 | m: loud in [0, 1, 2], q92
+  q113 f: loud in [1, 2], q93 | m: loud in [1, 2], q92 q93
+  q114 f: loud in [0], q99 q119 q135 | k: loud in [0], q99 q119 q135 | m: loud in [0], q99 q119 q135
+  q115 f: loud in [2, 3], q94 q95 | k: loud in [0, 2, 3], NOBODY ALONE | m: loud in [0, 2, 3], NOBODY ALONE
+  q117 k: loud in [3], q106 q107 | m: loud in [1, 3], q107
+  q119 f: loud in [3], q111 q112 q113 q114 | k: loud in [3], q111 q112 q113 q114 | m: loud in [3], q111 q112 q113 q114
+  q125 f: loud in [0], q117 q123 q137 q145 | k: loud in [0], q117 q123 q137 q145 | m: loud in [0], q117 q123 q137 q145
+  q126 f: loud in [0], q117 q137 q145 | k: loud in [0], q117 q137 q145
+  q128 k: loud in [0], q129 q137 q149 | m: loud in [0], q129 q137 q149
+  q131 f: loud in [0], q119 q129 q138 | k: loud in [0], q111 q119 q129 q138 | m: loud in [0], q119 q129 q138
+  q133 k: loud in [0], q119 q135 q138 q154 | m: loud in [0], q119 q135 q138 q154
+  q139 f: loud in [0], q135 q154 | k: loud in [0], q135 q154 | m: loud in [0], q135 q154
+  q141 f: loud in [0], q120 q142 | k: loud in [0], q120 q142 | m: loud in [0], q120 q142
+  q143 k: loud in [0], q123 q142 q145 | m: loud in [0], q123 q142 q145
+  q146 f: loud in [0], q137 q145 | k: loud in [0], q137 q145
+  q147 f: loud in [0], q137 q145 q149 | k: loud in [0], q137 q145 q149 | m: loud in [0], q137 q145 q149
+  q151 f: loud in [0], q138 q149 | k: loud in [0], q138 q149 | m: loud in [0], q138 q149
+  q153 k: loud in [0], q138 q154 | m: loud in [0], q138 q154
+
+seat and chip cases with nobody alone to blame: 10
+TEST 2, skipped seat: suspects 35 of 427, cleared candidates of the same seats 7 of 246

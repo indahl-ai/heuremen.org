@@ -6,11 +6,17 @@ Scripts
 - link.py
 - links_daily.py
 - together.py
+- fall.py
+- recount.py
 
 What they printed
 - link_out.text
 - links_daily_out.text
 - together_out.text
+- fall_out.text
+
+Data the reading uses
+- layout_156_family.json
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -18,7 +24,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.62 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+Run from the posted files alone, the scripts stop. They read the raw files of our October runs, about 100 MB a run, which are too large to post here.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

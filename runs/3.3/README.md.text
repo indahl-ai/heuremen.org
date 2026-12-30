@@ -3,6 +3,7 @@ Run files for finding 3.3: A separate group measured how a neighbor's state shif
 Source: Zenodo 24460300; our analysis. Run files.
 
 Scripts
+- vicari_jazz.py
 - r3_3.py
 
 What they printed
@@ -16,7 +17,7 @@ Numbers on the page that these files do not print as such: 0.1. Some are sums, r
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 3.3 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+Run from the posted files alone, r3_3.py stops. It reads other people's data, which are at https://zenodo.org/records/24460300.
 
 The finding: https://heuremen.org/findings.html#f-52d6098d
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -28,7 +28,7 @@ We once held some qubits back for later tests. These printouts leave them out or
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.2 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+We ran b11.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own printout. two_pulses.py stops: it calls bell.py, a script of ours that is not posted.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

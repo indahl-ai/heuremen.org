@@ -2,3 +2,9 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/magnet8/inside.py	inside.py
 ~/work/second check/flip_blind/flips.py	flips.py
 ~/work/second check/flip_blind/causes.py	causes.py
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/repo/heuremen.org/experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz

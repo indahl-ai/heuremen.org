@@ -1,5 +1,15 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/work/check_f/last_ride/ll88/overlap.py	ef08a24fb5905c29b9c30857af2efd754fac3679c1bc0f1618f90b7e653d5789	
 ~/work/check_f/last_ride/ll88/overlap_out.txt	e60eac79c29adec1dd3eab7339e5ed7ed54050b7d16105212794dd4a01adb9dc	
+~/work/check_f/last_ride/ll88/signs.py	6a0b69f214e0cc18954721cc3a3fed56dff8120a507ee45060ff09fc153c3649	
+~/work/seat/field/patch.py	3282fe4fcbf03e0894bb4158f0a4ccd50e7029b61abd3c25d734611aa3870ab4	
+~/work/seat/field/suspects.py	68414a80b36f4250b6ede22501a5cc262c6963574966108ab1dc388504dc719f	
+~/work/check_f/logic/held.py	4409d91cd6f7883dce32eeda4f51a582d0a32084720bf0c14558f8ffd83c489f	
+~/work/seat/field/lineup.py	39d9bde4e1dc4adb692b2c633868999107cbfaf3c0546cf2b8d2c4e44d8c0fe2	
+~/work/seat/field/dots.py	bb92b6b6a0b69f4db6c8d448d884a6eec9b89a1b19687d25d82c9f78130e3471	
 ~/work/second check/butwhat/b1_5_out.txt	5295b135d4dd094986a3998997dcdb5d058e4919e8bf0a2e02c7c4aa1e1cc656	
+~/work/check_f/last_ride/ll88/signs_out.txt	a17fa18269d3df1916c3e31d28db4d5019c9c8fb54b5810c5cbdcf8e472e92b7	
+~/work/seat/field/patch_out.txt	ed593b6c085af9f21128e4d3cc1f955c1ba65ff410f54bc136ea0aca9f6e6314	
+~/work/seat/field/suspects_out.txt	8c67968ad9e26cf6e2950aecb42b5cd86421531c36918d50b1222b5df9e83a37	
+~/work/seat/field/lineup_out.txt	330d15c5870da23078bba26d351c21c943a86391fdec511736a1218154b617e9	
 ~/work/second check/butwhat/b1_5.py	5dcbde6c3a45ced7d866638691cf19870ae8c6935af9145347421d6f280ec85c	
