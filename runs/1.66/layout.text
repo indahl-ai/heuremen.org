@@ -1,8 +1,11 @@
 where the scripts look for it	where it is
 ~/work/seat/q47/matched.py	matched.py
 ~/work/seat/q47/shorter.py	shorter.py
+~/work/seat/q47/others.py	others.py
+~/work/second check/late_dip/ladder.py	ladder.py
 ~/work/seat/q47/cut.py	cut.py
 ~/work/second check/late_dip/matched.py	matched_2.py
+~/work/second check/late_dip/repeat3.py	repeat3.py
 ~/work/seat/q47/data/run1191_final.npz	runs/raw/run1191_final.npz
 ~/work/seat/q47/data/run1192_final.npz	runs/raw/run1192_final.npz
 ~/work/seat/q47/data/run1193_final.npz	runs/raw/run1193_final.npz
