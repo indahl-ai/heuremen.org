@@ -22,6 +22,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran daily_first_leg.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+Two printouts of one reading
+daily_first_leg_out.text is from an earlier version of the script and rerun.text is from the one posted here. Two figures differ by 0.0001: 0.9925 against 0.9924 on kingston, and the top of the marrakesh range, 0.9936 against 0.9937. The page rounds to 0.992 and 0.993.
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
