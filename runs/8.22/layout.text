@@ -8,3 +8,5 @@ where the scripts look for it	where it is
 ~/work/second check/gx2004/plant3.py	plant3.py
 ~/work/second check/gx2004/flicker_after.py	flicker_after.py
 ~/work/second check/gx2004/load_xmm.py	load_xmm.py
+~/work/second check/gx339/data/gx_half_seconds.npz	gx_half_seconds.npz
+~/work/second check/gx339/data/ir_half_seconds.npz	ir_half_seconds.npz

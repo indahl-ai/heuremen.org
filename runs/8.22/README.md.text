@@ -22,6 +22,10 @@ What they printed
 - plant3_both_out.text
 - gx_tie_out.text
 
+Data the reading uses
+- gx_half_seconds.npz
+- ir_half_seconds.npz
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
@@ -30,7 +34,7 @@ Numbers on the page that these files do not print as such: 210, 360. Some are su
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.22 SOME_EMPTY_FOLDER
-Run from the posted files alone, the scripts stop. They need gx_half_seconds.npz and ir_half_seconds.npz, our half-second counts from public telescope data, which are not posted yet.
+We ran gx_tie.py, gx_together.py, gx_two_lights.py and gx_second_ruler.py from the posted files alone on 30 December 2026. Every number they printed is the same as in our own printouts. The other scripts read telescope files that are not posted here.
 
 The finding: https://heuremen.org/findings.html#f-444852ee
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
