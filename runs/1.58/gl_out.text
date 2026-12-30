@@ -1,0 +1,40 @@
+KG1 baseline closure max |1-(P0+P1+P2)| = 0.00000 (gate <= 2e-4) PASS
+KG2 injected q37 dP2 at first moment (m=2): 0.891 [0.890, 0.892] (TREATED states, gate lower > 0.3) PASS
+MIXED-10 (the plan first reading, labelled mixed; KG2 on 10 states FAILED: 0.447 [0.180, 0.713]); TREATED n=5, CONTROL n=5 (baseline q37 P1 first point > 0.5)
+KG3 control states R2 mid: +0.0132 [+0.0022, +0.0307] CANNOT_TELL STRADDLES_EDGE  (gate: no ABOVE/BELOW)
+KG3 control states R2 late: +0.0209 [+0.0099, +0.0288] CANNOT_TELL STRADDLES_EDGE  (gate: no ABOVE/BELOW)
+KG3 control states R4 mid: -0.0000 [-0.0000, +0.0000] CONSISTENT   (gate: no ABOVE/BELOW)
+KG3 control states R4 late: -0.0000 [-0.0000, +0.0000] CONSISTENT   (gate: no ABOVE/BELOW)
+MIXED-10 R3 mid: -0.0000 [-0.0000, -0.0000] CONSISTENT 
+MIXED-10 R3 late: +0.0000 [-0.0000, +0.0000] CONSISTENT 
+MIXED-10 R4 mid: +0.0000 [-0.0000, +0.0000] CONSISTENT 
+MIXED-10 R4 late: -0.0000 [-0.0000, +0.0000] CONSISTENT 
+MIXED-10 R2 mid: +0.1012 [+0.0451, +0.1560] ABOVE 
+MIXED-10 R2 late: +0.0614 [+0.0349, +0.0888] ABOVE 
+tau(T1-alone) = 10.42 us; 13 moments ~ 1 cycle ~ 1 us (paper, approximate); n = 5 treated initial states (paired); windows early m<=40 (cycles 0-3), mid 53-131 (4-10), late >=144 (11-30)
+READ  window   est [l, u] (seed1)   outcome(seed1) | outcome(seed2) | could-tell n_needed (units=states, in hand 5 treated states)
+R3 early -0.0000 [-0.0000, +0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M1 dark   q37 closure deficit
+R3 mid   -0.0000 [-0.0000, +0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M1 dark   q37 closure deficit
+R3 late  -0.0000 [-0.0000, -0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M1 dark   q37 closure deficit
+R4 early -0.0000 [-0.0000, +0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M2 dark   other 16 qubits closure deficit
+R4 mid   +0.0000 [+0.0000, +0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M2 dark   other 16 qubits closure deficit
+R4 late  +0.0000 [-0.0000, +0.0000] s=0.01  CONSISTENT | CONSISTENT | n_needed -   M2 dark   other 16 qubits closure deficit
+R1 early -0.1337 [-0.1469, -0.1202] s=0.05  BELOW | BELOW | n_needed -   M1 light  q37 own dP2 minus T1-alone
+R1 mid   -0.2581 [-0.2634, -0.2528] s=0.05  BELOW | BELOW | n_needed -   M1 light  q37 own dP2 minus T1-alone
+R1 late  -0.1171 [-0.1186, -0.1156] s=0.05  BELOW | BELOW | n_needed -   M1 light  q37 own dP2 minus T1-alone
+R2 early +0.0967 [+0.0858, +0.1076] s=0.02  ABOVE | ABOVE | n_needed -   M2 light  patch excess |2> off q37
+R2 mid   +0.1892 [+0.1807, +0.2011] s=0.02  ABOVE | ABOVE | n_needed -   M2 light  patch excess |2> off q37
+R2 late  +0.1020 [+0.0883, +0.1117] s=0.02  ABOVE | ABOVE | n_needed -   M2 light  patch excess |2> off q37
+R5 early -0.0390 [-0.0461, -0.0318] s=0.05  CONSISTENT | CONSISTENT | n_needed -   inventory dP2 (17 qubits) minus T1-alone
+R5 mid   -0.0702 [-0.0798, -0.0586] s=0.05  BELOW | BELOW | n_needed -   inventory dP2 (17 qubits) minus T1-alone
+R5 late  -0.0155 [-0.0289, -0.0057] s=0.05  CONSISTENT | CONSISTENT | n_needed -   inventory dP2 (17 qubits) minus T1-alone
+ALL-17 books deficit early -0.0000 [-0.0000, +0.0000] -> CONSISTENT
+ALL-17 books deficit mid   +0.0000 [+0.0000, +0.0000] -> CONSISTENT
+ALL-17 books deficit late  +0.0000 [-0.0000, +0.0000] -> CONSISTENT
+Top-5 receivers by mean dP2 over m>=53 (RANKED AFTER THE DATA, post hoc; 16 qubits read, ~0.8 false rows expected at 5%):
+  q57 +0.02547 [+0.02397, +0.02713] s=0.005 ABOVE 
+  q48 +0.02452 [+0.02415, +0.02484] s=0.005 ABOVE 
+  q47 +0.01731 [+0.01495, +0.01929] s=0.005 ABOVE 
+  q36 +0.01212 [+0.00910, +0.01557] s=0.005 ABOVE 
+  q35 +0.00821 [+0.00704, +0.00951] s=0.005 ABOVE 
+R2 mean by moment (cycle): [(2, np.float64(0.0024)), (14, np.float64(0.0862)), (27, np.float64(0.1388)), (40, np.float64(0.1595)), (53, np.float64(0.1863)), (66, np.float64(0.1889)), (79, np.float64(0.1944)), (92, np.float64(0.1922)), (105, np.float64(0.1945)), (118, np.float64(0.1862)), (131, np.float64(0.1815)), (144, np.float64(0.1693))]

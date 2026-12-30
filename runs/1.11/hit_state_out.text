@@ -1,0 +1,21 @@
+aachen 1011 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.642, 0.587, 0.565, 0.554])} | energy arm first pulse 0.988
+aachen 1091 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.057, 0.058, 0.051, 0.012])} | energy arm first pulse 0.951
+aachen 1092 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.057, 0.044, 0.046, 0.014])} | energy arm first pulse 0.947
+boston 431 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.003, 0.003, 0.003, 0.004])} | energy arm first pulse 0.989
+boston 432 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.002, 0.003, 0.003, 0.003])} | energy arm first pulse 0.987
+boston 433 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.002, 0.003, 0.003, 0.004])} | energy arm first pulse 0.989
+fez 1081 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.008, 0.006, 0.006, 0.008])} | energy arm first pulse 0.978
+fez 1082 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.009, 0.008, 0.009, 0.008])} | energy arm first pulse 0.959
+fez 1083 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.007, 0.01, 0.007, 0.007])} | energy arm first pulse 0.957
+kingston 1051 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K16|X': (17, [0.006, 0.006, 0.007, 0.008]), 'K9|X': (10, [0.007, 0.009, 0.008, 0.008])} | energy arm first pulse 0.983
+kingston 1052 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K16|X': (17, [0.006, 0.008, 0.007, 0.006]), 'K9|X': (10, [0.008, 0.007, 0.007, 0.009])} | energy arm first pulse 0.982
+kingston 1053 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K16|X': (17, [0.009, 0.006, 0.007, 0.009]), 'K9|X': (10, [0.008, 0.009, 0.009, 0.008])} | energy arm first pulse 0.982
+marrakesh 1121 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.009, 0.01, 0.009, 0.011])} | energy arm first pulse 0.975
+marrakesh 1122 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.01, 0.01, 0.01, 0.01])} | energy arm first pulse 0.97
+marrakesh 1123 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.01, 0.013, 0.014, 0.014])} | energy arm first pulse 0.975
+phoenix 541 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.003, 0.003, 0.003, 0.004])} | energy arm first pulse 0.988
+phoenix 542 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.003, 0.003, 0.003, 0.004])} | energy arm first pulse 0.988
+phoenix 543 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.003, 0.004, 0.004, 0.004])} | energy arm first pulse 0.987
+pittsburgh 1001 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K9|X': (10, [0.801, 0.724, 0.693, 0.682])} | energy arm first pulse 0.991
+pittsburgh 1021 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K16|X': (17, [0.005, 0.008, 0.008, 0.008]), 'K9|X': (10, [0.006, 0.007, 0.007, 0.008])} | energy arm first pulse 0.992
+pittsburgh 1022 hit qubits reading 1 in neighbour arms [first, middle, next-to-last, last register] {'K16|X': (17, [0.004, 0.003, 0.003, 0.004]), 'K9|X': (10, [0.004, 0.004, 0.004, 0.004])} | energy arm first pulse 0.987

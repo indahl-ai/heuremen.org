@@ -1,0 +1,24 @@
+Run files for finding 2.18: The phase shift follows the number of pulses, not the time between them.
+
+Source: Our data, IBM fez, one run. Run files.
+
+Scripts
+- analyze_hebrew.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- hebrew_out.text
+- second_check.text
+
+Numbers on the page that these files do not print as such: 3.8. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-48fcdb92
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

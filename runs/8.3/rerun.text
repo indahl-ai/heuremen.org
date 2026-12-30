@@ -1,0 +1,22 @@
+figure against the paper's printed AMI rows: 5 rows matched, value over flux constant to x1.002
+== RISE: 58 radio epochs, MJD 58189.1 to 58302.0
+  RISE BAT track               lag  +1.0 d [+0.5, +3.1] -> AFTER | best track: power 0.7, floor 0.01, smear 0 d
+  RISE BAT iccf                lag  +1.2 d interval not proven -> no call | peak correlation 0.78
+      chance: unlinked drifting curves (width 0.8, time 150 d) reach that correlation in 0.103 of 2,000 draws, seed 1
+      chance: unlinked drifting curves (width 0.8, time 150 d) reach that correlation in 0.116 of 2,000 draws, seed 2
+  RISE XRT track               lag  +1.4 d [+0.6, +8.6] -> AFTER | best track: power 0.7, floor 0.01, smear 0 d
+  RISE late BAT track          lag  +0.8 d [-2.4, +5.9] -> CANNOT_TELL | best track: power 0.4, floor 0.01, smear 0 d
+  CALL RISE: CANNOT_TELL (choices disagree: AFTER, unproven, AFTER, CANNOT_TELL) | choices voting: 3 of 4
+  width of the track x1.25 | off the track by more than 3 widths, kept: none
+== RETURN: 23 radio epochs, MJD 58385.7 to 58407.9
+  RETURN BAT track             lag  +7.4 d [+4.5, +12.2] -> AFTER | best track: power 1.4, floor 0.01, smear 3 d
+  RETURN BAT iccf              lag  +7.0 d [+4.1, +9.8] -> AFTER | peak correlation 0.93
+      chance: unlinked drifting curves (width 0.4, time 15 d) reach that correlation in 0.093 of 2,000 draws, seed 1
+      chance: unlinked drifting curves (width 0.4, time 15 d) reach that correlation in 0.076 of 2,000 draws, seed 2
+  RETURN XRT track             lag +14.6 d [-19.4, +19.8] -> unreadable, runs off the lag range | best track: power 0.4, floor 0.40, smear 0 d
+  RETURN late BAT track        lag  +7.2 d [-4.4, +12.7] -> CANNOT_TELL | best track: power 1.4, floor 0.40, smear 0 d
+  CALL RETURN: CANNOT_TELL (choices disagree: AFTER, AFTER, unreadable, runs off the lag range, CANNOT_TELL) | choices voting: 3 of 4
+  width of the track x1.29 | off the track by more than 3 widths, kept: none
+ONE DELAY OR TWO: RETURN minus RISE +6.4 d [+3.1, +11.2] -> DIFFERENT
+BETWEEN THE STRETCHES, described: brightest radio day MJD 58305.91, x1.8 the epoch before; the X-ray fell through half its height on MJD 58305.5
+UPPER LIMITS kept apart: MJD 58316.0

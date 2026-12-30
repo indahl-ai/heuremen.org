@@ -1,0 +1,28 @@
+Run files for finding 2.4: After eight pulses, neighbors keep about 99% of an equal wait, week after week.
+
+Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026. Run files.
+
+Scripts
+- own54.py
+- c48.py
+
+What they printed
+- rerun2.text
+- second_check_2.text
+- c48_out.text
+- own54_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 96, 97. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-4e4aa69d
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,23 @@
+Run files for finding 1.39: The shift follows the design of the processor, and the loss follows the individual chip.
+
+Source: Our data, IBM kingston and marrakesh, daily runs, November and December 2026. Run files.
+
+Scripts
+- cross_chip.py
+
+What they printed
+- rerun.text
+- second_check.text
+- f78_out.text
+
+Numbers on the page that these files do not print as such: 24, 0.59, 0.54, 0.18, 0.21. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: ibm_records, st.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-604a662e
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

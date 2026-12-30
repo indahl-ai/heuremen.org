@@ -1,0 +1,23 @@
+Run files for finding 8.2: GX 339-4 gives up its infrared light at one flicker rate and takes it back at a slower one.
+
+Source: Our analysis of public RXTE X-ray data and published infrared dates, outbursts of 2002 to 2011. Run files.
+
+Scripts
+- ah46_drift.py
+- ah46_both_marks.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- ah46_both_marks_out.text
+- second_check.text
+- ah46_drift_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-ac565518
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

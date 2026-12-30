@@ -1,0 +1,27 @@
+Run files for finding 2.27: The big losses beside a pulse are not read back from the neighbors, with one exception.
+
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Run files.
+
+Scripts
+- f591.py
+
+What they printed
+- rerun.text
+- b4_everyone.text
+- f591_everyone.text
+- f591_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 0.36, 0.25, 45. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-60fecda9
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

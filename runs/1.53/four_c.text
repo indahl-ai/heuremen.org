@@ -1,0 +1,13 @@
+same count, wider error (1 over root shots, as the page used)
+fez page rule | every link: 32 of 88 | links with both lifetimes on record: 32 of 88
+fez 13 held out | every link: 32 of 87 | links with both lifetimes on record: 32 of 87
+kingston page rule | every link: 53 of 88 | links with both lifetimes on record: 53 of 87
+kingston 13 held out | every link: 53 of 87 | links with both lifetimes on record: 53 of 86
+marrakesh page rule | every link: 21 of 86 | links with both lifetimes on record: 21 of 83
+marrakesh 13 held out | every link: 20 of 82 | links with both lifetimes on record: 20 of 79
+
+called pairs where BOTH qubits turned by over 2 errors on their own
+  kingston q3 -10.1 (1.1), q16 -4.7 (1.1), sum -14.8
+  kingston q20 -14.5 (2.7), q21 -17.0 (1.1), sum -31.5
+  marrakesh q3 -9.9 (1.1), q16 -3.8 (1.4), sum -13.8
+  marrakesh q20 -18.5 (1.7), q21 -14.0 (1.5), sum -32.6

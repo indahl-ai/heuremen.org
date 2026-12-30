@@ -1,0 +1,4 @@
+second check, second check. rerun: predicted .738 .640 .558, seen .740 .640 .554, three runs. Follows
+FILE ~/work/second check/second/rr/energy.txt c89c9a75f5c43850
+kingston   train  33 runs  3 qubits 20 | fall/pulse 0.0172 rise/pulse 0.0000 | N=16: predicted 0.738 seen 0.740 (off -0.008, range -0.009 to +0.013)  N=24: predicted 0.640 seen 0.640 (off -0.006, range -0.022 to +0.015)  N=32: predicted 0.558 seen 0.554 (off -0.003, range -0.023 to +0.013)
+

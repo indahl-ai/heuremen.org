@@ -1,0 +1,21 @@
+Run files for finding 3.2: Two outside groups' readout data on fez match our hourly checks.
+
+Source: Data: Zenodo 24404529 and 24408969; our comparison. Run files.
+
+Scripts
+- r3_2.py
+
+What they printed
+- r3_2_out.text
+- 8.1_e18.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 7. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: dt, wo_data.
+
+The finding: https://heuremen.org/findings.html#f-99381b5e
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

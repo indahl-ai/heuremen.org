@@ -1,0 +1,6 @@
+fez       same day, 2 -> 4 pulses:  one law 0.050 [0.045, 0.057] | light does nothing 0.299 [0.269, 0.325] | does not compound 0.149 [0.124, 0.166] | floor 0.044 [0.036, 0.05]
+          next day, 2 pulses on 21 Oct -> 4 pulses on 22 Oct: one law 0.037 [0.029, 0.05] | light does nothing 0.297 | pairs 41
+kingston  same day, 2 -> 4 pulses:  one law 0.042 [0.037, 0.046] | light does nothing 0.793 [0.679, 0.882] | does not compound 0.403 [0.335, 0.449] | floor 0.028 [0.022, 0.033]
+          next day, 2 pulses on 21 Oct -> 4 pulses on 22 Oct: one law 0.036 [0.025, 0.042] | light does nothing 0.800 | pairs 41
+marrakesh same day, 2 -> 4 pulses:  one law 0.065 [0.052, 0.075] | light does nothing 0.640 [0.541, 0.727] | does not compound 0.296 [0.271, 0.35] | floor 0.059 [0.048, 0.073]
+          next day, 2 pulses on 21 Oct -> 4 pulses on 22 Oct: one law 0.061 [0.044, 0.068] | light does nothing 0.651 | pairs 38

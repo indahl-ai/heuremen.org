@@ -1,0 +1,21 @@
+run 901  job db5ukk4lf4us73c4j3gg  waits [0, 10, 20, 30, 60, 120, 240] us  readouts [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128]
+run 902  job db5vhnamb58s738b2n50  waits [0, 10, 20, 30, 60, 120, 240] us  readouts [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128]
+run 903  job db5vk14vf2bc73d0fs80  waits [0, 10, 20, 30, 60, 120, 240] us  readouts [1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128]
+length of one readout from the dark-patch clocks in these jobs: 1.684 us [0.876, 1.698], 12 clocks, rates -104.0 to +9.9 deg/us
+neighbors: q0 q4 q7 q11 q14 q22 q25 q32 q35 q38 q42 q47 q53 q60 q63 q66 q70 q74 q82 q85 q89 q92 q97 q99 q100 q103 q111 q117 q119 q120 q123 q129 q135 q137 q138 q142 q145 q149 q154
+q84, q86, q144 among them: none
+links to the nearest read qubit: {2: 29, 3: 6, 5: 4}
+largest single neighbors: q99 +16%, q70 -7%, q38 -3%, q117 -3%
+one readout = 1.660 us (stated), points from 8 us, seed  3: 39 neighbors +0.1% [-0.7, +1.1]  lifetime waiting 119 us, beside readouts 119 us
+one readout = 1.660 us (stated), points from 8 us, seed 11: 39 neighbors +0.1% [-0.7, +1.0]  lifetime waiting 119 us, beside readouts 119 us
+    same patch as a read qubit: 33 neighbors +0.2% [-0.7, +1.3]  lifetime waiting 118 us, beside readouts 118 us
+    patch with no readout: 6 neighbors -0.3% [-1.1, +0.3]  lifetime waiting 125 us, beside readouts 126 us
+one readout = 1.660 us (stated), points from 0 us, seed  3: 39 neighbors -0.2% [-1.0, +0.7]  lifetime waiting 111 us, beside readouts 112 us
+one readout = 1.735 us (4.5% longer), points from 8 us, seed  3: 39 neighbors -3.3% [-4.2, -2.3]  lifetime waiting 120 us, beside readouts 124 us
+one readout = 1.735 us (4.5% longer), points from 8 us, seed 11: 39 neighbors -3.3% [-4.2, -2.3]  lifetime waiting 120 us, beside readouts 124 us
+one readout = 1.684 us (from the clocks), points from 8 us, seed  3: 39 neighbors -1.0% [-1.8, -0.0]  lifetime waiting 119 us, beside readouts 121 us
+one readout = 1.684 us (from the clocks), points from 8 us, seed 11: 39 neighbors -1.0% [-1.8, -0.1]  lifetime waiting 119 us, beside readouts 121 us
+one readout = 0.876 us (clocks, low end), points from 8 us, seed  3: 39 neighbors +77.4% [+72.1, +83.8]  lifetime waiting 123 us, beside readouts 69 us
+one readout = 0.876 us (clocks, low end), points from 8 us, seed 11: 39 neighbors +77.4% [+71.8, +83.5]  lifetime waiting 123 us, beside readouts 69 us
+one readout = 1.698 us (clocks, high end), points from 8 us, seed  3: 39 neighbors -1.6% [-2.5, -0.7]  lifetime waiting 119 us, beside readouts 121 us
+one readout = 1.698 us (clocks, high end), points from 8 us, seed 11: 39 neighbors -1.6% [-2.5, -0.7]  lifetime waiting 119 us, beside readouts 121 us

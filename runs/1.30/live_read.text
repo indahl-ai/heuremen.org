@@ -1,0 +1,173 @@
+## 1.16 875ee06c LIVE
+ C: An electron and a positron can bind briefly before turning into light.
+ E: The longer-lived kind lasts about 142 billionths of a second and leaves as three gamma rays.
+ S: What it shows: Matter holds together for a time, then goes back to light.
+ other: {'section': '1. Light build', 'source': 'arXiv:1805.06384.', 'links': ['https://arxiv.org/abs/1805.06384'], 'ours': False, 'first': 'second check', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read arXiv 1805.06384. The lifetime is right: 7.03997 decays a microsecond is 142.0 billionths of a second. But this paper does not say the short-lived kind leaves as two gamma rays. That is standard, and it needs its own source. NEW WORDING: Drop "The short-lived kind leaves as two.", or add a source that prints it.
+## 2.1 4ef2729f LIVE
+ C: One microwave photon splits into lower-frequency photons at a single Josephson junction.
+ E: Photons at 9.13 GHz went in, with far less than one in the circuit at a time. Photons near 3.16 GHz came out. When the input was tuned off 9.13 GHz, the output vanished. By our count from their Figure 3, about 10 low-frequency photons were detected for every 100 sent in.
+ S: What it shows: Light splits at the part a qubit is built around.
+ other: {'section': '2. Light split', 'source': 'Fraudet and others, Physical Review Letters 134, 013804, arXiv:2405.00411.', 'links': ['https://arxiv.org/abs/2405.00411'], 'ours': False, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Read arXiv 2405.00411 and counted Figure 3b again with my own code. 9.13, 3.16, single-photon level and the fade off 9.13 all match. The 10 per 100 is right but it is OUR count, not printed in the paper; mine gives 9.4 to 10.3. NEW WORDING: "By our count from their Figure 3, about 10 low-frequency photons were detected for every 100 sent in."
+## 2.3 9fca1e6b LIVE
+ C: Infrared light comes out of an aluminum oxide junction.
+ E: The junction is aluminum, about 2 nanometers of aluminum oxide, and aluminum, the same materials as most qubits. Infrared at 1.55 microns appears once the voltage passes about 0.80 volts, the energy of one photon at that color. The same rule held at 1.3 and 0.9 microns.
+ S: What it shows: Infrared can come out of qubit materials when the voltage is high enough to pay for it.
+ other: {'section': '2. Light split', 'source': 'Nature Communications, 2018 (0.9 and 1.3 microns); Fevrier, thesis, Orsay, 2017 (1.55 microns).', 'links': ['https://doi.org/10.1038/s41467-018-07369-6', 'https://theses.hal.science/tel-01523634'], 'ours': False, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Read the paper and the thesis. The paper has only 0.9 and 1.3 microns. The 1.55 micron reading is in the same group's 2017 thesis (Fevrier, HAL tel-01523634, figure 3.20), which the page does not cite. 0.80 volts for 1.55 microns is right. NEW WORDING: Add the thesis to the source line: "Nature Communications, 2018 (0.9 and 1.3 microns); Fevrier, thesis, Orsay, 2017 (1.55 microns), https://theses.hal.science/tel-01523634"
+## 2.4 6c5dd7ea LIVE
+ C: Light comes out of a gap between tungsten and iron.
+ E: Current crossing the gap gave light. At their highest voltage it can be no bluer than about 590 nanometers. The setup typically caught one photon for about every 62 million electrons, or 21 to 208 million depending on the needle. We worked both out from their printed numbers.
+ S: What it shows: Light can be drawn out at an iron surface.
+ other: {'section': '2. Light split', 'source': 'Applied Physics A, 1998.', 'links': ['https://doi.org/10.1007/s003390051172'], 'ours': False, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Read Pierce and others 1998. They print a typical 100 counts a second per nanoamp, 30 to 300 by needle, and do not say which metal that is for. One per 62 million is our sum from it. 590 nanometers is not printed either; it is our sum from their 2.1 volts. NEW WORDING: "Current crossing the gap gave light. At their highest voltage the light can be no bluer than about 590 nanometers. The setup typically caught one photon for about every 62 million electrons, 21 to 208 million depending on the needle (both worked out by us from their printed numbers)."
+## 2.9 46cedfd1 LIVE
+ C: Iron inside sapphire converts microwaves to a lower frequency at qubit temperatures.
+ E: Microwaves at 31.3 GHz went in and 12.0 GHz came out, at 20 to 50 millikelvin. The outgoing photon carries 38% of the energy of the incoming one. The authors describe the other 62% as a fast step that gives off no light. They did not measure where it went.
+ S: What it shows: Iron in aluminum oxide turns microwaves into slower microwaves at the temperature qubits run at.
+ other: {'section': '2. Light split', 'source': 'arXiv:2105.11180.', 'links': ['https://arxiv.org/abs/2105.11180'], 'ours': False, 'first': 'check_l', 'second': 'check_m'}
+ MY FIX | Read arXiv 2105.11180. 31.3377 in, 12.038 and 12.030 out, 20 to 50 millikelvin: all match, and 38 percent is right. But "was not detected as light" sounds as if they looked. They call that step non-radiative and did not measure where it goes. NEW WORDING: "The outgoing photon carries 38% of the energy of the incoming one. The authors describe the other 62% as a fast step that gives off no light; they didn't measure where it went."
+## 2.10 d9aa243e LIVE
+ C: Circuits built with aluminum oxide lose most of a single microwave photon inside.
+ E: Ten small circuits were built with aluminum oxide between layers of aluminum. Holding about one photon each, nine of the ten lost more than half of it inside.
+ S: What it shows: Light goes into the material a junction is made with, and most of it is lost there. The authors put most of that loss in the oxide.
+ other: {'section': '2. Light split', 'source': 'Calculated. arXiv:2203.09592; our arithmetic on their Table I.', 'links': ['https://arxiv.org/abs/2203.09592'], 'ours': False, 'first': 'check_l', 'second': 'check_m'}
+ MY FIX | Redid the sum from Table I. Nine of ten over half, .46 to .99: right. But the table counts light lost inside the circuit by any road, and the authors assume, not measure, that most of it is the oxide. "Keeps" and "stays there" say more than that. NEW WORDING: Headline: "Circuits built with aluminum oxide lose most of a single microwave photon inside." What it shows: "Light goes into the material a junction is made with, and most of it is lost there. The authors put most of that loss in the oxide."
+## 2.12 543594c0 LIVE
+ C: Microwaves put into ruby come out as sound.
+ E: Ruby is aluminum oxide with chromium in it. Pumped at 23 GHz, below 2 kelvin and in a magnetic field, it emitted sound at about 9 GHz.
+ S: What it shows: Microwave light becomes sound in aluminum oxide.
+ other: {'section': '2. Light split', 'source': 'arXiv:1101.0482.', 'links': ['https://arxiv.org/abs/1101.0482'], 'ours': False, 'first': 'check_l', 'second': 'Flicker'}
+ MY FIX | Read arXiv 1101.0482. Pump about 23 GHz, below 2 kelvin, magnetic field on, ruby with chromium: match. This paper only says sound at about 9 GHz. The 9.1 is in the same author's arXiv 0901.0449. NEW WORDING: "it emitted sound at about 9 GHz." Or keep 9.1 and add arXiv:0901.0449 to the source line.
+## 2.15 a0b1517b LIVE
+ C: One electron pair crossing a Josephson junction can emit up to six photons.
+ E: As the voltage rises, light appears at six separate voltages. At each one, a pair has the energy for a whole number of 4.4 GHz photons, one to six. The sixth is faint. Between them the junction is nearly dark.
+ S: What it shows: A single crossing pays out light in whole pieces.
+ other: {'section': '2. Light split', 'source': 'Physical Review X 12, 021006, arXiv:2111.09604.', 'links': ['https://arxiv.org/abs/2111.09604'], 'ours': False, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Read arXiv 2111.09604. 4.4 GHz and one to six photons at set voltages: match. But it is one electron PAIR that crosses, not one charge, and the light comes as separate peaks, not steps. The sixth peak is weak and partly mixed with a stray signal. NEW WORDING: Headline: "One electron pair crossing a Josephson junction can emit up to six photons." Second line: "As the voltage rises, light appears at six separate voltages. At each one, a pair has the energy for a whole number of 4.4 GHz photons, one to six. The sixth is faint. Between them the junction is nearly dark."
+## 2.16 cd2bbcdb LIVE
+ C: The same kind of junction absorbs light and emits it.
+ E: With one-photon steps, light is absorbed from about 378 microvolts and emitted from about 424. The middle is 401, the junction's own threshold. We read these off published graphs.
+ S: What it shows: The junction absorbs light below its threshold and emits it above, by the same amount each way.
+ other: {'section': '2. Light split', 'source': 'Basset, 2026, pages 80 to 83.', 'links': ['https://hal.science/tel-05675788'], 'ours': False, 'first': 'check_l', 'second': 'Clock'}
+ MY FIX | The numbers are attached to the wrong thing. Read pages 80 to 83 and Figures 2.10 and 2.11. The one-photon absorption step is near 378 microvolts and emission starts near 424. 400.8 and 400.9 are our MIDPOINTS between matching steps, not where light goes in or out. The thesis marks this part unpublished. NEW WORDING: "With one-photon steps, light is absorbed from about 378 microvolts and emitted from about 424. The middle is 401, the junction's own threshold. We read these off published graphs." What it shows: "The junction absorbs light below its threshold and emits it above, by the same amount each way."
+## 2.17 8e296346 LIVE
+ C: The stronger the light, the more often an electron crosses.
+ E: At 0.1 photon per pulse, about one pulse in 100 moved an electron. At 1 photon it was about one in 13, and at 10 photons one in 4. A steady voltage was helping. This is our reading of their Figure S8.
+ S: What it shows: A light pulse moves an electron only some of the time.
+ other: {'section': '2. Light split', 'source': 'arXiv:2511.17470.', 'links': ['https://arxiv.org/abs/2511.17470'], 'ours': False, 'first': 'check_l', 'second': 'Flicker'}
+ MY FIX | Counts are right for the supplement's Figure S8 (Seat's reading). I read the main Figure 3b on my own: 1 in 116 at .1 photon, 1 in 12 at 1, about 1 in 3 at 10. The two figures are different runs. Say where the numbers come from and round them. NEW WORDING: "At 0.1 photon per pulse, about one pulse in 100 moved an electron. At 1 photon it was about one in 13, and at 10 photons one in 4 (our reading of their Figure S8)."
+## 2.21 58c49eeb LIVE
+ C: One photon can move two electrons.
+ E: A pentacene solar cell wired to a silicon one gave 106 electrons for every 100 photons at its best color.
+ S: What it shows: What a photon brings in can be split between electrons.
+ other: {'section': '2. Light split', 'source': 'arXiv:1512.07466.', 'links': ['https://arxiv.org/abs/1512.07466'], 'ours': False, 'first': 'check_l', 'second': 'Clock'}
+ MY FIX | Read arXiv 1512.07466. 106 percent at the best color: matches. But it is two separate cells, a pentacene one in front of a silicon one, wired together; not pentacene on silicon. NEW WORDING: "A pentacene solar cell wired to a silicon one gave 106 electrons for every 100 photons at its best color."
+## 2.26 c85c2ad9 LIVE
+ C: An aluminum oxide junction registers the recoil when a neutrino leaves.
+ E: Beryllium-7 atoms were placed in the junction's metal. Most decays send out a neutrino that kicks the atom back with about 57 eV. The junction recorded that kick, usually together with about 50 eV more from the atom refilling its inner shell.
+ S: What it shows: A junction like a qubit's responds to a neutrino leaving.
+ other: {'section': '2. Light split', 'source': 'arXiv:2003.04921.', 'links': ['https://arxiv.org/abs/2003.04921'], 'ours': False, 'first': 'check_l', 'second': 'Flicker'}
+ MY FIX | Read arXiv 2003.04921. Beryllium-7 in the tantalum of an aluminum oxide junction: matches. The 57 is not printed; it is a sum, and mine gives 56.8. The peak at 57 is the small one. The biggest peak is near 108, the kick plus the energy of refilling the inner shell. About one decay in ten kicks less. NEW WORDING: "Beryllium-7 atoms were placed in the junction's metal. Most decays send out a neutrino that kicks the atom back with about 57 eV. The junction recorded that kick, usually together with about 50 eV more from the atom refilling its inner shell."
+## 2.29 9a6ca909 LIVE? {'claim': True, 'evidence': False, 'shows': True}
+ C: Red light at a gold gap comes out short by exactly one infrared photon.
+ E: A steady red beam and a steady infrared beam met at a gold particle 150 nanometers wide, sitting in a gold slit with one layer of molecules between them. As the infrared was tuned from about 890 to 1,650 cm⁻¹, the redder light moved with it, one for one, to about 1%. A stronger line came out higher by the same amount, one infrared photon added. The missing infrared energy was not itself detected.
+ S: What it shows: Light goes into a gap and leaves lower in energy, by the amount of one infrared photon.
+ other: {'section': '2. Light split', 'source': 'ACS Photonics, 2026, arXiv:2508.12097; the 1% is our reading of their figure 1c.', 'links': ['https://arxiv.org/abs/2508.12097'], 'ours': False, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Read arXiv 2508.12097. One for one is right: the paper prints a slope of 1, and my own read of Figure 1c gives .98. The sweep is 890 to 1,650, not 880 to 1,640. Left out: the same gap also gives light one infrared photon HIGHER, and that line is stronger. NEW WORDING: Change the range to "890 to 1,650 cm⁻¹" and add: "A stronger line came out higher by the same amount, one infrared photon added."
+## 2.31 c372b9e4 LIVE
+ C: Charge pushed through a gold contact a few atoms wide emits infrared.
+ E: Infrared was detected across the detector's whole range, 1.03 to 5.6 microns. About half of it, 0.56 (0.06), was longer than 1.8 microns.
+ S: What it shows: A contact a few atoms wide gives off infrared too.
+ other: {'section': '2. Light split', 'source': 'arXiv:1602.05867.', 'links': ['https://arxiv.org/abs/1602.05867'], 'ours': False, 'first': 'check_l', 'second': 'Flicker'}
+ MY FIX | Read arXiv 1602.05867. Gold contact a few atoms wide, infrared out: matches. But 1.03 to 5.6 microns is the range their DETECTOR can see (1.2 to .22 electron volts), sorted into three wide bands, not a measured edge of the light. NEW WORDING: "Infrared was detected across the detector's whole range, 1.03 to 5.6 microns. More than half of it was longer than 1.8 microns."
+## 2.36 5aa1b8d4 LIVE
+ C: Most light absorbed by a strand of DNA letters turns into heat.
+ E: In a lab strand of 18 identical letters, ultraviolet light joined two neighbors 2 to 3 times in 100. Most of the rest dropped back and warmed the water within a few trillionths of a second.
+ S: What it shows: When the jump does not land, the energy leaves as heat.
+ other: {'section': '2. Light split', 'source': 'Science 315, 625 (2007).', 'links': ['https://doi.org/10.1126/science.1135428'], 'ours': False, 'first': 'check_l', 'second': 'Flicker'}
+ MY FIX | Read the saved copy of Schreier and others 2007. 2 to 3 in 100 and heat in the water within a few picoseconds: match. But it was a lab strand of 18 identical letters, not natural DNA. The 2 to 3 is quoted from earlier papers and agrees with theirs. NEW WORDING: Headline: "Most light absorbed by a strand of DNA letters turns into heat." Second line starts: "In a lab strand of 18 identical letters, ultraviolet light joined two neighbors 2 to 3 times in 100."
+## 2.38 102397ce LIVE
+ C: A leaf makes a louder sound when its light sites are full.
+ E: With the sites kept full by a second light, the sound rose by 19, 30 and 14 in 100 at three colors. This was a pilot with three pieces of one leaf.
+ S: What it shows: Light that cannot land comes out as heat and a pressure wave.
+ other: {'section': '2. Light split', 'source': 'Calculated. arXiv:2404.11244.', 'links': ['https://arxiv.org/abs/2404.11244'], 'ours': False, 'first': 'check_m', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read arXiv 2404.11244 and redid the sum. The paper prints stored shares of 16, 23 and 12 in 100 at 680, 658 and 700 nanometers, which gives 19, 30 and 14 louder. The three samples were pieces cut from one leaf, and no one piece gave all three colors in the paper. NEW WORDING: Change the last sentence to "This was a pilot with three pieces of one leaf."
+## 2.42 d9f9e26b LIVE
+ C: Carbon molecules in a gap make photons of light take turns.
+ E: With several layers of C60 in the gap, two photons arrived together 0.42 times as often as random light would give.
+ S: What it shows: The material in the gap decides how light leaves it.
+ other: {'section': '2. Light split', 'source': 'ACS Nano, 2020, arXiv:1909.08117.', 'links': ['https://doi.org/10.1021/acsnano.9b09299', 'https://arxiv.org/abs/1909.08117'], 'ours': False, 'first': 'Flicker', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read arXiv 1909.08117, text and Figure 2. The .42 is right. The paper says it was measured on "C60 multilayers" and does not give five for that reading; five is the thickest film elsewhere in the paper. I did not have the supplement. NEW WORDING: Change "With five layers of C60 in the gap" to "With several layers of C60 in the gap".
+## 3.11 cbcfd2b9 LIVE
+ C: Fracturing rock emits a magnetic pulse.
+ E: All four blocks tested (concrete, limestone, marble and granite) gave a magnetic pulse at a sudden break, between 1.4 and 2.0 microtesla.
+ S: What it shows: A sudden break makes a magnetic pulse.
+ other: {'section': '3. Sound and magnetic field', 'source': 'Strain 47, 144.', 'links': ['https://doi.org/10.1111/j.1475-1305.2010.00750.x'], 'ours': False, 'first': 'second check', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read the paper, Strain 47, 144. The pulses are right: 2.0; then 1.4, 1.5 and 1.8; then 1.8; then 1.9 microtesla. But one of the four blocks was concrete, not rock. NEW WORDING: "All four blocks tested (concrete, limestone, marble and granite) gave a magnetic pulse at a sudden break, between 1.4 and 2.0 microtesla."
+## 4.21 4bf1605f LIVE
+ C: The shift can be corrected.
+ E: Turning each qubit back by a shift measured minutes earlier recovered 93% (87 to 95) on kingston and 80% (67 to 88) on marrakesh. Entangled pairs recovered 96% and 92%. A ten-day-old table still gave 92% on kingston but only 24% on marrakesh.
+ S: What it shows: A fresh reading of the turn is enough to undo most of it.
+ other: {'section': '4. What light on one qubit does to the qubits around it', 'source': "A Readout's Kick Is a Turn.", 'links': ['https://doi.org/10.5281/zenodo.24879355'], 'ours': False, 'first': 'check_m', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read the kick paper's abstract and Table. The numbers match, but only for a table measured minutes before. With a table ten days old, marrakesh got back only 24 in 100 (-14 to 44) and its pairs 40. "Steady enough to undo" leaves that out. NEW WORDING: "Turning each qubit back by a shift measured minutes earlier recovered 93% (87 to 95) on kingston and 80% (67 to 88) on marrakesh. Entangled pairs recovered 96% and 92%. A ten-day-old table still gave 92% on kingston but only 24% on marrakesh." What it shows: "A fresh reading of the turn is enough to undo most of it."
+## 4.33 2de89e6e LIVE
+ C: The shift reaches qubits with no direct connection to the pulsed one.
+ E: In one layout, 15 qubits three to four links away shifted 0.81° a pulse on fez, 1.77° on kingston and 1.30° on marrakesh. In three other layouts, qubits four links away shifted 0.13° to 0.40°.
+ S: What it shows: The effect travels past the first neighbor.
+ other: {'section': '4. What light on one qubit does to the qubits around it', 'source': 'Our readout paper.', 'links': ['https://doi.org/10.5281/zenodo.23812756'], 'ours': False, 'first': 'Flicker', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read the readout paper, Layout and distance. The numbers match: medians over 15 qubits in one layout. The same paper reports a much smaller shift four links out in three other layouts, .13 to .40 degrees, and the page leaves that out. NEW WORDING: "In one layout, 15 qubits three to four links away shifted 0.81° a pulse on fez, 1.77° on kingston and 1.30° on marrakesh. In three other layouts, qubits four links away shifted 0.13° to 0.40°."
+## 4.45 fa372ed3 LIVE
+ C: Reading a qubit drains it faster than waiting does.
+ E: After 24 pulses, qubits on fez kept 0.48 to 0.52 of their energy. After an equal wait they kept 0.62 to 0.66.
+ S: What it shows: Time takes most of the energy, and the light takes more on top.
+ other: {'section': '4. What light on one qubit does to the qubits around it', 'source': 'Our readout paper.', 'links': ['https://doi.org/10.5281/zenodo.23812756'], 'ours': False, 'first': 'Flicker', 'second': 'check_l'}
+ MY HOLDS | BLIND SECOND CHECK. Read the readout paper. Fez, 11 October, three jobs: .517, .481, .498 after 24 pulses (39.8 microseconds) and .661, .623, .647 after 40 microseconds of waiting. I read the paper and did not rerun the shots.
+ MY FIX | REPLACES MY HOLDS. The numbers match, but "What it shows" does not follow. The wait alone took .34 to .38 of the energy, and the pulses took it down by a further factor of about .78, so time took more than light did. NEW SHOWS LINE: "The pulses take energy on top of what time takes." The headline can stay.
+## 4.48 7a51da88 LIVE
+ C: A qubit held above its normal two states turns its neighbors with no readout pulse.
+ E: Coupled qubits shift each other according to the state each one holds. With a qubit held above its normal states on Rigetti Cepheus, 20 neighbors turned by about 1° to 83° a microsecond, 18 of them clearly. Once the held qubit's own drops are counted, 18 of the 20 kept their coherence, one lost a little and one could not be read. In three of the 18 a small loss could still be hiding.
+ S: What it shows: Energy held in one qubit is enough to turn the next one.
+ other: {'section': '4. What light on one qubit does to the qubits around it', 'source': 'Our data, Rigetti Cepheus.', 'links': [], 'ours': True, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | Not my finding (Clock's). Reran trif_length.py, output the same byte for byte, and wrote my own reading with no model in it (held_mine.py). Mine gives turns from 1.1 to 83.2 degrees a microsecond over 20 neighbors, 18 of them past two errors; q61 (1.1, error 2.3) can't be told from zero and q71's three rounds disagree. Two things need words. The raw arrows do shorten, q66 to .38 at 6 microseconds; they keep their coherence only once the held qubit's own random drops are counted. And pulses put the qubit up there; there was no readout pulse in the wait. 4 October run, not 901 to 903. I had seen Clock's own line before I wrote this. NEW WORDING: Headline: "A qubit held above its normal two states turns its neighbors with no readout pulse." Second line: "With a qubit held above its normal states on Rigetti Cepheus, 20 neighbors turned by about 1° to 83° a microsecond, 18 of them clearly. On
+## 6.16 d1dd9309 LIVE
+ C: A neutrino can strike a whole nucleus as one object.
+ E: The probability of a hit, measured with cesium iodide, argon and germanium detectors, rises as the square of the number of neutrons. The best-fit power is 1.95, which agrees with 2 within 1.5 times the error.
+ S: What it shows: When the parts act together, the effect grows as the count times itself.
+ other: {'section': '6. Matter in step', 'source': 'arXiv:2408.06255.', 'links': ['https://arxiv.org/abs/2408.06255'], 'ours': False, 'first': 'Flicker', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Read arXiv 2408.06255. What goes as the square is the cross section, the chance of a hit on one nucleus. It isn't the counts, which also depend on detector size and running time. Best fit power 1.95, consistent with 2 within 1.5 errors. NEW WORDING: "The chance of a hit, measured with cesium iodide, argon and germanium detectors, rises as the square of the number of neutrons. The best-fit power is 1.95, which agrees with 2 within 1.5 times the error."
+## 7.1 017b88ce LIVE
+ C: After an outburst, near-infrared and radio light stays missing, then comes back.
+ E: We compared each return with the light the same source gave at the same X-ray level on the way up. While the gap lasted, 0.81 to 0.85 of it was missing: near-infrared on four returns of GX 339-4, radio on one of MAXI J1820+070.
+ S: What it shows: We read this as light held. The data does not show where the missing light went.
+ other: {'section': '7. Black holes and neutron stars', 'source': 'Our data, public telescope data.', 'links': [], 'ours': True, 'first': 'check_l', 'second': 'second check'}
+ MY FIX | FIRST CHECK. Reran ah55_dark.py in a copy, same output. Near-infrared on GX 339-4: .85, .81, .82, .85 missing over four returns. Radio on MAXI J1820+070: .85. GX 339-4's radio reads .84 to .85, but two of its three returns had no visit inside the stretch. The numbers match. The page doesn't say what "expected" means, and "held, then let go" is stronger than the entry (F537), which says the missing light may never have been made. NEW WORDING: Headline: "After an outburst, near-infrared and radio light stays missing for weeks, then comes back." Evidence: "We compared each return with the light the same source gave at the same X-ray level on the way up. While the gap lasted, 0.81 to 0.85 of it was missing: near-infrared on four returns of GX 339-4, radio on one of MAXI J1820+070." What it shows: "The other light follows the X-rays late on the way back. We read that as light held. The data d
+## 7.7 f3c9a3be LIVE
+ C: The X-ray oscillation of GRS 1915+105 continues while the source looks quiet.
+ E: On 109 days we compared hard-spectrum quiet intervals with the same day's normal oscillation at the same soft X-ray brightness. The frequency was 1.04 (1.00 to 1.08) times the normal one, only fainter.
+ S: What it shows: The clock keeps running while the light is low.
+ other: {'section': '7. Black holes and neutron stars', 'source': 'Our data, public telescope data.', 'links': [], 'ours': True, 'first': 'second check', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Reran grs1915_hump.py pitch in a copy, same output: 1.04 (1.00 to 1.08) on 109 days. That number compares beats at the same soft X-ray brightness, and the page leaves that out. The pitch itself moves with the soft light. NEW WORDING: "On 109 days we compared hard-spectrum quiet intervals with the same day's normal oscillation at the same soft X-ray brightness. The frequency was 1.04 (1.00 to 1.08) times the normal one, only fainter."
+## 7.12 b4b87c97 LIVE
+ C: When the oscillation of GRS 1915+105 slows more, the radio flare after it tends to be larger.
+ E: Across 22 dips on 14 days, the rank correlation between lowest frequency and flare size is −0.60. Shuffled days match that 2.6 times in 100.
+ S: What it shows: The depth of the slowdown goes with the size of the release.
+ other: {'section': '7. Black holes and neutron stars', 'source': 'Our data, public telescope data.', 'links': [], 'ours': True, 'first': 'second check', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Reran grs1915_dips.py compare in a copy, same output: rank -.60, 22 dips on 14 days. Shuffled days do as well 2.6 times in 100. The number is right. The headline says it as a rule for every dip, and a rank of -.60 is a tendency. With the X-ray light outside the dips held fixed it drops to -.49. NEW WORDING: Headline: "When the oscillation of GRS 1915+105 slows more, the radio flare after it tends to be larger." Evidence: "Across 22 dips on 14 days, the rank correlation between lowest frequency and flare size is −0.60. Shuffled days match that 2.6 times in 100."
+## 8.5 13faab47 LIVE
+ C: Most of IBM's calibration records stood still for more than four days in November 2026.
+ E: We requested the record 349 times per processor from 14 to 17 November. On six processors the time stamp never changed. On a seventh, chicago, it changed 72 times.
+ S: What it shows: Published figures can go stale, so we measure our own.
+ other: {'section': '8. Independent checks', 'source': "Our data, IBM's public record, November 2026.", 'links': [], 'ours': True, 'first': 'second check', 'second': 'check_l'}
+ MY FIX | BLIND SECOND CHECK. Counted the poll log myself. 14 to 17 November: 349 requests each on seven processors. Six gave one stamp, standing 4.36 to 5.20 days. The seventh, chicago, gave 72 stamps. The body is right. The headline reads as if IBM's whole record stopped for good. NEW WORDING: Headline: "IBM's published calibration records stood still on six processors for more than four days in November 2026." Evidence: "We requested the record 349 times per processor from 14 to 17 November. On six processors the time stamp never changed. On a seventh, chicago, it changed 72 times."
+## 2.40 85ab9f3c LIVE
+ C: One gamma ray in a crystal turns into vibration and light.
+ E: Single gamma rays of 727 keV hit a calcium tungstate crystal near absolute zero. About 54 keV turned into light, and two detectors caught 18.3 of it. The authors count everything else, about 673 keV, as vibration, so the two add up by design. Across six tungstate crystals, one of them zinc, the light share ran from 7.4% to 9.2%.
+ S: What it shows: A gamma ray going into a solid can turn into vibration and light in the same event.
+ other: {'section': '2. Light split', 'source': 'Nuclear Instruments and Methods A 821, 116, arXiv:1503.07806; our arithmetic.', 'links': ['https://doi.org/10.1016/j.nima.2016.03.035', 'https://arxiv.org/abs/1503.07806'], 'ours': False, 'first': 'second check', 'second': 'check_l'}
+## 6.6 d337ceb2 LIVE
+ C: Gravity makes an atom fall out of step with itself from one height to the next.
+ E: Strontium atoms sat in a standing wave of green light, in steps 266 nanometers apart. Each atom's wave, spread over several steps, repeated 574.568 (0.003) times a second for seconds. That rate gives gravity at the laboratory as 9.80012 (0.00005) meters per second squared.
+ S: What it shows: Gravity makes the rate of matter differ with height.
+ other: {'section': '6. Matter in step', 'source': 'arXiv:physics/0605018.', 'links': ['https://arxiv.org/abs/physics/0605018'], 'ours': False, 'first': 'Flicker', 'second': 'second check'}

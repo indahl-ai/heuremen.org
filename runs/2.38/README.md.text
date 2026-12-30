@@ -1,0 +1,23 @@
+Run files for finding 2.38: Neutrino oscillation starts when the nucleus decays.
+
+Source: Our data, our fit to published JUNO counts. Run files.
+
+Scripts
+- start_read.py
+- after_read.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- after_read_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 6.28. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-cd65f66a
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

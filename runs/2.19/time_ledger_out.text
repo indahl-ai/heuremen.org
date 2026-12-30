@@ -1,0 +1,40 @@
+1. index: 522 entries, highest F521; 281 carry a time word in the first line; 280 placed by hand
+   placed twice: none | placed but not in the index: none | time-worded and not placed: F521
+   (not placed = filed after the map was made against 521 entries, or reworded since; place them by hand)
+2. quotes: 190 checked in 85 sources, 0 not found
+3. stretch (1 = keeps its own count, 0 = keeps our seconds)
+   lit qubit's extra loss, fez, tick 0.807, 4 and 8 pulses: +0.11 +0.09
+   neighbors' turn, fez, 4 pulses: +0.22 [ -0.58 +1.94 ] CANNOT_TELL (both 1 and L2/L1 inside)
+   neighbors' turn, fez, 8 pulses: +0.18 [ -0.48 +1.64 ] CANNOT_TELL (both 1 and L2/L1 inside)
+   lit qubit's extra loss, fez, second run, tick 0.807, 4 and 8 pulses: -0.50 -0.47
+   neighbors' turn, fez, second run, 4 pulses: +0.70 [ -0.03 +1.75 ] CANNOT_TELL (both 1 and L2/L1 inside)
+   neighbors' turn, fez, second run, 8 pulses: +0.40 [ -0.60 +1.46 ] CANNOT_TELL (both 1 and L2/L1 inside)
+   lit qubit's extra loss, kingston, tick 0.633, 4 and 8 pulses: -0.04 -0.16
+   neighbors' turn, kingston, 4 pulses: +0.82 [ +0.44 +1.34 ] PER-READOUT
+   neighbors' turn, kingston, 8 pulses: +0.97 [ +0.47 +1.55 ] CANNOT_TELL (copies disagree)
+   lit qubit's extra loss, kingston, repeat, tick 0.633, 4 and 8 pulses: +0.31 -0.30
+   neighbors' turn, kingston, repeat, 4 pulses: +1.02 [ +0.54 +1.40 ] CANNOT_TELL (copies disagree)
+   neighbors' turn, kingston, repeat, 8 pulses: +1.02 [ +0.51 +1.69 ] PER-READOUT
+   lit qubit's extra loss, kingston, third run, tick 0.633, 4 and 8 pulses: +0.22 +0.32
+   neighbors' turn, kingston, third run, 4 pulses: +0.88 [ +0.37 +1.35 ] PER-READOUT
+   neighbors' turn, kingston, third run, 8 pulses: +0.96 [ +0.44 +1.55 ] PER-READOUT
+   lit qubit's extra loss, marrakesh, tick 0.702, 4 and 8 pulses: -0.22 +0.17
+   neighbors' turn, marrakesh, 4 pulses: -0.56 [ -1.37 +0.12 ] PROPORTIONAL-TO-LENGTH
+   neighbors' turn, marrakesh, 8 pulses: -0.91 [ -1.86 -0.22 ] NEITHER: outside both
+   lit qubit's extra loss, all 12 cells: least, middle, most: -0.50 +0.03 +0.32
+   nearer our seconds than the count: 12 of 12
+   kingston's turn: 6 of 6 brackets hold 1, 6 leave out 0
+   lit qubit's whole loss after 9 pulses, fez: +0.00 -0.76 +0.60
+   lit qubit's whole loss after 9 pulses, aachen: -0.33 -1.11 +0.30
+   lit qubit's whole loss after 9 pulses, pittsburgh: +0.38 +0.03 +0.65
+   two rings: +0.67 +0.55 +0.81
+   half-tone against main note: -0.53 -1.14 -0.18
+   pulses per energy fade, seven chips: 27 to 72
+   marrakesh, 27 pulses, two days: 0.016 apart at the stated length, 0.004 at the measured
+   one 4 ms cut in a ring's own cycles: pitch times 4 ms, 0.29 to 1.03 (h2/ah30_det_out.txt)
+4. chip: 22 kinds of clock, tick {'ours': 13, 'own': 4, 'maker': 1, 'none': 4}, measured apart in 16
+   sky: 12 kinds of clock, tick {'ours': 0, 'own': 4, 'maker': 0, 'none': 8}, measured apart in 2 (s5, s13)
+   which way the light flows: chip in and out 22 | sky laser 4, out 7, out, into gas, out 1
+   can it push what it times: chip yes 17, after 5 | sky mirrors 4, left 7, gas 1
+5. decimals on the page that no check above printed or matched: 0.633 0.702 0.807 0.94 2.4 8.0
+ALL HOLD

@@ -1,0 +1,33 @@
+PATCH OR PLAN: qubits within 2.3 on the plan, 4 or more wire steps, by whether a pulsed qubit shares their patch
+  close on plan, far by wire, own patch lit: 47 of 72
+  close on plan, far by wire, own patch dark: 0 of 21
+  close on plan, near by wire, own patch lit: 240 of 386
+  close on plan, near by wire, own patch dark: 7 of 200
+  farther than 2.3, own patch lit: 61 of 123
+  farther than 2.3, own patch dark: 10 of 1457
+  distance ball, a run the patch lines were not drawn from, own patch lit: 61 of 91; within 2.3: 44 of 59; farther: 17 of 32
+  distance ball, a run the patch lines were not drawn from, own patch dark: 1 of 245; within 2.3: 0 of 0; farther: 1 of 245
+  q0 alone, own patch lit: 13 of 32; within 2.3: 6 of 16; farther: 7 of 16
+  q0 alone, own patch dark: 0 of 420; within 2.3: 0 of 0; farther: 0 of 420
+
+NINE OVER THREE, 21 Oct count run, 39 lit
+  fez 13 held out: 34 neighbors, 3.04 [2.78, 3.26] | no lap picked 33, 3.11 [2.78, 3.28] | within 2 errors of three times 34; shuffled 20 | off by 3 errors: 
+  fez every seat: 35 neighbors, 2.97 [2.82, 3.26] | no lap picked 34, 3.04 [2.78, 3.26] | within 2 errors of three times 35; shuffled 20 | off by 3 errors: 
+  kingston 13 held out: 60 neighbors, 3.04 [2.94, 3.07] | no lap picked 41, 3.05 [2.89, 3.10] | within 2 errors of three times 55; shuffled 14 | off by 3 errors: q131 5.8, q147 2.3
+  kingston every seat: 62 neighbors, 3.02 [2.92, 3.06] | no lap picked 43, 3.05 [2.86, 3.09] | within 2 errors of three times 57; shuffled 15 | off by 3 errors: q131 5.8, q147 2.3
+  marrakesh 13 held out: 50 neighbors, 2.93 [2.76, 3.00] | no lap picked 37, 2.76 [2.54, 2.96] | within 2 errors of three times 46; shuffled 13 | off by 3 errors: 
+  marrakesh every seat: 55 neighbors, 2.82 [2.73, 2.96] | no lap picked 41, 2.75 [2.54, 2.84] | within 2 errors of three times 51; shuffled 15 | off by 3 errors: 
+
+LATE BY, microseconds: 8 pulses against twice 4, length runs, held out, neighbors over 3 degrees a pulse
+  fez length_run L1, pulse 1.66: 35 neighbors, late by +0.066 [-0.208, +0.277] | half a microsecond would show, a tenth would be missed
+  fez length_run L2, pulse 1.34: 35 neighbors, late by -0.036 [-0.319, +0.117] | half a microsecond would show, a tenth would be missed
+  fez length_repeat/r2/fez L1, pulse 1.66: 37 neighbors, late by -0.074 [-0.329, +0.197] | half a microsecond would show, a tenth would be missed
+  fez length_repeat/r2/fez L2, pulse 1.34: 35 neighbors, late by -0.240 [-0.405, -0.114] | half a microsecond would show, a tenth would be missed
+  kingston length_run L1, pulse 2.18: 59 neighbors, late by -0.483 [-1.133, -0.023] | half a microsecond would be missed, a tenth would be missed
+  kingston length_run L2, pulse 1.38: 58 neighbors, late by -0.080 [-0.168, -0.022] | half a microsecond would show, a tenth would show
+  kingston length_repeat L1, pulse 2.18: 56 neighbors, late by -0.051 [-0.415, +0.257] | half a microsecond would show, a tenth would be missed
+  kingston length_repeat L2, pulse 1.38: 60 neighbors, late by +0.194 [-0.191, +0.789] | half a microsecond would show, a tenth would be missed
+  kingston length_repeat/r2/kingston L1, pulse 2.18: 57 neighbors, late by -0.349 [-0.711, -0.065] | half a microsecond would show, a tenth would be missed
+  kingston length_repeat/r2/kingston L2, pulse 1.38: 60 neighbors, late by -0.131 [-0.242, -0.022] | half a microsecond would show, a tenth would be missed
+  marrakesh length_run L1, pulse 2.68: 49 neighbors, late by +0.190 [-0.326, +0.679] | half a microsecond would be missed, a tenth would be missed
+  marrakesh length_run L2, pulse 1.88: 25 neighbors, late by +0.190 [-0.037, +0.358] | half a microsecond would show, a tenth would be missed

@@ -1,0 +1,9 @@
+5.10 ibm_fez start arms [(-1, 0)]
+     3 links, 42 readings: start 0.972, wait kept 0.651, pulsed over wait 0.992 | waiting share 0.98, range 0.96 to 1.00
+     8 or more, 88 readings: start 0.972, wait kept 0.670, pulsed over wait 0.998 | waiting share 1.00, range 0.98 to 1.01
+5.10 ibm_kingston start arms [(-1, 0)]
+     3 links, 42 readings: start 0.974, wait kept 0.729, pulsed over wait 0.990 | waiting share 0.97, range 0.93 to 1.00
+     8 or more, 88 readings: start 0.974, wait kept 0.765, pulsed over wait 0.998 | waiting share 0.99, range 0.97 to 1.01
+5.10 ibm_marrakesh start arms [(-1, 0)]
+     3 links, 42 readings: start 0.959, wait kept 0.446, pulsed over wait 0.977 | waiting share 0.97, range 0.95 to 1.00
+     8 or more, 88 readings: start 0.959, wait kept 0.618, pulsed over wait 0.997 | waiting share 0.99, range 0.98 to 1.00

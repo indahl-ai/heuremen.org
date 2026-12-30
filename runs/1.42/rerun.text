@@ -1,0 +1,19 @@
+spectators 92
+oct tone/no tone amplitude N=4: +0.919 [+0.877, +0.959] seed2 [+0.878, +0.962]
+oct tone/no tone amplitude N=6: +0.875 [+0.825, +0.921] seed2 [+0.826, +0.919]
+oct turn per pulse, tone - no tone, deg: -1.463 [-2.298, -0.822] seed2 [-2.327, -0.794]
+now tone/no tone amplitude N=4: +1.008 [+0.974, +1.045] seed2 [+0.976, +1.045]
+now tone/no tone amplitude N=6: +0.960 [+0.926, +0.993] seed2 [+0.924, +0.994]
+now turn per pulse, tone - no tone, deg: -0.859 [-1.628, -0.679] seed2 [-1.791, -0.679]
+now turn per pulse, tone - missed tone: -0.795 [-1.545, -0.182] seed2 [-1.386, -0.182]
+now turn per pulse, no tone repeat - no tone: -0.391 [-0.838, +0.178] seed2 [-0.845, +0.184]
+lit qubits N=6, P(1) no tone minus tone, per qubit (oct | now): {7: (0.22, -0.046), 22: (0.048, 0.102), 27: (0.032, 0.021), 57: (0.142, -0.051), 62: (0.178, 0.097), 72: (0.005, 0.155), 104: (0.02, 0.227)}
+MISSED arm lit readout test: P(1) MISSED minus NO TONE. If it is the frame phase, the error follows cos(2 pi det N x 1 us) and vanishes where det N is whole.
+  q7   N1(0.25) -0.93  N2(0.50) +0.01  N3(0.75) -0.84  N4(0.00) -0.72  N6(0.50) -0.81  N8(0.00) -0.73
+  q22  N1(0.25) -0.91  N2(0.50) -0.00  N3(0.75) -0.76  N4(0.00) -0.82  N6(0.50) -0.74  N8(0.00) -0.24
+  q27  N1(0.50) -0.90  N2(0.00) -0.83  N3(0.50) +0.06  N4(0.00) -0.02  N6(0.00) -0.65  N8(0.00) -0.02
+  q57  N1(0.25) +0.02  N2(0.50) -0.16  N3(0.75) -0.83  N4(0.00) -0.80  N6(0.50) -0.27  N8(0.00) +0.33
+  q62  N1(0.00) -0.77  N2(0.00) -0.76  N3(0.00) -0.62  N4(0.00) -0.59  N6(0.00) -0.61  N8(0.00) -0.40
+  q72  N1(0.25) -0.40  N2(0.50) -0.88  N3(0.75) -0.84  N4(0.00) -0.81  N6(0.50) -0.48  N8(0.00) +0.01
+  q104 N1(0.25) -0.88  N2(0.50) +0.14  N3(0.75) -0.74  N4(0.00) -0.04  N6(0.50) -0.68  N8(0.00) -0.17
+where det*N is whole: mean -0.462 (n=20) | elsewhere: mean -0.538 (n=22)

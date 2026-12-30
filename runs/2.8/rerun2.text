@@ -1,0 +1,6 @@
+VERDICT pittsburgh R0 N=6: CANNOT_TELL | spectators 66 | known-good PASS T20=0.993 T30=1.028 T60=1.017 | predicted coherence 0.76
+     call (all elapsed time counts)   seen/predicted 0.971 [0.941, 0.997] seed2 [0.942, 0.997] straddles
+     reset time is free               seen/predicted 0.840 [0.810, 0.865] seed2 [0.811, 0.866] OUTSIDE
+     light costs no time              seen/predicted 0.735 [0.695, 0.771] seed2 [0.696, 0.772] OUTSIDE
+     pulse costs double               seen/predicted 1.307 [1.256, 1.361] seed2 [1.258, 1.361] OUTSIDE
+     call reading: CANNOT_TELL STRADDLES_EDGE | per run [0.928, 0.995] [0.935, 0.995] [0.950, 1.011]  overlap

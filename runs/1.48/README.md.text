@@ -1,0 +1,26 @@
+Run files for finding 1.48: Early pulses predict the pulsed qubit's energy after sixteen.
+
+Source: Our data, four IBM processors. Run files.
+
+Scripts
+- run3.py
+
+What they printed
+- rerun.text
+- held4.text
+
+Numbers on the page that these files do not print as such: 156. Some are sums, rounded sizes or settings.
+
+Counts with qubits left out
+- held4.text
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: score3_lamp.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-0afaea9d
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

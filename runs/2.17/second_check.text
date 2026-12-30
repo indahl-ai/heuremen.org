@@ -1,0 +1,19 @@
+second check, second check. rerun: 27.6 [25.2, 30.9], and the measured one 26.7 [23.7, 29.3]. Follows
+FILE ~/work/second check/second/rr/s66/out.txt e30453ad4df54d8b
+CALLS a1200e1d6a0f6c24ba19a261c94840dc18d90eaf9d213e6ce74bf57b4ca174a8
+script b49cd9dd426f171540f1f2358fecf74649314f2ca424f2c269043f080ff25db0
+clocks 64 (gate in all three runs; per run [64, 64, 64]), measured qubits 20
+from waits: tau 62.48 us, b 1.293. from pulses 1-8: d 0.0174 per pulse (offset form r0 0.0000, d 0.0174)
+  N* (call)                    27.6 [25.2, 30.9] seed2 [25.2, 30.7] no-cross 0,0
+  N* offset form               27.6 [25.3, 30.9] seed2 [25.2, 30.8] no-cross 0,0
+  N* if pulse costs double     17.7 [16.4, 19.7] seed2 [16.3, 19.7] no-cross 0,0
+  N* if pulse costs half       41.5 [37.3, 46.6] seed2 [37.4, 46.4] no-cross 0,0
+CALL S66: HIT
+measured (known before): 26.7 [23.7, 29.3] pulses
+
+FILE ~/work/second check/second/rr/s1k.txt 19d0672ba96e84e2
+kingston   all runs         runs 21 from before any pulse | 26.7 [23.7, 29.3] uncrossed 0 seed2 [23.6, 29.3] uncrossed 0 | at 16: coherence 0.616 drained 0.269
+kingston   all runs         runs 21 from 1 pulse          | 27.3 [24.2, 29.9] uncrossed 1 seed2 [24.2, 29.9] uncrossed 2 | at 16: coherence 0.616 drained 0.269
+kingston   runs reaching 32 runs  3 from before any pulse | 26.7 [23.6, 29.2] uncrossed 0 seed2 [23.6, 29.1] uncrossed 0 | at 16: coherence 0.608 drained 0.247
+kingston   runs reaching 32 runs  3 from 1 pulse          | 27.2 [24.1, 29.7] uncrossed 0 seed2 [24.1, 29.6] uncrossed 0 | at 16: coherence 0.608 drained 0.247
+

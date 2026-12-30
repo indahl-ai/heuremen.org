@@ -1,0 +1,23 @@
+Run files for finding 2.30: A qubit's coupled partner can serve as its clock.
+
+Source: Our data, IBM fez and phoenix, 22 October 2026. Run files.
+
+Scripts
+- three_home.py
+
+What they printed
+- three_home_out.text
+- second_check.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: per_unit.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-0dd6de1b
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

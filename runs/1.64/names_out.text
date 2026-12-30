@@ -1,0 +1,42 @@
+
+kingston: 30 days; neighbors keeping under 0.95 at four pulses: 14 of 117 (readable wait >=.2: 14); typical 0.9970
+  picked on even days under .95: 14 ; still under .95 on odd days: 13 ; under .95 in October: 10
+  q81  kept 0.528 at 4, 0.273 at 8; days under .95: 30/30; Oct 0.558; wait signal 0.89; wired to pulsed: [82]
+  q88  kept 0.737 at 4, 0.581 at 8; days under .95: 30/30; Oct 0.773; wait signal 0.48; wired to pulsed: [89]
+  q86  kept 0.765 at 4, 0.558 at 8; days under .95: 29/30; Oct 0.831; wait signal 0.59; wired to pulsed: [85]
+  q93  kept 0.858 at 4, 0.744 at 8; days under .95: 30/30; Oct 0.849; wait signal 0.89; wired to pulsed: [92]
+  q98  kept 0.878 at 4, 0.778 at 8; days under .95: 30/30; Oct 0.894; wait signal 0.82; wired to pulsed: [111]
+  q96  kept 0.878 at 4, 0.771 at 8; days under .95: 30/30; Oct 0.889; wait signal 0.86; wired to pulsed: [103]
+  q150 kept 0.895 at 4, 0.813 at 8; days under .95: 29/30; Oct 0.931; wait signal 0.91; wired to pulsed: [149]
+  q139 kept 0.900 at 4, 0.831 at 8; days under .95: 26/30; Oct 1.187; wait signal 0.31; wired to pulsed: [135]
+  q116 kept 0.919 at 4, 0.881 at 8; days under .95: 27/30; Oct 0.947; wait signal 0.72; wired to pulsed: []
+  q124 kept 0.926 at 4, 0.863 at 8; days under .95: 28/30; Oct 0.896; wait signal 0.88; wired to pulsed: [123]
+  q136 kept 0.929 at 4, 0.877 at 8; days under .95: 27/30; Oct 0.936; wait signal 0.93; wired to pulsed: [123]
+  q112 kept 0.931 at 4, 0.757 at 8; days under .95: 22/30; Oct 0.996; wait signal 0.79; wired to pulsed: [111]
+  q87  kept 0.945 at 4, 0.916 at 8; days under .95: 17/30; Oct 0.991; wait signal 0.72; wired to pulsed: [97]
+  q107 kept 0.946 at 4, 0.901 at 8; days under .95: 19/30; Oct 0.988; wait signal 0.86; wired to pulsed: [97]
+  q115 kept 0.952 at 4, 0.966 at 8; days under .95: 15/30; Oct 0.974; wait signal 0.29; wired to pulsed: [99]
+  wired to a pulsed qubit: 86 of 117; of the losers 13 of 14 ; chance of that many by draw 0.069
+  share of all summed loss (readable, gains counted against) carried by the losers: 0.86; the other 101 typical kept 0.9980
+  names shuffled within each day: under .95 on the median 0.0 max 0
+
+marrakesh: 30 days; neighbors keeping under 0.95 at four pulses: 12 of 117 (readable wait >=.2: 11); typical 0.9953
+  picked on even days under .95: 11 ; still under .95 on odd days: 11 ; under .95 in October: 10
+  q96  kept 0.105 at 4, 0.100 at 8; days under .95: 30/30; Oct 0.231; wait signal 0.56; wired to pulsed: [103]
+  q113 kept 0.286 at 4, 0.112 at 8; days under .95: 30/30; Oct 0.298; wait signal 0.70; wired to pulsed: [119]
+  q136 kept 0.393 at 4, 0.157 at 8; days under .95: 30/30; Oct 0.206; wait signal 0.72; wired to pulsed: [123]
+  q88  kept 0.477 at 4, 0.231 at 8; days under .95: 30/30; Oct 0.291; wait signal 0.83; wired to pulsed: [89]
+  q104 kept 0.820 at 4, 0.660 at 8; days under .95: 30/30; Oct 0.699; wait signal 0.82; wired to pulsed: [103]
+  q131 kept 0.849 at 4, 0.732 at 8; days under .95: 30/30; Oct 0.815; wait signal 0.81; wired to pulsed: [138]
+  q31  kept 0.915 at 4, 0.841 at 8; days under .95: 25/30; Oct 0.861; wait signal 0.70; wired to pulsed: [32]
+  q127 kept 0.920 at 4, 0.842 at 8; days under .95: 24/30; Oct 0.836; wait signal 0.42; wired to pulsed: [137]
+  q118 kept 0.929 at 4, 0.858 at 8; days under .95: 24/30; Oct 0.829; wait signal 0.71; wired to pulsed: [129]
+  q133 kept 0.936 at 4, 0.880 at 8; days under .95: 26/30; Oct 0.827; wait signal 0.84; wired to pulsed: [119]
+  q153 kept 0.944 at 4, 0.897 at 8; days under .95: 17/30; Oct 0.954; wait signal 0.84; wired to pulsed: [154]
+  q17  kept 0.946 at 4, 1.012 at 8; days under .95: 16/30; Oct 1.465; wait signal 0.10; wired to pulsed: [7]
+  q26  kept 0.959 at 4, 0.942 at 8; days under .95: 13/30; Oct 1.071; wait signal 0.16; wired to pulsed: [25]
+  q139 kept 0.962 at 4, 0.923 at 8; days under .95: 6/30; Oct 0.905; wait signal 0.86; wired to pulsed: [135]
+  q64  kept 0.964 at 4, 0.927 at 8; days under .95: 8/30; Oct 0.950; wait signal 0.71; wired to pulsed: [63]
+  wired to a pulsed qubit: 86 of 117; of the losers 11 of 11 ; chance of that many by draw 0.028
+  share of all summed loss (readable, gains counted against) carried by the losers: 0.86; the other 102 typical kept 0.9962
+  names shuffled within each day: under .95 on the median 0.0 max 0

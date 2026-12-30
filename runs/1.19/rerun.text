@@ -1,0 +1,5 @@
+dose 0: n=69 median -0.068 [-0.167, +0.055]
+dose 1: n=40 median -0.285 [-0.401, -0.057]
+dose 2+: n=8 median -3.379 [-4.396, -1.079]
+1 order True | 2 two-plus below zero True | 3 zero-bin near zero True
+OUTCOME: CONFIRMED

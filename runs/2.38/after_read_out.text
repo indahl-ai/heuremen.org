@@ -1,0 +1,5 @@
+S74, after the read: is JUNO's +0.00 a real number? Are the counts whole and as scattered as real counts are; where does the best start sit on a finer grid; and do one step's removals move it at all?
+REPRODUCE: cd ~/work/second check/s74; ~/repo/qvenv/bin/python -I -W ignore after_read.py
+JUNO: 156 steps, 8294 counts, all whole numbers: True, first ten [29 27 28 33 69 66 66 72 74 92]
+JUNO slow beat, steps of .005: best start -0.010, range at 3.84 -0.140 to +0.140, at its own bar 4.79 -0.145 to +0.160, zero worse by 0.026, size 7.406e-05; misfit 172.6 over 156 steps
+one step left out: best start runs -0.025 to +0.025; the five that move it most: 5.24 MeV +0.025, 1.60 MeV +0.025, 5.76 MeV +0.020, 1.28 MeV +0.020, 1.40 MeV +0.020

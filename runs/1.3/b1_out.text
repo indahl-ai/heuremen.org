@@ -1,0 +1,13 @@
+== 1.3: limits on the change, 95 in 100, each neighbor signed by the way it turned with one pulsed
+  21 Oct kingston: turn with ten over turn with one, all eight fitted together 0.994 +- 0.043 | q23 1.007 +- 0.048 | largest change by name q36 -1.60 | chi2 5.2 on 8
+     nearest other pulsed qubit to q0: (6.7, 63) | nearest other pulsed to any of the eight (3.6, 36, 63)
+  21 Oct marrakesh: turn with ten over turn with one, all eight fitted together 0.999 +- 0.069 | q23 1.034 +- 0.082 | largest change by name q21 -1.11 | chi2 9.4 on 8
+     nearest other pulsed qubit to q0: (6.7, 63) | nearest other pulsed to any of the eight (3.6, 36, 63)
+  21 Oct fez: turn with ten over turn with one, all eight fitted together 0.617 +- 0.520 | q23 0.914 +- 0.639 | largest change by name q16 -0.85 | chi2 8.2 on 8
+     nearest other pulsed qubit to q0: (6.7, 63) | nearest other pulsed to any of the eight (3.6, 36, 63)
+  22 Oct fez: turn with ten over turn with one, all eight fitted together 0.478 +- 0.659 | q23 1.727 +- 1.814 | largest change by name q3 -0.65 | chi2 8.7 on 8
+     nearest other pulsed qubit to q0: (6.7, 63) | nearest other pulsed to any of the eight (3.6, 36, 63)
+== 1.4: pairs in settled layouts (br yes), inside the chip
+  fez: 18 pairs {'minus': 8, 'unclear': 10}, clear ones from 7 pulsed qubits; unclear ones lean {'q25>q26': '-0.52 (-2.0 err)', 'q42>q44': '-0.32 (-2.5 err)', 'q53>q51': '+0.33 (+1.4 err)', 'q70>q71': '-0.43 (-1.7 err)', 'q74>q75': '-0.42 (-2.4 err)', 'q82>q81': '-0.58 (-2.3 err)', 'q92>q93': '-0.61 (-1.4 err)', 'q97>q108': '-0.38 (-1.6 err)', 'q111>q110': '-0.38 (-3.0 err)', 'q129>q118': '-0.29 (-2.5 err)'}
+  kingston: 18 pairs {'minus': 17, 'unclear': 1}, clear ones from 11 pulsed qubits; unclear ones lean {'q111>q110': '-0.33 (-2.6 err)'}
+  marrakesh: 18 pairs {'minus': 12, 'unclear': 6}, clear ones from 9 pulsed qubits; unclear ones lean {'q25>q26': '-2.52 (-0.8 err)', 'q53>q51': '+0.25 (+1.2 err)', 'q70>q71': '-0.12 (-0.8 err)', 'q82>q81': '+1.98 (+0.5 err)', 'q97>q108': '-0.70 (-2.9 err)', 'q111>q110': '-0.31 (-3.0 err)'}

@@ -1,0 +1,5 @@
+SECOND CHECK, blind. b087016a  FIX
+Checked against DISCO/holes/above_neighbor_out.txt, line by line. NOT RERUN: the script reads q84 and q86, and its look was opened once on a pass.
+ABOVE TAKES IT: marrakesh q85, q53, kingston q145, q85, q35 = 5. q22: PLAIN 1 TAKES IT TOO (kept squared 0.03 above, 0.05 plain). CAN'T TELL: 9.
+Kept less when above, by plain reading of the two numbers, errors not used: all but marrakesh q32 (0.83 against 0.45) = 14 of 15. q53 rests on 49 shots.
+Plainest other cause: the comparison is inside the same circuits, above against first excited, so waiting is taken out. Known coupling to a third state would do it. FOLLOWS.

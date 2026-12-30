@@ -1,0 +1,100 @@
+~/work/second check/named_loss/mine.py:24: RuntimeWarning: divide by zero encountered in divide
+  i=4*iN+2*ix+im; v=pm(C[f'fin_{i}'],n); e=v.mean(0); z[iN,im]+=e*(1 if ix==0 else 1j); zc[iN,im]+=(e-(a-b))/(1-a-b)*(1 if ix==0 else 1j)
+~/work/second check/named_loss/mine.py:24: RuntimeWarning: invalid value encountered in multiply
+  i=4*iN+2*ix+im; v=pm(C[f'fin_{i}'],n); e=v.mean(0); z[iN,im]+=e*(1 if ix==0 else 1j); zc[iN,im]+=(e-(a-b))/(1-a-b)*(1 if ix==0 else 1j)
+~/work/second check/named_loss/mine.py:50: RuntimeWarning: invalid value encountered in divide
+  kc=med(abs(ZC[:,:,1])/abs(ZC[:,:,0]),0); k=med(K,0); rd=sw[0]>.15; L=rd&(k[0]<.95); off=[]
+
+###### kingston days 30 20261031 to 20261211 neighbors 117 wired to a pulsed qubit 86
+== 4 pulses. unreadable (wait signal .15 or less): [(146, 0.02, 1.16)]
+   losers under .97, name kept (wait signal, wires, held H): ['q81 0.528 (0.89, 1)', 'q88 0.737 (0.48, 1)', 'q86 0.765 (0.59, 1, H)', 'q93 0.858 (0.89, 1)', 'q98 0.878 (0.82, 1)', 'q96 0.878 (0.86, 1)', 'q150 0.895 (0.91, 1)', 'q139 0.900 (0.31, 1)', 'q116 0.919 (0.72, 0)', 'q124 0.926 (0.88, 1)', 'q136 0.929 (0.93, 1)', 'q112 0.931 (0.79, 1)', 'q87 0.945 (0.72, 1)', 'q107 0.946 (0.86, 1)', 'q115 0.952 (0.29, 1)', 'q104 0.953 (0.90, 1)', 'q147 0.956 (0.63, 1)', 'q67 0.959 (0.90, 1)', 'q113 0.963 (0.61, 1)', 'q31 0.964 (0.89, 1)']
+   all 117                  under 0.90:  8 of 117 | share of net loss 0.82, gross 0.62 | in signal net 0.66, gross 0.60 | the rest keep 0.9976
+   all 117                  under 0.95: 14 of 117 | share of net loss 1.04, gross 0.78 | in signal net 0.85, gross 0.78 | the rest keep 0.9982
+   all 117                  under 0.97: 20 of 117 | share of net loss 1.17, gross 0.88 | in signal net 0.94, gross 0.87 | the rest keep 0.9985
+   readable                 under 0.90:  8 of 116 | share of net loss 0.76, gross 0.62 | in signal net 0.65, gross 0.60 | the rest keep 0.9976
+   readable                 under 0.95: 14 of 116 | share of net loss 0.96, gross 0.78 | in signal net 0.84, gross 0.78 | the rest keep 0.9981
+   readable                 under 0.97: 20 of 116 | share of net loss 1.08, gross 0.88 | in signal net 0.94, gross 0.87 | the rest keep 0.9984
+   readable, set-aside out  under 0.90:  7 of 113 | share of net loss 0.74, gross 0.59 | in signal net 0.63, gross 0.58 | the rest keep 0.9977
+   readable, set-aside out  under 0.95: 13 of 113 | share of net loss 0.96, gross 0.77 | in signal net 0.84, gross 0.77 | the rest keep 0.9982
+   readable, set-aside out  under 0.97: 19 of 113 | share of net loss 1.10, gross 0.88 | in signal net 0.95, gross 0.87 | the rest keep 0.9986
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.90:  8 picked, 7 still under, carry net 0.73 gross 0.60, rest keep 0.9972 || 7 picked, 7 still under, carry net 0.73 gross 0.58, rest keep 0.9973
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.95:  14 picked, 13 still under, carry net 0.93 gross 0.75, rest keep 0.9976 || 15 picked, 13 still under, carry net 1.00 gross 0.79, rest keep 0.9976
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.97:  20 picked, 19 still under, carry net 1.05 gross 0.85, rest keep 0.9978 || 19 picked, 19 still under, carry net 1.09 gross 0.86, rest keep 0.9988
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.90:  8 picked, 7 still under, carry net 0.74 gross 0.60, rest keep 0.9969 || 7 picked, 7 still under, carry net 0.73 gross 0.57, rest keep 0.9968
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.95:  13 picked, 13 still under, carry net 0.90 gross 0.73, rest keep 0.9975 || 16 picked, 13 still under, carry net 1.02 gross 0.79, rest keep 0.9979
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.97:  18 picked, 17 still under, carry net 1.00 gross 0.81, rest keep 0.9980 || 19 picked, 17 still under, carry net 1.08 gross 0.84, rest keep 0.9981
+   rank, first half against last half, all readable 0.56; losers taken out 0.31
+== 8 pulses. unreadable (wait signal .15 or less): [(112, 0.13, 0.76), (115, 0.07, 0.97), (121, 0.14, 0.96), (131, 0.08, 0.98), (146, 0.01, 1.07)]
+   losers under .97, name kept (wait signal, wires, held H): ['q81 0.273 (0.81, 1)', 'q86 0.558 (0.36, 1, H)', 'q88 0.581 (0.21, 1)', 'q130 0.686 (0.16, 1)', 'q93 0.744 (0.79, 1)', 'q96 0.771 (0.79, 1)', 'q98 0.778 (0.68, 1)', 'q150 0.813 (0.86, 1)', 'q139 0.831 (0.27, 1)', 'q113 0.849 (0.19, 1)', 'q124 0.863 (0.81, 1)', 'q136 0.877 (0.88, 1)', 'q116 0.881 (0.65, 0)', 'q107 0.901 (0.80, 1)', 'q104 0.906 (0.83, 1)', 'q67 0.906 (0.81, 1)', 'q87 0.916 (0.59, 1)', 'q31 0.927 (0.81, 1)', 'q58 0.952 (0.78, 0)', 'q55 0.956 (0.70, 0)', 'q133 0.961 (0.71, 1)']
+   all 117                  under 0.90: 14 of 117 | share of net loss 0.85, gross 0.76 | in signal net 0.79, gross 0.71 | the rest keep 0.9953
+   all 117                  under 0.95: 19 of 117 | share of net loss 0.95, gross 0.85 | in signal net 0.92, gross 0.83 | the rest keep 0.9962
+   all 117                  under 0.97: 24 of 117 | share of net loss 1.00, gross 0.89 | in signal net 0.96, gross 0.86 | the rest keep 0.9974
+   readable                 under 0.90: 13 of 112 | share of net loss 0.85, gross 0.76 | in signal net 0.79, gross 0.71 | the rest keep 0.9953
+   readable                 under 0.95: 18 of 112 | share of net loss 0.95, gross 0.86 | in signal net 0.92, gross 0.83 | the rest keep 0.9970
+   readable                 under 0.97: 21 of 112 | share of net loss 0.98, gross 0.88 | in signal net 0.96, gross 0.86 | the rest keep 0.9974
+   readable, set-aside out  under 0.90: 12 of 109 | share of net loss 0.84, gross 0.74 | in signal net 0.79, gross 0.70 | the rest keep 0.9954
+   readable, set-aside out  under 0.95: 17 of 109 | share of net loss 0.96, gross 0.85 | in signal net 0.93, gross 0.83 | the rest keep 0.9972
+   readable, set-aside out  under 0.97: 20 of 109 | share of net loss 1.00, gross 0.88 | in signal net 0.97, gross 0.86 | the rest keep 0.9974
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.90:  12 picked, 12 still under, carry net 0.77 gross 0.69, rest keep 0.9945 || 16 picked, 12 still under, carry net 0.93 gross 0.81, rest keep 0.9963
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.95:  17 picked, 17 still under, carry net 0.88 gross 0.79, rest keep 0.9950 || 20 picked, 17 still under, carry net 0.99 gross 0.86, rest keep 0.9974
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.97:  22 picked, 20 still under, carry net 0.92 gross 0.83, rest keep 0.9953 || 23 picked, 20 still under, carry net 1.01 gross 0.88, rest keep 0.9981
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.90:  13 picked, 12 still under, carry net 0.81 gross 0.72, rest keep 0.9964 || 14 picked, 12 still under, carry net 0.88 gross 0.75, rest keep 0.9975
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.95:  18 picked, 18 still under, carry net 0.93 gross 0.84, rest keep 0.9967 || 19 picked, 18 still under, carry net 0.99 gross 0.84, rest keep 0.9980
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.97:  25 picked, 21 still under, carry net 0.98 gross 0.88, rest keep 0.9972 || 22 picked, 21 still under, carry net 1.02 gross 0.86, rest keep 0.9981
+   rank, first half against last half, all readable 0.64; losers taken out 0.37
+== READOUT ERROR. with each day's published 0/1 errors taken out: under .95 at four 15 (before 14 ) same names 13 | biggest change among losers 0.063 | share of net 0.85
+   offset the same on X and Y needed to lift each to .95: [(81, 0.208), (86, None), (87, 0.206), (88, 0.258), (93, None), (96, 0.335), (98, 0.182), (107, 0.0), (112, 0.09), (116, 0.097), (124, 0.053), (136, 0.171), (139, 0.046), (150, 0.161)]
+== SHAPE. log loss at eight over at four: even cost each pulse 2, one fixed wobble per shot 4, all at once 1: [(81, 2.0), (86, 2.2), (87, 1.5), (88, 1.8), (93, 1.9), (96, 2.0), (98, 1.9), (107, 1.9), (112, 3.9), (116, 1.5), (124, 1.9), (136, 1.8), (139, 1.8), (150, 1.9)] middle 1.89
+   branch that lasts from shot to shot: kept at four, as read > with the branch put back (extra, errors): [(81, 0.53, 0.52, 0.5), (86, 0.76, 0.77, 2.3), (87, 0.94, 0.95, 0.6), (88, 0.74, 0.74, 0.8), (93, 0.86, 0.86, 0.5), (96, 0.88, 0.88, 1.1), (98, 0.88, 0.88, 2.3), (107, 0.95, 0.95, 0.4), (112, 0.93, 0.93, 1.1), (116, 0.92, 0.92, -0.7), (124, 0.93, 0.93, -0.7), (136, 0.93, 0.93, 0.3), (139, 0.9, 0.9, 3.9), (150, 0.89, 0.9, -0.3)]
+   turn at four, middle size: losers 19.1, the rest 11.9 | day-to-day spread losers 2.4, rest 1.5 | rank of loss with size of turn 0.21
+== WIRED under 0.90: 8 of 8 losers, against 85 of 116 readable; chance 0.076 | by wires 0,1,2,3: losers [0, 8, 0, 0] of [31, 85, 0, 0]
+== WIRED under 0.95: 13 of 14 losers, against 85 of 116 readable; chance 0.066 | by wires 0,1,2,3: losers [1, 13, 0, 0] of [31, 85, 0, 0]
+== WIRED under 0.97: 19 of 20 losers, against 85 of 116 readable; chance 0.010 | by wires 0,1,2,3: losers [1, 19, 0, 0] of [31, 85, 0, 0]
+   echo file keys ['m0_0', 'm1_0', 'fin_0', 'm0_1'] {'run': 'dd', 'chip': 'ibm_kingston', 'n_qubits': '156', 'job_id': 'dbcuqa0c77vs738739g0', 'submitted': '2026-10-22T07:02:00-0400', 'order': '[4, 62, 26, 29, 13, 69, 25, 61, 63, 14, 21, 35, 18, 67, 46, ', 'shots': '4000', 'info': "{'E': [0, 4, 7, 11, 14, 22, 25, 32, 35, 38, 42, 47, 53, 60, ", 'plan_sha256': 'bde4a8321ba838ea52ed5ffd0db2b41f88ff3e624cc5705bd89ef59b8ebe'}
+
+###### marrakesh days 30 20261031 to 20261211 neighbors 117 wired to a pulsed qubit 86
+== 4 pulses. unreadable (wait signal .15 or less): [(17, 0.1, 0.95), (130, 0.06, 0.97)]
+   losers under .97, name kept (wait signal, wires, held H): ['q96 0.105 (0.56, 1)', 'q113 0.286 (0.70, 1, H)', 'q136 0.393 (0.72, 1)', 'q88 0.477 (0.83, 1)', 'q104 0.820 (0.82, 1)', 'q131 0.849 (0.81, 1)', 'q31 0.915 (0.70, 1)', 'q127 0.920 (0.42, 1)', 'q118 0.929 (0.71, 1)', 'q133 0.936 (0.84, 1)', 'q153 0.944 (0.84, 1)', 'q26 0.959 (0.16, 1)', 'q139 0.962 (0.86, 1)', 'q64 0.964 (0.71, 1)', 'q33 0.965 (0.81, 1)', 'q155 0.967 (0.82, 1)', 'q93 0.967 (0.81, 1)', 'q10 0.968 (0.84, 1)']
+   all 117                  under 0.90:  6 of 117 | share of net loss 0.74, gross 0.72 | in signal net 0.76, gross 0.74 | the rest keep 0.9958
+   all 117                  under 0.95: 12 of 117 | share of net loss 0.84, gross 0.82 | in signal net 0.85, gross 0.82 | the rest keep 0.9960
+   all 117                  under 0.97: 20 of 117 | share of net loss 0.91, gross 0.88 | in signal net 0.91, gross 0.88 | the rest keep 0.9964
+   readable                 under 0.90:  6 of 115 | share of net loss 0.76, gross 0.74 | in signal net 0.77, gross 0.74 | the rest keep 0.9958
+   readable                 under 0.95: 11 of 115 | share of net loss 0.85, gross 0.82 | in signal net 0.85, gross 0.82 | the rest keep 0.9960
+   readable                 under 0.97: 18 of 115 | share of net loss 0.91, gross 0.88 | in signal net 0.91, gross 0.88 | the rest keep 0.9964
+   readable, set-aside out  under 0.90:  5 of 108 | share of net loss 0.72, gross 0.69 | in signal net 0.73, gross 0.70 | the rest keep 0.9959
+   readable, set-aside out  under 0.95: 10 of 108 | share of net loss 0.83, gross 0.80 | in signal net 0.83, gross 0.80 | the rest keep 0.9962
+   readable, set-aside out  under 0.97: 17 of 108 | share of net loss 0.91, gross 0.87 | in signal net 0.91, gross 0.88 | the rest keep 0.9969
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.90:  6 picked, 6 still under, carry net 0.74 gross 0.71, rest keep 0.9943 || 6 picked, 6 still under, carry net 0.80 gross 0.74, rest keep 0.9960
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.95:  12 picked, 11 still under, carry net 0.82 gross 0.79, rest keep 0.9947 || 12 picked, 11 still under, carry net 0.88 gross 0.82, rest keep 0.9977
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.97:  18 picked, 16 still under, carry net 0.87 gross 0.83, rest keep 0.9952 || 20 picked, 16 still under, carry net 0.93 gross 0.87, rest keep 0.9991
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.90:  6 picked, 6 still under, carry net 0.79 gross 0.73, rest keep 0.9955 || 6 picked, 6 still under, carry net 0.74 gross 0.71, rest keep 0.9956
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.95:  14 picked, 11 still under, carry net 0.86 gross 0.80, rest keep 0.9959 || 11 picked, 11 still under, carry net 0.84 gross 0.79, rest keep 0.9960
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.97:  19 picked, 15 still under, carry net 0.90 gross 0.83, rest keep 0.9964 || 19 picked, 15 still under, carry net 0.90 gross 0.85, rest keep 0.9967
+   rank, first half against last half, all readable 0.44; losers taken out 0.30
+== 8 pulses. unreadable (wait signal .15 or less): [(17, 0.03, 1.01), (26, 0.11, 0.94), (48, 0.09, 1.01), (81, 0.06, 1.05), (94, 0.14, 1.0), (127, 0.13, 0.84), (130, 0.05, 1.02)]
+   losers under .97, name kept (wait signal, wires, held H): ['q96 0.100 (0.39, 1)', 'q113 0.112 (0.60, 1, H)', 'q136 0.157 (0.60, 1)', 'q88 0.231 (0.73, 1)', 'q104 0.660 (0.72, 1)', 'q131 0.732 (0.70, 1)', 'q31 0.841 (0.55, 1)', 'q118 0.858 (0.58, 1)', 'q133 0.880 (0.75, 1)', 'q153 0.897 (0.77, 1)', 'q139 0.923 (0.77, 1)', 'q64 0.927 (0.57, 1)', 'q93 0.934 (0.73, 1)', 'q155 0.934 (0.73, 1)', 'q10 0.944 (0.74, 1)', 'q33 0.948 (0.70, 1)', 'q15 0.959 (0.43, 1, H)', 'q20 0.964 (0.57, 0)']
+   all 117                  under 0.90: 11 of 117 | share of net loss 0.85, gross 0.81 | in signal net 0.83, gross 0.80 | the rest keep 0.9951
+   all 117                  under 0.95: 18 of 117 | share of net loss 0.94, gross 0.89 | in signal net 0.92, gross 0.88 | the rest keep 0.9957
+   all 117                  under 0.97: 20 of 117 | share of net loss 0.95, gross 0.90 | in signal net 0.93, gross 0.90 | the rest keep 0.9959
+   readable                 under 0.90: 10 of 110 | share of net loss 0.84, gross 0.81 | in signal net 0.83, gross 0.80 | the rest keep 0.9948
+   readable                 under 0.95: 16 of 110 | share of net loss 0.92, gross 0.88 | in signal net 0.91, gross 0.88 | the rest keep 0.9954
+   readable                 under 0.97: 18 of 110 | share of net loss 0.93, gross 0.90 | in signal net 0.93, gross 0.90 | the rest keep 0.9956
+   readable, set-aside out  under 0.90:  9 of 103 | share of net loss 0.82, gross 0.79 | in signal net 0.80, gross 0.77 | the rest keep 0.9949
+   readable, set-aside out  under 0.95: 15 of 103 | share of net loss 0.91, gross 0.87 | in signal net 0.91, gross 0.87 | the rest keep 0.9956
+   readable, set-aside out  under 0.97: 16 of 103 | share of net loss 0.92, gross 0.88 | in signal net 0.92, gross 0.88 | the rest keep 0.9957
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.90:  9 picked, 9 still under, carry net 0.85 gross 0.79, rest keep 0.9956 || 10 picked, 9 still under, carry net 0.82 gross 0.79, rest keep 0.9934
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.95:  16 picked, 14 still under, carry net 0.94 gross 0.87, rest keep 0.9976 || 15 picked, 14 still under, carry net 0.88 gross 0.84, rest keep 0.9939
+   PICK ON ONE, READ ON OTHER, odd/even, under 0.97:  20 picked, 18 still under, carry net 0.96 gross 0.90, rest keep 0.9980 || 20 picked, 18 still under, carry net 0.91 gross 0.87, rest keep 0.9952
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.90:  10 picked, 10 still under, carry net 0.83 gross 0.78, rest keep 0.9926 || 10 picked, 10 still under, carry net 0.87 gross 0.81, rest keep 0.9966
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.95:  16 picked, 15 still under, carry net 0.89 gross 0.85, rest keep 0.9944 || 16 picked, 15 still under, carry net 0.94 gross 0.88, rest keep 0.9975
+   PICK ON ONE, READ ON OTHER, first half/last half, under 0.97:  20 picked, 18 still under, carry net 0.91 gross 0.86, rest keep 0.9944 || 21 picked, 18 still under, carry net 0.97 gross 0.90, rest keep 0.9979
+   rank, first half against last half, all readable 0.49; losers taken out 0.15
+== READOUT ERROR. with each day's published 0/1 errors taken out: under .95 at four 11 (before 11 ) same names 11 | biggest change among losers 0.025 | share of net 0.86
+   offset the same on X and Y needed to lift each to .95: [(31, 0.0), (88, 0.559), (96, 0.154), (104, None), (113, 0.249), (118, 0.472), (127, 0.032), (131, 0.059), (133, 0.026), (136, None), (153, 0.021)]
+== SHAPE. log loss at eight over at four: even cost each pulse 2, one fixed wobble per shot 4, all at once 1: [(31, 2.0), (88, 2.0), (96, 1.0), (104, 2.1), (113, 1.7), (118, 2.1), (127, 2.1), (131, 1.9), (133, 1.9), (136, 2.0), (153, 1.9)] middle 1.96
+   branch that lasts from shot to shot: kept at four, as read > with the branch put back (extra, errors): [(31, 0.92, 0.93, 1.7), (88, 0.48, 0.5, 2.8), (96, 0.1, 0.1, -0.9), (104, 0.82, 0.82, 1.3), (113, 0.29, 0.31, 0.7), (118, 0.93, 0.93, 3.1), (127, 0.92, 0.91, -0.4), (131, 0.85, 0.85, 2.0), (133, 0.94, 0.93, 0.9), (136, 0.39, 0.4, 1.8), (153, 0.94, 0.95, 2.0)]
+   turn at four, middle size: losers 17.5, the rest 7.0 | day-to-day spread losers 3.2, rest 2.3 | rank of loss with size of turn 0.28
+== WIRED under 0.90: 6 of 6 losers, against 84 of 115 readable; chance 0.144 | by wires 0,1,2,3: losers [0, 6, 0, 0] of [31, 84, 0, 0]
+== WIRED under 0.95: 11 of 11 losers, against 84 of 115 readable; chance 0.026 | by wires 0,1,2,3: losers [0, 11, 0, 0] of [31, 84, 0, 0]
+== WIRED under 0.97: 18 of 18 losers, against 84 of 115 readable; chance 0.002 | by wires 0,1,2,3: losers [0, 18, 0, 0] of [31, 84, 0, 0]
+   echo file keys ['m0_0', 'm1_0', 'fin_0', 'm0_1'] {'run': 'dd', 'chip': 'ibm_marrakesh', 'n_qubits': '156', 'job_id': 'dbcur9ni0auc7394dbmg', 'submitted': '2026-10-22T07:04:07-0400', 'order': '[4, 62, 26, 29, 13, 69, 25, 61, 63, 14, 21, 35, 18, 67, 46, ', 'shots': '4000', 'info': "{'E': [0, 4, 7, 11, 14, 22, 25, 32, 35, 38, 42, 47, 53, 60, ", 'plan_sha256': 'bde4a8321ba838ea52ed5ffd0db2b41f88ff3e624cc5705bd89ef59b8ebe'}

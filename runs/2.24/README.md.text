@@ -1,0 +1,22 @@
+Run files for finding 2.24: Lost coherence returns from a coupled neighbor.
+
+Source: Our data, IBM fez and phoenix, 22 October 2026. Run files.
+
+Scripts
+- home.py
+
+What they printed
+- rerun2.text
+- home_out.text
+
+Numbers on the page that these files do not print as such: 61, 6, 5. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: analyze_zz, per_unit.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-7cf5ef9b
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

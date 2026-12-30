@@ -1,0 +1,19 @@
+Run files for finding 1.13: A stronger pulse gives a larger shift.
+
+Source: Our data, Rigetti Cepheus, 4 October 2026, one run. Run files.
+
+Scripts
+- dose2.py
+
+What they printed
+- rerun.text
+- my_placebo.text
+- dose2_out.text
+
+Numbers on the page that these files do not print as such: 92. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: dose.
+
+The finding: https://heuremen.org/findings.html#f-84522a2f
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

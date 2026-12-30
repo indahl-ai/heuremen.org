@@ -1,0 +1,15 @@
+N=1 tone/no tone  seed1 0.985 [0.970, 0.999]  seed2 0.985 [0.971, 0.999]
+N=1 tone/wait     seed1 0.966 [0.950, 0.981]  seed2 0.966 [0.951, 0.981]
+N=4 tone/no tone  seed1 0.919 [0.877, 0.959]  seed2 0.919 [0.878, 0.962]
+N=4 tone/wait     seed1 0.923 [0.884, 0.961]  seed2 0.923 [0.885, 0.960]
+N=6 tone/no tone  seed1 0.875 [0.825, 0.921]  seed2 0.875 [0.826, 0.919]
+N=6 tone/wait     seed1 0.874 [0.825, 0.919]  seed2 0.874 [0.826, 0.921]
+phase, same wait, run 1 minus run 2 (median over spectators, deg):
+  1.5 us: -0.55
+  3 us: -0.87
+  4.5 us: -2.11
+  6 us: -3.43
+  9 us: -3.81
+turn tone minus no tone N=1: median +0.28 deg
+turn tone minus no tone N=4: median -5.66 deg
+turn tone minus no tone N=6: median -8.05 deg

@@ -1,0 +1,22 @@
+ibm_kingston pairs 48
+  D   median concurrence 0.701  fbell 0.631
+  DE  median concurrence 0.724  fbell 0.861
+  M   median concurrence 0.679  fbell 0.425
+  MC  median concurrence 0.671  fbell 0.609
+  MF  median concurrence 0.677  fbell 0.617
+  ME  median concurrence 0.691  fbell 0.845
+  M  -D   conc -0.007 s1[-0.014,-0.001] s2[-0.014,-0.001] | fbell -0.115 [-0.252,-0.064] | pair phase -12.33 deg/readout [-14.02,-7.36]
+  MC -D   conc -0.012 s1[-0.021,-0.003] s2[-0.021,-0.003] | fbell -0.003 [-0.007,+0.007] | pair phase +0.05 deg/readout [-0.46,+0.41]
+  MF -D   conc -0.005 s1[-0.019,+0.001] s2[-0.021,+0.001] | fbell +0.002 [-0.003,+0.008] | pair phase +0.14 deg/readout [-0.08,+0.35]
+  ME -DE  conc -0.006 s1[-0.016,-0.001] s2[-0.017,-0.001] | fbell -0.003 [-0.008,-0.000] | pair phase -0.04 deg/readout [-0.16,+0.06]
+ibm_marrakesh pairs 48
+  D   median concurrence 0.388  fbell 0.587
+  DE  median concurrence 0.442  fbell 0.719
+  M   median concurrence 0.382  fbell 0.448
+  MC  median concurrence 0.388  fbell 0.613
+  MF  median concurrence 0.391  fbell 0.541
+  ME  median concurrence 0.417  fbell 0.707
+  M  -D   conc -0.003 s1[-0.014,+0.000] s2[-0.015,+0.000] | fbell -0.035 [-0.066,-0.014] | pair phase -5.15 deg/readout [-8.12,-3.97]
+  MC -D   conc -0.001 s1[-0.010,+0.001] s2[-0.010,+0.001] | fbell +0.001 [-0.008,+0.012] | pair phase +3.15 deg/readout [+2.34,+3.98]
+  MF -D   conc -0.002 s1[-0.010,+0.000] s2[-0.010,+0.000] | fbell -0.001 [-0.005,+0.003] | pair phase -0.13 deg/readout [-0.28,+0.24]
+  ME -DE  conc -0.009 s1[-0.017,-0.005] s2[-0.016,-0.005] | fbell -0.005 [-0.009,-0.003] | pair phase -0.03 deg/readout [-0.07,+0.08]

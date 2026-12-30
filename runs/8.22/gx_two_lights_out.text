@@ -1,0 +1,28 @@
+GX 339-4: IS THE HALF-LAP TURN BETWEEN INFRARED AND VISIBLE/UV REAL, OR MADE BY A CHOICE OR BY THE HOUR? Defined after gx_together.py.
+1. CHOICES (band edges, step only or loud beats counting more, X-ray without its echo): angle and chance for the six together, and for the infrared.
+2. SAME HOUR: the infrared's tie in the very seconds each overlapping stretch covers.
+3. LIGHT AGAINST LIGHT in shared seconds: infrared slow step against UV slow step, one for one, and both squared.
+4. READER CHECK: made-up nights, real X-rays and real gaps, light laid tied at angle 0 and at 180 with the visible's shot noise, and nights with no tie: what angle and chance come back.
+1. size, angle, chance
+  as first read          six 0.068 -162 0.0002 | without V1 0.044 -174 0.0392 | infrared 0.219  -14 0.0000 | faint star 0.077 -137 0.0022 | by name [-149, -159, 131, 160, 177, -149]
+  band .05 to .11        six 0.087 -153 0.0000 | without V1 0.069 -166 0.0030 | infrared 0.251  -18 0.0000 | faint star 0.061 -137 0.0623 | by name [-133, 177, 159, 171, -173, -138]
+  band .03 to .13        six 0.038 -152 0.0192 | without V1 0.019 +180 0.4673 | infrared 0.191  -17 0.0000 | faint star 0.056 -141 0.0284 | by name [-136, -83, 58, -147, 128, 177]
+  band .06 to .10        six 0.118 -144 0.0000 | without V1 0.101 -155 0.0006 | infrared 0.300  -21 0.0000 | faint star 0.037 +163 0.5363 | by name [-124, -176, -143, -80, -177, -134]
+  loud beats count more  six 0.104 -146 0.0000 | without V1 0.079 -150 0.0003 | infrared 0.245  -12 0.0000 | faint star 0.053 -149 0.1340 | by name [-139, -170, -102, -155, -146, -143]
+  X-ray echo taken off   six 0.064 -163 0.0003 | without V1 0.041 -178 0.0668 | infrared 0.215  -14 0.0000 | faint star 0.078 -138 0.0021 | by name [-149, -165, 121, 160, 169, -147]
+  loud, echo off         six 0.102 -145 0.0000 | without V1 0.079 -150 0.0003 | infrared 0.243  -11 0.0000 | faint star 0.055 -152 0.1017 | by name [-137, -167, -106, -155, -146, -143]
+
+2 and 3. SAME SECONDS
+   V1 no shared seconds with the infrared
+   V2 no shared seconds with the infrared
+   U1 no shared seconds with the infrared
+   U1b: clocks +0.00 s apart, 1790 s with both lights | infrared tie here 0.192 at -17 | infrared against UV, one for one 0.263  +26 0.0000 | squared 0.106  +76 0.0438
+   U4 no shared seconds with the infrared
+   U5 no shared seconds with the infrared
+   together: one for one 0.263  +26 0.0000 | squared 0.106  +76 0.0438
+
+4. MADE-UP NIGHTS, 60 each
+   no tie       size 0.020; chance under .01 in 0.02, under .05 in 0.05; within 45 degrees of what was laid 0.30
+   tied at 0    size 0.053; chance under .01 in 0.68, under .05 in 0.83; within 45 degrees of what was laid 0.98
+   tied at 180  size 0.048; chance under .01 in 0.48, under .05 in 0.78; within 45 degrees of what was laid 1.00
+LOOKS here: 7 choices x 4 rows + 3 overlaps x 3

@@ -1,0 +1,57 @@
+LEDGER of their light: 196791 whole pieces of 8 s in their views, 196161 read, 630 apart (a gap inside the 8 s, or a color with no light)
+LEDGER silent stretches of the record: 3387 on file = 3230 used + 157 kept apart (a slow beat, read by its own reader in mode slow 133, never read by the first tracker (holes in the light), listed one by one in mode three 17, no whole 8 s with light in it 7)
+written: grs1915_hump.tsv, 3387 rows: 3230 read by the faint reader, 133 slow beats, 22 never read by the first tracker, and 7 with no whole 8 s of light at its end
+
+STRETCHES WITH A HUMP NO EMPTY DRAW OF 100 REACHES, whatever its pitch (chance gives about 1 in 100), by hard share and by what came before:
+    hard  0 to   8 of 100:   16 of   78 (tick 0 of 3, other 0 of 16, nothing 16 of 59) | at the pitch its soft light calls for, within a tenth: 1; slower: 14; faster: 1
+    hard  8 to  10 of 100:   67 of  478 (tick 1 of 71, other 20 of 182, nothing 46 of 225) | at the pitch its soft light calls for, within a tenth: 8; slower: 48; faster: 11
+    hard 10 to  12 of 100:  135 of 1013 (tick 9 of 134, other 49 of 427, nothing 77 of 452) | at the pitch its soft light calls for, within a tenth: 35; slower: 80; faster: 19
+    hard 12 to  14 of 100:  126 of  804 (tick 11 of 95, other 50 of 287, nothing 65 of 422) | at the pitch its soft light calls for, within a tenth: 35; slower: 65; faster: 25
+    hard 14 to  16 of 100:   76 of  361 (tick 7 of 53, other 42 of 146, nothing 27 of 162) | at the pitch its soft light calls for, within a tenth: 21; slower: 25; faster: 30
+    hard 16 to  18 of 100:   37 of  163 (tick 3 of 30, other 24 of 72, nothing 10 of 61) | at the pitch its soft light calls for, within a tenth: 16; slower: 5; faster: 17
+    hard 18 to  20 of 100:   35 of   67 (tick 1 of 2, other 23 of 33, nothing 11 of 32) | at the pitch its soft light calls for, within a tenth: 24; slower: 2; faster: 10
+    hard 20 to  24 of 100:  142 of  189 (tick 1 of 1, other 91 of 118, nothing 50 of 70) | at the pitch its soft light calls for, within a tenth: 98; slower: 4; faster: 41
+    hard 24 to 100 of 100:   53 of   77 (tick 0 of 0, other 37 of 53, nothing 16 of 24) | at the pitch its soft light calls for, within a tenth: 20; slower: 2; faster: 32
+
+THE 40 THAT GAIN MOST
+    91701-01-33-00@9455      day 53661, 3392 s, after nothing hard share 15 | hump  7.19 a second, 4.7 in 100, gain  2682; its soft light calls for  5.91
+    10258-01-05-00@4992      day 50315, 3504 s, after nothing hard share 22 | hump  6.38 a second, 4.1 in 100, gain  2405; its soft light calls for  6.09
+    10408-01-32-00@5232      day 50326, 3440 s, after nothing hard share 24 | hump  5.89 a second, 4.1 in 100, gain  2154; its soft light calls for  5.74
+    10408-01-33-00@4095      day 50333, 2600 s, after nothing hard share 25 | hump  5.66 a second, 4.4 in 100, gain  1568; its soft light calls for  5.73
+    90701-01-49-00@0         day 53422, 2256 s, after nothing hard share 15 | hump  6.64 a second, 4.8 in 100, gain  1352; its soft light calls for  4.86
+    80127-05-06-000@7808     day 53139, 3384 s, after nothing hard share 23 | hump  6.13 a second, 3.6 in 100, gain  1314; its soft light calls for  5.88
+    20186-03-02-060@10832    day 50709, 2816 s, after nothing hard share 23 | hump  6.91 a second, 3.1 in 100, gain  1204; its soft light calls for  6.18
+    20186-03-02-060@16592    day 50709, 1960 s, after nothing hard share 23 | hump  6.38 a second, 4.8 in 100, gain  1193; its soft light calls for  5.87
+    20186-03-02-04@5793      day 50707, 3000 s, after other   hard share 23 | hump  7.19 a second, 2.6 in 100, gain  1036; its soft light calls for  7.14
+    20402-01-48-00@0         day 50720, 3312 s, after nothing hard share 22 | hump  7.49 a second, 2.4 in 100, gain   928; its soft light calls for  6.56
+    40703-01-38-01@460       day 51497, 2416 s, after other   hard share 19 | hump  7.19 a second, 3.0 in 100, gain   912; its soft light calls for  6.86
+    20186-03-02-04@16864     day 50707, 2704 s, after nothing hard share 22 | hump  7.19 a second, 2.7 in 100, gain   893; its soft light calls for  7.10
+    10258-01-06-00@9568      day 50324, 2824 s, after nothing hard share 23 | hump  7.49 a second, 2.0 in 100, gain   799; its soft light calls for  7.28
+    20186-03-02-051@1021     day 50708, 2704 s, after other   hard share 23 | hump  7.19 a second, 2.6 in 100, gain   788; its soft light calls for  6.65
+    20187-02-03-00@14181     day 50724, 1264 s, after nothing hard share 23 | hump  6.38 a second, 3.5 in 100, gain   732; its soft light calls for  5.64
+    10258-01-06-00@3623      day 50324, 2736 s, after nothing hard share 23 | hump  7.79 a second, 2.4 in 100, gain   705; its soft light calls for  7.53
+    40703-01-40-00@55        day 51513, 2776 s, after nothing hard share 20 | hump  7.19 a second, 2.8 in 100, gain   700; its soft light calls for  7.14
+    20186-03-02-06@18208     day 50709, 2576 s, after other   hard share 23 | hump  7.49 a second, 2.7 in 100, gain   697; its soft light calls for  6.61
+    20186-03-02-051@12918    day 50708, 2328 s, after nothing hard share 22 | hump  7.79 a second, 2.4 in 100, gain   660; its soft light calls for  6.92
+    70703-01-01-000@0        day 52364, 1048 s, after nothing hard share 16 | hump  7.19 a second, 4.1 in 100, gain   637; its soft light calls for  6.83
+    20187-02-04-00@0         day 50726, 1360 s, after nothing hard share 23 | hump  6.64 a second, 3.6 in 100, gain   637; its soft light calls for  6.49
+    96701-01-48-00@1219      day 55895, 1152 s, after other   hard share 22 | hump  5.89 a second, 3.6 in 100, gain   628; its soft light calls for  5.30
+    20186-03-02-060@18572    day 50709, 1296 s, after other   hard share 23 | hump  6.91 a second, 4.2 in 100, gain   624; its soft light calls for  6.03
+    20186-03-02-051@6075     day 50708, 2680 s, after other   hard share 22 | hump  8.11 a second, 2.3 in 100, gain   621; its soft light calls for  7.55
+    20186-03-02-050@4968     day 50708, 2328 s, after other   hard share 22 | hump  7.79 a second, 2.4 in 100, gain   609; its soft light calls for  6.97
+    20187-02-04-00@4473      day 50726, 1704 s, after other   hard share 22 | hump  8.11 a second, 2.4 in 100, gain   590; its soft light calls for  8.18
+    40703-01-38-02@40        day 51497, 2456 s, after nothing hard share 19 | hump  8.11 a second, 2.4 in 100, gain   588; its soft light calls for  7.86
+    60701-01-31-00@0         day 52372, 1160 s, after nothing hard share 17 | hump  6.91 a second, 3.6 in 100, gain   586; its soft light calls for  6.08
+    40116-01-03-00@9669      day 51487, 1464 s, after nothing hard share 21 | hump  6.64 a second, 2.8 in 100, gain   553; its soft light calls for  6.58
+    20186-03-02-050@22096    day 50708, 2224 s, after nothing hard share 22 | hump  7.49 a second, 2.5 in 100, gain   541; its soft light calls for  6.93
+    60701-01-20-01@0         day 52276, 2096 s, after nothing hard share 12 | hump  8.79 a second, 3.4 in 100, gain   530; its soft light calls for  8.37
+    91701-01-72-00@4241      day 54669, 3264 s, after nothing hard share 22 | hump  6.13 a second, 2.5 in 100, gain   525; its soft light calls for  6.07
+    20186-03-02-051@19384    day 50708, 1624 s, after other   hard share 22 | hump  7.19 a second, 2.6 in 100, gain   467; its soft light calls for  6.44
+    10408-01-07-00@5615      day 50217, 3456 s, after nothing hard share 13 | hump  7.79 a second, 2.6 in 100, gain   457; its soft light calls for  4.41
+    20186-03-02-04@13107     day 50707, 1280 s, after other   hard share 23 | hump  6.91 a second, 2.7 in 100, gain   452; its soft light calls for  7.00
+    40116-01-04-01@2081      day 51488,  752 s, after other   hard share 23 | hump  5.89 a second, 3.0 in 100, gain   436; its soft light calls for  5.93
+    40115-01-09-00@5632      day 51491, 2048 s, after nothing hard share 20 | hump  7.49 a second, 2.5 in 100, gain   432; its soft light calls for  7.82
+    91701-01-71-00@0         day 54660, 1832 s, after nothing hard share 22 | hump  5.89 a second, 3.7 in 100, gain   427; its soft light calls for  5.98
+    91701-01-33-00@4648      day 53661, 2544 s, after other   hard share 12 | hump  9.14 a second, 2.7 in 100, gain   421; its soft light calls for  7.13
+    10408-01-32-00@0         day 50326, 1672 s, after nothing hard share 23 | hump  6.64 a second, 2.9 in 100, gain   417; its soft light calls for  6.24
+RECEIPT grs1915_hump.py stretch sha256 965cde34e3da73d4 | with the 24 scripts it pulls in 9288c074ee3af044 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0), the 8 s pieces (8835a9ebaf8be569) | exit 0, 2026-12-23 07:53

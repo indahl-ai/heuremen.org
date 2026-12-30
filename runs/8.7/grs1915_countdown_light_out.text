@@ -1,0 +1,46 @@
+WHAT ONE BEAT IS WORTH ON THE WAY UP: 733 climbs that sank 2 or more, 221 days, middle day; 1e-12 joules a square meter at Earth a beat, detector background off, no distance
+   seconds left to the jump                                6     7     9    12    15    20    25    32    41    53    68    88   113   145   186   238   306   393
+   soft 2.5 to 5 keV (5.0 to 2.5 angstrom)              2.13  2.08  2.02  1.93  1.93  1.90  1.89  1.92  1.91  1.88  1.84  1.79  1.80  1.79  1.79  1.80  1.74  1.73
+   middle 5 to 13 keV (2.5 to 0.95 angstrom)            2.29  2.17  2.16  2.08  2.08  2.10  2.14  2.14  2.18  2.14  2.14  2.09  2.08  2.02  1.99  2.13  2.02  2.01
+   hard 13 to 60 keV (0.95 to 0.21 angstrom)            0.90  0.91  0.94  0.96  1.04  1.10  1.18  1.25  1.31  1.35  1.40  1.49  1.57  1.63  1.66  1.70  1.73  1.79
+   all light 2.5 to 60 keV                              5.35  5.28  5.15  5.03  5.03  5.05  5.13  5.32  5.33  5.46  5.48  5.48  5.39  5.40  5.46  5.58  5.39  5.44
+   photons a square meter a beat                        6062  5891  5731  5532  5553  5516  5476  5561  5613  5572  5552  5460  5383  5227  5278  5383  5151  5236
+   the mean photon, keV                                 5.49  5.53  5.58  5.66  5.73  5.80  5.87  5.95  6.00  6.07  6.15  6.23  6.30  6.34  6.40  6.44  6.46  6.53
+   its wave, angstrom                                   2.26  2.24  2.22  2.19  2.16  2.14  2.11  2.08  2.07  2.04  2.01  1.99  1.97  1.95  1.94  1.92  1.92  1.90
+
+ON BOTH SIDES OF 12 MAY 2000, when detector 0 lost its outer gas layer (since then it can count electrons as light): one beat's worth at 393, 186, 88, 32, 12, 6 s left, then what each halving multiplies
+   before 377 climbs,  77 days: soft 1.64 1.54 1.55 1.64 1.71 1.83, x1.18 | middle 1.87 1.82 1.89 1.91 1.86 2.02, x1.15 | hard 1.67 1.48 1.40 1.26 0.97 0.85, x1.02 | all light 5.27 4.84 5.00 4.82 4.67 4.74, x1.12
+   after  356 climbs, 144 days: soft 1.77 1.95 1.91 1.95 2.08 2.33, x1.13 | middle 2.11 2.30 2.25 2.19 2.16 2.42, x1.12 | hard 1.84 1.73 1.53 1.25 0.93 0.91, x0.98 | all light 5.61 5.85 5.59 5.42 5.23 5.77, x1.10
+
+THE SAME CLIMBS ALL THE WAY (each climb's own level off): one beat's worth over its worth at 20 s left
+   soft 2.5 to 5 keV   x1.08 x1.04 x1.02 x1.02 x1.01 x1.00 x1.00 x0.99 x0.99 x0.98 x0.98 x0.96 x0.95 x0.94 x0.92 x0.89 x0.86 x0.84   | spread of a climb 0.16 0.09 0.05 0.05
+   middle 5 to 13 keV  x1.06 x1.01 x1.00 x1.00 x1.00 x1.00 x1.01 x1.02 x1.03 x1.02 x1.02 x1.01 x1.00 x0.98 x0.96 x0.93 x0.90 x0.87   | spread of a climb 0.14 0.11 0.05 0.05
+   hard 13 to 60 keV   x0.80 x0.82 x0.84 x0.89 x0.94 x1.00 x1.06 x1.11 x1.17 x1.22 x1.26 x1.29 x1.31 x1.34 x1.36 x1.36 x1.37 x1.37   | spread of a climb 0.18 0.11 0.05 0.05
+   all light           x1.01 x0.98 x0.97 x0.98 x0.99 x1.00 x1.02 x1.03 x1.04 x1.05 x1.06 x1.05 x1.05 x1.04 x1.03 x1.01 x0.99 x0.97   | spread of a climb 0.13 0.09 0.05 0.05
+   photons             x1.06 x1.02 x1.01 x1.00 x1.00 x1.00 x1.00 x1.01 x1.01 x1.01 x1.00 x1.00 x0.98 x0.97 x0.95 x0.93 x0.90 x0.88   | spread of a climb 0.14 0.09 0.05 0.05
+   (spread of a climb, in e-folds, at 12, 32, 88, 186 s left)
+
+ONE BEAT'S WORTH, KIND BY KIND, middle of the stretch: 1e-12 J a square meter, soft + middle + hard = all; the beat; the light, 1e-11 watts a square meter; two in three days
+   slow days        193 on  43 days: 2.06 + 3.23 + 3.76 = 9.07 (8.25 to 10.06) | beat 2.17 | light 1.96
+   sank under 0.5   858 on 201 days: 1.63 + 1.77 + 0.89 = 4.33 (3.13 to 5.63) | beat 8.01 | light 3.42
+   sank 0.5 to 1   1886 on 194 days: 1.60 + 1.70 + 0.94 = 4.23 (3.22 to 5.53) | beat 7.51 | light 3.21
+   sank 1 to 2     1683 on 207 days: 1.63 + 1.73 + 1.01 = 4.34 (3.30 to 5.54) | beat 7.34 | light 3.22
+   sank 2 to 4      358 on 148 days: 1.77 + 1.91 + 1.18 = 4.85 (3.38 to 6.64) | beat 6.75 | light 3.38
+   sank 4 or more   380 on 136 days: 1.61 + 1.86 + 1.71 = 5.26 (4.26 to 6.58) | beat 4.05 | light 2.08
+
+EACH HALVING OF THE SECONDS LEFT (250 to 8 s) multiplies: the beat, soft, middle, hard, all light; and one beat's worth of all light
+   sank 2 or more   733 climbs, 221 days: x1.12 [1.11, 1.13] | x1.15 [1.13, 1.17] | x1.14 [1.12, 1.15] | x0.99 [0.98, 1.01] | x1.11 [1.08, 1.12] | x0.99 [0.98, 1.00]
+   sank 2 to 3      230 climbs, 105 days: x1.11 [1.10, 1.14] | x1.09 [1.08, 1.11] | x1.09 [1.06, 1.11] | x0.93 [0.91, 0.95] | x1.05 [1.04, 1.07] | x0.95 [0.94, 0.97]
+   sank 3 to 4      123 climbs,  69 days: x1.12 [1.11, 1.13] | x1.12 [1.11, 1.18] | x1.10 [1.09, 1.17] | x0.98 [0.96, 1.00] | x1.08 [1.07, 1.12] | x0.98 [0.96, 0.99]
+   sank 4 to 5      225 climbs,  93 days: x1.12 [1.11, 1.13] | x1.18 [1.14, 1.21] | x1.14 [1.12, 1.17] | x1.01 [0.99, 1.03] | x1.12 [1.10, 1.15] | x0.99 [0.98, 1.01]
+   sank 5 or more   155 climbs,  81 days: x1.12 [1.12, 1.13] | x1.19 [1.17, 1.20] | x1.15 [1.14, 1.16] | x1.02 [1.01, 1.03] | x1.13 [1.12, 1.14] | x1.00 [1.00, 1.01]
+   (ranges: whole moods redrawn, not proven)
+
+BOTTOM TO RELEASE, one beat's worth, 1e-12 J a square meter: soft + middle + hard = all
+   sank 2 to 3     1.81 + 2.05 + 1.19 = 5.26 -> 1.76 + 1.92 + 0.88 = 4.56 | hard -0.31, soft and middle -0.15, all -0.51 (middle of each dip's own change)
+   sank 3 to 4     2.12 + 2.25 + 1.51 = 5.78 -> 2.08 + 2.24 + 1.05 = 5.40 | hard -0.46, soft and middle +0.03, all -0.39 (middle of each dip's own change)
+   sank 4 to 5     1.75 + 2.02 + 1.77 = 5.42 -> 2.14 + 2.29 + 1.20 = 5.64 | hard -0.60, soft and middle +0.49, all -0.08 (middle of each dip's own change)
+   sank 5 or more  1.60 + 1.86 + 1.87 = 5.45 -> 2.21 + 2.37 + 1.22 = 5.93 | hard -0.62, soft and middle +0.99, all +0.30 (middle of each dip's own change)
+   sank 2 or more  1.74 + 1.96 + 1.58 = 5.32 -> 1.93 + 2.10 + 1.05 = 5.07 | hard -0.49, soft and middle +0.17, all -0.26 (middle of each dip's own change)
+things looked at: 393
+RECEIPT grs1915_countdown.py light sha256 01ff7d4d75989fca | with the 25 scripts it pulls in 065d0e57877b85f1 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0) | exit 0, 2026-12-23 07:43

@@ -1,0 +1,101 @@
+
+##### 2026-10-21-control-run/ neighbors 351 counts [2, 4, 8] shots a setting [2000]
+21 Oct control | every seat in 351 | no loss: ratio 0.2886 signal 0.0720 in errors 2.278
+     loss, even       : ratio 0.4216 signal 0.0542 in errors 1.600
+     loss, even floor : ratio 0.2811 signal 0.0465 in errors 1.585
+     loss, mean       : ratio 0.7499 signal 0.0554 in errors 1.630
+     loss, shot       : ratio 0.3456 signal 0.0497 in errors 1.526
+     loss, shot floor : ratio 0.2785 signal 0.0449 in errors 1.515
+21 Oct control | set-aside out 338 | no loss: ratio 0.2911 signal 0.0684 in errors 2.164
+     loss, even       : ratio 0.4288 signal 0.0531 in errors 1.532
+     loss, even floor : ratio 0.2853 signal 0.0450 in errors 1.516
+     loss, mean       : ratio 0.7639 signal 0.0550 in errors 1.588
+     loss, shot       : ratio 0.3512 signal 0.0483 in errors 1.449
+     loss, shot floor : ratio 0.2826 signal 0.0432 in errors 1.438
+  who carries the gap (ratio miss squared, loss less no loss; total 99.45): [(('fez', 148), 109.05, 'R', [0.79, 5.05, 0.71], 'wait', [0.029, 0.014, 0.072]), (('kingston', 146), 2.53, 'R', [7.83, 0.36, 0.61], 'wait', [0.006, 0.028, 0.031]), (('marrakesh', 73), 0.58, 'R', [1.06, 1.35, 0.94], 'wait', [0.415, 0.25, 0.139]), (('kingston', 147), 0.42, 'R', [0.78, 0.9, 1.4], 'wait', [0.538, 0.491, 0.488]), (('kingston', 127), 0.36, 'R', [1.09, 1.2, 0.85], 'wait', [0.562, 0.835, 1.084])]
+    without the 1 biggest: no loss 0.2604 loss 0.2422
+    without the 2 biggest: no loss 0.1515 loss 0.1067
+    without the 3 biggest: no loss 0.1513 loss 0.1036
+    without the 5 biggest: no loss 0.1508 loss 0.0988
+    without the 10 biggest: no loss 0.1506 loss 0.0900
+    neighbors better with loss 143 of 351 | wait under 5 errors somewhere: 8 | the rest: ratio no loss 0.1390 loss 0.0978; signal 0.0727 0.0493
+    planted, signal gap (no loss less loss; above 0 = loss wins), middle and 95% of 300:
+      no loss: signal -0.0119 [-0.0386 -0.0096] | ratio -0.0384 [-0.854 -0.007]
+      fitted loss: signal +0.0241 [0.0062 0.0271] | ratio +0.0030 [-1.051  0.038]
+      1% a pulse: signal +0.0048 [-0.0174  0.0074] | ratio -0.0272 [-0.654  0.007]
+      real: signal +0.0224 | ratio -0.1330
+      real signal gap, neighbors redrawn 95% [0.0052 0.0382]
+
+##### 2026-10-21-readout-vs-idle/ neighbors 468 counts [2, 4, 8, 16] shots a setting [2000]
+21 Oct readout against wait, arm M0 | every seat in 468 | no loss: ratio 0.2438 signal 0.0750 in errors 2.373
+     loss, even       : ratio 0.2450 signal 0.0500 in errors 1.569
+     loss, even floor : ratio 0.2378 signal 0.0444 in errors 1.524
+     loss, mean       : ratio 1.1414 signal 0.0611 in errors 1.519
+     loss, shot       : ratio 0.2327 signal 0.0468 in errors 1.422
+     loss, shot floor : ratio 0.2310 signal 0.0423 in errors 1.410
+21 Oct readout against wait, arm M0 | set-aside out 452 | no loss: ratio 0.2435 signal 0.0727 in errors 2.299
+     loss, even       : ratio 0.2478 signal 0.0491 in errors 1.521
+     loss, even floor : ratio 0.2403 signal 0.0432 in errors 1.475
+     loss, mean       : ratio 1.1612 signal 0.0615 in errors 1.509
+     loss, shot       : ratio 0.2350 signal 0.0453 in errors 1.353
+     loss, shot floor : ratio 0.2331 signal 0.0405 in errors 1.342
+  who carries the gap (ratio miss squared, loss less no loss; total 1.06): [(('kingston', 115), 5.9, 'R', [0.89, 1.01, 0.4, 3.46], 'wait', [0.612, 0.282, 0.1, 0.017]), (('kingston', 146), 2.52, 'R', [1.66, 0.3, 0.39, 1.8], 'wait', [0.022, 0.032, 0.042, 0.023]), (('marrakesh', 81), 2.38, 'R', [0.98, 0.87, 1.6, 0.36], 'wait', [0.538, 0.275, 0.014, 0.042]), (('kingston', 125), 1.89, 'R', [0.92, 1.33, 2.13, 1.93], 'wait', [0.6, 0.554, 0.405, 0.322]), (('kingston', 88), 1.74, 'R', [0.85, 0.67, 0.36, 1.49], 'wait', [0.703, 0.474, 0.174, 0.039])]
+    without the 1 biggest: no loss 0.2369 loss 0.2314
+    without the 2 biggest: no loss 0.2350 loss 0.2264
+    without the 3 biggest: no loss 0.2343 loss 0.2229
+    without the 5 biggest: no loss 0.2313 loss 0.2151
+    without the 10 biggest: no loss 0.1948 loss 0.1637
+    neighbors better with loss 186 of 468 | wait under 5 errors somewhere: 46 | the rest: ratio no loss 0.1449 loss 0.1115; signal 0.0778 0.0477
+    planted, signal gap (no loss less loss; above 0 = loss wins), middle and 95% of 300:
+      no loss: signal -0.0074 [-0.0093 -0.0063] | ratio -0.0540 [-1.526e+00  1.000e-03]
+      fitted loss: signal +0.0309 [0.0285 0.0331] | ratio -0.0290 [-1.126  0.031]
+      1% a pulse: signal +0.0210 [0.0183 0.0228] | ratio -0.0380 [-0.901  0.021]
+      real: signal +0.0283 | ratio -0.0012
+      real signal gap, neighbors redrawn 95% [0.016  0.0414]
+
+##### 2026-10-21-readout-vs-idle/ neighbors 468 counts [2, 4, 8, 16] shots a setting [2000]
+21 Oct readout against wait, arm M1 | every seat in 468 | no loss: ratio 0.2296 signal 0.0826 in errors 2.611
+     loss, even       : ratio 0.2376 signal 0.0535 in errors 1.653
+     loss, even floor : ratio 0.2139 signal 0.0484 in errors 1.629
+     loss, mean       : ratio 0.6006 signal 0.1257 in errors 1.814
+     loss, shot       : ratio 0.2090 signal 0.0510 in errors 1.514
+     loss, shot floor : ratio 0.2085 signal 0.0465 in errors 1.541
+21 Oct readout against wait, arm M1 | set-aside out 452 | no loss: ratio 0.2191 signal 0.0818 in errors 2.586
+     loss, even       : ratio 0.2238 signal 0.0530 in errors 1.639
+     loss, even floor : ratio 0.1997 signal 0.0483 in errors 1.627
+     loss, mean       : ratio 0.6046 signal 0.1273 in errors 1.795
+     loss, shot       : ratio 0.1945 signal 0.0509 in errors 1.504
+     loss, shot floor : ratio 0.1941 signal 0.0463 in errors 1.536
+  who carries the gap (ratio miss squared, loss less no loss; total 7.02): [(('marrakesh', 81), 11.16, 'R', [1.05, 0.87, 2.6, 0.65], 'wait', [0.538, 0.275, 0.014, 0.042]), (('marrakesh', 144), 4.43, 'R', [0.91, 0.93, 0.73, 4.15], 'wait', [0.555, 0.404, 0.218, 0.028]), (('marrakesh', 17), 4.33, 'R', [1.1, 0.89, 2.54, 1.61], 'wait', [0.273, 0.124, 0.034, 0.036]), (('kingston', 147), 4.14, 'R', [1.76, 1.62, 1.95, 2.3], 'wait', [0.512, 0.503, 0.362, 0.222]), (('fez', 72), 3.43, 'R', [2.68, 1.26, 1.17, 0.41], 'wait', [0.02, 0.029, 0.046, 0.014])]
+    without the 1 biggest: no loss 0.2267 loss 0.2217
+    without the 2 biggest: no loss 0.2148 loss 0.2038
+    without the 3 biggest: no loss 0.2115 loss 0.1944
+    without the 5 biggest: no loss 0.2031 loss 0.1738
+    without the 10 biggest: no loss 0.1941 loss 0.1477
+    neighbors better with loss 225 of 468 | wait under 5 errors somewhere: 46 | the rest: ratio no loss 0.1611 loss 0.1274; signal 0.0858 0.0515
+    planted, signal gap (no loss less loss; above 0 = loss wins), middle and 95% of 300:
+      no loss: signal -0.0074 [-0.0095 -0.0062] | ratio -0.0657 [-1.71  -0.006]
+      fitted loss: signal +0.0387 [0.0357 0.0404] | ratio -0.0274 [-1.022  0.021]
+      1% a pulse: signal +0.0211 [0.0185 0.0227] | ratio -0.0372 [-0.922  0.014]
+      real: signal +0.0316 | ratio -0.0080
+      real signal gap, neighbors redrawn 95% [0.019  0.0447]
+
+##### 2026-10-22-dd-run/ neighbors 351 counts [2, 4, 8, 16] shots a setting [8000]
+NEXT DAY, loss rate from 21 Oct, nothing refitted
+  even        every seat in | signal no loss [0.0683, 0.0761, 0.0854, 0.0838] loss [0.0435, 0.0492, 0.0933, 0.241] | ratio all 0.1842 0.2916
+  even        set-aside out | signal no loss [0.059, 0.0713, 0.0841, 0.0826] loss [0.037, 0.049, 0.0947, 0.2451] | ratio all 0.1817 0.2957
+  even floor  every seat in | signal no loss [0.0683, 0.0761, 0.0854, 0.0838] loss [0.04, 0.0361, 0.041, 0.0484] | ratio all 0.1842 0.1657
+  even floor  set-aside out | signal no loss [0.059, 0.0713, 0.0841, 0.0826] loss [0.0326, 0.0351, 0.041, 0.0469] | ratio all 0.1817 0.1662
+  mean        every seat in | signal no loss [0.0683, 0.0761, 0.0854, 0.0838] loss [0.0283, 0.034, 0.0637, 0.127] | ratio all 0.1842 1.1630
+  mean        set-aside out | signal no loss [0.059, 0.0713, 0.0841, 0.0826] loss [0.0252, 0.0343, 0.0635, 0.1283] | ratio all 0.1817 1.1848
+  shot        every seat in | signal no loss [0.0683, 0.0761, 0.0854, 0.0838] loss [0.0399, 0.0439, 0.0903, 0.2414] | ratio all 0.1842 0.2551
+  shot        set-aside out | signal no loss [0.059, 0.0713, 0.0841, 0.0826] loss [0.0321, 0.0432, 0.0917, 0.2455] | ratio all 0.1817 0.2583
+  shot floor  every seat in | signal no loss [0.0683, 0.0761, 0.0854, 0.0838] loss [0.0365, 0.0288, 0.0336, 0.0441] | ratio all 0.1842 0.1595
+  shot floor  set-aside out | signal no loss [0.059, 0.0713, 0.0841, 0.0826] loss [0.0276, 0.027, 0.0333, 0.0422] | ratio all 0.1817 0.1598
+  next day signal gap (above 0 = loss wins), neighbors redrawn [-0.1585 -0.0513  0.0522]
+  loss rate a pulse, percent, middle: 21 Oct 0.16, 22 Oct 0.11 | rank match between days 0.45
+    21 Oct rate over 0.0%: 220 neighbors, 22 Oct middle rate 0.20%, kept after 16 0.960, better with loss 116
+    21 Oct rate over 0.5%: 111 neighbors, 22 Oct middle rate 0.78%, kept after 16 0.858, better with loss 68
+    21 Oct rate over 1.0%: 67 neighbors, 22 Oct middle rate 1.69%, kept after 16 0.779, better with loss 45
+    21 Oct rate over 2.0%: 31 neighbors, 22 Oct middle rate 3.87%, kept after 16 0.597, better with loss 25
+  next day signal gap with the rate floored at zero (a pulse cannot add signal), neighbors redrawn [0.0228 0.042  0.0611]

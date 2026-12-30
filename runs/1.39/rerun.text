@@ -1,0 +1,2 @@
+coherence_kept: n=117, Spearman kingston vs marrakesh +0.015; geometry-preserving null mean +0.019, P(null>=obs) 0.5212; cells 6
+deg_per_readout: n=117, Spearman kingston vs marrakesh +0.760; geometry-preserving null mean +0.078, P(null>=obs) 0.0000; cells 6

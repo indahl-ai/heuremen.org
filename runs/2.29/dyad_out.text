@@ -1,0 +1,589 @@
+THE READ, dark circuits, echo run of 22 Oct
+
+######## ECHO ON, the leading read
+
+FEZ: 89 pairs, 46 can be named. All: HOLDS IT 79, CAN'T TELL 10, GONE 0 | of the nameable: HOLDS IT 46, CAN'T TELL 0, GONE 0
+   K, pair by pair: mean -179.6018 | middle qubit +1.8665 | read-weighted +0.8828 | up 87, down 2, flat 0, no figure 0, of 89 qubits (from zero) | contrast .2 or more: up 85, down 1 | most of the mean: q71-q72, q72-q73, q121-q122, q61-q62 (signed share 101%; can pass 100 or turn negative when large ones cancel)
+   NAMED q139-q155: HOLDS IT, K 0.85 +- 0.01
+       0 waits: length alone 0.973 and 0.971, link alone would leave 1.00 | together beyond the two alone: X +0.005, Y -0.001, both +0.005, foretold 0.000
+       2 waits: length alone 0.882 and 0.897, link alone would leave 0.96 | together beyond the two alone: X -0.022, Y +0.059, both +0.037, foretold 0.065
+       4 waits: length alone 0.751 and 0.764, link alone would leave 0.85 | together beyond the two alone: X -0.008, Y +0.191, both +0.183, foretold 0.218
+       8 waits: length alone 0.391 and 0.389, link alone would leave 0.46 | together beyond the two alone: X -0.022, Y +0.437, both +0.415, foretold 0.530
+      16 waits: length alone 0.452 and 0.511, link alone would leave 0.58 | together beyond the two alone: X +0.007, Y +0.198, both +0.205, foretold 0.311
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q105-q106 25.31 kHz: K +0.82 +- 0.01 HOLDS IT (K before PLAIN +0.90, PLAIN 1.09) | +0.071/0.068  +0.204/0.247  +0.528/0.685  +0.339/0.565 | no wait -0.003 | as high with no wire: 0 of 107
+   q15-q19 23.27 kHz: K +0.84 +- 0.01 HOLDS IT (K before PLAIN +0.89, PLAIN 1.05) | +0.047/0.053  +0.186/0.189  +0.416/0.533  +0.296/0.553 | no wait +0.007 | as high with no wire: 0 of 112
+   q139-q155 26.18 kHz: K +0.85 +- 0.01 HOLDS IT (K before PLAIN +0.87, PLAIN 1.03) | +0.037/0.065  +0.183/0.218  +0.415/0.530  +0.205/0.311 | no wait +0.005 | as high with no wire: 0 of 112
+   q147-q148 5.23 kHz: K -0.20 +- 0.32 CAN'T TELL (K before PLAIN -0.15, PLAIN 0.74) | +0.009/0.001  -0.018/0.003  +0.009/0.011  +0.001/0.028 | no wait +0.001 | as high with no wire: 85 of 109
+   q9-q10 23.55 kHz: K +0.97 +- 0.01 HOLDS IT (K before PLAIN +1.01, PLAIN 1.04) | +0.060/0.055  +0.192/0.194  +0.549/0.521  +0.489/0.465 | no wait +0.000 | as high with no wire: 0 of 110
+   q5-q6 10.98 kHz: K +0.91 +- 0.04 HOLDS IT (K before PLAIN +0.85, PLAIN 0.93) | +0.009/0.008  +0.053/0.029  +0.123/0.090  +0.180/0.194 | no wait +0.007 | as high with no wire: 0 of 110
+   q104-q105 3.43 kHz: K +0.33 +- 0.50 CAN'T TELL (K before PLAIN +0.32, PLAIN 0.97) | -0.010/0.001  +0.013/0.003  +0.009/0.006  +0.028/-0.017 | no wait -0.015 | as high with no wire: 29 of 108
+   q71-q72 0.10 kHz: K -16297.81 +- 32387.08 CAN'T TELL (K before PLAIN -12726.07, PLAIN 0.78) | -0.008/0.000  +0.001/0.000  -0.006/0.000  -0.016/0.000 | no wait +0.009 | as high with no wire: 80 of 106 | T1 or T2 not printed
+   q27-q28 13.99 kHz: K +1.00 +- 0.04 HOLDS IT (K before PLAIN +0.94, PLAIN 0.94) | +0.011/0.017  +0.041/0.061  +0.131/0.160  +0.034/0.141 | no wait +0.001 | as high with no wire: 0 of 107
+   q67-q68 20.76 kHz: K +1.00 +- 0.03 HOLDS IT (K before PLAIN +0.98, PLAIN 0.98) | +0.044/0.034  +0.103/0.107  +0.231/0.229  +0.088/0.124 | no wait -0.003 | as high with no wire: 0 of 107
+   q146-q147 3.22 kHz: K +1.02 +- 0.31 CAN'T TELL (K before PLAIN +0.96, PLAIN 0.95) | +0.001/0.001  +0.000/0.003  +0.019/0.009  +0.037/0.019 | no wait +0.032 | as high with no wire: 0 of 111
+   q106-q107 0.81 kHz: K +2.38 +- 6.68 CAN'T TELL (K before PLAIN +2.24, PLAIN 0.94) | -0.019/0.000  +0.000/0.000  +0.027/0.000  -0.026/-0.001 | no wait +0.008 | as high with no wire: 43 of 109
+   q150-q151 12.87 kHz: K +1.12 +- 0.24 CAN'T TELL (K before PLAIN +1.08, PLAIN 0.97) | +0.003/0.009  +0.005/0.018  +0.034/0.018  -0.005/0.004 | no wait -0.011 | as high with no wire: 0 of 110
+   q101-q102 3.48 kHz: K +1.98 +- 1.29 CAN'T TELL (K before PLAIN +1.87, PLAIN 0.95) | +0.015/0.001  +0.021/0.002  +0.013/0.005  +0.003/0.007 | no wait -0.010 | as high with no wire: 4 of 110
+   q72-q73 2.06 kHz: K +98.55 +- 96.63 CAN'T TELL (K before PLAIN +75.88, PLAIN 0.77) | -0.024/0.000  +0.013/0.000  +0.002/0.000  -0.007/0.000 | no wait +0.011 | as high with no wire: 12 of 108 | T1 or T2 not printed
+   q108-q109 3.11 kHz: K +3.02 +- 1.57 CAN'T TELL (K before PLAIN +2.73, PLAIN 0.90) | -0.005/0.001  +0.016/0.002  +0.025/0.004  -0.010/0.003 | no wait -0.002 | as high with no wire: 1 of 109
+   q43-q56 3.63 kHz: K +1.64 +- 0.28 HOLDS IT (K before PLAIN +1.56, PLAIN 0.95) | +0.001/0.001  +0.022/0.004  +0.024/0.011  +0.056/0.026 | no wait +0.014 | as high with no wire: 0 of 106
+   q50-q51 7.21 kHz: K +1.53 +- 0.23 HOLDS IT (K before PLAIN +1.44, PLAIN 0.94) | +0.009/0.004  +0.025/0.013  +0.022/0.027  +0.078/0.005 | no wait -0.022 | as high with no wire: 0 of 109
+   q94-q95 5.70 kHz: K +1.35 +- 0.13 HOLDS IT (K before PLAIN +1.29, PLAIN 0.96) | -0.015/0.003  +0.020/0.010  +0.045/0.030  +0.023/0.034 | no wait +0.004 | as high with no wire: 0 of 110
+   q107-q108 1.94 kHz: K +9.01 +- 2.85 CAN'T TELL (K before PLAIN +8.20, PLAIN 0.91) | +0.010/0.000  +0.007/0.001  +0.023/0.002  +0.027/0.002 | no wait -0.014 | as high with no wire: 0 of 106
+   q131-q132 11.57 kHz: K +1.12 +- 0.04 HOLDS IT (K before PLAIN +1.05, PLAIN 0.94) | -0.003/0.010  +0.035/0.036  +0.123/0.108  +0.175/0.204 | no wait -0.005 | as high with no wire: 0 of 107
+   q51-q58 17.45 kHz: K +1.09 +- 0.03 HOLDS IT (K before PLAIN +1.02, PLAIN 0.93) | +0.034/0.025  +0.075/0.083  +0.174/0.209  +0.206/0.192 | no wait -0.011 | as high with no wire: 0 of 107
+   q112-q113 3.74 kHz: K +2.93 +- 0.60 HOLDS IT (K before PLAIN +2.74, PLAIN 0.93) | +0.024/0.001  +0.018/0.003  +0.043/0.007  +0.031/0.011 | no wait +0.015 | as high with no wire: 0 of 108
+   q59-q75 20.38 kHz: K +1.05 +- 0.01 HOLDS IT (K before PLAIN +1.04, PLAIN 0.99) | +0.041/0.039  +0.148/0.137  +0.382/0.367  +0.385/0.383 | no wait +0.012 | as high with no wire: 0 of 112
+   q90-q91 6.57 kHz: K +1.74 +- 0.22 HOLDS IT (K before PLAIN +1.68, PLAIN 0.97) | +0.018/0.003  +0.010/0.011  +0.053/0.022  +0.077/-0.008 | no wait -0.014 | as high with no wire: 0 of 109
+   q33-q39 3.26 kHz: K +2.40 +- 0.41 HOLDS IT (K before PLAIN +2.29, PLAIN 0.96) | +0.007/0.001  +0.024/0.003  +0.018/0.008  +0.014/0.016 | no wait -0.004 | as high with no wire: 0 of 108
+   q26-q27 5.26 kHz: K +2.32 +- 0.35 HOLDS IT (K before PLAIN +2.24, PLAIN 0.97) | +0.009/0.002  +0.009/0.007  +0.042/0.017  +0.021/0.009 | no wait -0.014 | as high with no wire: 0 of 108
+   q12-q13 4.90 kHz: K +1.63 +- 0.16 HOLDS IT (K before PLAIN +1.52, PLAIN 0.94) | -0.003/0.002  +0.009/0.007  +0.066/0.019  +0.051/0.040 | no wait +0.011 | as high with no wire: 0 of 110
+   q43-q44 4.43 kHz: K +2.12 +- 0.28 HOLDS IT (K before PLAIN +2.02, PLAIN 0.95) | +0.011/0.001  +0.024/0.005  +0.038/0.014  +0.038/0.028 | no wait +0.000 | as high with no wire: 0 of 106
+   q49-q50 10.74 kHz: K +1.28 +- 0.07 HOLDS IT (K before PLAIN +1.16, PLAIN 0.91) | -0.004/0.009  +0.041/0.029  +0.080/0.075  +0.135/0.103 | no wait +0.023 | as high with no wire: 0 of 106
+   q55-q59 7.50 kHz: K +1.72 +- 0.17 HOLDS IT (K before PLAIN +1.67, PLAIN 0.97) | +0.003/0.005  +0.032/0.015  +0.051/0.032  +0.042/-0.012 | no wait +0.001 | as high with no wire: 0 of 111
+   q130-q131 4.09 kHz: K +2.77 +- 0.40 HOLDS IT (K before PLAIN +2.65, PLAIN 0.96) | -0.001/0.001  +0.015/0.004  +0.025/0.011  +0.052/0.016 | no wait +0.005 | as high with no wire: 0 of 108
+   q152-q153 7.92 kHz: K +1.27 +- 0.06 HOLDS IT (K before PLAIN +1.16, PLAIN 0.91) | -0.015/0.005  +0.049/0.018  +0.066/0.055  +0.109/0.109 | no wait -0.009 | as high with no wire: 0 of 111
+   q48-q49 3.69 kHz: K +4.28 +- 0.73 HOLDS IT (K before PLAIN +3.96, PLAIN 0.93) | +0.023/0.001  +0.016/0.003  +0.050/0.008  +0.020/0.009 | no wait +0.016 | as high with no wire: 0 of 108
+   q87-q88 7.34 kHz: K +1.66 +- 0.13 HOLDS IT (K before PLAIN +1.53, PLAIN 0.92) | +0.025/0.004  +0.043/0.013  +0.061/0.036  +0.115/0.059 | no wait -0.013 | as high with no wire: 0 of 107
+   q93-q94 14.45 kHz: K +1.15 +- 0.03 HOLDS IT (K before PLAIN +1.10, PLAIN 0.95) | +0.026/0.018  +0.076/0.063  +0.189/0.178  +0.231/0.275 | no wait +0.011 | as high with no wire: 0 of 108
+   q140-q141 4.60 kHz: K +1.70 +- 0.13 HOLDS IT (K before PLAIN +1.55, PLAIN 0.91) | +0.025/0.002  +0.017/0.006  +0.052/0.019  +0.108/0.049 | no wait -0.001 | as high with no wire: 0 of 114
+   q124-q125 7.05 kHz: K +1.87 +- 0.16 HOLDS IT (K before PLAIN +1.80, PLAIN 0.96) | +0.010/0.004  +0.023/0.013  +0.051/0.033  +0.070/0.034 | no wait +0.002 | as high with no wire: 0 of 108
+   q114-q115 3.34 kHz: K +1.96 +- 0.17 HOLDS IT (K before PLAIN +1.90, PLAIN 0.97) | +0.013/0.001  +0.006/0.004  +0.023/0.012  +0.081/0.033 | no wait -0.007 | as high with no wire: 0 of 111
+   q33-q34 4.27 kHz: K +2.89 +- 0.34 HOLDS IT (K before PLAIN +2.64, PLAIN 0.91) | +0.028/0.001  +0.007/0.004  +0.035/0.012  +0.052/0.019 | no wait +0.020 | as high with no wire: 0 of 108
+   q30-q31 3.13 kHz: K +4.15 +- 0.56 HOLDS IT (K before PLAIN +3.97, PLAIN 0.96) | +0.004/0.001  +0.006/0.003  +0.020/0.008  +0.053/0.010 | no wait -0.004 | as high with no wire: 0 of 109
+   q83-q84 9.30 kHz: K +1.44 +- 0.08 HOLDS IT (K before PLAIN +1.36, PLAIN 0.94) | +0.022/0.006  +0.042/0.020  +0.099/0.059  +0.143/0.111 | no wait +0.000 | as high with no wire: 0 of 107
+   q151-q152 6.52 kHz: K +1.86 +- 0.15 HOLDS IT (K before PLAIN +1.74, PLAIN 0.94) | -0.011/0.004  +0.015/0.012  +0.041/0.030  +0.057/0.030 | no wait +0.009 | as high with no wire: 0 of 109
+   q132-q133 5.51 kHz: K +1.87 +- 0.14 HOLDS IT (K before PLAIN +1.80, PLAIN 0.96) | +0.012/0.003  +0.008/0.010  +0.060/0.027  +0.080/0.037 | no wait -0.010 | as high with no wire: 0 of 110
+   q79-q93 3.17 kHz: K +5.40 +- 0.72 HOLDS IT (K before PLAIN +5.18, PLAIN 0.96) | +0.025/0.001  +0.022/0.003  +0.012/0.007  +0.056/0.006 | no wait -0.010 | as high with no wire: 0 of 108
+   q1-q2 4.45 kHz: K +1.73 +- 0.11 HOLDS IT (K before PLAIN +1.69, PLAIN 0.98) | -0.004/0.002  -0.007/0.006  +0.042/0.021  +0.098/0.052 | no wait +0.025 | as high with no wire: 0 of 113
+   q37-q45 3.53 kHz: K +2.86 +- 0.28 HOLDS IT (K before PLAIN +2.74, PLAIN 0.96) | +0.013/0.001  +0.018/0.004  +0.048/0.012  +0.062/0.022 | no wait -0.015 | as high with no wire: 0 of 108
+   q23-q24 3.03 kHz: K +3.05 +- 0.31 HOLDS IT (K before PLAIN +2.77, PLAIN 0.91) | -0.001/0.001  +0.016/0.003  +0.029/0.009  +0.055/0.020 | no wait -0.009 | as high with no wire: 0 of 107
+   q54-q55 4.13 kHz: K +2.60 +- 0.24 HOLDS IT (K before PLAIN +2.44, PLAIN 0.94) | +0.024/0.001  +0.017/0.005  +0.016/0.014  +0.051/0.027 | no wait -0.024 | as high with no wire: 0 of 109
+   q126-q127 9.55 kHz: K +1.84 +- 0.12 HOLDS IT (K before PLAIN +1.73, PLAIN 0.94) | +0.017/0.006  +0.040/0.020  +0.085/0.050  +0.067/0.042 | no wait -0.016 | as high with no wire: 0 of 110
+   q51-q52 5.75 kHz: K +3.48 +- 0.35 HOLDS IT (K before PLAIN +3.29, PLAIN 0.95) | +0.036/0.002  -0.004/0.008  +0.060/0.018  +0.001/0.005 | no wait +0.005 | as high with no wire: 0 of 107
+   q76-q81 4.55 kHz: K +2.64 +- 0.23 HOLDS IT (K before PLAIN +2.51, PLAIN 0.95) | +0.023/0.002  +0.018/0.005  +0.042/0.016  +0.092/0.030 | no wait -0.006 | as high with no wire: 0 of 111
+   q3-q16 5.88 kHz: K +2.53 +- 0.21 HOLDS IT (K before PLAIN +2.43, PLAIN 0.96) | +0.006/0.003  +0.014/0.009  +0.045/0.023  +0.055/0.031 | no wait -0.006 | as high with no wire: 0 of 109
+   q28-q29 7.47 kHz: K +1.86 +- 0.12 HOLDS IT (K before PLAIN +1.83, PLAIN 0.98) | +0.006/0.005  +0.017/0.017  +0.083/0.044  +0.082/0.034 | no wait +0.005 | as high with no wire: 0 of 109
+   q73-q79 6.61 kHz: K +1.97 +- 0.13 HOLDS IT (K before PLAIN +1.81, PLAIN 0.92) | +0.021/0.003  +0.020/0.011  +0.110/0.031  +0.086/0.053 | no wait -0.021 | as high with no wire: 0 of 108
+   q2-q3 5.04 kHz: K +2.28 +- 0.17 HOLDS IT (K before PLAIN +2.22, PLAIN 0.97) | +0.023/0.002  +0.003/0.007  +0.045/0.021  +0.078/0.038 | no wait +0.001 | as high with no wire: 0 of 111
+   q125-q126 13.13 kHz: K +1.51 +- 0.07 HOLDS IT (K before PLAIN +1.43, PLAIN 0.95) | +0.006/0.012  +0.054/0.039  +0.143/0.097  +0.141/0.103 | no wait -0.009 | as high with no wire: 0 of 107
+   q86-q87 6.71 kHz: K +1.92 +- 0.12 HOLDS IT (K before PLAIN +1.84, PLAIN 0.96) | +0.006/0.004  +0.038/0.012  +0.069/0.034  +0.115/0.060 | no wait -0.010 | as high with no wire: 0 of 109
+   q65-q77 6.73 kHz: K +2.84 +- 0.23 HOLDS IT (K before PLAIN +2.66, PLAIN 0.94) | +0.009/0.003  +0.040/0.010  +0.059/0.024  +0.071/0.028 | no wait -0.007 | as high with no wire: 0 of 107
+   q91-q98 20.36 kHz: K +1.15 +- 0.02 HOLDS IT (K before PLAIN +1.12, PLAIN 0.97) | +0.042/0.036  +0.135/0.121  +0.338/0.312  +0.267/0.308 | no wait -0.007 | as high with no wire: 0 of 107
+   q29-q30 10.97 kHz: K +1.41 +- 0.05 HOLDS IT (K before PLAIN +1.33, PLAIN 0.95) | +0.013/0.010  +0.054/0.034  +0.145/0.091  +0.229/0.134 | no wait +0.006 | as high with no wire: 0 of 106
+   q17-q27 13.06 kHz: K +1.51 +- 0.06 HOLDS IT (K before PLAIN +1.44, PLAIN 0.95) | +0.010/0.014  +0.035/0.047  +0.109/0.111  +0.047/0.080 | no wait +0.000 | as high with no wire: 0 of 108
+   q61-q62 2.15 kHz: K +10.38 +- 1.13 HOLDS IT (K before PLAIN +9.93, PLAIN 0.96) | +0.019/0.000  +0.045/0.001  +0.050/0.003  +0.050/0.006 | no wait +0.013 | as high with no wire: 0 of 110
+   q45-q46 9.77 kHz: K +1.44 +- 0.05 HOLDS IT (K before PLAIN +1.42, PLAIN 0.98) | +0.016/0.008  +0.055/0.028  +0.110/0.077  +0.199/0.130 | no wait -0.007 | as high with no wire: 0 of 107
+   q44-q45 4.82 kHz: K +2.77 +- 0.21 HOLDS IT (K before PLAIN +2.64, PLAIN 0.95) | +0.023/0.002  +0.039/0.007  +0.038/0.019  +0.105/0.030 | no wait -0.016 | as high with no wire: 0 of 110
+   q113-q114 4.76 kHz: K +3.50 +- 0.28 HOLDS IT (K before PLAIN +3.25, PLAIN 0.93) | +0.013/0.002  +0.006/0.005  +0.063/0.014  +0.102/0.025 | no wait -0.002 | as high with no wire: 0 of 108
+   q20-q21 10.52 kHz: K +1.48 +- 0.05 HOLDS IT (K before PLAIN +1.39, PLAIN 0.94) | +0.019/0.009  +0.048/0.029  +0.123/0.080  +0.248/0.133 | no wait +0.002 | as high with no wire: 0 of 112
+   q136-q143 5.10 kHz: K +1.71 +- 0.08 HOLDS IT (K before PLAIN +1.63, PLAIN 0.95) | +0.010/0.002  -0.006/0.009  +0.044/0.029  +0.144/0.074 | no wait -0.004 | as high with no wire: 0 of 109
+   q101-q116 9.58 kHz: K +1.84 +- 0.09 HOLDS IT (K before PLAIN +1.71, PLAIN 0.93) | +0.032/0.007  +0.068/0.023  +0.122/0.062  +0.110/0.094 | no wait +0.005 | as high with no wire: 0 of 110
+   q8-q9 4.33 kHz: K +6.05 +- 0.55 HOLDS IT (K before PLAIN +5.82, PLAIN 0.96) | +0.020/0.002  +0.051/0.005  +0.034/0.008  +0.029/-0.010 | no wait +0.009 | as high with no wire: 0 of 110
+   q16-q23 8.08 kHz: K +1.60 +- 0.06 HOLDS IT (K before PLAIN +1.52, PLAIN 0.95) | +0.004/0.006  +0.034/0.019  +0.082/0.056  +0.134/0.104 | no wait +0.001 | as high with no wire: 0 of 109
+   q40-q41 3.98 kHz: K +3.87 +- 0.30 HOLDS IT (K before PLAIN +3.68, PLAIN 0.95) | +0.018/0.001  +0.044/0.004  +0.046/0.012  +0.100/0.023 | no wait +0.004 | as high with no wire: 0 of 112
+   q109-q110 3.79 kHz: K +5.79 +- 0.50 HOLDS IT (K before PLAIN +5.52, PLAIN 0.95) | +0.014/0.001  +0.049/0.004  +0.067/0.009  +0.054/0.015 | no wait +0.015 | as high with no wire: 0 of 107
+   q68-q69 -4.30 kHz: K +7.39 +- 0.66 HOLDS IT (K before PLAIN +7.21, PLAIN 0.98) | +0.034/0.002  +0.053/0.005  +0.024/0.009  -0.053/-0.001 | no wait -0.005 | as high with no wire: 0 of 110
+   q133-q134 7.83 kHz: K +1.85 +- 0.09 HOLDS IT (K before PLAIN +1.77, PLAIN 0.96) | +0.010/0.005  +0.043/0.017  +0.076/0.046  +0.111/0.075 | no wait +0.014 | as high with no wire: 0 of 108
+   q57-q67 11.20 kHz: K +2.07 +- 0.11 HOLDS IT (K before PLAIN +1.95, PLAIN 0.94) | +0.047/0.009  +0.077/0.029  +0.129/0.057  +0.046/-0.024 | no wait +0.002 | as high with no wire: 0 of 108
+   q127-q128 7.48 kHz: K +1.75 +- 0.08 HOLDS IT (K before PLAIN +1.64, PLAIN 0.94) | +0.012/0.005  +0.033/0.017  +0.093/0.049  +0.158/0.088 | no wait +0.014 | as high with no wire: 0 of 107
+   q61-q76 4.03 kHz: K +4.49 +- 0.34 HOLDS IT (K before PLAIN +4.30, PLAIN 0.96) | +0.019/0.001  +0.043/0.004  +0.071/0.011  +0.085/0.021 | no wait +0.010 | as high with no wire: 0 of 110
+   q64-q65 11.03 kHz: K +1.80 +- 0.07 HOLDS IT (K before PLAIN +1.61, PLAIN 0.90) | +0.001/0.009  +0.057/0.028  +0.114/0.074  +0.229/0.107 | no wait +0.010 | as high with no wire: 0 of 109
+   q83-q96 7.80 kHz: K +1.90 +- 0.07 HOLDS IT (K before PLAIN +1.82, PLAIN 0.96) | +0.020/0.004  +0.034/0.016  +0.069/0.051  +0.207/0.111 | no wait +0.002 | as high with no wire: 0 of 107
+   q36-q41 5.86 kHz: K +2.37 +- 0.11 HOLDS IT (K before PLAIN +2.24, PLAIN 0.94) | +0.018/0.003  +0.020/0.009  +0.054/0.029  +0.125/0.062 | no wait +0.005 | as high with no wire: 0 of 110
+   q143-q144 6.53 kHz: K +1.95 +- 0.08 HOLDS IT (K before PLAIN +1.85, PLAIN 0.95) | +0.013/0.004  +0.019/0.013  +0.087/0.037  +0.141/0.074 | no wait +0.000 | as high with no wire: 0 of 109
+   q80-q81 3.45 kHz: K +3.51 +- 0.20 HOLDS IT (K before PLAIN +3.31, PLAIN 0.94) | -0.008/0.001  +0.037/0.004  +0.075/0.012  +0.080/0.031 | no wait +0.010 | as high with no wire: 0 of 112
+   q21-q36 4.57 kHz: K +4.34 +- 0.20 HOLDS IT (K before PLAIN +4.15, PLAIN 0.96) | +0.017/0.002  +0.058/0.006  +0.059/0.019  +0.093/0.031 | no wait +0.023 | as high with no wire: 0 of 109
+   q121-q122 3.25 kHz: K +11.30 +- 0.58 HOLDS IT (K before PLAIN +10.84, PLAIN 0.96) | +0.026/0.001  +0.052/0.003  +0.065/0.007  +0.103/0.012 | no wait -0.001 | as high with no wire: 0 of 110
+   q116-q121 7.79 kHz: K +2.49 +- 0.08 HOLDS IT (K before PLAIN +2.29, PLAIN 0.92) | +0.036/0.005  +0.048/0.018  +0.094/0.052  +0.169/0.089 | no wait +0.012 | as high with no wire: 0 of 112
+   q58-q71 8.31 kHz: K +2.65 +- 0.09 HOLDS IT (K before PLAIN +2.59, PLAIN 0.98) | +0.026/0.006  +0.052/0.021  +0.115/0.053  +0.097/0.019 | no wait +0.002 | as high with no wire: 0 of 108
+   q69-q78 15.97 kHz: K +1.60 +- 0.03 HOLDS IT (K before PLAIN +1.49, PLAIN 0.93) | +0.057/0.021  +0.138/0.071  +0.276/0.193  +0.295/0.272 | no wait -0.002 | as high with no wire: 0 of 107
+   q18-q31 9.69 kHz: K +2.39 +- 0.06 HOLDS IT (K before PLAIN +2.31, PLAIN 0.96) | +0.044/0.008  +0.085/0.027  +0.208/0.076  +0.208/0.136 | no wait +0.003 | as high with no wire: 0 of 108
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 1382.7 / 79 of 90, 2 83.8 / 38 of 126, 3 3.6 / 1 of 189, 4 and more 2.6 / 1 of 6381
+      strongest at 3 wires or more: q20-q24 (4 apart) 7.7, at 8 waits +0.013, next shot +0.008; q21-q40 (3 apart) 7.6, at 8 waits +0.017, next shot +0.003; q31-q116 (19 apart) 4.4, at 8 waits -0.018, next shot -0.002; q49-q101 (14 apart) 4.4, at 8 waits +0.017, next shot -0.005; q87-q104 (5 apart) 4.3, at 8 waits -0.025, next shot +0.005; q57-q65 (3 apart) 4.1, at 8 waits +0.028, next shot +0.012; q17-q151 (25 apart) 3.9, at 8 waits +0.011, next shot +0.012; q50-q59 (6 apart) 3.8, at 8 waits +0.019, next shot +0.009
+
+KINGSTON: 85 pairs, 73 can be named. All: HOLDS IT 81, CAN'T TELL 4, GONE 0 | of the nameable: HOLDS IT 73, CAN'T TELL 0, GONE 0
+   K, pair by pair: mean +1.7427 | middle qubit +1.4706 | read-weighted +1.2800 | up 84, down 1, flat 0, no figure 0, of 85 qubits (from zero) | contrast .2 or more: up 82, down 1 | most of the mean: q116-q121, q94-q95, q45-q46, q113-q114 (signed share 18%; can pass 100 or turn negative when large ones cancel)
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q131-q132 3.70 kHz: K -0.40 +- 0.33 CAN'T TELL (K before PLAIN -0.36, PLAIN 0.90) | -0.026/0.001  -0.048/0.003  -0.014/0.012  +0.013/0.036 | no wait -0.006 | as high with no wire: 94 of 107
+   q152-q153 5.66 kHz: K +0.92 +- 0.03 HOLDS IT (K before PLAIN +0.88, PLAIN 0.95) | +0.005/0.005  -0.008/0.019  +0.052/0.066  +0.153/0.191 | no wait -0.000 | as high with no wire: 0 of 111
+   q16-q23 4.83 kHz: K +0.97 +- 0.05 HOLDS IT (K before PLAIN +0.93, PLAIN 0.96) | +0.008/0.004  +0.016/0.014  +0.049/0.048  +0.111/0.113 | no wait -0.019 | as high with no wire: 0 of 109
+   q121-q122 5.11 kHz: K +0.84 +- 0.54 CAN'T TELL (K before PLAIN +0.61, PLAIN 0.73) | +0.003/0.001  +0.010/0.005  +0.031/0.015  -0.011/0.032 | no wait +0.008 | as high with no wire: 16 of 110 | T1 or T2 not printed
+   q132-q133 5.32 kHz: K +0.99 +- 0.05 HOLDS IT (K before PLAIN +0.96, PLAIN 0.97) | -0.015/0.004  +0.015/0.016  +0.049/0.054  +0.116/0.113 | no wait -0.016 | as high with no wire: 0 of 110
+   q140-q141 4.45 kHz: K +1.00 +- 0.04 HOLDS IT (K before PLAIN +0.97, PLAIN 0.96) | +0.002/0.003  +0.015/0.012  +0.047/0.042  +0.126/0.122 | no wait +0.007 | as high with no wire: 0 of 114
+   q72-q73 5.95 kHz: K +1.01 +- 0.04 HOLDS IT (K before PLAIN +0.97, PLAIN 0.96) | -0.025/0.005  +0.019/0.019  +0.068/0.062  +0.121/0.148 | no wait -0.016 | as high with no wire: 0 of 108
+   q113-q114 1.90 kHz: K +3.84 +- 9.90 CAN'T TELL (K before PLAIN +2.01, PLAIN 0.52) | +0.010/0.000  -0.001/0.000  +0.002/0.001  +0.004/0.001 | no wait -0.006 | as high with no wire: 38 of 108
+   q116-q121 0.91 kHz: K +12.15 +- 21.06 CAN'T TELL (K before PLAIN +9.21, PLAIN 0.76) | +0.013/0.000  +0.019/0.000  -0.001/0.000  +0.009/0.001 | no wait -0.006 | as high with no wire: 28 of 112 | T1 or T2 not printed
+   q43-q56 4.46 kHz: K +1.07 +- 0.07 HOLDS IT (K before PLAIN +1.03, PLAIN 0.96) | -0.011/0.003  -0.000/0.011  +0.030/0.035  +0.119/0.090 | no wait +0.018 | as high with no wire: 0 of 106
+   q61-q62 4.53 kHz: K +1.12 +- 0.07 HOLDS IT (K before PLAIN +1.05, PLAIN 0.94) | +0.002/0.003  +0.027/0.011  +0.029/0.037  +0.092/0.092 | no wait -0.011 | as high with no wire: 0 of 110
+   q26-q27 5.72 kHz: K +1.10 +- 0.04 HOLDS IT (K before PLAIN +1.07, PLAIN 0.97) | +0.003/0.005  +0.011/0.019  +0.060/0.063  +0.163/0.153 | no wait -0.003 | as high with no wire: 0 of 108
+   q33-q39 4.05 kHz: K +1.15 +- 0.05 HOLDS IT (K before PLAIN +1.10, PLAIN 0.96) | -0.005/0.003  +0.005/0.010  +0.031/0.034  +0.114/0.095 | no wait -0.008 | as high with no wire: 0 of 108
+   q147-q148 4.42 kHz: K +1.17 +- 0.06 HOLDS IT (K before PLAIN +1.13, PLAIN 0.97) | +0.008/0.003  +0.020/0.011  +0.039/0.036  +0.120/0.100 | no wait +0.006 | as high with no wire: 0 of 109
+   q9-q10 4.64 kHz: K +1.29 +- 0.09 HOLDS IT (K before PLAIN +1.27, PLAIN 0.98) | +0.006/0.003  +0.026/0.012  +0.043/0.034  +0.066/0.062 | no wait +0.005 | as high with no wire: 0 of 110
+   q109-q118 4.44 kHz: K +1.20 +- 0.06 HOLDS IT (K before PLAIN +1.16, PLAIN 0.96) | -0.008/0.003  +0.024/0.012  +0.035/0.038  +0.106/0.089 | no wait +0.014 | as high with no wire: 0 of 107
+   q43-q44 3.59 kHz: K +1.65 +- 0.20 HOLDS IT (K before PLAIN +1.62, PLAIN 0.98) | +0.004/0.002  +0.006/0.007  +0.018/0.018  +0.043/0.030 | no wait -0.009 | as high with no wire: 0 of 106
+   q114-q115 4.88 kHz: K +1.18 +- 0.05 HOLDS IT (K before PLAIN +1.18, PLAIN 1.00) | +0.018/0.004  +0.024/0.014  +0.065/0.044  +0.137/0.109 | no wait -0.029 | as high with no wire: 0 of 111
+   q87-q88 4.70 kHz: K +1.39 +- 0.11 HOLDS IT (K before PLAIN +1.30, PLAIN 0.93) | +0.003/0.003  +0.016/0.011  +0.028/0.032  +0.074/0.059 | no wait +0.004 | as high with no wire: 0 of 107
+   q12-q13 5.23 kHz: K +1.39 +- 0.11 HOLDS IT (K before PLAIN +1.33, PLAIN 0.95) | +0.006/0.004  +0.025/0.012  +0.041/0.031  +0.091/0.051 | no wait -0.003 | as high with no wire: 0 of 110
+   q83-q84 4.86 kHz: K +1.40 +- 0.11 HOLDS IT (K before PLAIN +1.35, PLAIN 0.97) | +0.000/0.003  +0.034/0.011  +0.051/0.032  +0.074/0.060 | no wait +0.008 | as high with no wire: 0 of 107
+   q54-q55 3.78 kHz: K +1.32 +- 0.09 HOLDS IT (K before PLAIN +1.28, PLAIN 0.97) | -0.012/0.002  +0.009/0.008  +0.022/0.027  +0.086/0.073 | no wait +0.009 | as high with no wire: 0 of 109
+   q30-q31 4.37 kHz: K +1.77 +- 0.20 HOLDS IT (K before PLAIN +1.71, PLAIN 0.97) | -0.005/0.003  +0.009/0.008  +0.033/0.021  +0.037/0.029 | no wait +0.000 | as high with no wire: 0 of 109
+   q15-q19 4.17 kHz: K +1.11 +- 0.03 HOLDS IT (K before PLAIN +1.06, PLAIN 0.95) | -0.005/0.003  +0.007/0.011  +0.026/0.040  +0.164/0.135 | no wait -0.002 | as high with no wire: 0 of 112
+   q49-q50 5.90 kHz: K +1.22 +- 0.05 HOLDS IT (K before PLAIN +1.20, PLAIN 0.98) | +0.028/0.006  +0.034/0.019  +0.051/0.059  +0.108/0.114 | no wait +0.016 | as high with no wire: 0 of 106
+   q124-q125 5.06 kHz: K +1.17 +- 0.04 HOLDS IT (K before PLAIN +1.13, PLAIN 0.96) | +0.003/0.004  +0.008/0.015  +0.033/0.052  +0.146/0.139 | no wait +0.014 | as high with no wire: 0 of 108
+   q29-q30 3.02 kHz: K +2.82 +- 0.43 HOLDS IT (K before PLAIN +2.68, PLAIN 0.95) | -0.003/0.001  -0.009/0.004  +0.012/0.010  +0.034/0.014 | no wait +0.015 | as high with no wire: 0 of 106
+   q101-q116 4.17 kHz: K +1.31 +- 0.07 HOLDS IT (K before PLAIN +1.25, PLAIN 0.95) | +0.027/0.003  +0.024/0.010  +0.050/0.033  +0.110/0.090 | no wait -0.024 | as high with no wire: 0 of 110
+   q28-q29 5.59 kHz: K +1.31 +- 0.07 HOLDS IT (K before PLAIN +1.25, PLAIN 0.95) | +0.003/0.005  +0.018/0.016  +0.056/0.048  +0.096/0.098 | no wait -0.008 | as high with no wire: 0 of 109
+   q90-q91 3.99 kHz: K +1.35 +- 0.07 HOLDS IT (K before PLAIN +1.31, PLAIN 0.97) | +0.001/0.003  +0.022/0.009  +0.047/0.032  +0.135/0.081 | no wait -0.013 | as high with no wire: 0 of 109
+   q76-q81 5.61 kHz: K +1.41 +- 0.08 HOLDS IT (K before PLAIN +1.36, PLAIN 0.96) | -0.001/0.004  +0.023/0.015  +0.043/0.042  +0.107/0.072 | no wait -0.021 | as high with no wire: 0 of 111
+   q71-q72 3.97 kHz: K +1.44 +- 0.09 HOLDS IT (K before PLAIN +1.42, PLAIN 0.99) | +0.019/0.002  +0.023/0.009  +0.042/0.028  +0.075/0.064 | no wait +0.002 | as high with no wire: 0 of 106
+   q37-q45 4.41 kHz: K +1.57 +- 0.11 HOLDS IT (K before PLAIN +1.51, PLAIN 0.96) | -0.004/0.003  -0.006/0.011  +0.037/0.033  +0.051/0.060 | no wait +0.005 | as high with no wire: 0 of 108
+   q139-q155 5.71 kHz: K +1.16 +- 0.03 HOLDS IT (K before PLAIN +1.11, PLAIN 0.96) | -0.009/0.005  +0.009/0.019  +0.084/0.066  +0.225/0.187 | no wait -0.024 | as high with no wire: 0 of 112
+   q143-q144 3.40 kHz: K +2.25 +- 0.24 HOLDS IT (K before PLAIN +2.11, PLAIN 0.94) | +0.002/0.002  +0.005/0.006  +0.049/0.015  +0.039/0.028 | no wait -0.009 | as high with no wire: 0 of 109
+   q18-q31 4.47 kHz: K +1.84 +- 0.16 HOLDS IT (K before PLAIN +1.68, PLAIN 0.91) | +0.025/0.003  +0.011/0.009  +0.037/0.024  +0.055/0.042 | no wait -0.003 | as high with no wire: 0 of 108
+   q2-q3 3.80 kHz: K +1.38 +- 0.07 HOLDS IT (K before PLAIN +1.32, PLAIN 0.96) | +0.014/0.002  +0.012/0.009  +0.050/0.029  +0.091/0.072 | no wait -0.011 | as high with no wire: 0 of 111
+   q23-q24 5.27 kHz: K +1.26 +- 0.05 HOLDS IT (K before PLAIN +1.20, PLAIN 0.96) | -0.001/0.004  +0.005/0.016  +0.065/0.050  +0.156/0.119 | no wait +0.006 | as high with no wire: 0 of 107
+   q125-q126 5.38 kHz: K +1.26 +- 0.05 HOLDS IT (K before PLAIN +1.21, PLAIN 0.96) | +0.010/0.005  +0.018/0.017  +0.062/0.056  +0.118/0.134 | no wait -0.016 | as high with no wire: 0 of 107
+   q27-q28 3.84 kHz: K +1.70 +- 0.13 HOLDS IT (K before PLAIN +1.65, PLAIN 0.97) | +0.004/0.002  +0.005/0.008  +0.052/0.025  +0.064/0.046 | no wait -0.000 | as high with no wire: 0 of 107
+   q83-q96 4.43 kHz: K +1.69 +- 0.13 HOLDS IT (K before PLAIN +1.63, PLAIN 0.96) | -0.004/0.003  +0.020/0.009  +0.047/0.028  +0.044/0.053 | no wait +0.001 | as high with no wire: 0 of 107
+   q61-q76 4.05 kHz: K +2.15 +- 0.21 HOLDS IT (K before PLAIN +2.04, PLAIN 0.95) | +0.008/0.002  +0.015/0.007  +0.045/0.019  +0.039/0.028 | no wait +0.004 | as high with no wire: 0 of 110
+   q51-q52 5.30 kHz: K +1.26 +- 0.05 HOLDS IT (K before PLAIN +1.23, PLAIN 0.98) | +0.008/0.004  +0.015/0.016  +0.070/0.054  +0.160/0.131 | no wait +0.002 | as high with no wire: 0 of 107
+   q104-q105 4.75 kHz: K +1.25 +- 0.04 HOLDS IT (K before PLAIN +1.18, PLAIN 0.94) | +0.015/0.004  +0.029/0.014  +0.074/0.047  +0.111/0.126 | no wait +0.025 | as high with no wire: 0 of 108
+   q48-q49 4.52 kHz: K +1.71 +- 0.12 HOLDS IT (K before PLAIN +1.66, PLAIN 0.97) | +0.027/0.003  +0.044/0.011  +0.034/0.031  +0.091/0.059 | no wait +0.025 | as high with no wire: 0 of 108
+   q21-q36 4.92 kHz: K +1.27 +- 0.04 HOLDS IT (K before PLAIN +1.23, PLAIN 0.97) | +0.008/0.004  +0.051/0.015  +0.062/0.049  +0.149/0.120 | no wait +0.016 | as high with no wire: 0 of 109
+   q136-q143 4.35 kHz: K +1.47 +- 0.07 HOLDS IT (K before PLAIN +1.39, PLAIN 0.95) | +0.018/0.003  +0.018/0.010  +0.052/0.033  +0.099/0.078 | no wait +0.016 | as high with no wire: 0 of 109
+   q8-q9 6.90 kHz: K +1.21 +- 0.03 HOLDS IT (K before PLAIN +1.16, PLAIN 0.96) | -0.002/0.007  +0.031/0.026  +0.105/0.086  +0.237/0.197 | no wait +0.000 | as high with no wire: 0 of 110
+   q51-q58 4.66 kHz: K +1.36 +- 0.06 HOLDS IT (K before PLAIN +1.34, PLAIN 0.98) | +0.033/0.004  +0.024/0.013  +0.050/0.044  +0.118/0.101 | no wait -0.021 | as high with no wire: 0 of 107
+   q5-q6 6.07 kHz: K +1.30 +- 0.04 HOLDS IT (K before PLAIN +1.23, PLAIN 0.95) | -0.004/0.006  +0.016/0.020  +0.087/0.064  +0.184/0.151 | no wait -0.010 | as high with no wire: 0 of 110
+   q1-q2 4.59 kHz: K +1.26 +- 0.04 HOLDS IT (K before PLAIN +1.23, PLAIN 0.97) | -0.006/0.003  +0.007/0.013  +0.060/0.045  +0.161/0.129 | no wait +0.000 | as high with no wire: 0 of 113
+   q107-q108 3.60 kHz: K +1.59 +- 0.08 HOLDS IT (K before PLAIN +1.55, PLAIN 0.97) | -0.006/0.002  +0.024/0.008  +0.042/0.026  +0.099/0.065 | no wait +0.008 | as high with no wire: 0 of 106
+   q57-q67 6.17 kHz: K +1.49 +- 0.06 HOLDS IT (K before PLAIN +1.40, PLAIN 0.95) | -0.002/0.006  +0.005/0.020  +0.087/0.057  +0.094/0.105 | no wait +0.014 | as high with no wire: 0 of 108
+   q50-q51 4.27 kHz: K +1.81 +- 0.10 HOLDS IT (K before PLAIN +1.77, PLAIN 0.98) | +0.012/0.003  -0.009/0.010  +0.032/0.031  +0.094/0.057 | no wait -0.006 | as high with no wire: 0 of 109
+   q126-q127 3.85 kHz: K +2.39 +- 0.17 HOLDS IT (K before PLAIN +2.27, PLAIN 0.95) | +0.003/0.002  +0.016/0.007  +0.026/0.021  +0.125/0.048 | no wait +0.001 | as high with no wire: 0 of 110
+   q33-q34 4.82 kHz: K +1.27 +- 0.03 HOLDS IT (K before PLAIN +1.24, PLAIN 0.98) | +0.007/0.004  +0.030/0.015  +0.078/0.051  +0.195/0.149 | no wait -0.004 | as high with no wire: 0 of 108
+   q108-q109 4.05 kHz: K +1.57 +- 0.06 HOLDS IT (K before PLAIN +1.53, PLAIN 0.97) | -0.004/0.003  +0.018/0.010  +0.036/0.034  +0.138/0.083 | no wait +0.012 | as high with no wire: 0 of 109
+   q17-q27 3.52 kHz: K +2.12 +- 0.12 HOLDS IT (K before PLAIN +2.07, PLAIN 0.97) | +0.007/0.002  +0.024/0.007  +0.034/0.022  +0.130/0.047 | no wait +0.014 | as high with no wire: 0 of 108
+   q40-q41 4.41 kHz: K +1.81 +- 0.09 HOLDS IT (K before PLAIN +1.76, PLAIN 0.97) | -0.007/0.003  +0.028/0.011  +0.060/0.033  +0.112/0.075 | no wait +0.014 | as high with no wire: 0 of 112
+   q69-q78 4.08 kHz: K +2.00 +- 0.10 HOLDS IT (K before PLAIN +1.95, PLAIN 0.97) | +0.016/0.002  +0.031/0.009  +0.062/0.029  +0.147/0.070 | no wait +0.008 | as high with no wire: 0 of 107
+   q150-q151 5.02 kHz: K +1.48 +- 0.05 HOLDS IT (K before PLAIN +1.44, PLAIN 0.98) | +0.010/0.004  +0.007/0.015  +0.089/0.051  +0.175/0.134 | no wait -0.004 | as high with no wire: 0 of 110
+   q106-q107 4.50 kHz: K +1.68 +- 0.07 HOLDS IT (K before PLAIN +1.59, PLAIN 0.95) | +0.001/0.003  +0.020/0.011  +0.065/0.037  +0.127/0.083 | no wait -0.012 | as high with no wire: 0 of 109
+   q67-q68 5.11 kHz: K +1.79 +- 0.08 HOLDS IT (K before PLAIN +1.73, PLAIN 0.96) | +0.024/0.004  +0.019/0.014  +0.063/0.043  +0.093/0.080 | no wait +0.018 | as high with no wire: 0 of 107
+   q36-q41 3.91 kHz: K +2.10 +- 0.11 HOLDS IT (K before PLAIN +2.01, PLAIN 0.96) | +0.008/0.002  +0.054/0.008  +0.051/0.026  +0.072/0.053 | no wait +0.006 | as high with no wire: 0 of 110
+   q86-q87 6.10 kHz: K +1.71 +- 0.07 HOLDS IT (K before PLAIN +1.58, PLAIN 0.92) | +0.017/0.005  +0.044/0.018  +0.107/0.051  +0.166/0.096 | no wait -0.005 | as high with no wire: 0 of 109
+   q151-q152 3.39 kHz: K +1.87 +- 0.09 HOLDS IT (K before PLAIN +1.80, PLAIN 0.97) | +0.006/0.002  +0.008/0.007  +0.032/0.024  +0.076/0.058 | no wait +0.002 | as high with no wire: 0 of 109
+   q79-q93 4.30 kHz: K +1.72 +- 0.07 HOLDS IT (K before PLAIN +1.66, PLAIN 0.97) | +0.001/0.003  +0.028/0.011  +0.037/0.034  +0.123/0.078 | no wait -0.003 | as high with no wire: 0 of 108
+   q3-q16 5.02 kHz: K +1.38 +- 0.04 HOLDS IT (K before PLAIN +1.32, PLAIN 0.96) | +0.011/0.004  +0.021/0.015  +0.090/0.053  +0.186/0.135 | no wait -0.019 | as high with no wire: 0 of 109
+   q20-q21 4.92 kHz: K +1.36 +- 0.03 HOLDS IT (K before PLAIN +1.34, PLAIN 0.99) | -0.018/0.004  +0.013/0.016  +0.075/0.054  +0.197/0.144 | no wait -0.014 | as high with no wire: 0 of 112
+   q101-q102 3.70 kHz: K +1.66 +- 0.06 HOLDS IT (K before PLAIN +1.58, PLAIN 0.95) | +0.015/0.002  +0.040/0.008  +0.055/0.029  +0.122/0.085 | no wait -0.007 | as high with no wire: 0 of 110
+   q64-q65 4.54 kHz: K +1.88 +- 0.08 HOLDS IT (K before PLAIN +1.82, PLAIN 0.97) | +0.006/0.003  +0.026/0.012  +0.079/0.036  +0.107/0.084 | no wait -0.009 | as high with no wire: 0 of 109
+   q105-q106 5.39 kHz: K +1.54 +- 0.05 HOLDS IT (K before PLAIN +1.44, PLAIN 0.93) | -0.005/0.005  +0.040/0.017  +0.057/0.055  +0.170/0.127 | no wait -0.001 | as high with no wire: 0 of 107
+   q73-q79 4.16 kHz: K +1.79 +- 0.06 HOLDS IT (K before PLAIN +1.71, PLAIN 0.96) | +0.010/0.003  +0.022/0.010  +0.048/0.035  +0.141/0.084 | no wait +0.000 | as high with no wire: 0 of 108
+   q93-q94 4.46 kHz: K +1.78 +- 0.06 HOLDS IT (K before PLAIN +1.73, PLAIN 0.97) | -0.016/0.003  +0.016/0.012  +0.069/0.038  +0.147/0.091 | no wait -0.000 | as high with no wire: 0 of 108
+   q59-q75 4.58 kHz: K +1.57 +- 0.04 HOLDS IT (K before PLAIN +1.52, PLAIN 0.97) | +0.004/0.003  +0.015/0.012  +0.061/0.042  +0.185/0.116 | no wait +0.011 | as high with no wire: 0 of 112
+   q44-q45 7.34 kHz: K +1.65 +- 0.05 HOLDS IT (K before PLAIN +1.58, PLAIN 0.96) | +0.026/0.008  +0.058/0.029  +0.125/0.083  +0.183/0.144 | no wait +0.023 | as high with no wire: 0 of 110
+   q80-q81 4.47 kHz: K +1.60 +- 0.04 HOLDS IT (K before PLAIN +1.55, PLAIN 0.97) | -0.006/0.003  +0.020/0.013  +0.071/0.044  +0.189/0.118 | no wait -0.002 | as high with no wire: 0 of 112
+   q65-q77 3.74 kHz: K +2.67 +- 0.12 HOLDS IT (K before PLAIN +2.56, PLAIN 0.96) | -0.012/0.002  +0.038/0.008  +0.055/0.026  +0.129/0.063 | no wait -0.005 | as high with no wire: 0 of 107
+   q133-q134 7.48 kHz: K +1.36 +- 0.02 HOLDS IT (K before PLAIN +1.28, PLAIN 0.95) | +0.042/0.009  +0.048/0.033  +0.172/0.112  +0.354/0.271 | no wait +0.003 | as high with no wire: 0 of 108
+   q91-q98 5.52 kHz: K +1.64 +- 0.04 HOLDS IT (K before PLAIN +1.60, PLAIN 0.98) | +0.055/0.005  +0.058/0.018  +0.093/0.059  +0.199/0.146 | no wait +0.002 | as high with no wire: 0 of 107
+   q45-q46 3.91 kHz: K +4.47 +- 0.21 HOLDS IT (K before PLAIN +4.20, PLAIN 0.94) | +0.028/0.002  +0.051/0.008  +0.083/0.021  +0.074/0.032 | no wait +0.004 | as high with no wire: 0 of 107
+   q68-q69 5.02 kHz: K +2.05 +- 0.06 HOLDS IT (K before PLAIN +1.99, PLAIN 0.97) | +0.001/0.004  +0.028/0.014  +0.104/0.046  +0.184/0.102 | no wait +0.009 | as high with no wire: 0 of 110
+   q58-q71 3.93 kHz: K +2.16 +- 0.05 HOLDS IT (K before PLAIN +2.13, PLAIN 0.99) | +0.010/0.003  +0.018/0.010  +0.082/0.034  +0.152/0.088 | no wait +0.001 | as high with no wire: 0 of 108
+   q109-q110 4.89 kHz: K +2.10 +- 0.05 HOLDS IT (K before PLAIN +2.03, PLAIN 0.97) | +0.025/0.004  +0.047/0.014  +0.100/0.048  +0.209/0.114 | no wait +0.010 | as high with no wire: 0 of 107
+   q94-q95 2.30 kHz: K +6.05 +- 0.17 HOLDS IT (K before PLAIN +5.79, PLAIN 0.96) | +0.010/0.001  +0.024/0.003  +0.042/0.010  +0.192/0.029 | no wait -0.006 | as high with no wire: 0 of 110
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 654.3 / 85 of 90, 2 138.3 / 64 of 126, 3 15.8 / 5 of 189, 4 and more 2.5 / 0 of 6381
+      strongest at 3 wires or more: q56-q65 (3 apart) 31.1, at 8 waits +0.028, next shot -0.014; q114-q133 (3 apart) 30.8, at 8 waits +0.021, next shot +0.007; q84-q87 (3 apart) 13.7, at 8 waits +0.027, next shot +0.004; q58-q69 (3 apart) 13.2, at 8 waits +0.017, next shot +0.006; q50-q71 (3 apart) 6.4, at 8 waits +0.010, next shot +0.012; q12-q93 (15 apart) 4.3, at 8 waits +0.017, next shot -0.005; q68-q80 (10 apart) 4.2, at 8 waits -0.004, next shot +0.010; q80-q151 (17 apart) 4.1, at 8 waits -0.038, next shot -0.003
+
+MARRAKESH: 88 pairs, 53 can be named. All: HOLDS IT 76, CAN'T TELL 12, GONE 0 | of the nameable: HOLDS IT 50, CAN'T TELL 3, GONE 0
+   K, pair by pair: mean +1.7300 | middle qubit +1.5910 | read-weighted +1.2537 | up 86, down 2, flat 0, no figure 0, of 88 qubits (from zero) | contrast .2 or more: up 85, down 1 | most of the mean: q93-q94, q101-q102, q64-q65, q72-q73 (signed share 6%; can pass 100 or turn negative when large ones cancel)
+   NAMED q130-q131: CAN'T TELL, K 0.15 +- 0.12
+       0 waits: length alone 0.140 and 0.980, link alone would leave 1.00 | together beyond the two alone: X +0.001, Y -0.001, both +0.000, foretold 0.000
+       2 waits: length alone 0.135 and 0.875, link alone would leave 0.90 | together beyond the two alone: X +0.020, Y +0.005, both +0.024, foretold 0.026
+       4 waits: length alone 0.140 and 0.847, link alone would leave 0.62 | together beyond the two alone: X +0.011, Y -0.004, both +0.007, foretold 0.078
+       8 waits: length alone 0.132 and 0.720, link alone would leave 0.23 | together beyond the two alone: X +0.005, Y -0.001, both +0.004, foretold 0.104
+      16 waits: length alone 0.129 and 0.458, link alone would leave 0.90 | together beyond the two alone: X +0.002, Y +0.002, both +0.004, foretold 0.015
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q73-q79 8.80 kHz: K +0.35 +- 0.07 CAN'T TELL (K before PLAIN +0.33, PLAIN 0.95) | +0.026/0.015  +0.033/0.045  +0.029/0.096  +0.049/0.083 | no wait +0.014 | as high with no wire: 0 of 108
+   q130-q131 26.68 kHz: K +0.15 +- 0.12 CAN'T TELL (K before PLAIN +0.16, PLAIN 1.06) | +0.024/0.026  +0.007/0.078  +0.004/0.104  +0.004/0.015 | no wait +0.000 | as high with no wire: 11 of 108 | T1 or T2 not printed
+   q126-q127 5.17 kHz: K +0.72 +- 0.06 HOLDS IT (K before PLAIN +0.67, PLAIN 0.93) | +0.003/0.006  +0.018/0.020  +0.014/0.059  +0.099/0.104 | no wait +0.009 | as high with no wire: 0 of 110
+   q51-q58 5.46 kHz: K +0.83 +- 0.05 HOLDS IT (K before PLAIN +0.78, PLAIN 0.93) | -0.000/0.006  -0.011/0.023  +0.039/0.073  +0.110/0.140 | no wait -0.001 | as high with no wire: 0 of 107
+   q26-q27 4.43 kHz: K +0.03 +- 0.42 CAN'T TELL (K before PLAIN +0.02, PLAIN 0.79) | +0.007/0.002  +0.010/0.006  -0.003/0.017  +0.006/0.027 | no wait +0.005 | as high with no wire: 56 of 108
+   q108-q109 5.82 kHz: K +0.60 +- 0.18 CAN'T TELL (K before PLAIN +0.49, PLAIN 0.82) | -0.003/0.005  -0.001/0.016  +0.004/0.033  +0.034/0.030 | no wait -0.006 | as high with no wire: 0 of 109
+   q59-q75 5.01 kHz: K +0.90 +- 0.07 HOLDS IT (K before PLAIN +0.83, PLAIN 0.93) | +0.013/0.005  +0.013/0.018  +0.042/0.052  +0.093/0.104 | no wait +0.010 | as high with no wire: 0 of 112
+   q28-q29 4.31 kHz: K +0.79 +- 0.15 CAN'T TELL (K before PLAIN +0.67, PLAIN 0.85) | +0.028/0.003  -0.003/0.011  +0.026/0.030  +0.051/0.046 | no wait -0.005 | as high with no wire: 0 of 109
+   q94-q95 2.48 kHz: K -3.16 +- 3.31 CAN'T TELL (K before PLAIN -2.98, PLAIN 0.94) | -0.004/0.000  +0.000/0.001  +0.016/0.004  +0.028/0.011 | no wait -0.005 | as high with no wire: 89 of 110 | T1 or T2 not printed
+   q93-q94 1.17 kHz: K -27.62 +- 22.93 CAN'T TELL (K before PLAIN -25.73, PLAIN 0.93) | +0.005/0.000  +0.020/0.000  +0.014/0.001  +0.027/0.002 | no wait -0.017 | as high with no wire: 97 of 108 | T1 or T2 not printed
+   q36-q41 5.54 kHz: K +0.74 +- 0.29 CAN'T TELL (K before PLAIN +0.69, PLAIN 0.93) | +0.008/0.005  +0.031/0.013  +0.003/0.022  -0.002/0.013 | no wait +0.003 | as high with no wire: 2 of 110
+   q143-q144 3.41 kHz: K +0.53 +- 0.87 CAN'T TELL (K before PLAIN +0.49, PLAIN 0.92) | +0.013/0.002  +0.007/0.004  -0.009/0.006  -0.002/0.003 | no wait +0.006 | as high with no wire: 27 of 109
+   q48-q49 3.87 kHz: K +0.91 +- 0.20 CAN'T TELL (K before PLAIN +0.84, PLAIN 0.92) | +0.024/0.003  -0.006/0.010  +0.033/0.028  +0.021/0.051 | no wait +0.004 | as high with no wire: 0 of 108
+   q27-q28 4.59 kHz: K +1.02 +- 0.10 HOLDS IT (K before PLAIN +0.91, PLAIN 0.89) | +0.024/0.004  +0.014/0.014  +0.042/0.041  +0.063/0.060 | no wait -0.018 | as high with no wire: 0 of 107
+   q104-q105 4.61 kHz: K +1.01 +- 0.05 HOLDS IT (K before PLAIN +0.96, PLAIN 0.94) | -0.011/0.005  +0.002/0.018  +0.084/0.058  +0.127/0.136 | no wait +0.009 | as high with no wire: 0 of 108
+   q127-q128 5.13 kHz: K +1.02 +- 0.04 HOLDS IT (K before PLAIN +0.95, PLAIN 0.94) | +0.007/0.006  +0.043/0.023  +0.080/0.075  +0.131/0.172 | no wait +0.006 | as high with no wire: 0 of 107
+   q8-q9 4.51 kHz: K +1.06 +- 0.08 HOLDS IT (K before PLAIN +0.99, PLAIN 0.94) | +0.015/0.004  +0.022/0.015  +0.055/0.045  +0.099/0.086 | no wait -0.007 | as high with no wire: 0 of 110
+   q43-q56 6.02 kHz: K +1.08 +- 0.11 HOLDS IT (K before PLAIN +1.01, PLAIN 0.93) | +0.022/0.007  +0.010/0.021  +0.067/0.049  +0.054/0.055 | no wait +0.012 | as high with no wire: 0 of 106
+   q71-q72 4.11 kHz: K +1.14 +- 0.16 HOLDS IT (K before PLAIN +1.02, PLAIN 0.89) | -0.002/0.003  +0.005/0.010  +0.026/0.026  +0.059/0.037 | no wait -0.009 | as high with no wire: 0 of 106
+   q49-q50 5.33 kHz: K +1.09 +- 0.07 HOLDS IT (K before PLAIN +1.01, PLAIN 0.93) | +0.001/0.006  +0.006/0.020  +0.073/0.056  +0.109/0.094 | no wait -0.007 | as high with no wire: 0 of 106
+   q109-q110 3.09 kHz: K +1.38 +- 0.27 HOLDS IT (K before PLAIN +1.35, PLAIN 0.98) | -0.001/0.002  +0.004/0.007  +0.024/0.017  +0.029/0.023 | no wait -0.014 | as high with no wire: 0 of 107
+   q113-q114 4.46 kHz: K +1.12 +- 0.08 HOLDS IT (K before PLAIN +1.05, PLAIN 0.94) | -0.003/0.004  -0.003/0.015  +0.030/0.047  +0.052/0.101 | no wait -0.002 | as high with no wire: 0 of 108 | T1 or T2 not printed
+   q65-q77 4.01 kHz: K +3.15 +- 1.37 CAN'T TELL (K before PLAIN +2.98, PLAIN 0.95) | +0.013/0.002  -0.022/0.005  -0.013/0.007  -0.002/0.003 | no wait +0.006 | as high with no wire: 1 of 107
+   q37-q45 5.70 kHz: K +1.56 +- 0.34 HOLDS IT (K before PLAIN +1.43, PLAIN 0.91) | +0.038/0.005  -0.001/0.012  +0.022/0.017  +0.042/0.008 | no wait +0.012 | as high with no wire: 0 of 108
+   q68-q69 3.93 kHz: K +1.26 +- 0.16 HOLDS IT (K before PLAIN +1.17, PLAIN 0.93) | +0.014/0.003  +0.015/0.010  +0.031/0.027  +0.040/0.043 | no wait +0.020 | as high with no wire: 0 of 110
+   q86-q87 4.52 kHz: K +1.37 +- 0.17 HOLDS IT (K before PLAIN +1.33, PLAIN 0.97) | +0.023/0.004  +0.004/0.013  +0.043/0.029  +0.051/0.035 | no wait +0.009 | as high with no wire: 0 of 109
+   q101-q102 0.69 kHz: K +21.91 +- 9.51 CAN'T TELL (K before PLAIN +20.04, PLAIN 0.91) | +0.004/0.000  +0.016/0.000  +0.033/0.001  +0.006/0.001 | no wait -0.020 | as high with no wire: 1 of 110
+   q136-q143 5.04 kHz: K +1.25 +- 0.11 HOLDS IT (K before PLAIN +1.17, PLAIN 0.94) | -0.007/0.005  +0.026/0.016  +0.043/0.041  +0.055/0.058 | no wait +0.002 | as high with no wire: 0 of 109
+   q44-q45 4.43 kHz: K +1.42 +- 0.17 HOLDS IT (K before PLAIN +1.32, PLAIN 0.93) | +0.023/0.004  +0.006/0.013  +0.034/0.031  +0.060/0.032 | no wait -0.000 | as high with no wire: 0 of 110
+   q29-q30 2.85 kHz: K +2.21 +- 0.44 HOLDS IT (K before PLAIN +2.00, PLAIN 0.90) | -0.006/0.001  +0.017/0.005  +0.016/0.011  +0.026/0.014 | no wait +0.009 | as high with no wire: 0 of 106
+   q101-q116 3.62 kHz: K +2.10 +- 0.37 HOLDS IT (K before PLAIN +1.83, PLAIN 0.87) | -0.001/0.002  +0.012/0.006  +0.021/0.014  +0.034/0.021 | no wait -0.005 | as high with no wire: 0 of 110
+   q21-q36 4.09 kHz: K +2.54 +- 0.50 HOLDS IT (K before PLAIN +2.34, PLAIN 0.92) | +0.024/0.003  +0.013/0.007  +0.023/0.012  -0.031/0.007 | no wait +0.012 | as high with no wire: 0 of 109
+   q17-q27 4.72 kHz: K +1.39 +- 0.13 HOLDS IT (K before PLAIN +1.35, PLAIN 0.97) | +0.007/0.005  +0.042/0.015  +0.040/0.037  +0.071/0.045 | no wait +0.001 | as high with no wire: 0 of 108
+   q20-q21 4.68 kHz: K +1.52 +- 0.17 HOLDS IT (K before PLAIN +1.38, PLAIN 0.91) | +0.009/0.004  +0.024/0.013  +0.032/0.032  +0.090/0.042 | no wait +0.006 | as high with no wire: 0 of 112
+   q30-q31 3.91 kHz: K +1.85 +- 0.26 HOLDS IT (K before PLAIN +1.74, PLAIN 0.94) | -0.006/0.003  +0.022/0.009  +0.026/0.020  +0.068/0.025 | no wait -0.014 | as high with no wire: 0 of 109
+   q61-q76 3.93 kHz: K +1.68 +- 0.19 HOLDS IT (K before PLAIN +1.57, PLAIN 0.93) | +0.016/0.003  +0.018/0.010  +0.027/0.026  +0.072/0.036 | no wait +0.010 | as high with no wire: 0 of 110
+   q140-q141 4.35 kHz: K +1.45 +- 0.13 HOLDS IT (K before PLAIN +1.37, PLAIN 0.94) | -0.007/0.004  +0.015/0.012  +0.056/0.031  +0.086/0.048 | no wait +0.003 | as high with no wire: 0 of 114
+   q107-q108 2.21 kHz: K +4.42 +- 0.94 HOLDS IT (K before PLAIN +3.68, PLAIN 0.83) | -0.009/0.001  -0.003/0.002  +0.025/0.005  +0.035/0.005 | no wait -0.023 | as high with no wire: 0 of 106
+   q72-q73 2.15 kHz: K +5.94 +- 1.31 HOLDS IT (K before PLAIN +5.66, PLAIN 0.95) | -0.002/0.001  +0.005/0.002  +0.027/0.005  +0.039/0.003 | no wait -0.007 | as high with no wire: 0 of 108
+   q83-q96 2.94 kHz: K +3.18 +- 0.57 HOLDS IT (K before PLAIN +2.85, PLAIN 0.90) | -0.005/0.001  -0.003/0.004  +0.024/0.011  +0.070/0.017 | no wait +0.008 | as high with no wire: 0 of 107
+   q40-q41 4.45 kHz: K +1.30 +- 0.08 HOLDS IT (K before PLAIN +1.21, PLAIN 0.93) | +0.026/0.004  +0.028/0.015  +0.069/0.043  +0.067/0.076 | no wait -0.020 | as high with no wire: 0 of 112
+   q83-q84 4.82 kHz: K +1.68 +- 0.17 HOLDS IT (K before PLAIN +1.29, PLAIN 0.77) | +0.037/0.003  +0.028/0.011  +0.044/0.032  +0.079/0.060 | no wait -0.009 | as high with no wire: 0 of 107
+   q109-q118 3.76 kHz: K +2.04 +- 0.25 HOLDS IT (K before PLAIN +1.90, PLAIN 0.93) | -0.014/0.003  +0.007/0.009  +0.012/0.021  +0.060/0.025 | no wait -0.001 | as high with no wire: 0 of 107
+   q43-q44 4.36 kHz: K +1.61 +- 0.14 HOLDS IT (K before PLAIN +1.51, PLAIN 0.94) | -0.006/0.004  +0.030/0.013  +0.039/0.033  +0.074/0.041 | no wait -0.009 | as high with no wire: 0 of 106
+   q50-q51 4.21 kHz: K +1.46 +- 0.10 HOLDS IT (K before PLAIN +1.39, PLAIN 0.95) | +0.024/0.004  +0.021/0.013  +0.052/0.039  +0.105/0.061 | no wait -0.015 | as high with no wire: 0 of 109
+   q33-q39 4.15 kHz: K +2.24 +- 0.27 HOLDS IT (K before PLAIN +1.93, PLAIN 0.86) | +0.006/0.003  +0.013/0.009  +0.031/0.019  +0.033/0.020 | no wait +0.015 | as high with no wire: 0 of 108
+   q54-q55 4.15 kHz: K +1.47 +- 0.10 HOLDS IT (K before PLAIN +1.34, PLAIN 0.92) | +0.014/0.004  +0.016/0.012  +0.075/0.034  +0.088/0.066 | no wait +0.008 | as high with no wire: 0 of 109
+   q61-q62 3.92 kHz: K +2.04 +- 0.22 HOLDS IT (K before PLAIN +1.93, PLAIN 0.94) | +0.030/0.003  +0.020/0.010  +0.052/0.024  +0.063/0.033 | no wait +0.005 | as high with no wire: 0 of 110
+   q125-q126 2.61 kHz: K +3.19 +- 0.43 HOLDS IT (K before PLAIN +2.95, PLAIN 0.93) | -0.007/0.001  +0.030/0.004  +0.030/0.011  +0.059/0.014 | no wait +0.001 | as high with no wire: 0 of 107
+   q69-q78 3.67 kHz: K +1.43 +- 0.08 HOLDS IT (K before PLAIN +1.28, PLAIN 0.89) | +0.014/0.003  +0.012/0.010  +0.047/0.032  +0.091/0.074 | no wait -0.003 | as high with no wire: 0 of 107
+   q91-q98 5.43 kHz: K +1.38 +- 0.07 HOLDS IT (K before PLAIN +1.28, PLAIN 0.93) | -0.010/0.006  +0.033/0.021  +0.056/0.057  +0.138/0.092 | no wait -0.010 | as high with no wire: 0 of 107
+   q76-q81 3.79 kHz: K +2.25 +- 0.23 HOLDS IT (K before PLAIN +2.02, PLAIN 0.90) | +0.015/0.003  +0.025/0.008  +0.031/0.021  +0.066/0.029 | no wait +0.025 | as high with no wire: 0 of 111
+   q18-q31 3.66 kHz: K +3.79 +- 0.50 HOLDS IT (K before PLAIN +3.49, PLAIN 0.92) | +0.022/0.002  +0.011/0.006  +0.023/0.012  +0.049/0.010 | no wait -0.010 | as high with no wire: 0 of 108
+   q114-q115 4.23 kHz: K +1.32 +- 0.06 HOLDS IT (K before PLAIN +1.25, PLAIN 0.95) | +0.015/0.004  +0.012/0.015  +0.055/0.047  +0.118/0.106 | no wait +0.018 | as high with no wire: 0 of 111
+   q9-q10 4.60 kHz: K +1.21 +- 0.04 HOLDS IT (K before PLAIN +1.14, PLAIN 0.94) | +0.008/0.005  +0.030/0.019  +0.084/0.063  +0.148/0.155 | no wait +0.000 | as high with no wire: 0 of 110
+   q58-q71 4.49 kHz: K +1.38 +- 0.06 HOLDS IT (K before PLAIN +1.23, PLAIN 0.89) | +0.017/0.004  +0.022/0.016  +0.052/0.049  +0.114/0.094 | no wait +0.006 | as high with no wire: 0 of 108
+   q51-q52 3.80 kHz: K +1.96 +- 0.16 HOLDS IT (K before PLAIN +1.84, PLAIN 0.94) | +0.007/0.003  -0.009/0.010  +0.054/0.027  +0.072/0.040 | no wait -0.001 | as high with no wire: 0 of 107
+   q112-q113 3.53 kHz: K +1.57 +- 0.10 HOLDS IT (K before PLAIN +1.49, PLAIN 0.95) | -0.002/0.002  -0.013/0.009  +0.014/0.029  +0.081/0.066 | no wait -0.004 | as high with no wire: 0 of 108 | T1 or T2 not printed
+   q150-q151 3.45 kHz: K +1.80 +- 0.13 HOLDS IT (K before PLAIN +1.66, PLAIN 0.92) | +0.009/0.002  +0.007/0.009  +0.026/0.025  +0.099/0.049 | no wait +0.016 | as high with no wire: 0 of 110
+   q87-q88 3.67 kHz: K +1.72 +- 0.12 HOLDS IT (K before PLAIN +1.57, PLAIN 0.91) | +0.007/0.003  +0.028/0.009  +0.049/0.029  +0.091/0.059 | no wait +0.026 | as high with no wire: 0 of 107
+   q64-q65 4.62 kHz: K +9.55 +- 1.36 HOLDS IT (K before PLAIN +8.99, PLAIN 0.94) | +0.018/0.003  +0.012/0.006  +0.014/0.008  -0.008/0.002 | no wait +0.001 | as high with no wire: 0 of 109
+   q67-q68 3.29 kHz: K +2.39 +- 0.21 HOLDS IT (K before PLAIN +2.23, PLAIN 0.93) | +0.007/0.002  +0.019/0.007  +0.060/0.019  +0.069/0.029 | no wait +0.005 | as high with no wire: 0 of 107
+   q23-q24 4.07 kHz: K +1.98 +- 0.15 HOLDS IT (K before PLAIN +1.88, PLAIN 0.95) | +0.052/0.003  +0.061/0.011  +0.059/0.029  +0.097/0.047 | no wait +0.005 | as high with no wire: 0 of 107
+   q147-q148 3.25 kHz: K +1.76 +- 0.11 HOLDS IT (K before PLAIN +1.69, PLAIN 0.96) | -0.008/0.002  +0.021/0.009  +0.048/0.027  +0.118/0.057 | no wait -0.001 | as high with no wire: 0 of 109
+   q106-q107 4.67 kHz: K +1.45 +- 0.06 HOLDS IT (K before PLAIN +1.38, PLAIN 0.96) | +0.020/0.005  +0.027/0.017  +0.083/0.051  +0.141/0.103 | no wait +0.010 | as high with no wire: 0 of 109
+   q5-q6 4.62 kHz: K +1.36 +- 0.05 HOLDS IT (K before PLAIN +1.28, PLAIN 0.94) | +0.033/0.005  +0.050/0.018  +0.074/0.057  +0.160/0.142 | no wait -0.015 | as high with no wire: 0 of 110
+   q90-q91 3.86 kHz: K +1.76 +- 0.11 HOLDS IT (K before PLAIN +1.59, PLAIN 0.90) | -0.000/0.003  +0.014/0.011  +0.052/0.032  +0.068/0.059 | no wait -0.005 | as high with no wire: 0 of 109
+   q121-q122 4.04 kHz: K +2.07 +- 0.15 HOLDS IT (K before PLAIN +1.98, PLAIN 0.96) | +0.027/0.003  +0.038/0.011  +0.064/0.028  +0.077/0.046 | no wait +0.013 | as high with no wire: 0 of 110
+   q133-q134 4.63 kHz: K +1.57 +- 0.08 HOLDS IT (K before PLAIN +1.51, PLAIN 0.96) | +0.006/0.005  +0.025/0.017  +0.039/0.049  +0.116/0.089 | no wait +0.008 | as high with no wire: 0 of 108
+   q2-q3 4.68 kHz: K +1.55 +- 0.07 HOLDS IT (K before PLAIN +1.50, PLAIN 0.97) | +0.007/0.005  +0.032/0.017  +0.064/0.048  +0.108/0.078 | no wait -0.006 | as high with no wire: 0 of 111
+   q33-q34 3.56 kHz: K +1.70 +- 0.09 HOLDS IT (K before PLAIN +1.53, PLAIN 0.90) | -0.005/0.003  +0.001/0.010  +0.047/0.031  +0.122/0.071 | no wait +0.003 | as high with no wire: 0 of 108
+   q124-q125 3.86 kHz: K +2.24 +- 0.16 HOLDS IT (K before PLAIN +2.09, PLAIN 0.93) | +0.017/0.003  +0.044/0.010  +0.080/0.026  +0.050/0.042 | no wait +0.022 | as high with no wire: 0 of 108
+   q1-q2 4.42 kHz: K +1.66 +- 0.08 HOLDS IT (K before PLAIN +1.55, PLAIN 0.93) | +0.009/0.004  +0.047/0.015  +0.043/0.042  +0.102/0.075 | no wait +0.008 | as high with no wire: 0 of 113
+   q80-q81 2.84 kHz: K +4.08 +- 0.38 HOLDS IT (K before PLAIN +3.78, PLAIN 0.93) | +0.032/0.002  +0.037/0.005  +0.031/0.012  +0.046/0.018 | no wait +0.018 | as high with no wire: 0 of 112
+   q3-q16 4.00 kHz: K +1.94 +- 0.11 HOLDS IT (K before PLAIN +1.85, PLAIN 0.96) | +0.035/0.004  +0.022/0.012  +0.047/0.035  +0.099/0.059 | no wait +0.013 | as high with no wire: 0 of 109
+   q45-q46 3.73 kHz: K +2.79 +- 0.20 HOLDS IT (K before PLAIN +2.61, PLAIN 0.93) | +0.049/0.003  +0.047/0.010  +0.051/0.025  +0.075/0.034 | no wait +0.010 | as high with no wire: 0 of 107
+   q79-q93 3.99 kHz: K +3.01 +- 0.21 HOLDS IT (K before PLAIN +2.83, PLAIN 0.94) | +0.029/0.003  +0.034/0.010  +0.046/0.024  +0.074/0.018 | no wait +0.004 | as high with no wire: 0 of 108
+   q131-q132 4.41 kHz: K +2.37 +- 0.13 HOLDS IT (K before PLAIN +2.23, PLAIN 0.94) | +0.040/0.004  +0.038/0.010  +0.107/-0.010  +0.107/-0.078 | no wait +0.002 | as high with no wire: 0 of 107
+   q15-q19 3.24 kHz: K +1.88 +- 0.09 HOLDS IT (K before PLAIN +1.80, PLAIN 0.96) | +0.032/0.002  +0.015/0.009  +0.059/0.027  +0.125/0.069 | no wait +0.005 | as high with no wire: 0 of 112
+   q16-q23 3.59 kHz: K +3.32 +- 0.22 HOLDS IT (K before PLAIN +3.10, PLAIN 0.93) | +0.031/0.003  +0.053/0.008  +0.061/0.022  +0.073/0.035 | no wait -0.001 | as high with no wire: 0 of 109
+   q132-q133 4.72 kHz: K +1.82 +- 0.07 HOLDS IT (K before PLAIN +1.75, PLAIN 0.96) | +0.021/0.005  +0.035/0.018  +0.076/0.052  +0.129/0.092 | no wait +0.028 | as high with no wire: 0 of 110
+   q12-q13 4.47 kHz: K +1.46 +- 0.04 HOLDS IT (K before PLAIN +1.38, PLAIN 0.95) | +0.013/0.005  +0.061/0.017  +0.100/0.057  +0.179/0.154 | no wait -0.020 | as high with no wire: 0 of 110
+   q152-q153 4.14 kHz: K +1.91 +- 0.07 HOLDS IT (K before PLAIN +1.80, PLAIN 0.94) | +0.035/0.004  +0.045/0.014  +0.085/0.042  +0.138/0.091 | no wait +0.005 | as high with no wire: 0 of 111
+   q151-q152 3.36 kHz: K +2.80 +- 0.14 HOLDS IT (K before PLAIN +2.65, PLAIN 0.94) | +0.042/0.002  +0.049/0.008  +0.070/0.024  +0.093/0.044 | no wait +0.034 | as high with no wire: 0 of 109
+   q146-q147 3.68 kHz: K +2.39 +- 0.10 HOLDS IT (K before PLAIN +2.25, PLAIN 0.94) | +0.009/0.003  +0.031/0.011  +0.065/0.031  +0.104/0.063 | no wait +0.028 | as high with no wire: 0 of 111
+   q139-q155 4.08 kHz: K +1.63 +- 0.04 HOLDS IT (K before PLAIN +1.53, PLAIN 0.94) | +0.018/0.004  +0.039/0.014  +0.086/0.048  +0.215/0.135 | no wait +0.003 | as high with no wire: 0 of 112
+   q57-q67 2.91 kHz: K +3.59 +- 0.18 HOLDS IT (K before PLAIN +3.32, PLAIN 0.92) | +0.007/0.002  +0.018/0.006  +0.067/0.018  +0.100/0.037 | no wait +0.005 | as high with no wire: 0 of 108
+   q105-q106 3.00 kHz: K +3.49 +- 0.16 HOLDS IT (K before PLAIN +3.30, PLAIN 0.95) | +0.042/0.002  +0.050/0.007  +0.086/0.021  +0.092/0.039 | no wait -0.015 | as high with no wire: 0 of 107
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 279.7 / 72 of 90, 2 48.1 / 43 of 126, 3 21.3 / 11 of 189, 4 and more 2.6 / 5 of 6381
+      strongest at 3 wires or more: q131-q152 (3 apart) 58.3, at 8 waits +0.037, next shot +0.009; q132-q152 (4 apart) 33.6, at 8 waits +0.037, next shot +0.011; q132-q151 (3 apart) 28.7, at 8 waits +0.023, next shot +0.004; q128-q146 (4 apart) 25.4, at 8 waits +0.018, next shot -0.007; q128-q147 (3 apart) 20.3, at 8 waits +0.021, next shot -0.003; q127-q146 (3 apart) 19.3, at 8 waits +0.025, next shot +0.007; q1-q23 (4 apart) 17.6, at 8 waits +0.018, next shot -0.006; q6-q27 (3 apart) 14.4, at 8 waits -0.028, next shot +0.005
+
+######## ECHO OFF, beside it
+
+FEZ: 89 pairs, 34 can be named. All: HOLDS IT 71, CAN'T TELL 18, GONE 0 | of the nameable: HOLDS IT 32, CAN'T TELL 2, GONE 0
+   K, pair by pair: mean -21.2132 | middle qubit +1.6877 | read-weighted +1.0390 | up 87, down 2, flat 0, no figure 0, of 89 qubits (from zero) | contrast .2 or more: up 84, down 1 | most of the mean: q71-q72, q106-q107, q61-q62, q79-q93 (signed share 112%; can pass 100 or turn negative when large ones cancel)
+   NAMED q139-q155: HOLDS IT, K 0.76 +- 0.08
+       0 waits: length alone 0.971 and 0.967, link alone would leave 1.00 | together beyond the two alone: X -0.006, Y -0.001, both -0.007, foretold 0.000
+       2 waits: length alone 0.828 and 0.716, link alone would leave 0.96 | together beyond the two alone: X -0.025, Y +0.047, both +0.023, foretold 0.042
+       4 waits: length alone 0.650 and 0.349, link alone would leave 0.85 | together beyond the two alone: X +0.029, Y +0.050, both +0.079, foretold 0.093
+       8 waits: length alone 0.266 and 0.108, link alone would leave 0.46 | together beyond the two alone: X +0.007, Y +0.042, both +0.049, foretold 0.097
+      16 waits: length alone 0.171 and 0.047, link alone would leave 0.58 | together beyond the two alone: X -0.010, Y -0.001, both -0.011, foretold 0.010
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q5-q6 10.98 kHz: K +0.50 +- 0.07 CAN'T TELL (K before PLAIN +0.47, PLAIN 0.93) | +0.001/0.008  +0.048/0.027  -0.038/0.075  -0.092/0.134 | no wait +0.002 | as high with no wire: 0 of 110
+   q51-q58 17.45 kHz: K +0.82 +- 0.05 HOLDS IT (K before PLAIN +0.77, PLAIN 0.93) | +0.030/0.025  +0.053/0.085  +0.018/0.217  -0.207/0.206 | no wait +0.006 | as high with no wire: 0 of 107
+   q139-q155 26.18 kHz: K +0.76 +- 0.08 HOLDS IT (K before PLAIN +0.78, PLAIN 1.03) | +0.023/0.042  +0.079/0.093  +0.049/0.097  -0.011/0.010 | no wait -0.007 | as high with no wire: 0 of 112
+   q71-q72 0.10 kHz: K -2216.08 +- 790.36 CAN'T TELL (K before PLAIN -1931.16, PLAIN 0.87) | +0.006/0.000  +0.010/0.000  -0.002/0.000  +0.005/0.000 | no wait +0.002 | as high with no wire: 104 of 106 | T1 or T2 not printed
+   q131-q132 11.57 kHz: K +0.79 +- 0.10 HOLDS IT (K before PLAIN +0.73, PLAIN 0.93) | +0.011/0.009  +0.024/0.032  -0.019/0.088  -0.095/0.136 | no wait +0.001 | as high with no wire: 0 of 107
+   q83-q96 7.80 kHz: K +0.78 +- 0.12 CAN'T TELL (K before PLAIN +0.75, PLAIN 0.96) | -0.010/0.004  -0.003/0.016  -0.023/0.053  -0.014/0.122 | no wait -0.003 | as high with no wire: 0 of 107
+   q72-q73 2.06 kHz: K -2.18 +- 2.33 CAN'T TELL (K before PLAIN -1.89, PLAIN 0.87) | +0.012/0.000  +0.005/0.001  +0.000/0.002  +0.019/0.005 | no wait -0.007 | as high with no wire: 93 of 108 | T1 or T2 not printed
+   q15-q19 23.27 kHz: K +0.97 +- 0.02 HOLDS IT (K before PLAIN +1.03, PLAIN 1.05) | +0.038/0.052  +0.102/0.182  -0.211/0.492  -0.390/0.471 | no wait -0.017 | as high with no wire: 0 of 112
+   q43-q56 3.63 kHz: K +0.83 +- 0.37 CAN'T TELL (K before PLAIN +0.79, PLAIN 0.95) | +0.006/0.001  -0.011/0.004  +0.004/0.013  +0.006/0.036 | no wait +0.008 | as high with no wire: 1 of 106
+   q147-q148 5.23 kHz: K +0.33 +- 1.60 CAN'T TELL (K before PLAIN +0.28, PLAIN 0.83) | +0.013/0.001  -0.003/0.002  -0.005/0.005  +0.010/0.006 | no wait -0.004 | as high with no wire: 38 of 109
+   q125-q126 13.13 kHz: K +0.98 +- 0.07 HOLDS IT (K before PLAIN +0.93, PLAIN 0.95) | +0.021/0.012  +0.031/0.042  +0.078/0.113  -0.046/0.141 | no wait -0.003 | as high with no wire: 0 of 107
+   q91-q98 20.36 kHz: K +1.00 +- 0.15 HOLDS IT (K before PLAIN +0.97, PLAIN 0.97) | +0.026/0.028  +0.067/0.072  -0.025/0.109  -0.052/0.038 | no wait +0.012 | as high with no wire: 0 of 107
+   q107-q108 1.94 kHz: K +4.50 +- 10.75 CAN'T TELL (K before PLAIN +4.13, PLAIN 0.92) | +0.009/0.000  +0.010/0.001  +0.015/0.001  +0.014/0.001 | no wait -0.011 | as high with no wire: 41 of 106
+   q114-q115 3.34 kHz: K +1.13 +- 0.38 CAN'T TELL (K before PLAIN +1.10, PLAIN 0.97) | -0.019/0.001  +0.017/0.004  +0.003/0.013  -0.023/0.036 | no wait -0.000 | as high with no wire: 0 of 111
+   q29-q30 10.97 kHz: K +1.04 +- 0.07 HOLDS IT (K before PLAIN +0.99, PLAIN 0.95) | +0.014/0.010  +0.026/0.033  +0.049/0.090  -0.122/0.130 | no wait +0.008 | as high with no wire: 0 of 106
+   q87-q88 7.34 kHz: K +1.05 +- 0.08 HOLDS IT (K before PLAIN +0.97, PLAIN 0.93) | +0.019/0.004  +0.016/0.015  +0.057/0.049  +0.065/0.108 | no wait -0.002 | as high with no wire: 0 of 107
+   q130-q131 4.09 kHz: K +1.26 +- 0.43 CAN'T TELL (K before PLAIN +1.21, PLAIN 0.96) | +0.018/0.001  -0.014/0.005  -0.020/0.013  -0.051/0.023 | no wait -0.021 | as high with no wire: 0 of 108
+   q108-q109 3.11 kHz: K +3.24 +- 2.51 CAN'T TELL (K before PLAIN +2.95, PLAIN 0.91) | +0.018/0.001  +0.038/0.002  +0.015/0.003  +0.018/0.003 | no wait +0.012 | as high with no wire: 13 of 109
+   q20-q21 10.52 kHz: K +1.16 +- 0.18 HOLDS IT (K before PLAIN +1.10, PLAIN 0.94) | +0.006/0.008  +0.009/0.023  -0.020/0.048  +0.048/0.047 | no wait +0.005 | as high with no wire: 0 of 112
+   q127-q128 7.48 kHz: K +1.15 +- 0.15 HOLDS IT (K before PLAIN +1.09, PLAIN 0.95) | +0.020/0.005  +0.001/0.017  -0.008/0.050  -0.087/0.089 | no wait -0.004 | as high with no wire: 0 of 107
+   q33-q39 3.26 kHz: K +1.42 +- 0.42 CAN'T TELL (K before PLAIN +1.36, PLAIN 0.96) | +0.048/0.001  +0.014/0.003  -0.004/0.012  +0.004/0.033 | no wait +0.013 | as high with no wire: 0 of 108
+   q45-q46 9.77 kHz: K +1.25 +- 0.23 HOLDS IT (K before PLAIN +1.23, PLAIN 0.98) | +0.004/0.006  +0.022/0.017  +0.019/0.030  -0.025/0.020 | no wait -0.006 | as high with no wire: 0 of 107
+   q1-q2 4.45 kHz: K +1.36 +- 0.30 CAN'T TELL (K before PLAIN +1.33, PLAIN 0.98) | +0.022/0.002  +0.023/0.006  -0.013/0.019  -0.034/0.045 | no wait -0.002 | as high with no wire: 0 of 113
+   q105-q106 25.31 kHz: K +1.02 +- 0.02 HOLDS IT (K before PLAIN +1.10, PLAIN 1.07) | +0.077/0.066  +0.232/0.232  +0.558/0.614  +0.158/0.460 | no wait +0.011 | as high with no wire: 0 of 107
+   q17-q27 13.06 kHz: K +1.17 +- 0.13 HOLDS IT (K before PLAIN +1.12, PLAIN 0.96) | +0.027/0.014  +0.030/0.042  -0.064/0.089  -0.032/0.050 | no wait +0.012 | as high with no wire: 0 of 108
+   q27-q28 13.99 kHz: K +1.08 +- 0.06 HOLDS IT (K before PLAIN +1.03, PLAIN 0.95) | +0.021/0.016  +0.038/0.051  +0.074/0.113  +0.017/0.069 | no wait +0.004 | as high with no wire: 0 of 107
+   q49-q50 10.74 kHz: K +1.33 +- 0.23 HOLDS IT (K before PLAIN +1.21, PLAIN 0.91) | +0.011/0.008  +0.021/0.022  -0.057/0.043  +0.047/0.033 | no wait +0.007 | as high with no wire: 0 of 106
+   q33-q34 4.27 kHz: K +1.51 +- 0.34 CAN'T TELL (K before PLAIN +1.39, PLAIN 0.92) | +0.010/0.002  -0.004/0.006  +0.031/0.018  +0.002/0.048 | no wait +0.008 | as high with no wire: 0 of 108
+   q150-q151 12.87 kHz: K +1.48 +- 0.31 HOLDS IT (K before PLAIN +1.43, PLAIN 0.97) | -0.004/0.009  +0.021/0.017  +0.030/0.016  +0.019/0.003 | no wait -0.001 | as high with no wire: 0 of 110
+   q55-q59 7.50 kHz: K +1.57 +- 0.32 HOLDS IT (K before PLAIN +1.52, PLAIN 0.97) | +0.021/0.005  +0.025/0.016  +0.010/0.037  -0.027/-0.017 | no wait -0.001 | as high with no wire: 0 of 111
+   q140-q141 4.60 kHz: K +1.41 +- 0.23 HOLDS IT (K before PLAIN +1.29, PLAIN 0.92) | -0.012/0.002  +0.009/0.006  -0.053/0.021  -0.005/0.058 | no wait +0.012 | as high with no wire: 0 of 114
+   q37-q45 3.53 kHz: K +1.70 +- 0.40 HOLDS IT (K before PLAIN +1.63, PLAIN 0.96) | +0.003/0.001  +0.015/0.004  +0.016/0.013  +0.019/0.028 | no wait +0.013 | as high with no wire: 0 of 108
+   q136-q143 5.10 kHz: K +8.45 +- 4.21 CAN'T TELL (K before PLAIN +8.06, PLAIN 0.95) | +0.000/0.001  -0.001/0.002  +0.009/0.002  -0.032/0.000 | no wait +0.009 | as high with no wire: 3 of 109
+   q146-q147 3.22 kHz: K +12.40 +- 6.42 CAN'T TELL (K before PLAIN +11.77, PLAIN 0.95) | -0.005/0.000  +0.029/0.001  -0.007/0.001  -0.030/0.000 | no wait -0.003 | as high with no wire: 4 of 111
+   q152-q153 7.92 kHz: K +1.19 +- 0.11 HOLDS IT (K before PLAIN +1.09, PLAIN 0.92) | -0.015/0.005  +0.023/0.018  +0.051/0.052  +0.079/0.100 | no wait -0.010 | as high with no wire: 0 of 111
+   q16-q23 8.08 kHz: K +1.09 +- 0.05 HOLDS IT (K before PLAIN +1.04, PLAIN 0.95) | +0.032/0.006  +0.008/0.022  +0.095/0.072  +0.109/0.174 | no wait +0.012 | as high with no wire: 0 of 109
+   q106-q107 0.81 kHz: K +55.87 +- 30.16 CAN'T TELL (K before PLAIN +52.83, PLAIN 0.95) | +0.018/0.000  +0.004/0.000  +0.012/0.000  +0.023/-0.000 | no wait +0.001 | as high with no wire: 1 of 109
+   q126-q127 9.55 kHz: K +1.22 +- 0.11 HOLDS IT (K before PLAIN +1.15, PLAIN 0.95) | +0.002/0.007  +0.001/0.024  -0.081/0.067  +0.044/0.077 | no wait -0.019 | as high with no wire: 0 of 110
+   q113-q114 4.76 kHz: K +5.27 +- 2.09 CAN'T TELL (K before PLAIN +4.91, PLAIN 0.93) | +0.002/0.001  -0.016/0.003  +0.013/0.005  -0.034/0.003 | no wait +0.035 | as high with no wire: 0 of 108
+   q132-q133 5.51 kHz: K +2.00 +- 0.46 HOLDS IT (K before PLAIN +1.93, PLAIN 0.96) | -0.008/0.002  -0.016/0.007  -0.008/0.016  +0.013/0.012 | no wait -0.012 | as high with no wire: 0 of 110
+   q90-q91 6.57 kHz: K +1.96 +- 0.44 HOLDS IT (K before PLAIN +1.90, PLAIN 0.97) | +0.016/0.003  -0.011/0.010  -0.031/0.019  -0.012/-0.006 | no wait -0.002 | as high with no wire: 0 of 109
+   q64-q65 11.03 kHz: K +1.24 +- 0.11 HOLDS IT (K before PLAIN +1.13, PLAIN 0.91) | +0.015/0.009  +0.024/0.029  +0.076/0.076  -0.123/0.112 | no wait +0.010 | as high with no wire: 0 of 109
+   q133-q134 7.83 kHz: K +1.61 +- 0.25 HOLDS IT (K before PLAIN +1.55, PLAIN 0.96) | +0.020/0.005  +0.006/0.014  -0.033/0.031  +0.013/0.035 | no wait -0.006 | as high with no wire: 0 of 108
+   q48-q49 3.69 kHz: K +6.26 +- 2.05 CAN'T TELL (K before PLAIN +5.82, PLAIN 0.93) | +0.002/0.001  +0.014/0.003  -0.006/0.005  -0.016/0.003 | no wait +0.020 | as high with no wire: 1 of 108
+   q50-q51 7.21 kHz: K +2.04 +- 0.37 HOLDS IT (K before PLAIN +1.93, PLAIN 0.95) | +0.025/0.004  +0.044/0.014  +0.046/0.031  -0.005/0.007 | no wait +0.004 | as high with no wire: 0 of 109
+   q93-q94 14.45 kHz: K +1.36 +- 0.13 HOLDS IT (K before PLAIN +1.31, PLAIN 0.96) | +0.007/0.014  +0.045/0.037  +0.008/0.061  +0.130/0.032 | no wait -0.003 | as high with no wire: 0 of 108
+   q101-q102 3.48 kHz: K +5.75 +- 1.60 HOLDS IT (K before PLAIN +5.46, PLAIN 0.95) | +0.002/0.001  +0.027/0.002  +0.048/0.005  +0.010/0.006 | no wait +0.008 | as high with no wire: 0 of 110
+   q94-q95 5.70 kHz: K +1.55 +- 0.19 HOLDS IT (K before PLAIN +1.49, PLAIN 0.96) | +0.002/0.003  +0.016/0.011  +0.030/0.031  +0.022/0.038 | no wait +0.029 | as high with no wire: 0 of 110
+   q112-q113 3.74 kHz: K +8.70 +- 2.55 HOLDS IT (K before PLAIN +8.14, PLAIN 0.94) | +0.012/0.001  -0.018/0.002  +0.001/0.004  -0.029/0.003 | no wait -0.012 | as high with no wire: 0 of 108
+   q104-q105 3.43 kHz: K +3.21 +- 0.70 HOLDS IT (K before PLAIN +3.14, PLAIN 0.98) | +0.017/0.001  -0.007/0.004  +0.000/0.007  +0.050/-0.021 | no wait +0.023 | as high with no wire: 0 of 108
+   q76-q81 4.55 kHz: K +2.85 +- 0.56 HOLDS IT (K before PLAIN +2.71, PLAIN 0.95) | -0.002/0.002  +0.031/0.005  +0.004/0.012  +0.033/0.016 | no wait +0.004 | as high with no wire: 0 of 111
+   q51-q52 5.75 kHz: K +3.09 +- 0.62 HOLDS IT (K before PLAIN +2.94, PLAIN 0.95) | +0.004/0.003  +0.032/0.008  +0.046/0.019  +0.007/0.005 | no wait +0.001 | as high with no wire: 0 of 107
+   q30-q31 3.13 kHz: K +5.08 +- 1.14 HOLDS IT (K before PLAIN +4.86, PLAIN 0.96) | +0.032/0.001  +0.028/0.003  -0.014/0.008  +0.006/0.011 | no wait +0.001 | as high with no wire: 0 of 109
+   q67-q68 20.76 kHz: K +1.12 +- 0.03 HOLDS IT (K before PLAIN +1.10, PLAIN 0.98) | +0.034/0.034  +0.123/0.110  +0.249/0.240  +0.181/0.137 | no wait -0.005 | as high with no wire: 0 of 107
+   q83-q84 9.30 kHz: K +1.35 +- 0.09 HOLDS IT (K before PLAIN +1.27, PLAIN 0.94) | +0.005/0.006  +0.022/0.023  +0.068/0.075  +0.125/0.176 | no wait +0.005 | as high with no wire: 0 of 107
+   q59-q75 20.38 kHz: K +1.09 +- 0.02 HOLDS IT (K before PLAIN +1.08, PLAIN 0.99) | +0.032/0.040  -0.083/0.143  -0.134/0.401  -0.364/0.461 | no wait +0.016 | as high with no wire: 0 of 112
+   q26-q27 5.26 kHz: K +3.78 +- 0.75 HOLDS IT (K before PLAIN +3.66, PLAIN 0.97) | +0.019/0.002  +0.020/0.007  +0.013/0.015  +0.019/0.007 | no wait -0.002 | as high with no wire: 0 of 108
+   q44-q45 4.82 kHz: K +2.11 +- 0.29 HOLDS IT (K before PLAIN +2.01, PLAIN 0.95) | +0.005/0.002  +0.013/0.007  +0.036/0.022  -0.045/0.042 | no wait +0.003 | as high with no wire: 0 of 110
+   q43-q44 4.43 kHz: K +2.23 +- 0.32 HOLDS IT (K before PLAIN +2.13, PLAIN 0.95) | -0.011/0.001  +0.014/0.005  +0.028/0.017  -0.046/0.041 | no wait +0.024 | as high with no wire: 0 of 106
+   q9-q10 23.55 kHz: K +1.17 +- 0.04 HOLDS IT (K before PLAIN +1.22, PLAIN 1.04) | +0.071/0.046  +0.122/0.134  +0.181/0.249  -0.025/0.107 | no wait +0.003 | as high with no wire: 0 of 110
+   q124-q125 7.05 kHz: K +1.69 +- 0.17 HOLDS IT (K before PLAIN +1.62, PLAIN 0.96) | +0.003/0.004  +0.031/0.015  +0.077/0.040  +0.053/0.050 | no wait +0.001 | as high with no wire: 0 of 108
+   q86-q87 6.71 kHz: K +1.37 +- 0.08 HOLDS IT (K before PLAIN +1.32, PLAIN 0.96) | -0.002/0.004  +0.027/0.014  +0.079/0.043  +0.111/0.096 | no wait -0.006 | as high with no wire: 0 of 109
+   q151-q152 6.52 kHz: K +1.65 +- 0.14 HOLDS IT (K before PLAIN +1.55, PLAIN 0.94) | +0.000/0.004  +0.026/0.013  +0.052/0.035  +0.044/0.041 | no wait +0.012 | as high with no wire: 0 of 109
+   q40-q41 3.98 kHz: K +3.42 +- 0.51 HOLDS IT (K before PLAIN +3.26, PLAIN 0.95) | +0.028/0.001  -0.008/0.004  -0.048/0.012  +0.065/0.024 | no wait -0.005 | as high with no wire: 0 of 112
+   q12-q13 4.90 kHz: K +1.42 +- 0.09 HOLDS IT (K before PLAIN +1.33, PLAIN 0.94) | -0.012/0.002  +0.031/0.008  +0.010/0.027  -0.082/0.075 | no wait +0.004 | as high with no wire: 0 of 110
+   q80-q81 3.45 kHz: K +5.28 +- 0.85 HOLDS IT (K before PLAIN +4.99, PLAIN 0.95) | +0.009/0.001  +0.002/0.003  -0.015/0.007  -0.006/0.010 | no wait -0.004 | as high with no wire: 0 of 112
+   q3-q16 5.88 kHz: K +1.91 +- 0.16 HOLDS IT (K before PLAIN +1.83, PLAIN 0.96) | +0.063/0.003  +0.064/0.011  +0.051/0.033  -0.080/0.067 | no wait -0.001 | as high with no wire: 0 of 109
+   q36-q41 5.86 kHz: K +1.93 +- 0.17 HOLDS IT (K before PLAIN +1.83, PLAIN 0.94) | +0.004/0.003  +0.000/0.009  -0.039/0.029  +0.068/0.062 | no wait +0.009 | as high with no wire: 0 of 110
+   q57-q67 11.20 kHz: K +2.20 +- 0.21 HOLDS IT (K before PLAIN +2.09, PLAIN 0.95) | +0.028/0.009  +0.076/0.028  +0.058/0.052  -0.038/-0.019 | no wait +0.016 | as high with no wire: 0 of 108
+   q28-q29 7.47 kHz: K +2.71 +- 0.28 HOLDS IT (K before PLAIN +2.66, PLAIN 0.98) | +0.029/0.005  +0.005/0.016  +0.035/0.037  +0.006/0.025 | no wait +0.007 | as high with no wire: 0 of 109
+   q109-q110 3.79 kHz: K +4.31 +- 0.52 HOLDS IT (K before PLAIN +4.11, PLAIN 0.96) | +0.028/0.001  +0.032/0.004  +0.045/0.011  +0.074/0.022 | no wait -0.009 | as high with no wire: 0 of 107
+   q79-q93 3.17 kHz: K +16.67 +- 2.46 HOLDS IT (K before PLAIN +16.01, PLAIN 0.96) | +0.047/0.001  +0.012/0.002  +0.027/0.002  +0.002/0.001 | no wait +0.011 | as high with no wire: 0 of 108
+   q61-q62 2.15 kHz: K +21.23 +- 3.01 HOLDS IT (K before PLAIN +20.33, PLAIN 0.96) | +0.051/0.000  +0.039/0.001  -0.038/0.003  -0.012/0.006 | no wait +0.017 | as high with no wire: 0 of 110
+   q23-q24 3.03 kHz: K +3.04 +- 0.28 HOLDS IT (K before PLAIN +2.78, PLAIN 0.91) | +0.017/0.001  -0.017/0.003  +0.012/0.011  +0.060/0.028 | no wait -0.005 | as high with no wire: 0 of 107
+   q65-q77 6.73 kHz: K +3.30 +- 0.32 HOLDS IT (K before PLAIN +3.10, PLAIN 0.94) | +0.026/0.003  +0.020/0.011  +0.079/0.029  +0.044/0.039 | no wait -0.004 | as high with no wire: 0 of 107
+   q2-q3 5.04 kHz: K +2.01 +- 0.14 HOLDS IT (K before PLAIN +1.96, PLAIN 0.97) | +0.007/0.002  +0.023/0.008  +0.010/0.027  -0.100/0.066 | no wait -0.005 | as high with no wire: 0 of 111
+   q8-q9 4.33 kHz: K +12.27 +- 1.55 HOLDS IT (K before PLAIN +11.84, PLAIN 0.96) | +0.012/0.001  +0.053/0.003  +0.025/0.004  -0.013/-0.003 | no wait +0.005 | as high with no wire: 0 of 110
+   q101-q116 9.58 kHz: K +1.69 +- 0.08 HOLDS IT (K before PLAIN +1.58, PLAIN 0.93) | +0.037/0.007  +0.033/0.026  +0.071/0.077  +0.013/0.142 | no wait +0.015 | as high with no wire: 0 of 110
+   q18-q31 9.69 kHz: K +1.84 +- 0.10 HOLDS IT (K before PLAIN +1.78, PLAIN 0.97) | +0.025/0.008  +0.026/0.029  -0.124/0.088  +0.020/0.182 | no wait +0.023 | as high with no wire: 0 of 108
+   q54-q55 4.13 kHz: K +2.99 +- 0.22 HOLDS IT (K before PLAIN +2.81, PLAIN 0.94) | +0.019/0.001  +0.044/0.005  +0.049/0.017  +0.056/0.038 | no wait -0.005 | as high with no wire: 0 of 109
+   q73-q79 6.61 kHz: K +2.47 +- 0.16 HOLDS IT (K before PLAIN +2.28, PLAIN 0.92) | +0.036/0.003  +0.054/0.012  +0.056/0.033  +0.028/0.061 | no wait +0.020 | as high with no wire: 0 of 108
+   q68-q69 -4.30 kHz: K +10.51 +- 0.98 HOLDS IT (K before PLAIN +10.26, PLAIN 0.98) | +0.038/0.002  +0.039/0.005  +0.009/0.010  +0.009/-0.002 | no wait +0.001 | as high with no wire: 0 of 110
+   q21-q36 4.57 kHz: K +5.70 +- 0.43 HOLDS IT (K before PLAIN +5.45, PLAIN 0.96) | +0.043/0.002  +0.032/0.007  +0.053/0.019  +0.006/0.032 | no wait +0.009 | as high with no wire: 0 of 109
+   q58-q71 8.31 kHz: K +2.97 +- 0.17 HOLDS IT (K before PLAIN +2.90, PLAIN 0.98) | +0.066/0.006  +0.045/0.023  +0.003/0.061  -0.086/0.025 | no wait -0.013 | as high with no wire: 0 of 108
+   q143-q144 6.53 kHz: K +13.44 +- 1.03 HOLDS IT (K before PLAIN +12.76, PLAIN 0.95) | -0.005/0.002  -0.012/0.004  -0.067/0.004  +0.010/0.001 | no wait +0.004 | as high with no wire: 0 of 109
+   q69-q78 15.97 kHz: K +1.61 +- 0.04 HOLDS IT (K before PLAIN +1.51, PLAIN 0.94) | +0.062/0.021  +0.149/0.074  +0.163/0.208  -0.300/0.312 | no wait -0.010 | as high with no wire: 0 of 107
+   q116-q121 7.79 kHz: K +2.08 +- 0.07 HOLDS IT (K before PLAIN +1.92, PLAIN 0.93) | +0.045/0.005  +0.073/0.019  +0.109/0.061  +0.098/0.120 | no wait +0.012 | as high with no wire: 0 of 112
+   q121-q122 3.25 kHz: K +10.03 +- 0.62 HOLDS IT (K before PLAIN +9.64, PLAIN 0.96) | +0.013/0.001  +0.064/0.003  +0.086/0.009  +0.059/0.018 | no wait -0.007 | as high with no wire: 0 of 110
+   q61-q76 4.03 kHz: K +4.94 +- 0.23 HOLDS IT (K before PLAIN +4.75, PLAIN 0.96) | +0.065/0.001  +0.064/0.005  +0.101/0.015  +0.124/0.035 | no wait +0.002 | as high with no wire: 0 of 110
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 405.9 / 66 of 90, 2 87.0 / 40 of 126, 3 6.4 / 2 of 189, 4 and more 2.5 / 2 of 6381
+      strongest at 3 wires or more: q109-q128 (3 apart) 15.3, at 8 waits +0.019, next shot -0.016; q21-q40 (3 apart) 13.4, at 8 waits +0.038, next shot +0.024; q5-q49 (8 apart) 11.6, at 8 waits +0.053, next shot +0.029; q20-q49 (11 apart) 9.6, at 8 waits -0.034, next shot -0.035; q67-q77 (3 apart) 5.4, at 8 waits +0.013, next shot -0.013; q131-q152 (3 apart) 5.4, at 8 waits +0.012, next shot -0.008; q41-q107 (12 apart) 5.1, at 8 waits -0.015, next shot -0.007; q93-q110 (5 apart) 4.9, at 8 waits +0.038, next shot +0.040
+
+KINGSTON: 85 pairs, 55 can be named. All: HOLDS IT 66, CAN'T TELL 19, GONE 0 | of the nameable: HOLDS IT 51, CAN'T TELL 4, GONE 0
+   K, pair by pair: mean +1.6873 | middle qubit +1.3470 | read-weighted +1.2304 | up 84, down 1, flat 0, no figure 0, of 85 qubits (from zero) | contrast .2 or more: up 82, down 0 | most of the mean: q116-q121, q94-q95, q45-q46, q86-q87 (signed share 23%; can pass 100 or turn negative when large ones cancel)
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q18-q31 4.47 kHz: K +0.68 +- 0.09 CAN'T TELL (K before PLAIN +0.63, PLAIN 0.92) | -0.012/0.003  -0.005/0.011  -0.010/0.035  +0.055/0.088 | no wait -0.010 | as high with no wire: 0 of 108
+   q76-q81 5.61 kHz: K +0.73 +- 0.10 CAN'T TELL (K before PLAIN +0.70, PLAIN 0.97) | -0.000/0.005  -0.019/0.017  +0.001/0.055  -0.078/0.121 | no wait -0.007 | as high with no wire: 0 of 111
+   q16-q23 4.83 kHz: K +0.67 +- 0.16 CAN'T TELL (K before PLAIN +0.64, PLAIN 0.96) | +0.020/0.004  +0.026/0.013  +0.007/0.041  +0.007/0.083 | no wait -0.008 | as high with no wire: 0 of 109
+   q152-q153 5.66 kHz: K +0.92 +- 0.04 HOLDS IT (K before PLAIN +0.88, PLAIN 0.95) | +0.035/0.005  -0.005/0.018  +0.000/0.063  -0.111/0.173 | no wait +0.017 | as high with no wire: 0 of 111
+   q126-q127 3.85 kHz: K +0.60 +- 0.27 CAN'T TELL (K before PLAIN +0.57, PLAIN 0.95) | +0.018/0.002  +0.001/0.007  -0.002/0.024  -0.030/0.062 | no wait -0.014 | as high with no wire: 0 of 110
+   q12-q13 5.23 kHz: K +0.60 +- 0.28 CAN'T TELL (K before PLAIN +0.57, PLAIN 0.96) | +0.024/0.004  -0.005/0.011  +0.018/0.028  -0.014/0.040 | no wait -0.001 | as high with no wire: 0 of 110
+   q61-q62 4.53 kHz: K +0.85 +- 0.12 CAN'T TELL (K before PLAIN +0.80, PLAIN 0.94) | +0.019/0.003  +0.019/0.011  +0.021/0.037  -0.019/0.092 | no wait +0.019 | as high with no wire: 0 of 110
+   q43-q56 4.46 kHz: K +0.72 +- 0.24 CAN'T TELL (K before PLAIN +0.69, PLAIN 0.96) | +0.010/0.003  +0.007/0.009  -0.002/0.027  +0.016/0.051 | no wait -0.013 | as high with no wire: 0 of 106
+   q5-q6 6.07 kHz: K +0.76 +- 0.22 CAN'T TELL (K before PLAIN +0.73, PLAIN 0.96) | +0.007/0.005  +0.009/0.015  -0.046/0.035  -0.115/0.044 | no wait -0.013 | as high with no wire: 0 of 110
+   q29-q30 3.02 kHz: K +0.42 +- 0.84 CAN'T TELL (K before PLAIN +0.40, PLAIN 0.95) | -0.004/0.001  +0.015/0.004  -0.002/0.009  +0.011/0.012 | no wait +0.004 | as high with no wire: 32 of 106
+   q114-q115 4.88 kHz: K +0.12 +- 1.44 CAN'T TELL (K before PLAIN +0.12, PLAIN 1.00) | +0.012/0.002  +0.011/0.005  -0.000/0.006  -0.016/0.002 | no wait +0.003 | as high with no wire: 44 of 111
+   q33-q39 4.05 kHz: K +0.96 +- 0.08 HOLDS IT (K before PLAIN +0.93, PLAIN 0.97) | -0.011/0.003  +0.017/0.010  +0.037/0.034  +0.086/0.092 | no wait -0.005 | as high with no wire: 0 of 108
+   q132-q133 5.32 kHz: K +0.96 +- 0.08 HOLDS IT (K before PLAIN +0.93, PLAIN 0.97) | +0.040/0.004  -0.017/0.016  -0.055/0.052  +0.092/0.109 | no wait +0.020 | as high with no wire: 0 of 110
+   q121-q122 5.11 kHz: K -1.47 +- 5.43 CAN'T TELL (K before PLAIN -1.23, PLAIN 0.84) | +0.019/0.001  +0.008/0.001  +0.006/0.001  -0.001/0.000 | no wait +0.002 | as high with no wire: 63 of 110 | T1 or T2 not printed
+   q131-q132 3.70 kHz: K +0.72 +- 1.04 CAN'T TELL (K before PLAIN +0.66, PLAIN 0.92) | -0.012/0.001  -0.055/0.002  -0.008/0.007  +0.041/0.013 | no wait +0.015 | as high with no wire: 23 of 107
+   q113-q114 1.90 kHz: K +0.58 +- 7.55 CAN'T TELL (K before PLAIN +0.30, PLAIN 0.52) | -0.004/0.000  -0.017/0.000  -0.005/0.001  +0.003/0.001 | no wait +0.008 | as high with no wire: 44 of 108
+   q54-q55 3.78 kHz: K +1.00 +- 0.12 HOLDS IT (K before PLAIN +0.97, PLAIN 0.97) | -0.009/0.002  +0.022/0.008  +0.016/0.025  +0.066/0.062 | no wait +0.020 | as high with no wire: 0 of 109
+   q28-q29 5.59 kHz: K +1.01 +- 0.12 HOLDS IT (K before PLAIN +0.96, PLAIN 0.95) | +0.021/0.004  +0.034/0.015  +0.036/0.040  +0.030/0.066 | no wait -0.005 | as high with no wire: 0 of 109
+   q116-q121 0.91 kHz: K +19.39 +- 180.17 CAN'T TELL (K before PLAIN +16.33, PLAIN 0.84) | -0.016/0.000  +0.017/0.000  +0.030/0.000  +0.002/0.000 | no wait +0.004 | as high with no wire: 51 of 112 | T1 or T2 not printed
+   q48-q49 4.52 kHz: K +1.19 +- 0.64 CAN'T TELL (K before PLAIN +1.15, PLAIN 0.97) | +0.001/0.002  +0.016/0.007  +0.020/0.012  +0.020/0.008 | no wait +0.016 | as high with no wire: 3 of 108
+   q37-q45 4.41 kHz: K +1.24 +- 0.56 CAN'T TELL (K before PLAIN +1.20, PLAIN 0.96) | +0.014/0.003  +0.013/0.008  -0.018/0.017  +0.019/0.017 | no wait -0.014 | as high with no wire: 1 of 108
+   q50-q51 4.27 kHz: K +1.06 +- 0.14 HOLDS IT (K before PLAIN +1.04, PLAIN 0.98) | +0.017/0.003  +0.022/0.011  +0.030/0.036  +0.048/0.073 | no wait +0.001 | as high with no wire: 0 of 109
+   q1-q2 4.59 kHz: K +1.04 +- 0.06 HOLDS IT (K before PLAIN +1.01, PLAIN 0.98) | +0.005/0.003  +0.031/0.013  +0.021/0.043  -0.125/0.114 | no wait +0.015 | as high with no wire: 0 of 113
+   q8-q9 6.90 kHz: K +1.12 +- 0.17 HOLDS IT (K before PLAIN +1.07, PLAIN 0.96) | +0.023/0.007  +0.002/0.022  -0.039/0.061  -0.042/0.098 | no wait -0.019 | as high with no wire: 0 of 110
+   q139-q155 5.71 kHz: K +1.35 +- 0.47 CAN'T TELL (K before PLAIN +1.30, PLAIN 0.96) | +0.011/0.004  -0.002/0.009  +0.026/0.015  +0.009/0.010 | no wait -0.002 | as high with no wire: 0 of 112
+   q87-q88 4.70 kHz: K +1.68 +- 0.68 CAN'T TELL (K before PLAIN +1.58, PLAIN 0.94) | +0.025/0.002  +0.021/0.006  -0.000/0.009  +0.031/0.004 | no wait +0.026 | as high with no wire: 0 of 107
+   q15-q19 4.17 kHz: K +1.10 +- 0.10 HOLDS IT (K before PLAIN +1.04, PLAIN 0.95) | -0.032/0.003  +0.020/0.010  +0.052/0.038  +0.004/0.120 | no wait +0.005 | as high with no wire: 0 of 112
+   q9-q10 4.64 kHz: K +1.81 +- 0.55 CAN'T TELL (K before PLAIN +1.78, PLAIN 0.98) | -0.001/0.003  +0.008/0.007  +0.012/0.011  +0.007/0.006 | no wait -0.021 | as high with no wire: 0 of 110
+   q109-q118 4.44 kHz: K +1.14 +- 0.09 HOLDS IT (K before PLAIN +1.10, PLAIN 0.97) | +0.018/0.003  +0.019/0.012  +0.034/0.038  +0.074/0.087 | no wait -0.011 | as high with no wire: 0 of 107
+   q83-q84 4.86 kHz: K +1.14 +- 0.09 HOLDS IT (K before PLAIN +1.10, PLAIN 0.97) | +0.055/0.004  +0.026/0.013  +0.007/0.040  -0.059/0.090 | no wait -0.004 | as high with no wire: 0 of 107
+   q21-q36 4.92 kHz: K +1.15 +- 0.09 HOLDS IT (K before PLAIN +1.11, PLAIN 0.97) | +0.038/0.004  +0.037/0.015  +0.040/0.052  -0.068/0.132 | no wait +0.011 | as high with no wire: 0 of 109
+   q101-q116 4.17 kHz: K +1.15 +- 0.08 HOLDS IT (K before PLAIN +1.10, PLAIN 0.95) | -0.007/0.003  +0.017/0.010  +0.020/0.033  +0.021/0.088 | no wait +0.013 | as high with no wire: 0 of 110
+   q67-q68 5.11 kHz: K +1.20 +- 0.10 HOLDS IT (K before PLAIN +1.16, PLAIN 0.97) | -0.001/0.004  -0.013/0.015  -0.037/0.045  +0.059/0.085 | no wait -0.002 | as high with no wire: 0 of 107
+   q143-q144 3.40 kHz: K +1.48 +- 0.24 HOLDS IT (K before PLAIN +1.39, PLAIN 0.94) | +0.001/0.002  +0.015/0.006  +0.012/0.016  -0.030/0.032 | no wait -0.019 | as high with no wire: 0 of 109
+   q72-q73 5.95 kHz: K +1.18 +- 0.09 HOLDS IT (K before PLAIN +1.13, PLAIN 0.96) | +0.034/0.005  +0.024/0.018  +0.066/0.055  +0.104/0.118 | no wait -0.005 | as high with no wire: 0 of 108
+   q30-q31 4.37 kHz: K +1.30 +- 0.15 HOLDS IT (K before PLAIN +1.26, PLAIN 0.97) | +0.020/0.003  +0.001/0.011  -0.025/0.035  -0.046/0.082 | no wait +0.003 | as high with no wire: 0 of 109
+   q136-q143 4.35 kHz: K +1.47 +- 0.22 HOLDS IT (K before PLAIN +1.39, PLAIN 0.95) | +0.025/0.003  +0.009/0.009  +0.026/0.027  +0.061/0.053 | no wait -0.002 | as high with no wire: 0 of 109
+   q108-q109 4.05 kHz: K +1.38 +- 0.17 HOLDS IT (K before PLAIN +1.35, PLAIN 0.97) | +0.014/0.003  +0.014/0.010  +0.039/0.032  +0.032/0.071 | no wait +0.019 | as high with no wire: 0 of 109
+   q90-q91 3.99 kHz: K +1.28 +- 0.11 HOLDS IT (K before PLAIN +1.24, PLAIN 0.97) | +0.011/0.003  -0.000/0.009  -0.013/0.031  -0.070/0.076 | no wait -0.000 | as high with no wire: 0 of 109
+   q23-q24 5.27 kHz: K +1.23 +- 0.09 HOLDS IT (K before PLAIN +1.18, PLAIN 0.96) | -0.015/0.004  +0.010/0.015  +0.091/0.044  +0.115/0.090 | no wait +0.013 | as high with no wire: 0 of 107
+   q125-q126 5.38 kHz: K +1.17 +- 0.06 HOLDS IT (K before PLAIN +1.12, PLAIN 0.96) | +0.029/0.005  +0.026/0.018  +0.054/0.060  +0.107/0.152 | no wait +0.005 | as high with no wire: 0 of 107
+   q49-q50 5.90 kHz: K +1.14 +- 0.05 HOLDS IT (K before PLAIN +1.12, PLAIN 0.98) | +0.016/0.006  +0.051/0.022  +0.084/0.071  +0.125/0.167 | no wait +0.008 | as high with no wire: 0 of 106
+   q44-q45 7.34 kHz: K +1.21 +- 0.07 HOLDS IT (K before PLAIN +1.16, PLAIN 0.96) | +0.014/0.008  -0.028/0.029  -0.116/0.084  +0.141/0.146 | no wait +0.007 | as high with no wire: 0 of 110
+   q93-q94 4.46 kHz: K +1.20 +- 0.07 HOLDS IT (K before PLAIN +1.17, PLAIN 0.97) | +0.040/0.003  +0.013/0.012  +0.000/0.041  -0.123/0.104 | no wait -0.000 | as high with no wire: 0 of 108
+   q27-q28 3.84 kHz: K +1.37 +- 0.12 HOLDS IT (K before PLAIN +1.33, PLAIN 0.97) | +0.001/0.002  +0.028/0.008  +0.027/0.027  +0.060/0.058 | no wait -0.010 | as high with no wire: 0 of 107
+   q2-q3 3.80 kHz: K +1.90 +- 0.28 HOLDS IT (K before PLAIN +1.82, PLAIN 0.96) | +0.002/0.002  +0.014/0.008  -0.026/0.027  -0.024/0.060 | no wait -0.010 | as high with no wire: 0 of 111
+   q64-q65 4.54 kHz: K +1.56 +- 0.16 HOLDS IT (K before PLAIN +1.50, PLAIN 0.97) | -0.006/0.003  +0.041/0.012  +0.016/0.042  -0.050/0.112 | no wait +0.008 | as high with no wire: 0 of 109
+   q79-q93 4.30 kHz: K +1.35 +- 0.10 HOLDS IT (K before PLAIN +1.31, PLAIN 0.97) | +0.031/0.003  +0.005/0.011  +0.059/0.033  +0.100/0.074 | no wait -0.017 | as high with no wire: 0 of 108
+   q43-q44 3.59 kHz: K +1.70 +- 0.20 HOLDS IT (K before PLAIN +1.67, PLAIN 0.98) | +0.024/0.002  +0.017/0.007  +0.033/0.022  +0.066/0.043 | no wait +0.017 | as high with no wire: 0 of 106
+   q124-q125 5.06 kHz: K +1.23 +- 0.06 HOLDS IT (K before PLAIN +1.18, PLAIN 0.96) | -0.001/0.004  +0.013/0.015  +0.030/0.054  -0.015/0.151 | no wait -0.020 | as high with no wire: 0 of 108
+   q17-q27 3.52 kHz: K +1.74 +- 0.19 HOLDS IT (K before PLAIN +1.70, PLAIN 0.98) | +0.004/0.002  +0.021/0.007  +0.003/0.022  -0.062/0.049 | no wait -0.007 | as high with no wire: 0 of 108
+   q20-q21 4.92 kHz: K +1.71 +- 0.18 HOLDS IT (K before PLAIN +1.69, PLAIN 0.99) | -0.032/0.003  -0.007/0.011  +0.043/0.026  +0.025/0.035 | no wait +0.010 | as high with no wire: 0 of 112
+   q51-q52 5.30 kHz: K +1.65 +- 0.16 HOLDS IT (K before PLAIN +1.62, PLAIN 0.98) | +0.034/0.004  +0.034/0.013  +0.063/0.036  +0.060/0.059 | no wait +0.005 | as high with no wire: 0 of 107
+   q51-q58 4.66 kHz: K +1.49 +- 0.11 HOLDS IT (K before PLAIN +1.46, PLAIN 0.98) | +0.018/0.003  +0.035/0.012  +0.066/0.039  +0.112/0.081 | no wait -0.004 | as high with no wire: 0 of 107
+   q26-q27 5.72 kHz: K +1.21 +- 0.05 HOLDS IT (K before PLAIN +1.18, PLAIN 0.97) | +0.009/0.005  +0.050/0.019  +0.072/0.060  +0.167/0.142 | no wait -0.007 | as high with no wire: 0 of 108
+   q33-q34 4.82 kHz: K +1.37 +- 0.08 HOLDS IT (K before PLAIN +1.34, PLAIN 0.98) | +0.016/0.004  +0.034/0.014  +0.059/0.048  +0.123/0.130 | no wait -0.002 | as high with no wire: 0 of 108
+   q57-q67 6.17 kHz: K +1.28 +- 0.06 HOLDS IT (K before PLAIN +1.21, PLAIN 0.95) | +0.015/0.006  -0.054/0.024  -0.028/0.082  -0.253/0.219 | no wait +0.000 | as high with no wire: 0 of 108
+   q104-q105 4.75 kHz: K +1.35 +- 0.08 HOLDS IT (K before PLAIN +1.28, PLAIN 0.95) | +0.019/0.004  +0.023/0.014  +0.013/0.047  -0.145/0.125 | no wait +0.005 | as high with no wire: 0 of 108
+   q36-q41 3.91 kHz: K +1.80 +- 0.17 HOLDS IT (K before PLAIN +1.72, PLAIN 0.96) | +0.013/0.002  +0.000/0.009  +0.060/0.026  +0.058/0.056 | no wait -0.018 | as high with no wire: 0 of 110
+   q73-q79 4.16 kHz: K +1.77 +- 0.17 HOLDS IT (K before PLAIN +1.70, PLAIN 0.96) | +0.040/0.003  +0.022/0.010  +0.038/0.030  +0.045/0.063 | no wait -0.011 | as high with no wire: 0 of 108
+   q133-q134 7.48 kHz: K +1.28 +- 0.06 HOLDS IT (K before PLAIN +1.22, PLAIN 0.95) | +0.031/0.009  +0.074/0.031  +0.056/0.098  -0.101/0.205 | no wait -0.000 | as high with no wire: 0 of 108
+   q140-q141 4.45 kHz: K +1.48 +- 0.10 HOLDS IT (K before PLAIN +1.43, PLAIN 0.96) | +0.015/0.003  +0.026/0.012  +0.060/0.041  +0.095/0.118 | no wait -0.020 | as high with no wire: 0 of 114
+   q147-q148 4.42 kHz: K +1.45 +- 0.09 HOLDS IT (K before PLAIN +1.41, PLAIN 0.97) | +0.027/0.003  +0.019/0.011  +0.043/0.038  -0.070/0.112 | no wait -0.014 | as high with no wire: 0 of 109
+   q71-q72 3.97 kHz: K +2.30 +- 0.25 HOLDS IT (K before PLAIN +2.27, PLAIN 0.99) | +0.004/0.002  +0.026/0.008  +0.061/0.023  +0.021/0.042 | no wait -0.018 | as high with no wire: 0 of 106
+   q61-q76 4.05 kHz: K +2.39 +- 0.26 HOLDS IT (K before PLAIN +2.28, PLAIN 0.95) | +0.035/0.002  +0.025/0.008  +0.019/0.025  -0.091/0.045 | no wait +0.016 | as high with no wire: 0 of 110
+   q83-q96 4.43 kHz: K +1.40 +- 0.07 HOLDS IT (K before PLAIN +1.35, PLAIN 0.96) | -0.006/0.003  +0.025/0.011  +0.012/0.039  -0.096/0.106 | no wait +0.001 | as high with no wire: 0 of 107
+   q45-q46 3.91 kHz: K +3.66 +- 0.48 HOLDS IT (K before PLAIN +3.44, PLAIN 0.94) | +0.021/0.002  -0.011/0.007  -0.038/0.019  -0.008/0.027 | no wait -0.002 | as high with no wire: 0 of 107
+   q105-q106 5.39 kHz: K +1.39 +- 0.06 HOLDS IT (K before PLAIN +1.30, PLAIN 0.94) | +0.054/0.005  +0.025/0.017  +0.098/0.059  +0.177/0.144 | no wait -0.000 | as high with no wire: 0 of 107
+   q107-q108 3.60 kHz: K +1.65 +- 0.10 HOLDS IT (K before PLAIN +1.61, PLAIN 0.97) | +0.004/0.002  +0.034/0.008  +0.035/0.026  +0.085/0.065 | no wait +0.030 | as high with no wire: 0 of 106
+   q86-q87 6.10 kHz: K +3.65 +- 0.40 HOLDS IT (K before PLAIN +3.40, PLAIN 0.93) | +0.040/0.004  +0.053/0.012  +0.057/0.024  -0.020/0.020 | no wait -0.002 | as high with no wire: 0 of 109
+   q69-q78 4.08 kHz: K +3.25 +- 0.34 HOLDS IT (K before PLAIN +3.17, PLAIN 0.98) | +0.014/0.002  +0.026/0.007  +0.050/0.019  -0.001/0.029 | no wait +0.011 | as high with no wire: 0 of 107
+   q59-q75 4.58 kHz: K +1.91 +- 0.12 HOLDS IT (K before PLAIN +1.85, PLAIN 0.97) | -0.013/0.003  +0.027/0.012  +0.058/0.041  +0.108/0.109 | no wait +0.022 | as high with no wire: 0 of 112
+   q101-q102 3.70 kHz: K +1.96 +- 0.13 HOLDS IT (K before PLAIN +1.87, PLAIN 0.96) | +0.017/0.002  +0.028/0.008  +0.047/0.029  +0.088/0.083 | no wait -0.012 | as high with no wire: 0 of 110
+   q68-q69 5.02 kHz: K +2.17 +- 0.15 HOLDS IT (K before PLAIN +2.11, PLAIN 0.97) | +0.002/0.004  +0.064/0.013  +0.077/0.041  +0.116/0.081 | no wait +0.009 | as high with no wire: 0 of 110
+   q80-q81 4.47 kHz: K +1.67 +- 0.08 HOLDS IT (K before PLAIN +1.62, PLAIN 0.97) | -0.008/0.003  -0.046/0.012  +0.066/0.043  +0.133/0.114 | no wait -0.003 | as high with no wire: 0 of 112
+   q151-q152 3.39 kHz: K +2.31 +- 0.15 HOLDS IT (K before PLAIN +2.24, PLAIN 0.97) | -0.008/0.002  +0.033/0.007  +0.013/0.022  -0.100/0.048 | no wait +0.015 | as high with no wire: 0 of 109
+   q150-q151 5.02 kHz: K +1.34 +- 0.04 HOLDS IT (K before PLAIN +1.31, PLAIN 0.98) | +0.015/0.004  +0.042/0.016  +0.046/0.055  -0.175/0.158 | no wait +0.019 | as high with no wire: 0 of 110
+   q91-q98 5.52 kHz: K +1.83 +- 0.09 HOLDS IT (K before PLAIN +1.79, PLAIN 0.98) | +0.037/0.005  +0.050/0.016  +0.066/0.047  +0.103/0.093 | no wait +0.026 | as high with no wire: 0 of 107
+   q40-q41 4.41 kHz: K +2.20 +- 0.13 HOLDS IT (K before PLAIN +2.14, PLAIN 0.97) | +0.017/0.003  +0.028/0.011  +0.058/0.033  +0.021/0.072 | no wait -0.008 | as high with no wire: 0 of 112
+   q106-q107 4.50 kHz: K +1.87 +- 0.09 HOLDS IT (K before PLAIN +1.78, PLAIN 0.95) | -0.012/0.003  +0.019/0.012  -0.008/0.040  -0.146/0.101 | no wait +0.023 | as high with no wire: 0 of 109
+   q3-q16 5.02 kHz: K +1.60 +- 0.06 HOLDS IT (K before PLAIN +1.54, PLAIN 0.96) | -0.012/0.004  +0.060/0.016  +0.026/0.054  -0.120/0.140 | no wait -0.001 | as high with no wire: 0 of 109
+   q65-q77 3.74 kHz: K +2.55 +- 0.15 HOLDS IT (K before PLAIN +2.44, PLAIN 0.96) | +0.013/0.002  +0.032/0.008  +0.075/0.023  +0.042/0.050 | no wait -0.024 | as high with no wire: 0 of 107
+   q58-q71 3.93 kHz: K +2.84 +- 0.16 HOLDS IT (K before PLAIN +2.80, PLAIN 0.99) | +0.053/0.003  +0.044/0.009  +0.062/0.028  +0.066/0.059 | no wait -0.009 | as high with no wire: 0 of 108
+   q109-q110 4.89 kHz: K +2.15 +- 0.09 HOLDS IT (K before PLAIN +2.08, PLAIN 0.97) | +0.081/0.004  +0.031/0.014  +0.087/0.044  +0.168/0.097 | no wait -0.003 | as high with no wire: 0 of 107
+   q94-q95 2.30 kHz: K +7.00 +- 0.32 HOLDS IT (K before PLAIN +6.71, PLAIN 0.96) | +0.000/0.001  +0.016/0.003  +0.005/0.011  -0.170/0.030 | no wait +0.020 | as high with no wire: 0 of 110
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 407.6 / 76 of 90, 2 34.5 / 49 of 126, 3 18.8 / 4 of 189, 4 and more 2.6 / 2 of 6381
+      strongest at 3 wires or more: q84-q87 (3 apart) 74.4, at 8 waits +0.029, next shot +0.004; q91-q110 (3 apart) 30.3, at 8 waits +0.036, next shot +0.005; q39-q51 (3 apart) 17.3, at 8 waits +0.013, next shot +0.005; q58-q69 (3 apart) 16.1, at 8 waits +0.015, next shot +0.007; q6-q77 (14 apart) 7.2, at 8 waits -0.048, next shot -0.051; q77-q104 (6 apart) 6.3, at 8 waits -0.035, next shot -0.026; q125-q140 (7 apart) 5.3, at 8 waits +0.003, next shot -0.003; q6-q29 (5 apart) 5.0, at 8 waits -0.053, next shot -0.061
+
+MARRAKESH: 88 pairs, 18 can be named. All: HOLDS IT 59, CAN'T TELL 28, GONE 1 | of the nameable: HOLDS IT 16, CAN'T TELL 1, GONE 1
+   K, pair by pair: mean +4.8235 | middle qubit +2.1106 | read-weighted +1.3913 | up 84, down 4, flat 0, no figure 0, of 88 qubits (from zero) | contrast .2 or more: up 81, down 4 | most of the mean: q101-q102, q76-q81, q93-q94, q61-q76 (signed share 55%; can pass 100 or turn negative when large ones cancel)
+   NAMED q130-q131: GONE, K -0.05 +- 0.16
+       0 waits: length alone 0.136 and 0.981, link alone would leave 1.00 | together beyond the two alone: X +0.008, Y -0.002, both +0.007, foretold 0.000
+       2 waits: length alone 0.131 and 0.861, link alone would leave 0.90 | together beyond the two alone: X +0.003, Y +0.004, both +0.007, foretold 0.025
+       4 waits: length alone 0.124 and 0.788, link alone would leave 0.62 | together beyond the two alone: X +0.006, Y -0.011, both -0.005, foretold 0.077
+       8 waits: length alone 0.147 and 0.695, link alone would leave 0.23 | together beyond the two alone: X +0.001, Y +0.004, both +0.005, foretold 0.102
+      16 waits: length alone 0.148 and 0.436, link alone would leave 0.90 | together beyond the two alone: X +0.009, Y +0.008, both +0.016, foretold 0.015
+   EVERY PAIR, lowest K for its error first. The true scatter of a held pair runs up to 1.45 times this error, so the order is a sort, not a significance. gain seen (X and Y added) / foretold at 2, 4, 8, 16 waits
+   q130-q131 26.68 kHz: K -0.05 +- 0.16 GONE (K before PLAIN -0.06, PLAIN 1.05) | +0.007/0.025  -0.005/0.077  +0.005/0.102  +0.016/0.015 | no wait +0.007 | as high with no wire: 74 of 108 | T1 or T2 not printed
+   q108-q109 5.82 kHz: K -0.06 +- 0.22 CAN'T TELL (K before PLAIN -0.05, PLAIN 0.86) | -0.009/0.005  -0.002/0.015  -0.012/0.030  +0.008/0.024 | no wait -0.012 | as high with no wire: 64 of 109
+   q59-q75 5.01 kHz: K +0.62 +- 0.11 CAN'T TELL (K before PLAIN +0.58, PLAIN 0.94) | +0.011/0.005  +0.018/0.019  +0.016/0.056  -0.067/0.120 | no wait -0.009 | as high with no wire: 0 of 112
+   q28-q29 4.31 kHz: K -0.55 +- 0.61 CAN'T TELL (K before PLAIN -0.47, PLAIN 0.85) | +0.013/0.003  +0.020/0.009  -0.011/0.018  -0.005/0.016 | no wait +0.010 | as high with no wire: 90 of 109
+   q26-q27 4.43 kHz: K -5.99 +- 3.01 CAN'T TELL (K before PLAIN -5.12, PLAIN 0.85) | -0.014/0.001  -0.022/0.002  -0.007/0.002  +0.038/0.000 | no wait -0.008 | as high with no wire: 104 of 108
+   q20-q21 4.68 kHz: K +0.74 +- 0.31 CAN'T TELL (K before PLAIN +0.68, PLAIN 0.92) | +0.013/0.004  -0.000/0.013  -0.029/0.030  +0.017/0.036 | no wait +0.006 | as high with no wire: 1 of 112
+   q8-q9 4.51 kHz: K +0.91 +- 0.11 HOLDS IT (K before PLAIN +0.85, PLAIN 0.94) | +0.025/0.004  -0.017/0.016  -0.050/0.047  +0.085/0.091 | no wait +0.020 | as high with no wire: 0 of 110
+   q43-q56 6.02 kHz: K +0.82 +- 0.33 CAN'T TELL (K before PLAIN +0.77, PLAIN 0.94) | -0.015/0.006  -0.022/0.018  +0.016/0.035  +0.004/0.027 | no wait +0.001 | as high with no wire: 1 of 106
+   q36-q41 5.54 kHz: K +0.78 +- 0.60 CAN'T TELL (K before PLAIN +0.73, PLAIN 0.94) | +0.023/0.005  -0.003/0.013  +0.021/0.023  -0.016/0.014 | no wait +0.014 | as high with no wire: 8 of 110
+   q113-q114 4.46 kHz: K +0.93 +- 0.20 CAN'T TELL (K before PLAIN +0.88, PLAIN 0.95) | -0.002/0.004  -0.006/0.013  +0.016/0.034  +0.028/0.053 | no wait -0.018 | as high with no wire: 0 of 108 | T1 or T2 not printed
+   q71-q72 4.11 kHz: K +0.93 +- 0.27 CAN'T TELL (K before PLAIN +0.84, PLAIN 0.90) | +0.007/0.003  -0.015/0.011  -0.007/0.026  -0.041/0.037 | no wait -0.023 | as high with no wire: 0 of 106
+   q73-q79 8.80 kHz: K +0.95 +- 0.21 CAN'T TELL (K before PLAIN +0.90, PLAIN 0.96) | +0.014/0.013  -0.006/0.035  -0.017/0.059  -0.046/0.031 | no wait -0.005 | as high with no wire: 0 of 108
+   q68-q69 3.93 kHz: K +0.75 +- 1.38 CAN'T TELL (K before PLAIN +0.70, PLAIN 0.94) | -0.008/0.002  +0.030/0.006  +0.009/0.009  +0.003/0.005 | no wait +0.002 | as high with no wire: 31 of 110
+   q23-q24 4.07 kHz: K +1.33 +- 5.16 CAN'T TELL (K before PLAIN +1.27, PLAIN 0.95) | -0.006/0.001  +0.060/0.002  +0.049/0.001  +0.046/0.000 | no wait -0.006 | as high with no wire: 55 of 107
+   q54-q55 4.15 kHz: K +1.26 +- 1.18 CAN'T TELL (K before PLAIN +1.17, PLAIN 0.93) | +0.017/0.002  +0.012/0.004  -0.006/0.004  +0.018/0.001 | no wait +0.006 | as high with no wire: 9 of 109
+   q126-q127 5.17 kHz: K +2.65 +- 4.66 CAN'T TELL (K before PLAIN +2.49, PLAIN 0.94) | -0.005/0.002  +0.003/0.002  -0.007/0.001  +0.003/0.000 | no wait -0.005 | as high with no wire: 35 of 110
+   q109-q118 3.76 kHz: K +1.16 +- 0.33 CAN'T TELL (K before PLAIN +1.09, PLAIN 0.94) | +0.000/0.003  +0.028/0.009  +0.017/0.020  +0.035/0.023 | no wait +0.004 | as high with no wire: 0 of 107
+   q101-q116 3.62 kHz: K +2.72 +- 3.47 CAN'T TELL (K before PLAIN +2.41, PLAIN 0.89) | -0.010/0.001  +0.015/0.003  -0.004/0.004  -0.021/0.001 | no wait -0.004 | as high with no wire: 25 of 110
+   q91-q98 5.43 kHz: K +1.06 +- 0.11 HOLDS IT (K before PLAIN +0.99, PLAIN 0.93) | -0.001/0.006  +0.017/0.021  +0.042/0.055  +0.063/0.087 | no wait -0.013 | as high with no wire: 0 of 107
+   q127-q128 5.13 kHz: K +3.04 +- 3.37 CAN'T TELL (K before PLAIN +2.86, PLAIN 0.94) | +0.015/0.002  -0.039/0.003  -0.037/0.001  +0.006/0.000 | no wait -0.015 | as high with no wire: 23 of 107
+   q80-q81 2.84 kHz: K +6.77 +- 8.88 CAN'T TELL (K before PLAIN +6.32, PLAIN 0.93) | -0.026/0.001  +0.009/0.001  +0.009/0.001  +0.022/0.000 | no wait +0.009 | as high with no wire: 29 of 112
+   q30-q31 3.91 kHz: K +1.25 +- 0.34 CAN'T TELL (K before PLAIN +1.18, PLAIN 0.94) | -0.001/0.003  -0.007/0.009  -0.022/0.020  +0.006/0.025 | no wait +0.018 | as high with no wire: 0 of 109
+   q51-q58 5.46 kHz: K +1.09 +- 0.10 HOLDS IT (K before PLAIN +1.02, PLAIN 0.94) | +0.030/0.006  +0.034/0.023  +0.049/0.071  +0.088/0.133 | no wait +0.008 | as high with no wire: 0 of 107
+   q48-q49 3.87 kHz: K +3.84 +- 2.96 CAN'T TELL (K before PLAIN +3.56, PLAIN 0.93) | +0.002/0.002  -0.007/0.003  +0.016/0.003  +0.013/0.000 | no wait -0.001 | as high with no wire: 10 of 108
+   q140-q141 4.35 kHz: K +1.36 +- 0.33 CAN'T TELL (K before PLAIN +1.28, PLAIN 0.94) | +0.012/0.004  +0.016/0.011  +0.020/0.023  -0.012/0.027 | no wait -0.004 | as high with no wire: 0 of 114
+   q2-q3 4.68 kHz: K +1.22 +- 0.18 HOLDS IT (K before PLAIN +1.18, PLAIN 0.97) | +0.028/0.005  +0.040/0.014  +0.046/0.034  +0.005/0.038 | no wait +0.002 | as high with no wire: 0 of 111
+   q67-q68 3.29 kHz: K +2.48 +- 0.96 CAN'T TELL (K before PLAIN +2.33, PLAIN 0.94) | +0.028/0.002  +0.019/0.004  +0.016/0.007  -0.013/0.004 | no wait +0.004 | as high with no wire: 0 of 107
+   q125-q126 2.61 kHz: K +3.11 +- 1.37 CAN'T TELL (K before PLAIN +2.90, PLAIN 0.93) | -0.004/0.001  +0.008/0.003  -0.028/0.006  -0.006/0.005 | no wait -0.006 | as high with no wire: 0 of 107
+   q133-q134 4.63 kHz: K +1.22 +- 0.14 HOLDS IT (K before PLAIN +1.18, PLAIN 0.96) | +0.045/0.005  +0.015/0.015  +0.011/0.042  -0.045/0.066 | no wait +0.002 | as high with no wire: 0 of 108
+   q112-q113 3.53 kHz: K +1.42 +- 0.25 HOLDS IT (K before PLAIN +1.35, PLAIN 0.95) | -0.000/0.002  -0.001/0.008  -0.013/0.020  +0.012/0.033 | no wait +0.009 | as high with no wire: 0 of 108 | T1 or T2 not printed
+   q43-q44 4.36 kHz: K +1.56 +- 0.31 HOLDS IT (K before PLAIN +1.47, PLAIN 0.94) | -0.004/0.004  +0.012/0.011  +0.057/0.025  +0.019/0.022 | no wait +0.009 | as high with no wire: 0 of 106
+   q1-q2 4.42 kHz: K +1.62 +- 0.32 HOLDS IT (K before PLAIN +1.52, PLAIN 0.94) | +0.006/0.004  +0.033/0.012  -0.014/0.029  -0.007/0.035 | no wait +0.004 | as high with no wire: 0 of 113
+   q27-q28 4.59 kHz: K +1.31 +- 0.16 HOLDS IT (K before PLAIN +1.18, PLAIN 0.90) | +0.011/0.004  +0.051/0.013  +0.051/0.033  +0.037/0.038 | no wait +0.007 | as high with no wire: 0 of 107
+   q87-q88 3.67 kHz: K +1.65 +- 0.33 HOLDS IT (K before PLAIN +1.52, PLAIN 0.92) | -0.007/0.003  -0.016/0.009  -0.017/0.026  -0.035/0.050 | no wait +0.009 | as high with no wire: 0 of 107
+   q143-q144 3.41 kHz: K +6.96 +- 3.00 CAN'T TELL (K before PLAIN +6.46, PLAIN 0.93) | +0.016/0.001  +0.012/0.003  +0.015/0.002  -0.006/0.000 | no wait -0.002 | as high with no wire: 0 of 109
+   q40-q41 4.45 kHz: K +1.82 +- 0.40 HOLDS IT (K before PLAIN +1.70, PLAIN 0.94) | -0.007/0.003  -0.034/0.010  +0.040/0.019  -0.005/0.015 | no wait -0.020 | as high with no wire: 0 of 112
+   q15-q19 3.24 kHz: K +2.20 +- 0.59 CAN'T TELL (K before PLAIN +2.11, PLAIN 0.96) | +0.005/0.002  +0.014/0.006  -0.013/0.013  -0.029/0.016 | no wait +0.007 | as high with no wire: 0 of 112
+   q101-q102 0.69 kHz: K +172.90 +- 77.95 CAN'T TELL (K before PLAIN +159.39, PLAIN 0.92) | +0.000/0.000  +0.030/0.000  +0.002/0.000  -0.002/0.000 | no wait -0.004 | as high with no wire: 0 of 110
+   q17-q27 4.72 kHz: K +6.72 +- 2.51 CAN'T TELL (K before PLAIN +6.54, PLAIN 0.97) | +0.010/0.002  +0.016/0.003  +0.003/0.001  -0.013/0.000 | no wait +0.002 | as high with no wire: 0 of 108
+   q94-q95 2.48 kHz: K +2.92 +- 0.83 CAN'T TELL (K before PLAIN +2.75, PLAIN 0.94) | -0.017/0.000  +0.019/0.001  +0.039/0.004  +0.033/0.015 | no wait +0.013 | as high with no wire: 0 of 110 | T1 or T2 not printed
+   q109-q110 3.09 kHz: K +2.28 +- 0.53 HOLDS IT (K before PLAIN +2.23, PLAIN 0.98) | -0.004/0.002  +0.010/0.006  -0.015/0.016  -0.060/0.020 | no wait -0.009 | as high with no wire: 0 of 107
+   q9-q10 4.60 kHz: K +1.18 +- 0.07 HOLDS IT (K before PLAIN +1.11, PLAIN 0.95) | +0.055/0.005  -0.006/0.018  -0.045/0.061  -0.090/0.144 | no wait -0.011 | as high with no wire: 0 of 110
+   q49-q50 5.33 kHz: K +1.41 +- 0.17 HOLDS IT (K before PLAIN +1.32, PLAIN 0.94) | +0.012/0.006  +0.006/0.020  +0.061/0.056  +0.022/0.094 | no wait -0.009 | as high with no wire: 0 of 106
+   q83-q84 4.82 kHz: K +1.35 +- 0.15 HOLDS IT (K before PLAIN +1.14, PLAIN 0.85) | +0.022/0.004  +0.026/0.013  -0.001/0.039  -0.111/0.081 | no wait -0.004 | as high with no wire: 0 of 107
+   q50-q51 4.21 kHz: K +1.62 +- 0.23 HOLDS IT (K before PLAIN +1.54, PLAIN 0.95) | +0.026/0.004  +0.023/0.013  +0.045/0.039  +0.026/0.059 | no wait -0.006 | as high with no wire: 0 of 109
+   q18-q31 3.66 kHz: K +3.61 +- 0.96 HOLDS IT (K before PLAIN +3.29, PLAIN 0.91) | +0.032/0.002  +0.014/0.006  -0.004/0.012  +0.008/0.010 | no wait -0.028 | as high with no wire: 0 of 108
+   q136-q143 5.04 kHz: K +2.02 +- 0.36 HOLDS IT (K before PLAIN +1.87, PLAIN 0.93) | +0.031/0.005  +0.039/0.013  +0.026/0.027  -0.027/0.026 | no wait +0.029 | as high with no wire: 0 of 109
+   q93-q94 1.17 kHz: K +13.68 +- 4.39 HOLDS IT (K before PLAIN +12.80, PLAIN 0.94) | +0.017/0.000  +0.003/0.000  -0.011/0.001  -0.014/0.003 | no wait +0.009 | as high with no wire: 0 of 108 | T1 or T2 not printed
+   q107-q108 2.21 kHz: K +4.08 +- 1.01 HOLDS IT (K before PLAIN +3.54, PLAIN 0.87) | +0.005/0.001  +0.008/0.002  +0.013/0.005  -0.009/0.005 | no wait -0.007 | as high with no wire: 0 of 106
+   q147-q148 3.25 kHz: K +2.55 +- 0.50 HOLDS IT (K before PLAIN +2.45, PLAIN 0.96) | +0.018/0.002  +0.014/0.007  +0.055/0.016  +0.017/0.021 | no wait -0.010 | as high with no wire: 0 of 109
+   q124-q125 3.86 kHz: K +2.57 +- 0.49 HOLDS IT (K before PLAIN +2.41, PLAIN 0.94) | +0.013/0.003  +0.011/0.009  -0.023/0.023  -0.007/0.033 | no wait +0.006 | as high with no wire: 0 of 108
+   q44-q45 4.43 kHz: K +1.99 +- 0.31 HOLDS IT (K before PLAIN +1.87, PLAIN 0.94) | +0.017/0.004  +0.027/0.012  +0.043/0.028  +0.028/0.026 | no wait +0.009 | as high with no wire: 0 of 110
+   q114-q115 4.23 kHz: K +1.51 +- 0.16 HOLDS IT (K before PLAIN +1.43, PLAIN 0.95) | +0.018/0.004  +0.043/0.013  +0.048/0.038  +0.053/0.068 | no wait +0.008 | as high with no wire: 0 of 111
+   q83-q96 2.94 kHz: K +4.59 +- 1.05 HOLDS IT (K before PLAIN +4.10, PLAIN 0.89) | +0.027/0.001  +0.002/0.004  -0.032/0.010  -0.021/0.013 | no wait +0.012 | as high with no wire: 0 of 107
+   q33-q34 3.56 kHz: K +1.76 +- 0.22 HOLDS IT (K before PLAIN +1.60, PLAIN 0.91) | +0.010/0.003  +0.012/0.010  -0.045/0.029  -0.035/0.061 | no wait +0.013 | as high with no wire: 0 of 108
+   q61-q62 3.92 kHz: K +4.46 +- 0.98 HOLDS IT (K before PLAIN +4.22, PLAIN 0.95) | +0.007/0.003  +0.003/0.007  -0.037/0.012  -0.042/0.009 | no wait +0.017 | as high with no wire: 0 of 110
+   q37-q45 5.70 kHz: K +3.63 +- 0.71 HOLDS IT (K before PLAIN +3.36, PLAIN 0.93) | +0.043/0.004  +0.003/0.010  -0.019/0.012  -0.006/0.003 | no wait -0.010 | as high with no wire: 0 of 108
+   q29-q30 2.85 kHz: K +3.87 +- 0.77 HOLDS IT (K before PLAIN +3.55, PLAIN 0.92) | +0.057/0.001  +0.021/0.004  -0.019/0.009  -0.046/0.010 | no wait +0.011 | as high with no wire: 0 of 106
+   q86-q87 4.52 kHz: K +2.11 +- 0.30 HOLDS IT (K before PLAIN +2.04, PLAIN 0.97) | +0.006/0.004  +0.044/0.012  +0.051/0.025  +0.025/0.026 | no wait +0.001 | as high with no wire: 0 of 109
+   q121-q122 4.04 kHz: K +2.65 +- 0.43 HOLDS IT (K before PLAIN +2.54, PLAIN 0.96) | +0.038/0.003  +0.031/0.009  +0.033/0.020  +0.022/0.024 | no wait -0.003 | as high with no wire: 0 of 110
+   q104-q105 4.61 kHz: K +1.29 +- 0.08 HOLDS IT (K before PLAIN +1.23, PLAIN 0.95) | +0.004/0.005  +0.025/0.017  +0.050/0.054  +0.088/0.116 | no wait +0.010 | as high with no wire: 0 of 108
+   q72-q73 2.15 kHz: K +9.91 +- 2.29 HOLDS IT (K before PLAIN +9.47, PLAIN 0.96) | -0.017/0.001  -0.027/0.002  +0.023/0.004  +0.015/0.002 | no wait -0.008 | as high with no wire: 0 of 108
+   q150-q151 3.45 kHz: K +2.83 +- 0.46 HOLDS IT (K before PLAIN +2.63, PLAIN 0.93) | +0.010/0.002  +0.033/0.008  +0.026/0.021  -0.005/0.033 | no wait +0.006 | as high with no wire: 0 of 110
+   q33-q39 4.15 kHz: K +4.02 +- 0.76 HOLDS IT (K before PLAIN +3.46, PLAIN 0.86) | +0.047/0.003  -0.007/0.007  -0.021/0.013  -0.038/0.009 | no wait +0.002 | as high with no wire: 0 of 108
+   q69-q78 3.67 kHz: K +2.21 +- 0.29 HOLDS IT (K before PLAIN +2.01, PLAIN 0.91) | +0.012/0.003  -0.001/0.009  -0.061/0.025  +0.021/0.045 | no wait -0.007 | as high with no wire: 0 of 107
+   q58-q71 4.49 kHz: K +1.41 +- 0.10 HOLDS IT (K before PLAIN +1.27, PLAIN 0.90) | +0.004/0.004  -0.023/0.016  +0.080/0.050  +0.171/0.097 | no wait -0.013 | as high with no wire: 0 of 108
+   q79-q93 3.99 kHz: K +3.05 +- 0.48 HOLDS IT (K before PLAIN +2.87, PLAIN 0.94) | +0.012/0.003  +0.028/0.008  +0.042/0.015  +0.045/0.008 | no wait -0.007 | as high with no wire: 0 of 108
+   q90-q91 3.86 kHz: K +1.69 +- 0.16 HOLDS IT (K before PLAIN +1.54, PLAIN 0.91) | +0.016/0.003  +0.017/0.011  +0.059/0.031  +0.073/0.055 | no wait +0.004 | as high with no wire: 0 of 109
+   q51-q52 3.80 kHz: K +2.30 +- 0.29 HOLDS IT (K before PLAIN +2.16, PLAIN 0.94) | +0.010/0.003  +0.034/0.010  +0.061/0.027  +0.050/0.039 | no wait +0.000 | as high with no wire: 0 of 107
+   q152-q153 4.14 kHz: K +2.27 +- 0.25 HOLDS IT (K before PLAIN +2.14, PLAIN 0.94) | +0.034/0.003  -0.007/0.010  -0.074/0.022  -0.007/0.026 | no wait +0.013 | as high with no wire: 0 of 111
+   q64-q65 4.62 kHz: K +2.38 +- 0.26 HOLDS IT (K before PLAIN +2.24, PLAIN 0.94) | -0.039/0.004  +0.057/0.012  +0.041/0.026  +0.045/0.028 | no wait +0.035 | as high with no wire: 0 of 109
+   q146-q147 3.68 kHz: K +2.28 +- 0.24 HOLDS IT (K before PLAIN +2.15, PLAIN 0.95) | +0.034/0.003  +0.015/0.010  +0.049/0.026  +0.059/0.044 | no wait +0.015 | as high with no wire: 0 of 111
+   q21-q36 4.09 kHz: K +2.82 +- 0.33 HOLDS IT (K before PLAIN +2.66, PLAIN 0.94) | +0.016/0.003  +0.012/0.009  +0.069/0.020  +0.035/0.019 | no wait -0.010 | as high with no wire: 0 of 109
+   q132-q133 4.72 kHz: K +1.86 +- 0.15 HOLDS IT (K before PLAIN +1.78, PLAIN 0.96) | +0.047/0.005  +0.061/0.016  +0.034/0.045  -0.034/0.068 | no wait +0.002 | as high with no wire: 0 of 110
+   q65-q77 4.01 kHz: K +2.38 +- 0.23 HOLDS IT (K before PLAIN +2.25, PLAIN 0.95) | -0.042/0.003  +0.059/0.010  +0.064/0.025  +0.054/0.033 | no wait -0.017 | as high with no wire: 0 of 107
+   q131-q132 4.41 kHz: K +2.18 +- 0.18 HOLDS IT (K before PLAIN +2.06, PLAIN 0.94) | +0.071/0.004  +0.059/0.009  +0.037/-0.009  -0.057/-0.061 | no wait -0.011 | as high with no wire: 0 of 107
+   q45-q46 3.73 kHz: K +3.00 +- 0.30 HOLDS IT (K before PLAIN +2.82, PLAIN 0.94) | +0.019/0.003  +0.044/0.009  +0.057/0.023  +0.075/0.028 | no wait -0.000 | as high with no wire: 0 of 107
+   q139-q155 4.08 kHz: K +2.10 +- 0.16 HOLDS IT (K before PLAIN +1.98, PLAIN 0.94) | +0.039/0.004  +0.004/0.014  -0.075/0.044  +0.002/0.112 | no wait +0.001 | as high with no wire: 0 of 112
+   q16-q23 3.59 kHz: K +4.10 +- 0.44 HOLDS IT (K before PLAIN +3.85, PLAIN 0.94) | +0.017/0.002  -0.046/0.008  +0.010/0.019  -0.086/0.024 | no wait +0.023 | as high with no wire: 0 of 109
+   q3-q16 4.00 kHz: K +2.74 +- 0.24 HOLDS IT (K before PLAIN +2.63, PLAIN 0.96) | +0.055/0.003  +0.019/0.012  +0.011/0.031  -0.129/0.047 | no wait +0.020 | as high with no wire: 0 of 109
+   q57-q67 2.91 kHz: K +3.47 +- 0.30 HOLDS IT (K before PLAIN +3.23, PLAIN 0.93) | +0.004/0.002  +0.048/0.006  +0.019/0.016  -0.069/0.029 | no wait +0.001 | as high with no wire: 0 of 108
+   q106-q107 4.67 kHz: K +1.88 +- 0.10 HOLDS IT (K before PLAIN +1.80, PLAIN 0.96) | +0.011/0.005  +0.027/0.015  +0.076/0.042  +0.124/0.072 | no wait +0.007 | as high with no wire: 0 of 109
+   q5-q6 4.62 kHz: K +2.11 +- 0.12 HOLDS IT (K before PLAIN +1.99, PLAIN 0.94) | +0.046/0.005  +0.020/0.018  +0.058/0.060  -0.064/0.152 | no wait -0.011 | as high with no wire: 0 of 110
+   q76-q81 3.79 kHz: K +36.20 +- 3.63 HOLDS IT (K before PLAIN +33.02, PLAIN 0.91) | +0.095/0.001  -0.008/0.002  -0.000/0.001  +0.030/0.000 | no wait +0.015 | as high with no wire: 0 of 111
+   q61-q76 3.93 kHz: K +12.03 +- 1.01 HOLDS IT (K before PLAIN +11.12, PLAIN 0.92) | -0.130/0.002  +0.042/0.006  +0.048/0.009  -0.021/0.005 | no wait +0.027 | as high with no wire: 0 of 110
+   q12-q13 4.47 kHz: K +1.95 +- 0.08 HOLDS IT (K before PLAIN +1.85, PLAIN 0.95) | +0.037/0.005  +0.041/0.016  +0.066/0.052  -0.002/0.127 | no wait +0.011 | as high with no wire: 0 of 110
+   q105-q106 3.00 kHz: K +4.45 +- 0.29 HOLDS IT (K before PLAIN +4.22, PLAIN 0.95) | +0.040/0.002  +0.067/0.006  +0.052/0.016  +0.077/0.021 | no wait +0.002 | as high with no wire: 0 of 107
+   q151-q152 3.36 kHz: K +5.26 +- 0.31 HOLDS IT (K before PLAIN +4.97, PLAIN 0.95) | +0.060/0.002  +0.041/0.008  +0.078/0.021  +0.037/0.032 | no wait +0.005 | as high with no wire: 0 of 109
+   WITH NO WIRE: both copies agree, in units of chance, by wires apart (top 1 in 100 / over 6): 1 112.0 / 54 of 90, 2 40.1 / 26 of 126, 3 17.6 / 10 of 189, 4 and more 2.7 / 3 of 6381
+      strongest at 3 wires or more: q131-q152 (3 apart) 60.5, at 8 waits +0.025, next shot +0.007; q132-q152 (4 apart) 29.1, at 8 waits -0.022, next shot +0.004; q132-q151 (3 apart) 20.3, at 8 waits -0.023, next shot -0.008; q128-q147 (3 apart) 17.3, at 8 waits +0.010, next shot -0.001; q131-q134 (3 apart) 13.7, at 8 waits +0.008, next shot -0.005; q12-q31 (3 apart) 11.2, at 8 waits -0.011, next shot +0.004; q5-q27 (4 apart) 9.7, at 8 waits +0.014, next shot +0.010; q13-q18 (3 apart) 8.1, at 8 waits +0.025, next shot -0.021

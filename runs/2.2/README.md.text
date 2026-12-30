@@ -1,0 +1,24 @@
+Run files for finding 2.2: A microsecond under light pulses costs a neighbor about the same as a microsecond of waiting.
+
+Source: Calculated. Our data, six IBM processors, October 2026. Run files.
+
+Scripts
+- split.py
+- trap.py
+
+What they printed
+- rerun2.text
+- trap_out.text
+- split_out.text
+
+Numbers on the page that these files do not print as such: 62, 3, 22. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: attack, mp.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-c35724f0
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

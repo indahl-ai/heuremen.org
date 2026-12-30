@@ -1,0 +1,23 @@
+Run files for finding 2.19: The shift does not run a whole pulse ahead of its light, or a whole pulse behind.
+
+Source: Our data, IBM kingston and marrakesh, 31 October 2026. Run files.
+
+Scripts
+- time_ledger.py
+- step.py
+
+What they printed
+- rerun.text
+- own31.text
+- step_out.text
+- time_ledger_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: K, analyze_keystone, keystone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-657e0615
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

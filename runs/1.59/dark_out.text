@@ -1,0 +1,29 @@
+
+kingston, arms [[1, 2, 3, 4, 6], [1, 2, 3, 4, 6], [1, 2, 3, 4, 6], [1, 2, 4], [1, 2, 4], [1, 2, 4]]
+  q65, 2 link(s) from [63, 67]: whole turn +12.44; up less down dark -0.03 [-0.81, 0.05, -0.13, 0.05, 0.19, 0.49]; lit -0.03 [-0.31, 0.5, -0.16, -0.04, -0.84, 0.65]; LIGHT'S OWN -0.01 (run spread 0.23, shots 0.43)
+  q147, 4 link(s) from [129, 151]: whole turn -0.20; up less down dark +0.03 [-0.55, 0.83, -0.09, 0.12, 0.58, -0.71]; lit +0.13 [-0.29, 0.13, 0.48, -1.2, 1.35, 0.28]; LIGHT'S OWN +0.10 (run spread 0.37, shots 0.43)
+  q17, 5 link(s) from [23, 45, 49]: whole turn +0.05; up less down dark +0.03 [-0.1, -0.21, 1.05, -0.37, 1.48, -1.7]; lit +0.27 [0.32, -0.75, -0.49, 0.99, 1.24, 0.31]; LIGHT'S OWN +0.24 (run spread 0.53, shots 0.43)
+  q18, 5 link(s) from [49]: whole turn +0.26; up less down dark +0.19 [-0.38, 0.63, -0.16, 0.17, 0.1, 0.77]; lit -0.13 [0.2, 0.3, -0.53, 0.24, -1.17, 0.16]; LIGHT'S OWN -0.32 (run spread 0.26, shots 0.43)
+  q78: read in these runs
+  q124, 2 link(s) from [122]: whole turn +0.25; up less down dark +0.08 [0.24, 0.76, -0.13, 0.42, -0.18, -0.66]; lit -0.44 [-1.2, 0.38, -0.5, -0.41, -0.58, -0.34]; LIGHT'S OWN -0.52 (run spread 0.24, shots 0.44)
+  q69, 1 link(s) from [68, 78]: whole turn +28.57; up less down dark +8.50 [8.62, 7.96, 7.58, 8.05, 9.58, 9.21]; lit +8.04 [7.9, 8.22, 8.32, 8.64, 8.42, 6.73]; LIGHT'S OWN -0.46 (run spread 0.51, shots 0.44)
+  q31, 4 link(s) from [49]: whole turn -0.39; up less down dark -0.14 [-0.37, 0.38, 0.03, -0.59, -0.54, 0.22]; lit +0.03 [0.05, 0.14, -0.44, -0.25, 1.93, -1.26]; LIGHT'S OWN +0.17 (run spread 0.54, shots 0.43)
+  q57, 1 link(s) from [67]: whole turn +0.85; up less down dark +5.15 [4.24, 4.3, 5.75, 4.99, 4.86, 6.77]; lit +4.72 [4.58, 4.62, 4.41, 5.23, 5.6, 3.9]; LIGHT'S OWN -0.43 (run spread 0.57, shots 0.42)
+  q105, 1 link(s) from [104]: whole turn -0.06; up less down dark +3.82 [3.17, 3.88, 4.11, 4.57, 3.77, 3.44]; lit +3.70 [3.43, 3.23, 4.06, 4.48, 3.08, 3.91]; LIGHT'S OWN -0.12 (run spread 0.19, shots 0.43)
+  q96: read in these runs
+  q84, 2 link(s) from [82, 96]: whole turn +0.57; up less down dark -0.09 [-1.33, -0.39, 0.23, 0.49, 0.81, -0.35]; lit +0.22 [-0.02, -0.32, 0.03, -0.21, 1.06, 0.78]; LIGHT'S OWN +0.31 (run spread 0.32, shots 0.49)
+  all names turning over 2 deg a pulse: 12 of 124
+    q69: turn +28.57, dark up-less-down +8.50, light's own -0.46 (0.51), share -0.02
+    q48: turn +28.21, dark up-less-down +3.87, light's own -0.69 (1.07), share -0.02
+    q61: turn +26.82, dark up-less-down +0.09, light's own -0.52 (0.48), share -0.02
+    q153: turn +24.26, dark up-less-down +0.24, light's own +2.94 (0.31), share +0.12
+    q91: turn +23.26, dark up-less-down -0.08, light's own -3.01 (0.30), share -0.13
+    q43: turn +16.18, dark up-less-down +6.78, light's own -1.22 (0.38), share -0.08
+    q21: turn +12.67, dark up-less-down +0.26, light's own +0.06 (0.28), share +0.01
+    q65: turn +12.44, dark up-less-down -0.03, light's own -0.01 (0.23), share -0.00
+    q102: turn +12.14, dark up-less-down +3.02, light's own +5.09 (0.31), share +0.42
+    q155: turn +9.28, dark up-less-down +0.17, light's own +0.91 (0.41), share +0.10
+    q1: turn +5.86, dark up-less-down +0.20, light's own +0.42 (0.19), share +0.07
+    q3: turn +2.82, dark up-less-down -0.24, light's own +0.12 (0.38), share +0.04
+
+fez, arms [[], [], []]

@@ -1,0 +1,63 @@
+A. SHAPE OF THE PUSH. Outer quarters hold (1+f)/2 of it.
+  fez L 1.660 us, seen +0.055, outer share 0.528
+     field time constant 0 us: drive filling the window -0.007 -0.002 (per pulse, once only) | off for the last part: 83 ns -0.060, 166 ns -0.118, 249 ns -0.184, 332 ns -0.257 | first 0.3 us at 1.3 times: +0.105, and off for the last tenth +0.019
+     field time constant 0.1 us: drive filling the window -0.007 -0.058 (per pulse, once only) | off for the last part: 83 ns -0.096, 166 ns -0.177, 249 ns -0.261, 332 ns -0.350 | first 0.3 us at 1.3 times: +0.081, and off for the last tenth -0.070
+     field time constant 0.3 us: drive filling the window -0.007 -0.023 (per pulse, once only) | off for the last part: 83 ns -0.066, 166 ns -0.136, 249 ns -0.221, 332 ns -0.318 | first 0.3 us at 1.3 times: +0.014, and off for the last tenth -0.107
+  kingston L 2.180 us, seen -0.144, outer share 0.428
+     field time constant 0 us: drive filling the window -0.002 -0.001 (per pulse, once only) | off for the last part: 109 ns -0.054, 218 ns -0.112, 327 ns -0.178, 436 ns -0.251 | first 0.3 us at 1.3 times: +0.086, and off for the last tenth -0.005
+     field time constant 0.1 us: drive filling the window -0.002 -0.046 (per pulse, once only) | off for the last part: 109 ns -0.088, 218 ns -0.163, 327 ns -0.241, 436 ns -0.324 | first 0.3 us at 1.3 times: +0.078, and off for the last tenth -0.069
+     field time constant 0.3 us: drive filling the window -0.002 -0.055 (per pulse, once only) | off for the last part: 109 ns -0.074, 218 ns -0.155, 327 ns -0.246, 436 ns -0.348 | first 0.3 us at 1.3 times: +0.037, and off for the last tenth -0.109
+  marrakesh L 2.684 us, seen +0.067, outer share 0.533
+     field time constant 0 us: drive filling the window +0.001 -0.019 (per pulse, once only) | off for the last part: 134 ns -0.053, 268 ns -0.111, 403 ns -0.176, 537 ns -0.250 | first 0.3 us at 1.3 times: +0.073, and off for the last tenth -0.023
+     field time constant 0.1 us: drive filling the window +0.001 -0.056 (per pulse, once only) | off for the last part: 134 ns -0.084, 268 ns -0.155, 403 ns -0.228, 537 ns -0.309 | first 0.3 us at 1.3 times: +0.069, and off for the last tenth -0.076
+     field time constant 0.3 us: drive filling the window +0.001 -0.085 (per pulse, once only) | off for the last part: 134 ns -0.080, 268 ns -0.166, 403 ns -0.258, 537 ns -0.360 | first 0.3 us at 1.3 times: +0.044, and off for the last tenth -0.116
+
+B. A ONCE-ONLY PART. Flips-on angle fitted as f x N x turn + h x turn over all four counts (clear turners, angle under 120).
+  fez: per pulse +0.041 [0.012 0.07 ] | once only, in pulses' worth -0.009 [-0.101  0.096]
+  kingston: per pulse -0.134 [-0.146 -0.119] | once only, in pulses' worth -0.022 [-0.068  0.021]
+  marrakesh: per pulse +0.073 [0.058 0.092] | once only, in pulses' worth -0.080 [-0.13  -0.039]
+
+C. IMPERFECT FLIPS. Even push, every flip over by eps, real turns: fraction left, and signal kept in the wait arm at 16 (32 flips). Then what the run and IBM say.
+  fez flip over by 0 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.007, np.float64(1.0)), (-5, -0.007, np.float64(1.0)), (0, -0.007, np.float64(1.0)), (5, -0.007, np.float64(1.0)), (20, -0.007, np.float64(1.0))]
+  fez flip over by 1 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.008, np.float64(0.84)), (-5, -0.008, np.float64(0.85)), (0, -0.008, np.float64(0.85)), (5, -0.008, np.float64(0.85)), (20, -0.008, np.float64(0.84))]
+  fez flip over by 2 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.012, np.float64(0.43)), (-5, -0.012, np.float64(0.44)), (0, -0.012, np.float64(0.44)), (5, -0.012, np.float64(0.44)), (20, -0.012, np.float64(0.43))]
+  fez flip over by 3 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, 0.025, np.float64(0.11)), (-5, 0.029, np.float64(0.1)), (0, 0.029, np.float64(0.1)), (5, 0.029, np.float64(0.1)), (20, 0.026, np.float64(0.11))]
+  fez IBM flip error middle 3.3e-04, a pure over-turn of 2.55 deg at most | wait signal at 16, flips on over off, middle 0.93, under 0.8 on 46 | left, better half of flips +0.013, worse half +0.071
+     wait drift from 0 to 2 windows, middle size 8.1 deg a window; left by drift sign: plus +0.007, minus +0.069; small +0.039, large +0.070
+  kingston flip over by 0 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.002, np.float64(1.0)), (-5, -0.002, np.float64(1.0)), (0, -0.002, np.float64(1.0)), (5, -0.002, np.float64(1.0)), (20, -0.002, np.float64(1.0))]
+  kingston flip over by 1 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.002, np.float64(0.84)), (-5, -0.002, np.float64(0.85)), (0, -0.002, np.float64(0.85)), (5, -0.002, np.float64(0.85)), (20, -0.002, np.float64(0.84))]
+  kingston flip over by 2 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.003, np.float64(0.43)), (-5, -0.003, np.float64(0.44)), (0, -0.003, np.float64(0.44)), (5, -0.003, np.float64(0.44)), (20, -0.003, np.float64(0.43))]
+  kingston flip over by 3 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, 0.007, np.float64(0.11)), (-5, 0.008, np.float64(0.1)), (0, 0.008, np.float64(0.1)), (5, 0.008, np.float64(0.1)), (20, 0.007, np.float64(0.11))]
+  kingston IBM flip error middle 2.4e-04, a pure over-turn of 2.19 deg at most | wait signal at 16, flips on over off, middle 1.03, under 0.8 on 18 | left, better half of flips -0.149, worse half -0.143
+     wait drift from 0 to 2 windows, middle size 6.4 deg a window; left by drift sign: plus -0.139, minus -0.145; small -0.146, large -0.137
+  marrakesh flip over by 0 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.001, np.float64(1.0)), (-5, -0.001, np.float64(1.0)), (0, -0.001, np.float64(1.0)), (5, -0.001, np.float64(1.0)), (20, -0.001, np.float64(1.0))]
+  marrakesh flip over by 1 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.002, np.float64(0.84)), (-5, -0.002, np.float64(0.85)), (0, -0.002, np.float64(0.85)), (5, -0.002, np.float64(0.85)), (20, -0.002, np.float64(0.84))]
+  marrakesh flip over by 2 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, -0.003, np.float64(0.43)), (-5, -0.002, np.float64(0.44)), (0, -0.002, np.float64(0.44)), (5, -0.002, np.float64(0.44)), (20, -0.003, np.float64(0.43))]
+  marrakesh flip over by 3 deg: (wait drift deg a window, middle left, wait signal at 16) [(-20, 0.006, np.float64(0.11)), (-5, 0.007, np.float64(0.1)), (0, 0.007, np.float64(0.1)), (5, 0.007, np.float64(0.1)), (20, 0.006, np.float64(0.11))]
+  marrakesh IBM flip error middle 4.2e-04, a pure over-turn of 2.87 deg at most | wait signal at 16, flips on over off, middle 1.10, under 0.8 on 5 | left, better half of flips +0.065, worse half +0.070
+     wait drift from 0 to 2 windows, middle size 7.5 deg a window; left by drift sign: plus +0.063, minus +0.067; small +0.053, large +0.068
+
+D. WHO. By links to the nearest pulsed qubit, by size and by nearest pulsed qubit; do the ones off the line repeat between the two copies?
+  fez by links: {1: (59, 0.046), 2: (23, 0.076)} | by size: [('under 3', 47, 0.048), ('3 to 10', 32, 0.055), ('over 10', 3, 0.061)] | turning minus 82 plus 0
+     scatter about the line, copy to copy: match +0.63 on 117; middle size 0.11 deg a pulse, shot error 0.11
+     clearly the other way: q40 q61 q105 q125 q128 q131 q151
+     clearly the same way: q2 q16 q19 q33 q36 q39 q56 q76 q86 q94 q96 q112 q114 q115 q116 q139 q141
+  kingston by links: {1: (79, -0.146), 2: (31, -0.137)} | by size: [('under 3', 46, -0.129), ('3 to 10', 37, -0.144), ('over 10', 27, -0.151)] | turning minus 109 plus 1
+     scatter about the line, copy to copy: match +0.96 on 116; middle size 0.10 deg a pulse, shot error 0.08
+     clearly the other way: q1 q3 q5 q9 q12 q13 q15 q16 q19 q20 q21 q23 q24 q27 q28 q29 q30 q31 q33 q34 q36 q39 q40 q41 q43 q45 q55 q56 q57 q58 q59 q61 q62 q65 q73 q75 q76 q77 q78 q80 q81 q83 q84 q87 q88 q91 q93 q95 q96 q101 q102 q104 q105 q106 q107 q109 q114 q115 q116 q121 q122 q124 q125 q126 q127 q128 q130 q131 q133 q136 q139 q140 q141 q143 q146 q147 q150 q151 q153
+     clearly the same way: 
+  marrakesh by links: {1: (72, 0.066), 2: (25, 0.068)} | by size: [('under 3', 42, 0.076), ('3 to 10', 35, 0.049), ('over 10', 20, 0.066)] | turning minus 96 plus 1
+     scatter about the line, copy to copy: match +0.86 on 116; middle size 0.11 deg a pulse, shot error 0.10
+     clearly the other way: q101
+     clearly the same way: q5 q9 q12 q13 q16 q20 q23 q27 q33 q40 q41 q43 q45 q61 q76 q87 q91 q93 q95 q106 q109 q112 q113 q114 q115 q116 q121 q125 q128 q131 q132 q133 q139 q141 q143 q147 q151
+
+E. RANGES ON THE SPLITS (middle fraction, first half less second, neighbors redrawn), names off the line with their signals, and the foretelling of 16
+  fez better flips v worse: +0.013 (41) against +0.071 (41), difference [-0.122  0.008] | drift plus v minus: +0.007 (16) against +0.069 (66), difference [-0.112  0.011] | wait signal kept well by the flips v less: +0.028 (41) against +0.068 (41), difference [-0.095  0.023]
+     off the line, signal at 8 (no flips wait, pulse; flips wait, pulse), gap to a rival turn: [(61, 0.71, 0.69, 0.69, 0.69, 535), (56, 0.89, 0.87, 0.77, 0.77, 577), (151, 0.62, 0.62, 0.61, 0.6, 248), (40, 0.7, 0.73, 0.67, 0.67, 398), (125, 0.6, 0.59, 0.61, 0.63, 263), (131, 0.55, 0.53, 0.57, 0.56, 227), (109, 0.65, 0.66, 0.63, 0.63, 371), (105, 0.41, 0.43, 0.46, 0.47, 317), (128, 0.67, 0.65, 0.74, 0.75, 458)]
+     16 foretold: middle miss even push 3.64, fraction 3.11, gain [-0.2   1.25], closer on 66 of 117; made worst: ['q19 1 to 13', 'q125 2 to 7', 'q61 13 to 18', 'q40 5 to 10', 'q5 4 to 8']
+  kingston better flips v worse: -0.149 (55) against -0.143 (55), difference [-0.018  0.013] | drift plus v minus: -0.139 (21) against -0.145 (89), difference [-0.01   0.045] | wait signal kept well by the flips v less: -0.139 (55) against -0.146 (55), difference [-0.01   0.022]
+     off the line, signal at 8 (no flips wait, pulse; flips wait, pulse), gap to a rival turn: [(146, 0.02, 0.02, 0.01, 0.02, 3), (121, 0.04, 0.05, 0.3, 0.28, 12), (131, 0.15, 0.12, 0.17, 0.14, 102), (58, 0.79, 0.75, 0.85, 0.83, 643), (78, 0.49, 0.49, 0.77, 0.77, 198), (55, 0.73, 0.68, 0.79, 0.74, 453), (80, 0.86, 0.87, 0.87, 0.87, 908)]
+     16 foretold: middle miss even push 7.35, fraction 2.16, gain [3.01 7.11], closer on 91 of 117; made worst: ['q146 47 to 111', 'q131 2 to 63', 'q121 23 to 64', 'q58 10 to 32', 'q112 6 to 25']
+  marrakesh better flips v worse: +0.065 (49) against +0.070 (48), difference [-0.03   0.014] | drift plus v minus: +0.063 (22) against +0.067 (75), difference [-0.026  0.033] | wait signal kept well by the flips v less: +0.067 (49) against +0.060 (48), difference [-0.018  0.029]
+     off the line, signal at 8 (no flips wait, pulse; flips wait, pulse), gap to a rival turn: [(113, 0.44, 0.25, 0.67, 0.28, 163), (5, 0.77, 0.74, 0.76, 0.73, 620), (131, 0.69, 0.46, 0.72, 0.49, 211), (121, 0.66, 0.65, 0.67, 0.64, 431), (133, 0.66, 0.37, 0.71, 0.47, 134), (106, 0.54, 0.51, 0.69, 0.68, 293), (101, 0.21, 0.3, 0.48, 0.47, 204), (27, 0.7, 0.73, 0.72, 0.7, 480), (114, 0.76, 0.68, 0.78, 0.71, 442), (80, 0.42, 0.43, 0.59, 0.57, 152), (61, 0.34, 0.33, 0.66, 0.64, 174)]
+     16 foretold: middle miss even push 4.70, fraction 2.98, gain [0.83 3.02], closer on 84 of 117; made worst: ['q96 107 to 177', 'q136 25 to 31', 'q104 5 to 10', 'q80 6 to 10', 'q101 7 to 11']

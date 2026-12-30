@@ -1,0 +1,22 @@
+Run files for finding 8.20: In V404 Cygni, light from matter and antimatter mostly rises with the radio light.
+
+Source: arXiv:1603.01169, arXiv:2206.09831; our comparison. Run files.
+
+Scripts
+- v404_slide.py
+- near.py
+
+What they printed
+- v404_slide_out.text
+- near_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 511. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-38ea8dad
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,20 @@
+Run files for finding 8.11: Infrared and X-ray light from GX 339-4 oscillate at a ratio of 2 to 1.
+
+Source: Our analysis of public infrared data from ISAAC on the Very Large Telescope and X-rays from XMM-Newton, observation 0654130401. The two beats were first reported in arXiv:1510.08907. Run files.
+
+Scripts
+- gx_read.py
+
+What they printed
+- gx_read_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 2, 75. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: G, T, gx_worlds, gx_worlds3, gx_worlds5, shut_runs.
+
+The finding: https://heuremen.org/findings.html#f-eaf45175
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

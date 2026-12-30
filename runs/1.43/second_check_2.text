@@ -1,0 +1,8 @@
+check_l, first or second check: a5a12df6
+verdict: HOLDS
+what I did: BLIND SECOND CHECK. Reran daily_series.py, same output: .096, .375, .494, typical .99. 24 runs on 24 different days, 2 November to 2 December. q96 and q136 were under .70 on all 24, q88 on 23, with .78 on its best day.
+
+SOURCE ~/work/check_l/ride/r/daily_rerun.txt  25dc7fbb37fbb4da
+  lines 13-15: q34: kept median 1.004 (min 0.953, max 1.047); fires kept>1.05: 0, kept<0.70: 0; turn median -0.9 deg/readout (range -1.4 to +0.1) / q96: kept median 0.096 (min 0.004, max 0.309); fires kept>1.05: 0, kept<0.70: 24; turn median +36.0 deg/readout (range +3.7 to +57.9) / q113: kept median 0.245 (min 0.014, max 1.753); fires kept>1.05: 1, kept<0.70: 22; turn median +100.8 deg/readout (range -172.0 to +167.8)
+  lines 15-17: q113: kept median 0.245 (min 0.014, max 1.753); fires kept>1.05: 1, kept<0.70: 22; turn median +100.8 deg/readout (range -172.0 to +167.8) / q136: kept median 0.375 (min 0.304, max 0.581); fires kept>1.05: 0, kept<0.70: 24; turn median -3.3 deg/readout (range -6.6 to +0.0) / q121: kept median 1.009 (min 0.938, max 1.095); fires kept>1.05: 2, kept<0.70: 0; turn median -26.0 deg/readout (range -27.9 to -24.4)
+  lines 17-19: q121: kept median 1.009 (min 0.938, max 1.095); fires kept>1.05: 2, kept<0.70: 0; turn median -26.0 deg/readout (range -27.9 to -24.4) / q88: kept median 0.494 (min 0.427, max 0.780); fires kept>1.05: 0, kept<0.70: 23; turn median -8.6 deg/readout (range -10.2 to -7.6) / q5: kept median 0.997 (min 0.965, max 1.022); fires kept>1.05: 0, kept<0.70: 0; turn median -35.8 deg/readout (range -38.9 to -34.1)

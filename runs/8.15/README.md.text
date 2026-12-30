@@ -1,0 +1,23 @@
+Run files for finding 8.15: The iron line of XTE J1550-564 faded out of sight and came back.
+
+Source: Our analysis of the published RXTE fits in arXiv:astro-ph/0005599. Run files.
+
+Scripts
+- nights.py
+- refit_hold.py
+
+What they printed
+- rerun.text
+- refit_hold_out.text
+- nights_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 564. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: refit.
+
+The finding: https://heuremen.org/findings.html#f-49cc861c
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

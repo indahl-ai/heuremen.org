@@ -1,0 +1,126 @@
+
+######## FEZ, LL9: do they come home at once?
+  q133 (with q119, q134)   NOBODY TO READ       sizes []
+  q26 (with q27, q25)      LINKS NEVER LINE UP  sizes [0.41 0.65]
+  q31 (with q18, q32)      LINKS NEVER LINE UP  sizes [0.99 0.73]
+  q58 (with q71, q51)      CAN'T TELL           links 8.4 and 12.7 kHz | both home at 228 us: 0.55+-0.19 of full; most gone at 40.5 us: 0.34 | one link on: 0.55, 0.40; times each other 0.22, seen less that +0.33+-0.22 | the same when most gone +0.13+-0.04
+  q6 (with q7, q5)         LINKS NEVER LINE UP  sizes [0.92 0.81]
+  q62 (with q61, q63)      NOBODY TO READ       sizes []
+  q129 (with q128, q118)   LINKS NEVER LINE UP  sizes [0.42 0.57]
+  q21 (with q36, q22)      LINKS NEVER LINE UP  sizes [0.83 0.38]
+  q142 (with q141, q143)   CAN'T TELL           links 2.9 and 2.9 kHz | both home at 295.5 us: 0.66+-0.22 of full; most gone at 168 us: 0.13 | one link on: 0.95, 0.74; times each other 0.71, seen less that -0.05+-0.31 | the same when most gone -0.04+-0.08
+  q111 (with q110, q112)   LINKS NEVER LINE UP  sizes [0.8  0.74]
+  q48 (with q49, q47)      LINKS NEVER LINE UP  sizes [0.74 0.62]
+  q106 (with q107, q105)   LINKS NEVER LINE UP  sizes [0.9  1.02]
+  q14 (with q15, q13)      NO LINK SIZE         sizes [1.06  nan]
+  q121 (with q116, q120)   HOME                 links 8.0 and 8.6 kHz | both home at 123 us: 0.67+-0.06 of full; most gone at 63 us: 0.05 | one link on: 0.84, 0.80; times each other 0.67, seen less that -0.00+-0.09 | the same when most gone +0.01+-0.04
+  q55 (with q59, q54)      CAN'T TELL           links 8.2 and 4.8 kHz | both home at 228 us: 0.58+-0.17 of full; most gone at 63 us: 0.37 | one link on: 0.54, 0.62; times each other 0.33, seen less that +0.25+-0.21 | the same when most gone -0.29+-0.13
+  q39 (with q53, q33)      NO LINK SIZE         sizes [ nan 0.68]
+  q68 (with q69, q67)      CAN'T TELL           links 4.3 and 20.6 kHz | both home at 198 us: 0.43+-0.15 of full; most gone at 123 us: 0.25 | one link on: 0.33, 0.54; times each other 0.18, seen less that +0.25+-0.17 | the same when most gone +0.10+-0.09
+  q125 (with q117, q124)   LINKS NEVER LINE UP  sizes [0.81 0.89]
+  q16 (with q3, q23)       LINKS NEVER LINE UP  sizes [0.27 0.86]
+  q86 (with q87, q85)      LINKS NEVER LINE UP  sizes [0.78 1.04]
+  q137 (with q147, q127)   CAN'T TELL           links 6.8 and 12.4 kHz | both home at 160.5 us: 0.62+-0.16 of full; most gone at 40.5 us: 0.16 | one link on: 0.82, 0.71; times each other 0.58, seen less that +0.04+-0.22 | the same when most gone +0.04+-0.04
+  q95 (with q99, q94)      CAN'T TELL           links 6.7 and 5.5 kHz | both home at 160.5 us: 0.50+-0.08 of full; most gone at 93 us: 0.32 | one link on: 0.69, 0.56; times each other 0.39, seen less that +0.11+-0.11 | the same when most gone +0.16+-0.06
+  q153 (with q154, q152)   LINKS NEVER LINE UP  sizes [0.9 0.7]
+  q10 (with q11, q9)       CAN'T TELL           links 7.4 and 24.3 kHz | both home at 123 us: 0.12+-0.20 of full; most gone at 63 us: 0.19 | one link on: 0.19, 0.46; times each other 0.09, seen less that +0.03+-0.22 | the same when most gone +0.14+-0.06
+  q1 (with q2, q0)         LINKS NEVER LINE UP  sizes [1.54 0.89]
+  q29 (with q28, q38)      LINKS NEVER LINE UP  sizes [0.69 1.12]
+  q35 (with q34, q19)      LINKS NEVER LINE UP  sizes [0.76 1.09]
+  q45 (with q46, q44)      CAN'T TELL           links 9.6 and 4.9 kHz | both home at 205.5 us: 0.78+-0.16 of full; most gone at 100.5 us: 0.37 | one link on: 0.54, 0.74; times each other 0.40, seen less that +0.38+-0.20 | the same when most gone +0.09+-0.09
+  q89 (with q78, q88)      LINKS NEVER LINE UP  sizes [0.87 0.47]
+  q92 (with q91, q93)      PART WAY             links 5.7 and 8.1 kHz | both home at 145.5 us: 0.45+-0.09 of full; most gone at 63 us: 0.15 | one link on: 0.55, 0.70; times each other 0.39, seen less that +0.07+-0.12 | the same when most gone -0.13+-0.05
+  q145 (with q144, q146)   LINKS NEVER LINE UP  sizes [1.   0.99]
+  q73 (with q79, q74)      LINKS NEVER LINE UP  sizes [0.69 0.88]
+  q103 (with q104, q96)    LINKS NEVER LINE UP  sizes [0.37 0.88]
+  words: CAN'T TELL 8, HOME 1, LINKS NEVER LINE UP 19, NO LINK SIZE 2, NOBODY TO READ 2, PART WAY 1
+fez seen less the two links multiplied, when home: mean +0.1408 | middle qubit +0.0888 | read-weighted +0.0923 | up 8, down 2, flat 0, no figure 0, of 10 qubits (from zero) | contrast .2 or more: up 4, down 1 | most of the mean: q45, q58, q55, q68 (signed share 86%; can pass 100 or turn negative when large ones cancel)
+fez seen less the two links multiplied, when most gone: mean +0.0205 | middle qubit +0.0658 | read-weighted -0.1455 | up 7, down 3, flat 0, no figure 0, of 10 qubits (from zero) | contrast .2 or more: up 0, down 0 | most of the mean: q55, q95, q10, q92 (signed share -60%; can pass 100 or turn negative when large ones cancel)
+
+######## FEZ, LL19: which of 33 clocks tells A best, with the wait thrown away? Place 1 = best
+  q133  partner q119  place all told  3 (score +0.00168), by time alone  4, shot by shot 21 (-0.00000) | best clock q107 (+0.00217)
+  q26   partner q27   place all told  3 (score +0.00177), by time alone  7, shot by shot  2 (+0.00005) | best clock q3 (+0.00216)
+  q31   partner q18   place all told 32 (score +0.00017), by time alone 24, shot by shot  2 (+0.00004) | best clock q49 (+0.00123)
+  q58   partner q71   place all told 25 (score +0.00039), by time alone 17, shot by shot 33 (-0.00007) | best clock q104 (+0.00160)
+  q6    partner q7    place all told 12 (score +0.00198), by time alone 16, shot by shot  1 (+0.00007) | best clock q107 (+0.00352)
+  q62   partner q61   place all told 30 (score +0.00090), by time alone 30, shot by shot  7 (+0.00001) | best clock q107 (+0.00322)
+  q129  partner q128  place all told  1 (score +0.02127), by time alone  9, shot by shot  1 (+0.00500) | best clock q128 (+0.02127)
+  q21   partner q36   place all told  3 (score +0.01889), by time alone 10, shot by shot  1 (+0.00754) | best clock q107 (+0.02204)
+  q142  partner q141  place all told 27 (score +0.00068), by time alone 24, shot by shot 27 (-0.00003) | best clock q3 (+0.00197)
+  q111  partner q110  place all told  4 (score +0.00428), by time alone  6, shot by shot 32 (-0.00004) | best clock q107 (+0.00543)
+  q48   partner q49   place all told  3 (score +0.00157), by time alone  4, shot by shot  9 (+0.00001) | best clock q119 (+0.00167)
+  q106  partner q107  place all told  1 (score +0.00261), by time alone  1, shot by shot 13 (+0.00000) | best clock q107 (+0.00261)
+  q14   partner q15   place all told 33 (score +0.00177), by time alone 32, shot by shot  1 (+0.00061) | best clock q107 (+0.01316)
+  q121  partner q116  place all told  1 (score +0.04643), by time alone 29, shot by shot  1 (+0.02063) | best clock q116 (+0.04643)
+  q55   partner q59   place all told  1 (score +0.03501), by time alone  9, shot by shot  1 (+0.00668) | best clock q59 (+0.03501)
+  q39   partner q53   place all told  3 (score +0.00187), by time alone  5, shot by shot 32 (-0.00003) | best clock q119 (+0.00255)
+  q68   partner q69   place all told  2 (score +0.01564), by time alone 24, shot by shot  1 (+0.00078) | best clock q107 (+0.01747)
+  q125  partner q117  place all told 30 (score +0.00231), by time alone 24, shot by shot  1 (+0.00013) | best clock q104 (+0.00762)
+  q16   partner q3    place all told  3 (score +0.00115), by time alone  2, shot by shot 33 (-0.00004) | best clock q119 (+0.00184)
+  q86   partner q87   place all told 25 (score +0.00065), by time alone 12, shot by shot 23 (-0.00000) | best clock q119 (+0.00190)
+  q137  partner q147  place all told 14 (score +0.00202), by time alone 24, shot by shot  3 (+0.00005) | best clock q3 (+0.00328)
+  q95   partner q99   place all told 32 (score +0.00199), by time alone 18, shot by shot  1 (+0.00077) | best clock q104 (+0.00948)
+  q153  partner q154  place all told 30 (score +0.00071), by time alone 27, shot by shot  2 (+0.00005) | best clock q107 (+0.00316)
+  q10   partner q11   place all told 33 (score +0.00169), by time alone 23, shot by shot  1 (+0.00144) | best clock q107 (+0.00990)
+  q1    partner q2    place all told 31 (score +0.00273), by time alone 33, shot by shot 17 (-0.00000) | best clock q3 (+0.00896)
+  q29   partner q28   place all told 20 (score +0.00157), by time alone 19, shot by shot 21 (-0.00000) | best clock q107 (+0.00341)
+  q35   partner q34   place all told 26 (score +0.00128), by time alone 14, shot by shot  1 (+0.00007) | best clock q107 (+0.00351)
+  q45   partner q46   place all told 32 (score +0.00235), by time alone 16, shot by shot  1 (+0.00334) | best clock q107 (+0.00836)
+  q89   partner q78   place all told  1 (score +0.02634), by time alone  2, shot by shot  1 (+0.00164) | best clock q78 (+0.02634)
+  q92   partner q91   place all told 30 (score +0.00084), by time alone 19, shot by shot  1 (+0.00010) | best clock q3 (+0.00316)
+  q145  partner q144  place all told 33 (score +0.00034), by time alone 23, shot by shot  1 (+0.00019) | best clock q107 (+0.00340)
+  q73   partner q79   place all told  9 (score +0.00763), by time alone 17, shot by shot  2 (+0.00005) | best clock q107 (+0.00972)
+  q103  partner q104  place all told 29 (score +0.00007), by time alone  4, shot by shot  1 (+0.00007) | best clock q3 (+0.00177)
+  partner is the best clock: all told 5 of 33, by time alone 1, shot by shot 16; luck gives 1
+  clocks chosen most: q107 by 15, q3 by 6, q119 by 4, q104 by 3, q128 by 1, q78 by 1
+
+######## PHOENIX, LL9: do they come home at once?
+  q22 (with q23, q21)      HOME                 links 16.8 and 14.4 kHz | both home at 62 us: 0.85+-0.09 of full; most gone at 32 us: 0.08 | one link on: 1.29, 1.18; times each other 1.53, seen less that -0.68+-0.16  LESS | the same when most gone +0.04+-0.03
+  q115 (with q116, q105)   CAN'T TELL           links 15.1 and 10.0 kHz | both home at 202 us: 0.38+-0.20 of full; most gone at 32 us: 0.08 | one link on: 0.92, 0.46; times each other 0.43, seen less that -0.05+-0.28 | the same when most gone +0.03+-0.06
+  q49 (with q48, q39)      HOME                 links 12.5 and 19.4 kHz | both home at 157 us: 0.61+-0.14 of full; most gone at 77 us: 0.10 | one link on: 0.90, 0.80; times each other 0.72, seen less that -0.11+-0.20 | the same when most gone -0.03+-0.09
+  q27 (with q37, q26)      CAN'T TELL           links 100.7 and 19.1 kHz | both home at 107 us: 0.31+-0.16 of full; most gone at 27 us: 0.11 | one link on: 0.65, 0.66; times each other 0.43, seen less that -0.12+-0.22 | the same when most gone +0.05+-0.04
+  q80 (with q70, q90)      NO LINK SIZE         sizes [ nan 0.48]
+  q1 (with q11, q0)        HOME                 links 9.7 and 16.6 kHz | both home at 117 us: 0.50+-0.08 of full; most gone at 52 us: 0.10 | one link on: 0.55, 0.77; times each other 0.42, seen less that +0.08+-0.10 | the same when most gone +0.00+-0.06
+  q77 (with q87, q78)      NOBODY TO READ       sizes []
+  q103 (with q102, q104)   HOME                 links 10.6 and 9.2 kHz | both home at 102 us: 0.73+-0.05 of full; most gone at 47 us: 0.03 | one link on: 0.82, 0.82; times each other 0.67, seen less that +0.06+-0.07 | the same when most gone +0.00+-0.03
+  q63 (with q53, q73)      HOME                 links 16.1 and 11.9 kHz | both home at 72 us: 0.68+-0.07 of full; most gone at 42 us: 0.06 | one link on: 0.60, 0.51; times each other 0.31, seen less that +0.37+-0.08  MORE | the same when most gone +0.03+-0.04
+  q57 (with q58, q47)      HOME                 links 13.7 and 14.3 kHz | both home at 72 us: 0.68+-0.07 of full; most gone at 37 us: 0.06 | one link on: 0.74, 0.89; times each other 0.66, seen less that +0.02+-0.10 | the same when most gone +0.06+-0.03
+  q4 (with q14, q3)        CAN'T TELL           links 11.0 and 17.8 kHz | both home at 102 us: 0.29+-0.19 of full; most gone at 27 us: 0.05 | one link on: 0.86, 0.55; times each other 0.47, seen less that -0.19+-0.26 | the same when most gone -0.01+-0.03
+  q40 (with q41, q30)      LINKS NEVER LINE UP  sizes [0.18 0.36]
+  q89 (with q79, q99)      CAN'T TELL           links 14.4 and 9.1 kHz | both home at 202 us: 0.84+-0.23 of full; most gone at 172 us: 0.27 | one link on: 1.22, 0.77; times each other 0.93, seen less that -0.09+-0.34 | the same when most gone +0.14+-0.08
+  q82 (with q92, q83)      LINKS NEVER LINE UP  sizes [0.4  0.57]
+  q85 (with q84, q95)      HOME                 links 11.3 and 11.4 kHz | both home at 87 us: 0.74+-0.07 of full; most gone at 42 us: 0.07 | one link on: 1.07, 0.75; times each other 0.80, seen less that -0.06+-0.09 | the same when most gone +0.07+-0.03
+  q111 (with q112, q101)   HOME                 links 13.5 and 11.9 kHz | both home at 77 us: 0.57+-0.05 of full; most gone at 37 us: 0.04 | one link on: 0.79, 0.91; times each other 0.72, seen less that -0.15+-0.07 | the same when most gone -0.01+-0.03
+  q8 (with q18, q9)        PART WAY             links 12.6 and 15.5 kHz | both home at 72 us: 0.45+-0.05 of full; most gone at 32 us: 0.04 | one link on: 0.67, 0.78; times each other 0.52, seen less that -0.07+-0.07 | the same when most gone -0.01+-0.03
+  q108 (with q98, q109)    HOME                 links 14.8 and 15.4 kHz | both home at 67 us: 0.57+-0.05 of full; most gone at 32 us: 0.06 | one link on: 0.87, 0.79; times each other 0.69, seen less that -0.12+-0.07 | the same when most gone +0.05+-0.03
+  q55 (with q54, q65)      LINKS NEVER LINE UP  sizes [0.38 0.26]
+  q61 (with q60, q71)      HOME                 links 13.9 and 10.5 kHz | both home at 82 us: 0.56+-0.05 of full; most gone at 47 us: 0.09 | one link on: 0.84, 0.63; times each other 0.53, seen less that +0.03+-0.06 | the same when most gone +0.03+-0.03
+  q35 (with q36, q34)      HOME                 links 14.8 and 12.0 kHz | both home at 72 us: 0.77+-0.08 of full; most gone at 42 us: 0.10 | one link on: 0.99, 0.72; times each other 0.71, seen less that +0.07+-0.11 | the same when most gone +0.07+-0.03
+  words: CAN'T TELL 4, HOME 11, LINKS NEVER LINE UP 3, NO LINK SIZE 1, NOBODY TO READ 1, PART WAY 1
+phoenix seen less the two links multiplied, when home: mean -0.0622 | middle qubit -0.0638 | read-weighted -0.1109 | up 6, down 10, flat 0, no figure 0, of 16 qubits (from zero) | contrast .2 or more: up 0, down 4 | most of the mean: q22, q63, q4, q111 (signed share 64%; can pass 100 or turn negative when large ones cancel)
+phoenix seen less the two links multiplied, when most gone: mean +0.0330 | middle qubit +0.0316 | read-weighted +0.0344 | up 12, down 4, flat 0, no figure 0, of 16 qubits (from zero) | contrast .2 or more: up 0, down 0 | most of the mean: q89, q35, q85, q57 (signed share 65%; can pass 100 or turn negative when large ones cancel)
+
+######## PHOENIX, LL19: which of 21 clocks tells A best, with the wait thrown away? Place 1 = best
+  q22   partner q23   place all told  4 (score +0.00190), by time alone  3, shot by shot  1 (+0.00014) | best clock q37 (+0.00597)
+  q115  partner q116  place all told 13 (score +0.00022), by time alone 13, shot by shot  1 (+0.00023) | best clock q37 (+0.00469)
+  q49   partner q48   place all told 21 (score +0.00012), by time alone 21, shot by shot  1 (+0.00016) | best clock q37 (+0.01056)
+  q27   partner q37   place all told  1 (score +0.00268), by time alone  1, shot by shot  1 (+0.00008) | best clock q37 (+0.00268)
+  q80   partner q70   place all told  5 (score +0.00055), by time alone 11, shot by shot 21 (-0.00003) | best clock q37 (+0.00302)
+  q1    partner q11   place all told 19 (score +0.00170), by time alone  9, shot by shot  1 (+0.00041) | best clock q37 (+0.01930)
+  q77   partner q87   place all told 16 (score +0.00019), by time alone 17, shot by shot  3 (+0.00001) | best clock q37 (+0.00132)
+  q103  partner q102  place all told 21 (score +0.00216), by time alone 19, shot by shot  1 (+0.00364) | best clock q37 (+0.02928)
+  q63   partner q53   place all told 19 (score +0.00039), by time alone  5, shot by shot  1 (+0.00022) | best clock q37 (+0.00711)
+  q57   partner q58   place all told 20 (score +0.00051), by time alone 13, shot by shot  1 (+0.00013) | best clock q37 (+0.00897)
+  q4    partner q14   place all told 21 (score +0.00073), by time alone 14, shot by shot  1 (+0.00017) | best clock q37 (+0.01196)
+  q40   partner q41   place all told  6 (score +0.00548), by time alone  2, shot by shot  1 (+0.00232) | best clock q37 (+0.01804)
+  q89   partner q79   place all told  6 (score +0.00057), by time alone  6, shot by shot 21 (-0.00002) | best clock q37 (+0.00395)
+  q82   partner q92   place all told 14 (score +0.00208), by time alone  8, shot by shot  1 (+0.00023) | best clock q37 (+0.01377)
+  q85   partner q84   place all told 20 (score +0.00056), by time alone 20, shot by shot  2 (+0.00007) | best clock q37 (+0.01084)
+  q111  partner q112  place all told 21 (score +0.00021), by time alone  7, shot by shot  1 (+0.00207) | best clock q37 (+0.01309)
+  q8    partner q18   place all told  2 (score +0.03412), by time alone  4, shot by shot  1 (+0.01051) | best clock q37 (+0.03495)
+  q108  partner q98   place all told 14 (score +0.00091), by time alone 16, shot by shot  1 (+0.00035) | best clock q37 (+0.00993)
+  q55   partner q54   place all told 10 (score +0.00043), by time alone 12, shot by shot  5 (+0.00002) | best clock q37 (+0.00294)
+  q61   partner q60   place all told  9 (score +0.00726), by time alone 18, shot by shot  1 (+0.00049) | best clock q37 (+0.03075)
+  q35   partner q36   place all told 15 (score +0.00056), by time alone 10, shot by shot 21 (-0.00008) | best clock q37 (+0.00633)
+  partner is the best clock: all told 1 of 21, by time alone 1, shot by shot 15; luck gives 1
+  clocks chosen most: q37 by 21

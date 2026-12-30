@@ -1,0 +1,33 @@
+Run files for finding 1.61: Two links from the light, the shift does not need the pulsed qubit to be in 1.
+
+Source: Our data, IBM fez, kingston, pittsburgh and marrakesh, October 2026. Run files.
+
+Scripts
+- updown.py
+- updown_kingston.py
+- updown_pittsburgh.py
+- updown_marrakesh.py
+- updown_names.py
+- updown_names_kingston.py
+- updown_names_marrakesh.py
+
+What they printed
+- updown_out.text
+- updown_kingston_out.text
+- updown_pittsburgh_out.text
+- updown_marrakesh_out.text
+- updown_names_out.text
+- updown_names_kingston_out.text
+- updown_names_marrakesh_out.text
+
+Numbers on the page that these files do not print as such: 100, 23, 35, 79, 40, 80, 60, 90. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: fall.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-f41f6800
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,35 @@
+GX 339-4, THE FINAL READER, INFRARED ONLY (plan GX339_TWO_FOR_ONE_PLAN.md). Same grid, same leveling and same scoring code as the worlds that set its bar (gx_worlds5.py's layout, scoring in gx_worlds3.py).
+The unused optical minutes are HELD for a better reader: this file has no path that reads them, and it stops if anything tries to open their counts.
+`made-up` opens no real light: it feeds made-up light through this file's own path and checks the scores come out the same as in the worlds.
+`rehearse` writes one made-up night to a file with the real file's own names and types, and sends it through the same function the real read uses, from the file to the printout.
+`read PASSHASH` needs GX339_PASS.txt, written by the second reader and never by the maker: one line a file, `sha256  path`, for the plan and every file listed in NEEDS. Refused if a line is missing or any file has changed. Won't run once its printout exists.
+pass file 14fb20a769564e32 | Python 3.12.13, numpy 2.5.3, scipy 1.18.1
+THIS READ CAN'T COUNT AGAINST OURS, SO A HIT IS A LEAD AND NEVER A WIN. The X-rays that gave the idea are the ones read here.
+THE WORD, infrared: TWO FOR ONE
+
+X-rays with the center column (this one gives the word)
+  GX 339-4                           as loaded                  two for one +13.29 | in step  -4.95 |  4496 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays 1 s late            two for one +13.68 | in step  -4.00 |  4502 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays 1 s early           two for one +11.42 | in step  -5.55 |  4494 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays half a second late  two for one +14.08 | in step  -3.69 |  4498 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           THE WORD: TWO FOR ONE
+  faint star, must give nothing      as loaded                  two for one  +0.16 | in step  -1.58 |  4496 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays 1 s late            two for one  -0.93 | in step  -1.67 |  4502 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays 1 s early           two for one  +1.88 | in step  -0.92 |  4494 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays half a second late  two for one  -0.11 | in step  -2.05 |  4498 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      THE WORD: CAN'T TELL: we looked and it didn't show
+
+X-rays without the center column
+  GX 339-4                           as loaded                  two for one +13.73 | in step  -4.83 |  4496 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays 1 s late            two for one +14.03 | in step  -3.80 |  4502 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays 1 s early           two for one +11.64 | in step  -5.30 |  4494 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           X-rays half a second late  two for one +14.47 | in step  -3.47 |  4498 s shared | bar 2.48 | TWO FOR ONE
+  GX 339-4                           THE WORD: TWO FOR ONE
+  faint star, must give nothing      as loaded                  two for one  +0.05 | in step  -1.63 |  4496 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays 1 s late            two for one  -1.20 | in step  -1.81 |  4502 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays 1 s early           two for one  +1.93 | in step  -0.89 |  4494 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      X-rays half a second late  two for one  -0.25 | in step  -2.14 |  4498 s shared | bar 2.48 | CAN'T TELL
+  faint star, must give nothing      THE WORD: CAN'T TELL: we looked and it didn't show
+
+HELD, not opened: V 1, V 2, U 1, U 4, U 5 and the rest of U 1, for a better reader.
+ROWS: 1 night on file = 1 read + 0 kept apart; the faint star is a check, not a row.

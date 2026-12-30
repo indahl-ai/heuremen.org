@@ -1,0 +1,24 @@
+Run files for finding 1.52: Time takes more of a pulsed qubit's energy than the light does on fez and marrakesh.
+
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Run files.
+
+Scripts
+- tshare_pool.py
+
+What they printed
+- rerun.text
+- second_check.text
+- energy_pool.text
+- tshare_pool_out.text
+
+Numbers on the page that these files do not print as such: 4, 68, 61, 75, 60, 77, 56, 64, 62, 49. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: held.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-f6e63d2c
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

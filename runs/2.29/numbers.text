@@ -1,0 +1,12 @@
+words on the page	where they come from	words in the printout, or the sum
+79 of 89 pairs on fez	dyad_out.txt	FEZ: 89 pairs, 46 can be named. All: HOLDS IT 79, CAN'T TELL 10, GONE 0 | of the nameable: HOLDS IT 46
+81 of 85 on kingston	dyad_out.txt	KINGSTON: 85 pairs, 73 can be named. All: HOLDS IT 81, CAN'T TELL 4, GONE 0 | of the nameable: HOLDS IT 73
+76 of 88 on marrakesh	dyad_out.txt	MARRAKESH: 88 pairs, 53 can be named. All: HOLDS IT 76, CAN'T TELL 12, GONE 0 | of the nameable: HOLDS IT 50, CAN'T TELL 3
+145 of 378	dyad_out.txt	2 83.8 / 38 of 126, 3 3.6 / 1 of 189, 4 and more 2.6 / 1 of 6381
+145 of 378	dyad_out.txt	sum: 38+64+43==145
+145 of 378	dyad_out.txt	2 138.3 / 64 of 126, 3 15.8 / 5 of 189, 4 and more 2.5 / 0 of 6381
+145 of 378	dyad_out.txt	sum: 3*126==378
+6 of 19,143	dyad_out.txt	2 48.1 / 43 of 126, 3 21.3 / 11 of 189, 4 and more 2.6 / 5 of 6381
+6 of 19,143	dyad_out.txt	sum: 1+0+5==6
+6 of 19,143	dyad_out.txt	4 and more 2.6 / 5 of 6381
+6 of 19,143	dyad_out.txt	sum: 3*6381==19143

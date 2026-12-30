@@ -1,0 +1,41 @@
+
+kingston: 6 runs, pulse counts [[1, 2, 3, 4, 6], [1, 2, 3, 4, 6], [1, 2, 3, 4, 6], [1, 2, 4], [1, 2, 4], [1, 2, 4]], 131 neighbors never read, unreadable [12, 72, 113, 121, 131, 144, 146]
+  links to the nearest pulsed qubit: {1: 37, 2: 24, 3: 25, 4: 11, 5: 12, 6: 6, 7: 3, 8: 3, 9: 2, 10: 1}
+  WIRED, 37 names: middle size of up-less-down, dark 0.10, lit 0.09, lit less dark 0.14 deg a pulse; lit against dark, correlation +0.931
+  all readable, 124 names: b = +0.001, 95% [(-0.053, 0.076), (-0.052, 0.075)]; plants {0: -0.0, 0.5: 0.49, 1: 1.01}
+  wired, 37 names: b = +0.004, 95% [(-0.078, 0.4), (-0.078, 0.399)]; plants {0: -0.0, 0.5: 0.47, 1: 0.99}
+  not wired, 87 names: b = -0.002, 95% [(-0.089, 0.097), (-0.091, 0.099)]; plants {0: -0.01, 0.5: 0.5, 1: 1.01}
+  arrow .25 or more in every arm, 121 names: b = +0.001, 95% [(-0.054, 0.081), (-0.052, 0.08)]; plants {0: -0.01, 0.5: 0.49, 1: 1.0}
+  arrow under .25 somewhere: under 3 names turn 2 deg or more
+    q69  1 links: turn +28.57  dark  +8.50  lit  +8.04  light's own -0.46 (width 0.51), shortest arrow 0.76  runs [-0.7, 0.3, 0.7, 0.6, -1.2, -2.5]
+    q48  1 links: turn +28.21  dark  +3.87  lit  +3.18  light's own -0.69 (width 1.07), shortest arrow 0.27  runs [-1.3, 1.7, 0.1, 1.1, -0.1, -5.6]
+    q61  2 links: turn +26.82  dark  +0.09  lit  -0.44  light's own -0.52 (width 0.48), shortest arrow 0.66  runs [-2.2, -0.9, -0.6, 1.3, -0.9, 0.2]
+    q153 2 links: turn +24.26  dark  +0.24  lit  +3.18  light's own +2.94 (width 0.42), shortest arrow 0.81  <-- over 4 widths  runs [3.7, 3.4, 3.0, 2.4, 3.4, 1.7]
+    q91  2 links: turn +23.26  dark  -0.08  lit  -3.09  light's own -3.01 (width 0.45), shortest arrow 0.73  <-- over 4 widths  runs [-3.7, -3.7, -2.3, -3.7, -2.1, -2.6]
+    q43  1 links: turn +16.18  dark  +6.78  lit  +5.56  light's own -1.22 (width 0.48), shortest arrow 0.62  runs [-2.0, -1.2, -2.7, -0.3, -0.4, -0.8]
+    q21  2 links: turn +12.67  dark  +0.26  lit  +0.33  light's own +0.06 (width 0.44), shortest arrow 0.82  runs [0.4, -0.9, 0.7, 0.9, -0.3, -0.4]
+    q65  2 links: turn +12.44  dark  -0.03  lit  -0.03  light's own -0.01 (width 0.43), shortest arrow 0.79  runs [0.5, 0.4, -0.0, -0.1, -1.0, 0.2]
+    q102 1 links: turn +12.14  dark  +3.02  lit  +8.11  light's own +5.09 (width 0.43), shortest arrow 0.85  <-- over 4 widths  runs [4.7, 5.4, 5.6, 3.8, 5.3, 5.8]
+    q155 4 links: turn  +9.28  dark  +0.17  lit  +1.08  light's own +0.91 (width 0.44), shortest arrow 0.81  runs [1.0, 0.2, 0.4, 2.6, 1.4, -0.1]
+    q1   4 links: turn  +5.86  dark  +0.20  lit  +0.62  light's own +0.42 (width 0.42), shortest arrow 0.89  runs [1.1, -0.1, 0.1, 0.9, 0.4, 0.1]
+    q3   2 links: turn  +2.82  dark  -0.24  lit  -0.11  light's own +0.12 (width 0.41), shortest arrow 0.89  runs [0.4, -1.3, -0.0, 0.7, 1.4, -0.5]
+
+pittsburgh: 3 runs, pulse counts [[1, 2, 4], [1, 2, 4], [1, 2, 4]], 131 neighbors never read, unreadable [47, 137, 149, 155]
+  links to the nearest pulsed qubit: {1: 40, 2: 23, 3: 24, 4: 11, 5: 13, 6: 6, 7: 4, 8: 3, 9: 2, 10: 1}
+  WIRED, 40 names: middle size of up-less-down, dark 0.13, lit 0.14, lit less dark 0.20 deg a pulse; lit against dark, correlation +0.576
+  all readable, 127 names: b = -0.107, 95% [(-1.112, -0.032), (-1.074, -0.031)]; plants {0: -0.01, 0.5: 0.49, 1: 1.03}
+  wired, 40 names: b = -0.111, 95% [(-1.702, -0.041), (-1.713, -0.041)]; plants {0: 0.04, 0.5: 0.47, 1: 1.04}
+  not wired, 87 names: b = -0.029, 95% [(-0.282, 0.122), (-0.278, 0.121)]; plants {0: -0.01, 0.5: 0.46, 1: 1.03}
+  arrow .25 or more in every arm, 124 names: b = -0.045, 95% [(-0.142, -0.006), (-0.144, -0.011)]; plants {0: 0.02, 0.5: 0.49, 1: 0.98}
+  arrow under .25 somewhere: under 3 names turn 2 deg or more
+    q102 1 links: turn +40.71  dark  +3.82  lit  +2.17  light's own -1.65 (width 0.77), shortest arrow 0.84  runs [-2.4, -1.5, -1.1]
+    q131 1 links: turn  +9.24  dark  +6.54  lit  +6.05  light's own -0.49 (width 0.77), shortest arrow 0.86  runs [-0.5, 0.3, -1.3]
+    q57  1 links: turn  -6.76  dark  -0.66  lit +17.85  light's own +18.51 (width 6.72), shortest arrow 0.03  runs [12.7, 10.9, 31.9]
+    q91  2 links: turn  +6.25  dark  +0.33  lit  -0.22  light's own -0.55 (width 1.28), shortest arrow 0.92  runs [-0.1, -3.0, 1.4]
+    q43  1 links: turn  +6.10  dark  +8.23  lit  +7.34  light's own -0.89 (width 1.54), shortest arrow 0.91  runs [0.9, 0.4, -4.0]
+    q153 2 links: turn  +4.72  dark  +0.28  lit  +1.44  light's own +1.16 (width 0.92), shortest arrow 0.89  runs [2.0, -0.7, 2.1]
+    q69  1 links: turn  +4.41  dark  +5.82  lit  +5.11  light's own -0.71 (width 0.87), shortest arrow 0.73  runs [-0.5, -1.1, -0.4]
+    q61  2 links: turn  +3.99  dark  -0.63  lit  -0.03  light's own +0.60 (width 0.96), shortest arrow 0.31  runs [1.8, 0.4, -0.4]
+    q48  1 links: turn  +2.93  dark  +6.28  lit  +6.49  light's own +0.20 (width 0.79), shortest arrow 0.85  runs [-0.0, 1.1, -0.5]
+    q65  2 links: turn  +2.80  dark  -0.31  lit  -0.07  light's own +0.24 (width 0.77), shortest arrow 0.89  runs [0.8, -0.6, 0.5]
+    q136 2 links: turn  +2.32  dark  +0.08  lit  +0.89  light's own +0.81 (width 0.78), shortest arrow 0.87  runs [0.1, 2.4, -0.1]

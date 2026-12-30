@@ -1,0 +1,26 @@
+Run files for finding 2.8: After six pulses, each preceded by a reset, the waits still predict the cost within about 3%.
+
+Source: Our data, IBM kingston and pittsburgh. Run files.
+
+Scripts
+- reproduce4.py
+
+What they printed
+- 2.8k.text
+- 2.8_kingston.text
+- rerun2.text
+- second_check_2.text
+- second_check.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: score4.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-c6a832d8
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,7 @@
+words on the page	where they come from	words in the printout, or the sum
+18 to 45 eV	refit_hold_out.txt	ZERO 113 +1 | +2 | place loose beats held by 1 | share held 18 eV
+18 to 45 eV	refit_hold_out.txt	ZERO 106 +0 | +13 | place loose beats held by 12 | share held 45 eV
+28 to 43	refit_hold_out.txt	QUIET 123 +0 | +5 | place loose beats held by 5 | share held 28 eV
+28 to 43	refit_hold_out.txt	QUIET 102 +9 | +11 | place loose beats held by 0 | share held 43 eV
+95 and 131	refit_hold_out.txt	LIT 118 +31 | +35 | place loose beats held by 1 | share held 95 eV
+95 and 131	refit_hold_out.txt	LIT 119 +46 | +60 | place loose beats held by 0 | share held 131 eV

@@ -1,0 +1,21 @@
+Run files for finding 2.29: Linked pairs keep a shared signal that each qubit alone has lost.
+
+Source: Our data, October 2026, circuits with no pulses. Run files.
+
+Scripts
+- dyad.py
+
+What they printed
+- rerun2.text
+- dyad_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 50. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: LD, links_dark, per_unit.
+
+The finding: https://heuremen.org/findings.html#f-39567e02
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

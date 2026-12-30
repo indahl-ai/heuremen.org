@@ -1,0 +1,30 @@
+
+kingston: 24 fires, 117 neighbors; CHECK my turn against the table: 2808 of 2808 the same to .1 deg, whole 90 deg laps allowed
+  links apart: pairs | mean of c in widths, squared (1 = chance): wait, light | same-sign-every-day pairs (22+ of 24): wait, light, chance
+   1-1: 90 | 14.432 9.267 | 51 35 0.01
+   2-2: 126 | 2.330 2.135 | 19 19 0.01
+   3-3: 189 | 1.553 1.219 | 10 5 0.01
+   4-4: 249 | 0.989 1.034 | 1 2 0.02
+   5-7: 1007 | 1.011 1.004 | 0 3 0.07
+   8-99: 5125 | 1.000 0.997 | 0 0 0.37
+   light less wait, 1-1 links, over fires: -5.165 [[-5.867, -4.388], [-5.852, -4.368]]
+   light less wait, 2-2 links, over fires: -0.195 [[-0.329, -0.057], [-0.325, -0.06]]
+   light less wait, 3-4 links, over fires: -0.119 [[-0.155, -0.082], [-0.156, -0.082]]
+   light less wait, 5-99 links, over fires: -0.004 [[-0.01, 0.003], [-0.01, 0.003]]
+  LOUDEST CHANGE, light less wait, 13572 looked at (widths; pair; links; hand; wait; light in widths a day): over 5 widths 51; by links {1: 40, 2: 4, 3: 6, 4: 0, 5: 0, 6: 0, 7: 0}
+    [(17.3, 'q91-q110', 3, 'Y', 7.41, -0.51), (15.9, 'q58-q71', 1, 'Y', 11.66, 0.54), (13.8, 'q51-q58', 1, 'Y', 6.41, -0.36), (13.0, 'q58-q69', 3, 'Y', 4.92, 0.08), (12.9, 'q91-q98', 1, 'Y', 9.08, -0.57), (12.9, 'q124-q125', 1, 'Y', 6.89, -1.77), (12.4, 'q105-q107', 2, 'Y', 4.75, -3.2), (12.3, 'q33-q34', 1, 'Y', 2.97, -1.21), (12.2, 'q147-q148', 1, 'Y', 4.12, 0.43), (11.6, 'q104-q105', 1, 'Y', 2.81, -2.15), (11.5, 'q27-q28', 1, 'Y', 2.25, -0.74), (10.9, 'q105-q106', 1, 'Y', 4.97, -2.37), (10.8, 'q26-q27', 1, 'Y', 2.24, -0.79), (10.6, 'q54-q55', 1, 'Y', 2.01, -1.04), (10.4, 'q107-q108', 1, 'Y', 4.21, 0.65), (9.9, 'q109-q110', 1, 'Y', 3.22, -0.22)]
+
+marrakesh: 24 fires, 117 neighbors; CHECK my turn against the table: 2808 of 2808 the same to .1 deg, whole 90 deg laps allowed
+  links apart: pairs | mean of c in widths, squared (1 = chance): wait, light | same-sign-every-day pairs (22+ of 24): wait, light, chance
+   1-1: 90 | 4.169 3.267 | 22 14 0.01
+   2-2: 126 | 1.736 1.439 | 10 8 0.01
+   3-3: 189 | 1.308 1.174 | 6 2 0.01
+   4-4: 249 | 1.143 1.111 | 3 4 0.02
+   5-7: 1007 | 1.030 1.014 | 1 1 0.07
+   8-99: 5125 | 1.005 1.008 | 0 0 0.37
+   light less wait, 1-1 links, over fires: -0.902 [[-1.079, -0.725], [-1.074, -0.725]]
+   light less wait, 2-2 links, over fires: -0.296 [[-0.372, -0.224], [-0.368, -0.223]]
+   light less wait, 3-4 links, over fires: -0.076 [[-0.108, -0.043], [-0.109, -0.043]]
+   light less wait, 5-99 links, over fires: -0.0 [[-0.008, 0.008], [-0.008, 0.008]]
+  LOUDEST CHANGE, light less wait, 13572 looked at (widths; pair; links; hand; wait; light in widths a day): over 5 widths 27; by links {1: 11, 2: 7, 3: 5, 4: 3, 5: 1, 6: 0, 7: 0}
+    [(12.6, 'q131-q151', 2, 'Y', 3.72, -0.88), (12.5, 'q131-q152', 3, 'Y', 4.74, -2.24), (11.1, 'q136-q143', 1, 'Y', 3.16, 0.7), (10.2, 'q5-q6', 1, 'Y', 3.77, -2.1), (10.1, 'q3-q5', 2, 'Y', 2.61, -1.48), (9.1, 'q131-q134', 3, 'Y', 1.81, -0.98), (8.9, 'q133-q152', 5, 'Y', 3.08, -0.0), (8.5, 'q116-q121', 1, 'Y', 1.38, -1.51), (8.1, 'q131-q133', 2, 'Y', 4.41, 0.42), (8.1, 'q33-q34', 1, 'Y', 4.34, 0.59), (7.9, 'q151-q152', 1, 'Y', 4.76, 2.09), (7.8, 'q131-q132', 1, 'Y', 4.73, -2.32), (7.4, 'q136-q141', 3, 'Y', 3.06, 0.3), (7.2, 'q133-q134', 1, 'Y', 4.03, 0.34), (7.0, 'q131-q153', 4, 'Y', 3.01, -1.54), (7.0, 'q151-q153', 2, 'Y', 2.21, 0.77)]

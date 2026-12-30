@@ -1,0 +1,21 @@
+== ibm_kingston: 24 fires, 20261102 to 20261202
+  q147: kept median 0.929 (min 0.815, max 1.063); fires kept>1.05: 1, kept<0.70: 0; turn median -21.9 deg/readout (range -25.5 to -20.3)
+  q87: kept median 0.949 (min 0.781, max 1.101); fires kept>1.05: 1, kept<0.70: 0; turn median -89.8 deg/readout (range -92.9 to -87.1)
+  q13: kept median 1.000 (min 0.966, max 1.270); fires kept>1.05: 1, kept<0.70: 0; turn median -11.0 deg/readout (range -11.5 to -10.3)
+  q34: kept median 0.992 (min 0.965, max 1.023); fires kept>1.05: 0, kept<0.70: 0; turn median -1.7 deg/readout (range -2.2 to -0.8)
+  q45: kept median 0.984 (min 0.894, max 1.016); fires kept>1.05: 0, kept<0.70: 0; turn median -14.9 deg/readout (range -16.9 to -14.2)
+  q96: kept median 0.873 (min 0.828, max 0.926); fires kept>1.05: 0, kept<0.70: 0; turn median -2.9 deg/readout (range -3.7 to -2.0)
+  q113: kept median 0.939 (min 0.850, max 1.024); fires kept>1.05: 0, kept<0.70: 0; turn median -3.0 deg/readout (range -6.7 to +1.0)
+  chip median kept per fire: 0.995 0.993 0.989 0.992 0.991 0.994 0.996 0.994 0.992 0.992 0.989 0.989 ...
+== ibm_marrakesh: 24 fires, 20261102 to 20261202
+  q45: kept median 1.013 (min 0.826, max 1.151); fires kept>1.05: 5, kept<0.70: 0; turn median -16.7 deg/readout (range -20.7 to -9.5)
+  q13: kept median 0.989 (min 0.882, max 1.067); fires kept>1.05: 1, kept<0.70: 0; turn median -6.6 deg/readout (range -8.0 to -5.9)
+  q34: kept median 1.004 (min 0.953, max 1.047); fires kept>1.05: 0, kept<0.70: 0; turn median -0.9 deg/readout (range -1.4 to +0.1)
+  q96: kept median 0.096 (min 0.004, max 0.309); fires kept>1.05: 0, kept<0.70: 24; turn median +36.0 deg/readout (range +3.7 to +57.9)
+  q113: kept median 0.245 (min 0.014, max 1.753); fires kept>1.05: 1, kept<0.70: 22; turn median +100.8 deg/readout (range -172.0 to +167.8)
+  q136: kept median 0.375 (min 0.304, max 0.581); fires kept>1.05: 0, kept<0.70: 24; turn median -3.3 deg/readout (range -6.6 to +0.0)
+  q121: kept median 1.009 (min 0.938, max 1.095); fires kept>1.05: 2, kept<0.70: 0; turn median -26.0 deg/readout (range -27.9 to -24.4)
+  q88: kept median 0.494 (min 0.427, max 0.780); fires kept>1.05: 0, kept<0.70: 23; turn median -8.6 deg/readout (range -10.2 to -7.6)
+  q5: kept median 0.997 (min 0.965, max 1.022); fires kept>1.05: 0, kept<0.70: 0; turn median -35.8 deg/readout (range -38.9 to -34.1)
+  q131: kept median 0.862 (min 0.579, max 0.903); fires kept>1.05: 0, kept<0.70: 1; turn median -29.8 deg/readout (range -31.1 to -28.0)
+  chip median kept per fire: 0.987 0.993 0.997 0.995 0.987 0.993 0.995 0.999 0.994 0.993 0.990 0.993 ...

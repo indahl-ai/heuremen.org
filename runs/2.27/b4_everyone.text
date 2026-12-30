@@ -1,0 +1,6 @@
+46 losses, sum 9.83 given back, all pulsed 0.589 +- 0.072 share 0.06 upper 95 0.074
+each: share back over its own loss, upper 95, largest five [('q113', 1.5), ('q130', 0.55), ('q136', 0.37), ('q33', 0.35), ('q118', 0.32)]
+fez 21 pulsed 39 share of ones by pulse, middle qubit [0.98 0.96 0.93 0.91 0.88 0.86 0.84 0.83] | ones out of 8 vary shot to shot, middle spread 1.9 smallest 1.42 | info keys ['L_dt']
+kingston 21 pulsed 39 share of ones by pulse, middle qubit [0.98 0.96 0.94 0.92 0.9  0.88 0.86 0.84] | ones out of 8 vary shot to shot, middle spread 1.79 smallest 0.47 | info keys ['L_dt']
+kingston 22 pulsed 39 share of ones by pulse, middle qubit [0.99 0.96 0.94 0.92 0.91 0.9  0.88 0.87] | ones out of 8 vary shot to shot, middle spread 1.69 smallest 0.56 | info keys ['L_dt', 'repeat_of', 'shots_original']
+marrakesh 21 pulsed 39 share of ones by pulse, middle qubit [0.98 0.94 0.91 0.87 0.84 0.81 0.78 0.76] | ones out of 8 vary shot to shot, middle spread 2.11 smallest 1.23 | info keys ['L_dt']

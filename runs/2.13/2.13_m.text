@@ -1,0 +1,36 @@
+=== ibm_marrakesh_r2 job dbdspcngdj9s73fkqp10; IBM record 2026-10-23 16:52:01-04:00; submitted 2026-10-23T21:08:02Z
+KNOWN-GOOD (1) median Hahn P(1) at t = 0: 0.979 (>= 0.90): MET | (1b) median Ramsey coherence at t = 0: 0.964 (>= 0.85): MET
+-- ibm_marrakesh_r2 | FIXED fit (T1 always free-base; Ramsey on the two-quadrature magnitude)
+   copy gap T1      T(copy0)/T(copy1) median 1.013 [0.987, 1.032]
+   copy gap RAMSEY  T(copy0)/T(copy1) median 0.975 [0.957, 1.019]
+   copy gap HAHN    T(copy0)/T(copy1) median 0.991 [0.966, 1.019]
+   copy gap CPMG4   T(copy0)/T(copy1) median 1.019 [0.987, 1.045]
+   copy gap CPMG16  T(copy0)/T(copy1) median 1.006 [0.987, 1.019]
+   chip median times (us): T1 169, RAMSEY 56, HAHN 80, CPMG4 76, CPMG16 79
+   R1 delivered/stated T1  median 1.012 [0.949, 1.067] n 90 -> CONSISTENT
+   R2 delivered/stated T2  median 1.026 [0.923, 1.156] n 88 -> CONSISTENT
+   R3 T2(RAMSEY)/T2(HAHN) per qubit median 0.796 [0.761, 0.806] n 85 -> BELOW
+   R3 T2(CPMG4)/T2(HAHN) per qubit median 1.082 [1.039, 1.135] n 88 -> ABOVE
+   R3 T2(CPMG16)/T2(HAHN) per qubit median 1.209 [1.135, 1.260] n 88 -> ABOVE
+   R4 T2(HAHN)/(2 T1) per qubit median 0.274 [0.222, 0.315] n 89 -> BELOW
+   R4 T2(CPMG4)/(2 T1) per qubit median 0.297 [0.225, 0.316] n 88 -> BELOW
+   R4 T2(CPMG16)/(2 T1) per qubit median 0.312 [0.244, 0.331] n 88 -> BELOW
+   NOISE class: SLOW NOISE (decoupling lengthens T2, still below 2 T1)
+-- ibm_marrakesh_r2 | FREE  fit (T1 always free-base; Ramsey on the two-quadrature magnitude)
+   copy gap T1      T(copy0)/T(copy1) median 1.013 [0.987, 1.032]
+   copy gap RAMSEY  T(copy0)/T(copy1) median 0.975 [0.957, 1.019]
+   copy gap HAHN    T(copy0)/T(copy1) median 1.026 [0.987, 1.045]
+   copy gap CPMG4   T(copy0)/T(copy1) median 1.032 [0.994, 1.072]
+   copy gap CPMG16  T(copy0)/T(copy1) median 1.016 [0.975, 1.042]
+   chip median times (us): T1 169, RAMSEY 56, HAHN 61, CPMG4 76, CPMG16 75
+   R1 delivered/stated T1  median 1.012 [0.953, 1.067] n 90 -> CONSISTENT
+   R2 delivered/stated T2  median 0.901 [0.798, 0.982] n 88 -> BELOW
+   R3 T2(RAMSEY)/T2(HAHN) per qubit median 0.892 [0.822, 0.933] n 85 -> BELOW
+   R3 T2(CPMG4)/T2(HAHN) per qubit median 1.194 [1.150, 1.241] n 89 -> ABOVE
+   R3 T2(CPMG16)/T2(HAHN) per qubit median 1.241 [1.209, 1.305] n 89 -> ABOVE
+   R4 T2(HAHN)/(2 T1) per qubit median 0.226 [0.179, 0.254] n 89 -> BELOW
+   R4 T2(CPMG4)/(2 T1) per qubit median 0.267 [0.217, 0.295] n 89 -> BELOW
+   R4 T2(CPMG16)/(2 T1) per qubit median 0.279 [0.229, 0.315] n 89 -> BELOW
+   NOISE class: SLOW NOISE (decoupling lengthens T2, still below 2 T1)
+KNOWN-GOOD (2) FIXED: T2(HAHN)/(2 T1) upper bound 0.315 must be <= 1.05 (no qubit population may beat the T1 limit): MET
+KNOWN-GOOD (2) FREE : T2(HAHN)/(2 T1) upper bound 0.254 must be <= 1.05 (no qubit population may beat the T1 limit): MET

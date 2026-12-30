@@ -1,0 +1,8 @@
+kingston arms ['D', 'DE', 'M', 'MC', 'ME', 'MF'] N 8
+  not flipped, light less wait -2.424 [-3.737, -1.990] n117 | a quarter of it 0.61
+  flipped, light less wait     +0.015 [-0.015, +0.050] n117
+  neighbor by neighbor, share of own turn left -0.001 [-0.004, +0.010] n96
+marrakesh arms ['D', 'DE', 'M', 'MC', 'ME', 'MF'] N 8
+  not flipped, light less wait -1.683 [-2.138, -1.072] n117 | a quarter of it 0.42
+  flipped, light less wait     -0.081 [-0.110, -0.010] n117
+  neighbor by neighbor, share of own turn left +0.018 [+0.003, +0.043] n79

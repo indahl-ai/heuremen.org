@@ -1,0 +1,22 @@
+from t2t1_hold_out.txt 7890e0b1bdc93136
+
+kingston: 154 by name | steady 127, past 113, both 108, both and past on steps too 98, neither 22
+  slope: 10 in 100 below +0.20, a quarter +0.32, middle +0.54, a quarter over +0.74, 10 in 100 over +0.88 | from .85 to 1.15: 26 | under 0: 0
+  slope .85 to 1.15, steady and past: q0, q1, q3, q13, q14, q21, q28, q33, q35, q44, q57, q59, q67, q82, q95, q104, q106, q112, q113, q122, q125, q132, q136, q140, q149, q150
+  steady, not past: q10, q18, q22, q27, q42, q63, q64, q66, q70, q80, q96, q99, q103, q120, q124, q128, q131, q144, q145
+  past, not steady: q25, q55, q86, q143, q152
+  neither: q4, q6, q20, q24, q26, q37, q40, q41, q43, q48, q53, q56, q60, q61, q62, q76, q88, q115, q123, q137, q138, q139
+  steepest six: q13 +1.14, q35 +1.11, q1 +1.10, q14 +1.04, q136 +1.04, q95 +1.02
+  flattest six: q61 +0.01, q139 +0.01, q137 +0.03, q48 +0.05, q115 +0.06, q20 +0.07
+
+fez: 155 by name | steady 144, past 133, both 126, both and past on steps too 120, neither 4
+  slope: 10 in 100 below +0.26, a quarter +0.41, middle +0.61, a quarter over +0.75, 10 in 100 over +0.82 | from .85 to 1.15: 13 | under 0: 0
+
+marrakesh: 153 by name | steady 131, past 130, both 121, both and past on steps too 106, neither 13
+  slope: 10 in 100 below +0.30, a quarter +0.43, middle +0.66, a quarter over +0.83, 10 in 100 over +0.93 | from .85 to 1.15: 31 | under 0: 1
+
+pittsburgh: 156 by name | steady 156, past 129, both 129, both and past on steps too 115, neither 0
+  slope: 10 in 100 below +0.63, a quarter +0.77, middle +0.88, a quarter over +0.96, 10 in 100 over +1.02 | from .85 to 1.15: 88 | under 0: 0
+
+boston: 154 by name | steady 153, past 106, both 106, both and past on steps too 92, neither 1
+  slope: 10 in 100 below +0.64, a quarter +0.78, middle +0.88, a quarter over +0.99, 10 in 100 over +1.13 | from .85 to 1.15: 82 | under 0: 0

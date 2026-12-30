@@ -1,0 +1,6 @@
+kingston seats 110 -> 107
+CALL 8a kingston TURN: HIT | fires 20: HIT 20, MISS 0, CANNOT_TELL 0
+CALL 8d kingston DRIFT: CANNOT_TELL | slope +0.0076 deg/day [-0.0038, 0.0161] | median miss 21 Oct kappa 1.69, same-day 1.65
+marrakesh seats 105 -> 100
+CALL 8a marrakesh TURN: MISS | fires 20: HIT 0, MISS 20, CANNOT_TELL 0
+CALL 8d marrakesh DRIFT: CANNOT_TELL | slope -0.0371 deg/day [-0.0909, 0.0315] | median miss 21 Oct kappa 9.07, same-day 2.00

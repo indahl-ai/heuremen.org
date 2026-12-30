@@ -1,0 +1,6 @@
+held out fez kingston 50 turned 13 29 both 11 | three shells: chance 8.3, reaches it 0.0563 | exact distance: chance 8.7, reaches it 0.0874 | turned by shell [(5, 19), (6, 13), (2, 18)]
+held out fez marrakesh 50 turned 13 23 both 12 | three shells: chance 7.2, reaches it 0.0001 | exact distance: chance 7.8, reaches it 0.0008 | turned by shell [(5, 19), (6, 13), (2, 18)]
+held out kingston marrakesh 50 turned 29 23 both 21 | three shells: chance 14.6, reaches it 0.0000 | exact distance: chance 16.2, reaches it 0.0007 | turned by shell [(10, 19), (10, 13), (9, 18)]
+every seat in fez kingston 50 turned 13 29 both 11 | three shells: chance 8.3, reaches it 0.0533 | exact distance: chance 8.7, reaches it 0.0861 | turned by shell [(5, 19), (6, 13), (2, 18)]
+every seat in fez marrakesh 50 turned 13 23 both 12 | three shells: chance 7.2, reaches it 0.0002 | exact distance: chance 7.8, reaches it 0.0009 | turned by shell [(5, 19), (6, 13), (2, 18)]
+every seat in kingston marrakesh 50 turned 29 23 both 21 | three shells: chance 14.6, reaches it 0.0001 | exact distance: chance 16.2, reaches it 0.0010 | turned by shell [(10, 19), (10, 13), (9, 18)]

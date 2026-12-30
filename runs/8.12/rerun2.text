@@ -1,0 +1,27 @@
+days with radio, light and a readable pitch: 54 (26 rising, 19 falling, 9 neither) | with a light reading a week earlier: 47 (26 rising, 15 falling)
+days run off the 4 Hz band (half-power pitch above 1.05 Hz): 0 rising, 0 falling
+  main: half-power pitch      log10 evidence, clock over light -15.3, clock over light a week earlier -10.6, week-earlier light over light now -2.1 | LIGHT TIGHTER; LIGHT NOW TIGHTER
+     falling over rising at the same pitch: all days (26 rising, 19 falling) x0.32 [x0.17, x0.63]; shared range (26 rising, 13 falling) x0.36 [x0.23, x0.58] | loop on the pitch: OPEN, falling days fainter
+     both at once, change in log radio per one spread of the input: light at fixed pitch +0.32 [+0.25, +0.39]; pitch at fixed light +0.06 [-0.01, +0.12]
+  quarter-power pitch         log10 evidence, clock over light -14.4, clock over light a week earlier -10.0, week-earlier light over light now -2.1 | LIGHT TIGHTER; LIGHT NOW TIGHTER
+     falling over rising at the same pitch: all days (26 rising, 19 falling) x0.29 [x0.16, x0.56]; shared range (24 rising, 16 falling) x0.31 [x0.22, x0.43] | loop on the pitch: OPEN, falling days fainter
+     both at once, change in log radio per one spread of the input: light at fixed pitch +0.31 [+0.24, +0.38]; pitch at fixed light +0.07 [+0.00, +0.13]
+  three-quarter-power pitch   log10 evidence, clock over light -16.5, clock over light a week earlier -12.4, week-earlier light over light now -2.1 | LIGHT TIGHTER; LIGHT NOW TIGHTER
+     falling over rising at the same pitch: all days (26 rising, 19 falling) x0.38 [x0.16, x0.93]; shared range (26 rising, 9 falling) x0.47 [x0.25, x0.90] | loop on the pitch: OPEN, falling days fainter
+     both at once, change in log radio per one spread of the input: light at fixed pitch +0.34 [+0.25, +0.43]; pitch at fixed light +0.03 [-0.07, +0.13]
+  both tracks may bend        log10 evidence, clock over light -13.5, clock over light a week earlier -9.7, week-earlier light over light now -2.4 | LIGHT TIGHTER; LIGHT NOW TIGHTER
+     falling over rising at the same pitch: all days (26 rising, 19 falling) x0.31 [x0.19, x0.52]; shared range (26 rising, 13 falling) x0.32 [x0.22, x0.48] | loop on the pitch: OPEN, falling days fainter
+     both at once, change in log radio per one spread of the input: light at fixed pitch +0.29 [+0.23, +0.35]; pitch at fixed light +0.10 [+0.03, +0.15]
+  pointings within half a day log10 evidence, clock over light -12.6, clock over light a week earlier -10.2, week-earlier light over light now +0.4 | LIGHT TIGHTER; CANNOT_TELL
+     falling over rising at the same pitch: all days (21 rising, 14 falling) x0.31 [x0.16, x0.64]; shared range (21 rising, 11 falling) x0.33 [x0.20, x0.56] | loop on the pitch: OPEN, falling days fainter
+     both at once, change in log radio per one spread of the input: light at fixed pitch +0.31 [+0.24, +0.38]; pitch at fixed light +0.08 [+0.01, +0.14]
+scatter of the radio about each track, main choice: about the light x1.21 within an outburst, x1.29 from outburst to outburst | about the pitch x1.51 within an outburst, x1.63 from outburst to outburst | about the light a week earlier x1.30 within an outburst, x1.29 from outburst to outburst
+the same by hand, one straight line and no offsets: about the light x1.33, about the pitch x2.06, about nothing x2.45 | correlation with the light 0.95, with the pitch 0.60
+gap at the same light, all days: x1.85 [x1.36, x2.41] | shared range holds 1 rising and 7 falling: CANNOT_TELL, too few to share a range
+gap at the same light a week earlier: x0.68 [x0.48, x0.96] | shared range holds 4 rising and 13 falling: CANNOT_TELL, too few to share a range
+with an arm term too: light at fixed pitch and arm +0.46 [+0.21, +0.69]; pitch at fixed light and arm -0.02 [-0.16, +0.14]
+CALLS (after a changed gate): tracks LIGHT TIGHTER | rival CANNOT_TELL | loop on the pitch OPEN | pitch at fixed light CANNOT_TELL | light at fixed pitch MATTERS
+more than 3 widths off the light track, kept above: none
+more than 3 widths off the pitch track, kept above: none
+radio upper limits, kept apart: 4
+intervals: gap at the same pitch, all days proven; gap at the same pitch, shared range proven; gap at the same light, all days proven; gap at the same light a week earlier proven; light at fixed pitch proven; pitch at fixed light proven; light at fixed pitch and arm proven; pitch at fixed light and arm proven | calls: ah35-clock-tighter proven; ah35-light-tighter proven; ah35-week-earlier-tighter proven; ah35-light-now-tighter proven

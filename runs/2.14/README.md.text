@@ -1,0 +1,27 @@
+Run files for finding 2.14: Through 24 pulses, neighbors lose about what waiting would take.
+
+Source: Our data, six IBM processors, October 2026. Run files.
+
+Scripts
+- wait_fill_check.py
+- k32.py
+
+What they printed
+- rerun.text
+- second_check.text
+- k32_out.text
+- fill_out.text
+- wait_fill_check_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: nodrop.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-91214f7a
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

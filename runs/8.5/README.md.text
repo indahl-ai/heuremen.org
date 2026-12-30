@@ -1,0 +1,23 @@
+Run files for finding 8.5: The X-ray oscillation of GRS 1915+105 continues while the source looks quiet.
+
+Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
+
+Scripts
+- grs1915_hump.py
+
+What they printed
+- bh_hump_pitch.text
+- grs1915_hump_make_out.text
+- grs1915_hump_pitch_out.text
+- grs1915_hump_slow_out.text
+- grs1915_hump_soft_out.text
+- grs1915_hump_strength_out.text
+- grs1915_hump_stretch_out.text
+- grs1915_hump_three_out.text
+- grs1915_hump_tie_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-f3c9a3be
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,19 @@
+Run files for finding 8.13: Two spacecraft recorded the same oscillation from one neutron star flare.
+
+Source: Our analysis of public RHESSI and RXTE data. Each craft had reported the oscillation on its own (arXiv:astro-ph/0512630). The comparison between them is ours. Run files.
+
+Scripts
+- rh_ring.py
+
+What they printed
+- 7.15_both.text
+- second_check.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-b9dc1759
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

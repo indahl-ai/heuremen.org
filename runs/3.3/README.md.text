@@ -1,0 +1,17 @@
+Run files for finding 3.3: A separate group measured how a neighbor's state shifts a qubit on kingston.
+
+Source: Zenodo 24460300; our analysis. Run files.
+
+Scripts
+- r3_3.py
+
+What they printed
+- r3_3_out.text
+
+Numbers on the page that these files do not print as such: 0.1. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: vicari_jazz.
+
+The finding: https://heuremen.org/findings.html#f-52d6098d
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

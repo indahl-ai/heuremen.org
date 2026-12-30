@@ -1,0 +1,21 @@
+Run files for finding 8.23: The flicker of MAXI J1820+070 sped up with time and with the color of its light, and brightness told us less.
+
+Source: Public data from NASA's NICER telescope, March to July 2018. Our analysis. Run files.
+
+Scripts
+- four.py
+- after_color.py
+- span.py
+
+What they printed
+- four_out.text
+- after_color_out.text
+- span_out.text
+
+Numbers on the page that these files do not print as such: 112, 64, 1.18, 1.29, 1.85. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-ed060529
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

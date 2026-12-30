@@ -1,0 +1,21 @@
+Run files for finding 2.17: Waits and early energy loss together give the changeover point.
+
+Source: Our data, IBM kingston; the measured value was known beforehand. Run files.
+
+Scripts
+- s66.py
+
+What they printed
+- rerun2.text
+- second_check.text
+- s66_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-44674390
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

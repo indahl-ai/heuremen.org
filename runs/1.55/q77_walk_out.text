@@ -1,0 +1,24 @@
+kingston q85 on q77 WORD: WALKS
+  ONE WAY, no turning: 0.21
+  two or more up, above 1: 199 shots | ALONG +0.55 +- 0.13 | ACROSS -0.07
+  without flipcheck_run, CAN'T TELL: 96 shots | ALONG +0.52 +- 0.18 | ACROSS -0.27
+  without flipcheck_run2, WALKS: 103 shots | ALONG +0.64 +- 0.19 | ACROSS +0.20
+ no word from here on
+  up ONE, above 1: 63 shots | ALONG +0.94 +- 0.22 | ACROSS -0.06
+  up TWO, above 1: 60 shots | ALONG +0.44 +- 0.22 | ACROSS -0.03
+  up THREE OR MORE, above 1: 139 shots | ALONG +0.60 +- 0.16 | ACROSS -0.09
+  up ONE OR MORE, above 1: 262 shots | ALONG +0.65 +- 0.11 | ACROSS -0.07
+  up ALL, above 1: 142 shots | ALONG +0.38 +- 0.14 | ACROSS -0.02
+  two or more up, held to no step, the start angle kept: 199 shots | ALONG -0.21 +- 0.13 | ACROSS +0.02
+  two or more up, held to -65 a flash: 199 shots | ALONG +0.54 +- 0.13 | ACROSS +0.09
+  plain 1, up ONE OR MORE, on the walk line: 55 shots | ALONG -0.20 +- 0.25 | ACROSS +0.40
+  plain 1, up ONE OR MORE, on -3.4 a flash from 0: 55 shots | ALONG +1.17 +- 0.24 | ACROSS +0.08
+  plain 1, up ALL, on the walk line: 57 shots | ALONG -0.44 +- 0.21 | ACROSS -0.02
+  plain 1, up ALL, on -3.4 a flash from 0: 57 shots | ALONG +1.01 +- 0.23 | ACROSS +0.07
+  q77 by flashes up, above 1, 4 flashes: 1: 0.97@-58 (0.27), foretold -63 | 2: 0.57@-136 (0.30), foretold -123 | 3: 0.62@+160 (0.30), foretold +177 | 4: 0.35@+154 (0.17), foretold +117
+  q77 by flashes up, above 1, 8 flashes: 1: 0.96@-81 (0.33), foretold -63 | 2: 0.32@-110 (0.32), foretold -123 | 3: 0.62@-178 (0.33), foretold +177 | 4: 0.68@+89 (0.33), foretold +117 | 5: 0.89@+93 (0.49), foretold +57 | 6: 1.56@-24 (0.56), foretold -3 | 7: 0.07@-67 (0.40), foretold -63 | 8: 0.70@-161 (0.23), foretold -123
+  q77 by flashes up, plain 1, 4 flashes: 1: 1.53@-11 (0.62), foretold -63 | 2: 1.15@+14 (0.55), foretold -123 | 3: 1.56@-1 (0.88), foretold +177 | 4: 0.92@-11 (0.28), foretold +117
+  q77 by flashes up, plain 1, 8 flashes: 1: 1.30@+35 (0.64), foretold -63 | 2: 1.24@-9 (0.69), foretold -123 | 3: too few | 4: 1.22@-26 (0.77), foretold +117 | 5: 1.23@-12 (0.70), foretold +57 | 6: too few | 7: 1.30@-100 (0.94), foretold -63 | 8: 1.17@-21 (0.36), foretold -123
+  q84 on the same line, two or more up, above 1: 199 shots | ALONG +0.05 +- 0.15 | ACROSS -0.05
+  q86 on the same line, two or more up, above 1: 199 shots | ALONG +0.22 +- 0.31 | ACROSS +0.22
+  shots in no group: 1053

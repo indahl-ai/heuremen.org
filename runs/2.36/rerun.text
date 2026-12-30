@@ -1,0 +1,10 @@
+chip         jobs  age med | T1 gap vs hours since refresh | dark score vs hours        | T1 gap 0-3h vs 12h+
+aachen        202    15.8h | -0.306 (|null|>= 0.000)    | -0.021 (|null|>= 0.752)    | +0.013 (n23) vs +0.002 (n126)
+boston        284    17.3h | -0.255 (|null|>= 0.000)    | -0.208 (|null|>= 0.001)    | -0.008 (n30) vs -0.010 (n185)
+chicago       159    74.5h | +0.043 (|null|>= 0.584)    | +0.259 (|null|>= 0.003)    | -0.003 (n6) vs +0.008 (n130)
+fez           552    15.5h | -0.407 (|null|>= 0.000)    | -0.130 (|null|>= 0.002)    | -0.003 (n66) vs -0.042 (n331)
+kingston      499    16.3h | -0.498 (|null|>= 0.000)    | +0.112 (|null|>= 0.013)    | -0.007 (n55) vs -0.036 (n309)
+marrakesh     588    13.9h | -0.435 (|null|>= 0.000)    | -0.119 (|null|>= 0.005)    | -0.050 (n74) vs -0.086 (n320)
+phoenix       228    22.2h | -0.211 (|null|>= 0.001)    | -0.139 (|null|>= 0.034)    | +0.002 (n20) vs -0.001 (n164)
+pittsburgh    250    13.5h | -0.382 (|null|>= 0.000)    | -0.272 (|null|>= 0.000)    | -0.002 (n27) vs -0.038 (n145)
+T1 gap vs hours: same sign on 7 of 8 chips (median -0.344); dark score vs hours: 2 of 8 positive (median -0.124)

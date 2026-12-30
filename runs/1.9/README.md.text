@@ -1,0 +1,19 @@
+Run files for finding 1.9: We saw no part of the shift arriving late.
+
+Source: Our data, IBM fez, kingston and marrakesh, 21 to 23 October 2026. Run files.
+
+Scripts
+- add.py
+
+What they printed
+- rerun.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: F, four.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-97df8ae8
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,23 @@
+Run files for finding 8.4: About half of the flicker in the low-energy X-rays of MAXI J1820+070 arrived 147 milliseconds late.
+
+Source: Our analysis of public NICER data, observations 1200120196 to 1200120198 and the days after. Long delays after the change of state in this source were already reported by others (arXiv:2103.05616, 2205.00928). Run files.
+
+Scripts
+- j1820_switch.py
+- j1820_after.py
+
+What they printed
+- j1820_after_out.text
+- j1820_switch_out.text
+- j1820_read.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 630,. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: nodrop.
+
+The finding: https://heuremen.org/findings.html#f-7bd27276
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

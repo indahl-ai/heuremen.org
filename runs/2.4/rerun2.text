@@ -1,0 +1,33 @@
+### 5.4
+ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside: 
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.960 [0.952, 0.967] | middle losses 0.959 [0.954, 0.965] | middle neighbor 0.885 [0.864, 0.911]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.933 [0.918, 0.948] | middle losses 0.935 [0.919, 0.958] | middle neighbor 0.884 [0.862, 0.929]
+ibm_kingston | 13 held out | seats 114 | runs 30 | kept 0.992 [0.990, 0.993] | within 2 in 100: 30 | 0.983 to 0.997 | outside: 
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.961 [0.956, 0.973] | middle losses 0.963 [0.957, 0.968] | middle neighbor 0.888 [0.863, 0.919]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.934 [0.924, 0.951] | middle losses 0.938 [0.926, 0.960] | middle neighbor 0.888 [0.857, 0.928]
+ibm_kingston | 13 held out, q111 q119 too | seats 114 | runs 30 | kept 0.992 [0.990, 0.993] | within 2 in 100: 30 | 0.983 to 0.997 | outside: 
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.961 [0.956, 0.973] | middle losses 0.963 [0.957, 0.968] | middle neighbor 0.888 [0.863, 0.919]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.934 [0.924, 0.951] | middle losses 0.938 [0.926, 0.960] | middle neighbor 0.888 [0.857, 0.928]
+ibm_marrakesh | every seat in | seats 117 | runs 30 | kept 0.988 [0.986, 0.990] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.966 [0.959, 0.977] | middle losses 0.968 [0.959, 0.971] | middle neighbor 0.929 [0.891, 0.949]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.960 [0.948, 0.975] | middle losses 0.966 [0.955, 0.972] | middle neighbor 0.936 [0.901, 0.957]
+ibm_marrakesh | 13 held out | seats 110 | runs 30 | kept 0.989 [0.987, 0.991] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.972 [0.957, 0.978] | middle losses 0.968 [0.957, 0.973] | middle neighbor 0.939 [0.892, 0.954]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.960 [0.949, 0.972] | middle losses 0.968 [0.951, 0.972] | middle neighbor 0.944 [0.909, 0.966]
+ibm_marrakesh | 13 held out, q111 q119 too | seats 110 | runs 30 | kept 0.989 [0.987, 0.991] | within 2 in 100: 29 | 0.974 to 0.996 | outside: 20261109 0.974
+    share, 1 to 8, start from the same day's other run 24 days | by name 0.972 [0.958, 0.978] | middle losses 0.968 [0.956, 0.972] | middle neighbor 0.939 [0.894, 0.956]
+    share, 4 to 8, all in this run's job C 30 days | by name 0.960 [0.948, 0.972] | middle losses 0.968 [0.951, 0.972] | middle neighbor 0.944 [0.904, 0.966]
+### 5.10
+start arms, layout and mode []
+ibm_fez | every seat in | 3 links | readings 42, own start on 0 | kept 0.992 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_fez | every seat in | 8 or more | readings 88, own start on 0 | kept 0.998 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_fez | held out | 3 links | readings 41, own start on 0 | kept 0.992 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_fez | held out | 8 or more | readings 85, own start on 0 | kept 0.998 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_kingston | every seat in | 3 links | readings 42, own start on 0 | kept 0.990 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_kingston | every seat in | 8 or more | readings 88, own start on 0 | kept 0.998 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_kingston | held out | 3 links | readings 41, own start on 0 | kept 0.990 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_kingston | held out | 8 or more | readings 85, own start on 0 | kept 0.998 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_marrakesh | every seat in | 3 links | readings 42, own start on 0 | kept 0.977 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_marrakesh | every seat in | 8 or more | readings 88, own start on 0 | kept 0.997 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_marrakesh | held out | 3 links | readings 40, own start on 0 | kept 0.977 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]
+ibm_marrakesh | held out | 8 or more | readings 82, own start on 0 | kept 0.998 | share by name nan [nan, nan] | middle losses nan [nan, nan] | common start nan [nan, nan]

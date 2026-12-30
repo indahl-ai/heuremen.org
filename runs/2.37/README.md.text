@@ -1,0 +1,18 @@
+Run files for finding 2.37: Qubits at the ends of rows keep coherence about 30% longer on pittsburgh and boston.
+
+Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Run files.
+
+What they printed
+- rowend_0.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 30. Some are sums, rounded sizes or settings.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-0306b802
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

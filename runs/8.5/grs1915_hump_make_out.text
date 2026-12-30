@@ -1,0 +1,4 @@
+content of the pieces 8835a9ebaf8be569 (goes into every receipt of this script)
+pieces of 8 s: 676879 in whole views, 675138 read, 1741 with a hole of more than a tenth or a color with no light, 0 views with no fast light file here
+pieces of 32 s: 134257 in 9990 of 10010 stretches, 443 more with a gap
+RECEIPT grs1915_hump.py make sha256 965cde34e3da73d4 | with the 24 scripts it pulls in 9288c074ee3af044 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0), the 8 s pieces (8835a9ebaf8be569) | exit 0, 2026-12-23 07:48

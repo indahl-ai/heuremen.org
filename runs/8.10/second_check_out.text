@@ -1,0 +1,424 @@
+== stamp
+second check.py sha256 21ab41649782bf66
+
+== angles
+mergers 111, heard 95 (Wilson 95% on every share)
+half-width of the angle arc: under 60 deg 18, under 90 deg 24, 175 or more (says nothing) 32 | middle 161 deg
+the 24 that can say: off the flip by 1 to 43 deg, rms 22, 10 one way and 14 the other; largest offset over its own arc 0.91
+  pile-up of the angles, those 24             strength 0.93 at +175 deg
+  pile-up of the angles, the other 71 heard   strength 0.63 at -174 deg
+  pile-up of the angles, the 16 faint         strength 0.27 at -75 deg
+angle off the flip against how far the delay moves, rank correlation: heard -0.99, the 24 that can say -0.98
+registry: the first 3640 rows of h2/COVERAGE.tsv, sha256 1bb8c0db912453f8 | rule: h2/coverage.py, sha256 48746c62bf69c6e5
+the arcs come from reader xphase-phi-A: 2 cells FAIL | seed 602 holds 0.945 [0.941, 0.949] of a claimed 0.95 on 12000 plants; seed 603 holds 0.945 [0.941, 0.949] of a claimed 0.95 on 12000 plants
+  every arc widened by 2%: under 90 deg 24, 175 or more 36, largest offset over its own arc 0.90
+  every arc widened by 5%: under 90 deg 23, 175 or more 44, largest offset over its own arc 0.87
+  every arc widened by 10%: under 90 deg 22, 175 or more 48, largest offset over its own arc 0.83
+delays that left the FIRST bracket: GW250114_082203 (1), GW150914 (8), GW231206_233901 (11), by loudness rank of 111 | with the calibrated bracket: 0 of 95 leave it, the largest move is 0.83 of its half-width
+
+== gx339
+slope 0.573 | X-ray range shared by rise and fall: 0.145 to 4.4
+  rise day 2004 Feb. 4   2004/05   X-ray 0.145, radio x1.09 of the track   <- sets the lower edge, dropped by the strict cut
+  rise day 2004 Feb. 13  2004/05   X-ray 0.749, radio x0.68 of the track
+  rise day 2004 Feb. 24  2004/05   X-ray 2.360, radio x0.58 of the track
+  rise day 2006 Nov. 5   2006/07   X-ray 0.220, radio x0.73 of the track
+  inside 2004/05   rise x0.63 (2 days), fall x1.14 (9 days)
+  inside 2006/07   rise x0.73 (1 days), fall x1.06 (3 days)
+spread of the outburst offsets (3+ days each, 7 outbursts): 0.102 in the log
+  days shuffled across outbursts reach it 2 times in 5000
+  but neighboring days inside an outburst go together: correlation 0.53 after its own mean is taken out
+  slow drift 0.57 and no offset at all: reaches the spread 0.093 and 0.100 of the time (seeds 1, 2); its neighbor correlation reads 0.41 [0.15, 0.61]
+  slow drift 0.70 and no offset at all: reaches the spread 0.201 and 0.196 of the time (seeds 1, 2); its neighbor correlation reads 0.53 [0.27, 0.72]
+  slow drift 0.80 and no offset at all: reaches the spread 0.322 and 0.337 of the time (seeds 1, 2); its neighbor correlation reads 0.61 [0.34, 0.81]
+  slow drift 0.90 and no offset at all: reaches the spread 0.493 and 0.496 of the time (seeds 1, 2); its neighbor correlation reads 0.68 [0.43, 0.87]
+
+== papers
+labels 731, time-tag rows 731
+papers reading a sky clock, a time value printed (strict)        mass papers 5 of 54 = 0.093 [0.040, 0.199] | the rest 10 of 196 = 0.051 [0.028, 0.091] | Fisher p 0.327
+same papers, tagged TIME (counts every ring-down paper)          mass papers 11 of 54 = 0.204 [0.118, 0.329] | the rest 20 of 196 = 0.102 [0.067, 0.152] | Fisher p 0.060
+papers with a clock of their own, all batches                    mass papers 6 of 62 = 0.097 [0.045, 0.195] | the rest 15 of 342 = 0.044 [0.027, 0.071] | Fisher p 0.112
+papers with a clock of their own, batches 4 to 19                mass papers 5 of 54 = 0.093 [0.040, 0.199] | the rest 12 of 290 = 0.041 [0.024, 0.071] | Fisher p 0.160
+
+== plants
+registry: the first 3640 rows of h2/COVERAGE.tsv, sha256 1bb8c0db912453f8 | rule: h2/coverage.py, sha256 48746c62bf69c6e5
+measured rows 2074 | as stored: PASS 1920, FAIL 154, CANNOT_TELL 0 | judged today from their own counts: PASS 1631, FAIL 154, CANNOT_TELL 289
+every planned cell in, two seeds, no FAIL, and still not proven because of cells with too few plants:
+  echo-limit           0ad2066f   8 of  8 cells | lowest of them: 0.941 held on 34 plants, stored as PASS
+  written_off2-cycles  cf61845f  23 of 48 cells | lowest of them: 0.500 held on 2 plants, stored as PASS
+  q143-voice-ratio     ac3fa575   5 of 14 cells | lowest of them: 0.921 held on 227 plants, stored as PASS
+  a cell that measures its claimed 0.95 exactly needs 139 plants before its own Wilson lower end reaches the claim minus 0.05
+  a cell that measures its claimed 0.90 exactly needs 196 plants before its own Wilson lower end reaches the claim minus 0.05
+
+== box
+released ring fits, 21 mergers, fits start 10M after the peak (M is a relativity fit: relativity measuring itself); events with over a tenth of their samples past 40 ms: 8
+  fade prior flat in fade, as released  median cycles per fade 2.13 [1.44, 4.14] (exact interval on the median, level at least 0.973) | fewest effective samples in a merger 47901
+  fade prior log                        median cycles per fade 1.26 [0.95, 1.58] (exact interval on the median, level at least 0.973) | fewest effective samples in a merger 11817
+  fade prior flat in rate               median cycles per fade 0.59 [0.49, 0.96] (exact interval on the median, level at least 0.973) | fewest effective samples in a merger 1304
+
+== center
+line mergers at the 4 ms start: 35, center printed by the run: 0.94
+  planted cycles per fade 0.50, same fit sizes and pitches: center reads 0.51 [0.29, 0.88] | 0.55 [0.25, 0.89]
+  planted cycles per fade 0.70, same fit sizes and pitches: center reads 0.74 [0.47, 1.10] holds 0.94 | 0.67 [0.33, 1.09] holds 0.94
+  planted cycles per fade 0.85, same fit sizes and pitches: center reads 0.84 [0.58, 1.19] holds 0.94 | 0.85 [0.64, 1.24] holds 0.94
+  planted cycles per fade 1.00, same fit sizes and pitches: center reads 0.87 [0.57, 1.16] holds 0.94 | 1.02 [0.72, 1.33] holds 0.94
+  planted cycles per fade 1.20, same fit sizes and pitches: center reads 1.18 [0.94, 1.41] holds 0.94 | 1.30 [1.01, 1.59]
+  planted cycles per fade 1.50, same fit sizes and pitches: center reads 1.46 [1.22, 1.70] | 1.57 [1.26, 1.91]
+  planted cycles per fade 2.00, same fit sizes and pitches: center reads 1.89 [1.63, 2.20] | 1.89 [1.63, 2.18]
+  planted cycles per fade 2.50, same fit sizes and pitches: center reads 2.30 [1.92, 2.70] | 2.43 [2.23, 2.95]
+  planted cycles per fade 3.00, same fit sizes and pitches: center reads 2.89 [2.51, 3.43] | 2.95 [2.51, 3.43]
+
+== dial
+released fits, flat in fade (the 2.13)                 cycles per fade 2.13 [1.44, 4.14] = 13.4 radians a fade (equal parts is 1) | dial 0.075 [0.038, 0.111] | chip jobs wholly below it: 5 of 11
+released fits, log                                     cycles per fade 1.26 [0.95, 1.58] = 7.9 radians a fade (equal parts is 1) | dial 0.126 [0.101, 0.168] | chip jobs wholly below it: 11 of 11
+released fits, flat in rate                            cycles per fade 0.59 [0.49, 0.96] = 3.7 radians a fade (equal parts is 1) | dial 0.270 [0.166, 0.325] | chip jobs wholly below it: 11 of 11
+raw strain line center; PLANTED range, not an interval cycles per fade 0.94 [0.70, 1.20] = 5.9 radians a fade (equal parts is 1) | dial 0.169 [0.133, 0.227] | chip jobs wholly below it: 11 of 11
+raw strain, the second reader, center alone (no proven interval) cycles per fade 1.47 [1.47, 1.47] = 9.2 radians a fade (equal parts is 1) | dial 0.108 [0.108, 0.108] | chip jobs wholly below it: 11 of 11
+
+== reach
+at 32 pulses the clocks 3 to 4 sites from their one light turn more than the adjacent ones on 5 of 6 chips: aachen -51.8 against -7.4, boston -21.8 against -17.4, fez -48.4 against -16.9, marrakesh -92.8 against -28.1, pittsburgh -20.6 against -18.6
+the 21 adjacent clocks are 4 places on one layout, beside 3 lights; turn at 16 pulses:
+  clock 101 beside light 116: aachen -11.7, boston -10.8, fez -18.5, kingston -62.3, marrakesh -21.6, pittsburgh -15.4
+  clock 121 beside light 116: aachen -22.6, boston -46.1, fez +3.6, marrakesh -2.9
+  clock 141 beside light 140: aachen -4.5, boston -3.3, fez -8.1, kingston -6.7, marrakesh -5.6, pittsburgh -1.9
+  clock 153 beside light 152: boston -9.5, fez -37.0, kingston -13.5, marrakesh -11.6, pittsburgh -6.8
+
+== library
+1 ms start, planted rings on the line (true slope -1), catalogs of 67, 4 ms library, as run : the printed slope range holds the true slope in 5 of 12; no world kept in 0
+1 ms start, planted rings on the line (true slope -1), catalogs of 67, its own 1 ms library : the printed slope range holds the true slope in 12 of 12; no world kept in 0
+
+== library13
+planted pitch and fade are unrelated in this pool: slope of log fade on log pitch -0.03 over 7216 plants
+1 ms start, planted pitch and fade unrelated, catalogs of 13, 4 ms library, as run : the printed slope range holds the true slope in 38 of 40; no world kept in 0
+1 ms start, planted pitch and fade unrelated, catalogs of 13, its own 1 ms library : the printed slope range holds the true slope in 37 of 40; no world kept in 0
+
+== scale
+dark_rivals_out.txt        A: g0 = 7.404e-11 m/s^2  95% bootstrap over galaxies [5.610e-11, 9.154e-11], 200 draws, seeds 1-200 | point-weighted 9.195e-11
+holes_call7_fit_out.txt    LAW  constant -10.02   in-sample median error 0.0501 dex
+ah32/ah32_g0_out.txt       g0 (CALL 7 rule, 0.5/0.7) 10^-10.020 = 9.55e-11 m/s^2, 95% over galaxies [10^-10.165, 10^-9.915] = [6.84e-11, 1.22e-10], seed 1
+two fit rules on the same 117 galaxies: dark_rivals.py, rms over log pull, one galaxy one weight; CALL 7, median over galaxies of the median error in log speed (10^-10.02 = 9.55e-11)
+
+== shared
+days with a pointing within a day: 27 rising, X-ray 0.749 to 56.8 (median 21.9) | 30 falling, 0.0153 to 4.42 (median 1.34)
+rising days brighter than every falling day: 25 of 27 | in the shared range: rising ['2004 Feb. 13', '2004 Feb. 24'], falling 21
+
+== echo
+registry: the first 3640 rows of h2/COVERAGE.tsv, sha256 1bb8c0db912453f8 | rule: h2/coverage.py, sha256 48746c62bf69c6e5
+echo-limit, claimed 0.95: 8 cells; judged today: {'CANNOT_TELL': 8}
+  planted copy 0.02 of the ring, 2 seeds together: 66 of 68 = 0.971 [0.899, 0.992] | as one cell: CANNOT_TELL
+  planted copy 0.05 of the ring, 2 seeds together: 66 of 68 = 0.971 [0.899, 0.992] | as one cell: CANNOT_TELL
+  planted copy 0.10 of the ring, 2 seeds together: 68 of 68 = 1.000 [0.947, 1.000] | as one cell: PASS
+  planted copy 0.23 of the ring, 2 seeds together: 68 of 68 = 1.000 [0.947, 1.000] | as one cell: PASS
+
+== turnalone
+--- as filed, turn over loss
+  F328 one rate for all chips: raw, jobs 121 chi2/dof 3.5 (FAIL) | max/min of |median| 27.2 
+  F328 one rate for all chips: per reader, jobs 121 chi2/dof 3.7 (FAIL) | max/min of |median| 31.8 
+  F328 one rate for all chips: raw, jobs 118 chi2/dof 3.5 (FAIL) | max/min of |median| 27.2 
+  F328 one rate for all chips: per reader, jobs 118 chi2/dof 3.8 (FAIL) | max/min of |median| 31.8 
+  F328 inside each chip: chi2/dof 0.2 to 1.3
+  F328 chip medians per reader: {'aachen': 26.4, 'boston': 48.9, 'fez': 70.0, 'kingston': 133.0, 'marrakesh': 70.8, 'phoenix': 410.0, 'pittsburgh': 86.0} largest over smallest 15.5
+  F331 matched layout cells: 8, chi2/dof 6.8 to 57.0, under 2 in 0 | spread in the 4 seven-chip cells 11.0 to 44.4
+  F331 pulse length: rate/tau chip spread 22.4 | rate*tau chip spread 12.6 | without it 16.8
+  F335 chip level: n=6 chips, Spearman +0.66, exact permutation P 0.175
+  F335 inside each chip: boston -0.18 s1[-0.22, -0.13] CANNOT_TELL STRADDLES_EDGE; fez -0.13 s1[-0.22, -0.03] CANNOT_TELL STRADDLES_EDGE; kingston +0.11 s1[-0.06, 0.21] CANNOT_TELL TOO_WIDE; marrakesh -0.03 s1[-0.15, 0.02] CONSISTENT inside +-0.15; phoenix +0.11 s1[0.05, 0.15] CONSISTENT inside +-0.15; pittsburgh +0.03 s1[-0.05, 0.09] CONSISTENT inside +-0.15
+  F335 six-chip spread 8.38, divided by the chip zz 2.65, exact permutation P 0.064
+  F335 without phoenix (its zz is 4 to 7 times the others): five-chip spread 2.72, divided by the chip zz 2.65
+--- turn alone
+  F328 one rate for all chips: raw, jobs 121 chi2/dof 5.2 (FAIL) | max/min of |median| 51.5 
+  F328 one rate for all chips: per reader, jobs 121 chi2/dof 4.8 (FAIL) | max/min of |median| 43.6 
+  F328 one rate for all chips: raw, jobs 118 chi2/dof 5.3 (FAIL) | max/min of |median| 51.5 
+  F328 one rate for all chips: per reader, jobs 118 chi2/dof 4.9 (FAIL) | max/min of |median| 43.6 
+  F328 inside each chip: chi2/dof 0.2 to 1.1
+  F328 chip medians per reader: {'aachen': 0.416, 'boston': 0.783, 'fez': 1.4, 'kingston': 2.12, 'marrakesh': 2.3, 'phoenix': 8.07, 'pittsburgh': 1.01} largest over smallest 19.4
+  F331 matched layout cells: 8, chi2/dof 7.9 to 105.0, under 2 in 0 | spread in the 4 seven-chip cells 7.5 to 65.8
+  F331 pulse length: rate/tau chip spread 23.6 | rate*tau chip spread 13.3 | without it 17.7
+  F335 chip level: n=6 chips, Spearman +0.60, exact permutation P 0.242
+  F335 inside each chip: boston -0.19 s1[-0.26, -0.13] CANNOT_TELL STRADDLES_EDGE; fez -0.13 s1[-0.19, -0.01] CANNOT_TELL STRADDLES_EDGE; kingston +0.08 s1[-0.1, 0.21] CANNOT_TELL TOO_WIDE; marrakesh -0.01 s1[-0.13, 0.05] CONSISTENT inside +-0.15; phoenix +0.06 s1[0.0, 0.11] CONSISTENT inside +-0.15; pittsburgh +0.08 s1[-0.0, 0.13] CONSISTENT inside +-0.15
+  F335 six-chip spread 10.30, divided by the chip zz 2.77, exact permutation P 0.044
+  F335 without phoenix (its zz is 4 to 7 times the others): five-chip spread 2.93, divided by the chip zz 2.77
+
+== ownclock
+40 reads in 16 sets, 7 chips
+  marrakesh d1 310     runs 311 312 313 T/W 1.445 | T/O 1.509 | W/O 1.044
+  marrakesh d2 690     runs 691 692 693 T/W 1.679 | T/O 1.710 | W/O 1.019
+  kingston d1 330      runs 331 332 333 T/W 1.573 | T/O 1.677 | W/O 1.066
+  kingston d2 660      runs 661         T/W 1.572 | T/O 1.732 | W/O 1.102
+  pittsburgh d1 350    runs 351 352 353 T/W 1.316 | T/O 1.360 | W/O 1.032
+  pittsburgh 510       runs 511         T/W 1.289 | T/O 1.355 | W/O 1.052
+  pittsburgh 520       runs 521         T/W 1.096 | T/O 1.136 | W/O 1.036
+  fez d1 410           runs 411 412 413 T/W 1.565 | T/O 1.600 | W/O 1.023
+  fez d2 670           runs 671         T/W 1.784 | T/O 1.870 | W/O 1.048
+  boston d1 430        runs 431 432 433 T/W 1.227 | T/O 1.333 | W/O 1.087
+  boston d2 700        runs 701 702 703 T/W 1.305 | T/O 1.427 | W/O 1.094
+  phoenix 540          runs 541 542 543 T/W 1.280 | T/O 1.323 | W/O 1.034
+  phoenix 580          runs 581 582 583 T/W 1.347 | T/O 1.416 | W/O 1.052
+  aachen 800           runs 801 802 803 T/W 1.206 | T/O 1.351 | W/O 1.119
+  pittsburgh seedB 900 runs 901 902 903 T/W 1.230 | T/O 1.336 | W/O 1.087
+  marrakesh seedB 910  runs 911 912 913 T/W 1.536 | T/O 1.669 | W/O 1.086
+T/W, crossed: chips {'aachen': 1.206, 'boston': 1.266, 'fez': 1.674, 'kingston': 1.573, 'marrakesh': 1.553, 'phoenix': 1.313, 'pittsburgh': 1.233}
+   F273, five heavy-hex chips: clean gap +0.288 | F286(b), by read (31): mean gap 0.315, as large in 1 of 10 ways to pick two chips, clean gap +0.027 | F396, seven chips: four against three, clean gap +0.240
+T/O, one state: chips {'aachen': 1.351, 'boston': 1.38, 'fez': 1.735, 'kingston': 1.705, 'marrakesh': 1.63, 'phoenix': 1.37, 'pittsburgh': 1.296}
+   F273, five heavy-hex chips: clean gap +0.249 | F286(b), by read (31): mean gap 0.306, as large in 1 of 10 ways to pick two chips, clean gap -0.031 | F396, seven chips: four against three, clean gap +0.249
+W/O, one state: chips {'aachen': 1.119, 'boston': 1.091, 'fez': 1.036, 'kingston': 1.084, 'marrakesh': 1.05, 'phoenix': 1.043, 'pittsburgh': 1.052}
+   F273, five heavy-hex chips: clean gap -0.055 | F286(b), by read (31): mean gap -0.020, as large in 9 of 10 ways to pick two chips, clean gap -0.099 | F396, seven chips: four against three, clean gap -0.084
+chip ranks: T/W with T/O +0.93, T/W with W/O -0.68, T/O with W/O -0.43 | spread between chips, sd of ln: T/W 0.135, T/O 0.123, W/O 0.029
+
+== polar
+known answer: overlap of the two detectors -0.891 (published: about -0.89)
+angle off the flip from place on the sky and tilt alone, weighted by the volume each is heard in: 5/25/50/75/95% -30 -12 -0 +11 +30 deg | within 30 deg 0.90, within 45 deg 0.97
+the wave turned over whole at the source moves the angle by at most 0e+00 deg
+the wave's turn direction reversed at the source moves it by 25/50/75/95% 11 23 37 80 deg | by over 40 deg in 0.22
+
+== place
+Hanford after Livingston +3.2662 ms | known answer: Livingston after Virgo +21.9 ms (published: about 22)
+how well each hears this place, 1 is the best place: H 0.89, L 0.75, V 0.30
+tilt 19 to 25 deg: angle off the flip +15.0 to +15.1 for one turn direction, -15.1 to -15.0 for the other, over every polarization angle
+tilt 14 to 28 deg: angle off the flip +14.9 to +15.2 for one turn direction, -15.2 to -14.9 for the other, over every polarization angle
+tilt 70 to 80 deg (not this event, for comparison): angle off the flip +5.1 to +42.7 for one turn direction, -42.7 to -5.1 for the other, over every polarization angle
+holding the angle at the flip when it is 15 deg off moves the delay by 0.16, 0.19, 0.29 ms, for weights flat, 1/f and 1/f^2 over 30 to 400 Hz
+
+== count
+what it is                       pitch over width | beats before it fades | beats per energy fade | energy held over energy lost in one beat
+merger ring, raw center 0.94     2.95 | 0.94 | 0.47 | 1.14 | the last two differ by x2.42
+flicker, pitch over width 2      2.00 | 0.64 | 0.32 | 1.05 | the last two differ by x3.28
+flicker, pitch over width 10     10.00 | 3.18 | 1.59 | 2.14 | the last two differ by x1.35
+a lit qubit losing 0.05 a pulse: pulses before it fades 19.5, held over lost in one pulse 20.0
+F520: middle gap, Livingston over Hanford x1.46 | loudest merger GW250114, one ring read twice: up to x2.27 one way and x2.61 the other
+  mergers like those 28 for a 1.5 split seen 80% of the time: about 72 past the 95% band, 107 past the 99% band (from the printed bands, taken as normal)
+
+== readers
+F520, two readers of the same mergers: first reader 28 mergers in both detectors, second 16, in both lists 14
+  Hanford over Livingston, same direction in both readers: 8 of 14 | rank correlation +0.20, shuffled at or above it 0.24 | middle gap x0.89 with the first reader, x1.00 with the second (Hanford over Livingston, the same 14)
+  GW230914_111401: first reader H 4.56 L 1.22 | second reader H 0.90 L 1.66
+  GW231226_101520: first reader H 0.89 L 1.28 | second reader H 5.46 L 1.52
+  the pair count itself, 30 mergers: first reader 1.04, second 1.47, middle ratio x1.52, within 1.5 times of each other in 0.43 | on the dial 1/(2 pi x): 0.153 and 0.108
+  planted rings of 0.6 to 2.2 cycles, one detector, first reader: read over true, middle x0.98, two thirds of them x0.62 to x1.46 (n 4917)
+  planted rings of 0.6 to 2.2 cycles, one detector, second reader: read over true, middle x1.02, two thirds of them x0.85 to x1.26 (n 4980)
+  middle ratio of 30 independent planted pairs, quieter half of each bank: 95 in 100 between x0.79 and x1.49; at or above the x1.52 seen: 391 of 20000
+  mergers printed one by one: the second reader counts more on 12 of 16
+
+== carried
+marrakesh, the carried 1's best clock against that qubit's own T1 (28 Sep record): shorter on 23 of 27, a fair coin gives that many or more in 0.0002 | middle ratio 0.49
+  only the 10 with 40 or more carried events: shorter on 7, middle ratio 0.56
+  first pulse, qubits whose FRESH 1 lands at the |1> place (0.95 or more) while the carried one lands at least 0.05 short of it: 4 of 7: q60 0.75 against 1.03 (23 events), q118 0.92 against 0.99 (18 events), q80 0.74 against 0.98 (13 events), q106 0.86 against 1.00 (12 events)
+
+== dips
+dips with radio beside them 54 | full length 34, of those RXTE 27 | cut short 20 | full lengths 72 to 1975 s, under 200 s: 5
+
+== lit12
+stretch: 1 keeps its own count, 0 keeps our microseconds
+  fez           N=4 readout cut to x0.807 of its length | stretch +0.11 [-2.29, +2.88] interval not proven | leaves out 1: False, leaves out 0: False
+  fez           N=8 readout cut to x0.807 of its length | stretch +0.09 [-1.86, +1.37] interval not proven | leaves out 1: False, leaves out 0: False
+  fez r2        N=4 readout cut to x0.807 of its length | stretch -0.50 [-2.60, +1.80] interval not proven | leaves out 1: False, leaves out 0: False
+  fez r2        N=8 readout cut to x0.807 of its length | stretch -0.47 [-2.21, +1.40] interval not proven | leaves out 1: False, leaves out 0: False
+  kingston      N=4 readout cut to x0.633 of its length | stretch -0.04 [-0.88, +1.40] interval not proven | leaves out 1: False, leaves out 0: False
+  kingston      N=8 readout cut to x0.633 of its length | stretch -0.16 [-1.21, +0.91] interval not proven | leaves out 1: True, leaves out 0: False
+  kingston rep  N=4 readout cut to x0.633 of its length | stretch +0.31 [-0.83, +1.18] interval not proven | leaves out 1: False, leaves out 0: False
+  kingston rep  N=8 readout cut to x0.633 of its length | stretch -0.30 [-1.31, +0.66] interval not proven | leaves out 1: True, leaves out 0: False
+  kingston r2   N=4 readout cut to x0.633 of its length | stretch +0.22 [-0.57, +1.21] interval not proven | leaves out 1: False, leaves out 0: False
+  kingston r2   N=8 readout cut to x0.633 of its length | stretch +0.32 [-0.57, +0.95] interval not proven | leaves out 1: True, leaves out 0: False
+  marrakesh     N=4 readout cut to x0.702 of its length | stretch -0.22 [-2.32, +1.43] interval not proven | leaves out 1: False, leaves out 0: False
+  marrakesh     N=8 readout cut to x0.702 of its length | stretch +0.17 [-1.97, +1.67] interval not proven | leaves out 1: False, leaves out 0: False
+six runs, weighted by their widths: +0.04 +- 0.35, chi2/dof about it 0.24 | by processor: fez -0.21 +- 1.02, kingston +0.10 +- 0.39, marrakesh -0.16 +- 1.30 (1.96 widths, intervals not proven)
+
+== ringnull
+second mergers, cycles per fade over like controls, against groups matched in pitch and strength
+  before10  nearest 20: n 13 x0.78, 9 below, matched groups as low 0.0697, as high 0.9304 | nearest 40: matched groups as low 0.0680, as high 0.9320
+  before5   nearest 20: n 13 x0.66, 10 below, matched groups as low 0.0073, as high 0.9928 | nearest 40: matched groups as low 0.0043, as high 0.9957
+  before0   nearest 20: n 13 x1.39, 5 below, matched groups as low 0.9685, as high 0.0315 | nearest 40: matched groups as low 0.9478, as high 0.0522
+  after0    nearest 20: n 13 x1.21, 5 below, matched groups as low 0.8208, as high 0.1792 | nearest 40: matched groups as low 0.8000, as high 0.2000
+  after5    nearest 20: n 13 x1.09, 6 below, matched groups as low 0.6898, as high 0.3101 | nearest 40: matched groups as low 0.7115, as high 0.2885
+  after10   nearest 20: n 13 x0.82, 9 below, matched groups as low 0.1202, as high 0.8798 | nearest 40: matched groups as low 0.1938, as high 0.8062
+  before5, leaving one out: as low 0.0028 (without GW170817A) to 0.0350 (without GW191109_010717)
+  before5, the nine the sealed read did not use: n 9 x0.75, 7 below, matched groups as low 0.0998, as high 0.9002
+  before5, the sealed read's four: n 4 x0.50, 3 below, matched groups as low 0.0050, as high 0.9950
+  before5, without the four lowest-pitched: n 9 x0.73, 6 below, matched groups as low 0.0653, as high 0.9347
+  all nine readings of the group (six windows, three after over before): before10 x0.78, before5 x0.66, before0 x1.39, after0 x1.21, after5 x1.09, after10 x0.82, after/before 0 x0.94, after/before 5 x1.64, after/before 10 x1.27 | a random control group has one as far out as the farthest 0.16 of the time
+
+== arms
+half-power pitch over the first check's sealed line, published pitches 0.05 to 1.5 Hz: rising x1.01 (28 pointings) | neither x0.92 (5 pointings) | falling x0.77 (3 pointings)
+  held-out half behind the second gate: 14 rising, 2 neither, 1 falling
+  at the same published pitch the falling pointings read x0.64 of the rising ones; x0.62 to x0.67 with any one of the falling left out (interval not proven)
+radio at the same pitch, plain lines, falling over rising, as filed: x0.30 (26 rising, 13 falling days share the range) | radio goes with the pitch 0.60, with the light 0.95
+radio at the same pitch, plain lines, falling over rising, falling days moved up by that step: x0.18 (24 rising, 11 falling days share the range) | radio goes with the pitch 0.37, with the light 0.95
+light at the same pitch, falling over rising: x0.087. What that light alone makes of the radio, by where the slope comes from (seen: x0.30 by plain lines, x0.36 by the first check):
+  AH33's 84 days, rise and fall together (as filed)  slope 0.573 -> x0.25, seen over that x1.2
+  AH33's 30 rising days                              slope 0.653 -> x0.20 (x0.19 to x0.25 with any one outburst left out), seen over that x1.5
+  the 26 rising days read here                       slope 0.818 -> x0.14 (x0.12 to x0.18 with any one outburst left out), seen over that x2.2
+falling days against the 26 rising days' own light line carried down: middle x2.01, 19 of 19 above it; falling days inside the rising days' light: 7 of 19
+
+== f522
+THE VOTE: a day -0.60 (0.025, 14 days) | a dip -0.65 (22 dips) | one dip drawn a day -0.64, -0.68 to -0.59 | a season, a gap over 100 days starting a new one, -0.60 (0.100, 9 seasons), without the short-dip season -0.43 | without the biggest season (5 days, MJD 51863 to 51954) -0.60 (0.095), inside it -0.60
+INSIDE ONE DAY, dips over 200 s: the deeper dip threw more in 3 pairs, less in 6 | 50381 2.90 threw 73, 2.92 threw 66 | 50698 2.91 threw 58, 3.13 threw 58, 3.26 threw 63 | 50751 2.67 threw 92, 2.97 threw 75 | 51863 1.98 threw 96, 2.11 threw 101 | 51870 1.96 threw 99, 2.14 threw 102, 2.21 threw 104 | 51954 2.70 threw 79, 2.97 threw 77
+THE RADIO UNDER THE FLARE, the paper's index 1: 6 dips over 200 s on 3 days, bottom 2.51 a second, throw 78 mJy
+THE RADIO UNDER THE FLARE, the paper's index 2: 6 dips over 200 s on 5 days, bottom 2.63 a second, throw 78 mJy
+THE RADIO UNDER THE FLARE, the paper's index 3: 9 dips over 200 s on 6 days, bottom 2.51 a second, throw 108 mJy
+   14 days: throw against the index +0.72 (0.005), index against the bottom -0.22 | the bottom with the index held fixed -0.65 (0.011)
+   without the short-dip day: throw against the index +0.69 (0.011), index against the bottom -0.08 | the bottom with the index held fixed -0.62 (0.025)
+   days of index 3 (6) and the rest (8) ranked apart: -0.49 and -0.67, together -0.59, shuffled inside each as strong 0.037
+NOISE ON THE THROWS, 10, 20 and 50% by index: -0.51 in the middle, -0.83 to -0.18
+A THIRD THING HELD FIXED, what the bottom keeps, 14 days: date -0.62 (0.024) | light outside the dips -0.49 (0.078) | lowest light -0.54 (0.049) | light before the spike -0.62 (0.025) | height of the spike -0.63 (0.021) | top band over bottom band -0.67 (0.011) | seconds -0.56 (0.037)
+A THIRD THING HELD FIXED, what the bottom keeps, without the short-dip day: date -0.51 (0.076) | light outside the dips -0.41 (0.167) | lowest light -0.38 (0.214) | light before the spike -0.45 (0.124) | height of the spike -0.55 (0.055) | top band over bottom band -0.58 (0.042) | seconds -0.51 (0.079)
+IN ITS OWN TERMS, against the throw, 14 days: lowest over end pitch -0.58 (0.035) | lowest over mean pitch -0.56 (0.040) | end less lowest +0.15 (0.617) | share of its beats left out +0.39 (0.170) | beats left out below 5.5 a second +0.42 (0.136)
+IN ITS OWN TERMS, against the throw, without the short-dip day: lowest over end pitch -0.47 (0.108) | lowest over mean pitch -0.45 (0.129) | end less lowest -0.07 (0.839) | share of its beats left out +0.24 (0.424) | beats left out below 5.5 a second +0.27 (0.362)
+IN ITS OWN TERMS, against the throw, index 1 and 2: lowest over end pitch -0.63 (0.075) | lowest over mean pitch -0.65 (0.066) | end less lowest -0.17 (0.678) | share of its beats left out +0.45 (0.226) | beats left out below 5.5 a second +0.92 (0.001)
+IN ITS OWN TERMS, against the throw, index 1 and 2, without the short-dip day: lowest over end pitch -0.48 (0.244) | lowest over mean pitch -0.50 (0.216) | end less lowest -0.67 (0.080) | share of its beats left out +0.21 (0.619) | beats left out below 5.5 a second +0.88 (0.007)
+CAN A SHORT DIP SINK LOW? dip 38 ended after 72 s at 5.66 a second; 39 long dips had sunk to 6.11 by then, middle half 5.35 to 6.55
+CAN A SHORT DIP SINK LOW? dip 39 ended after 82 s at 5.47 a second; 39 long dips had sunk to 5.84 by then, middle half 5.08 to 6.39
+CAN A SHORT DIP SINK LOW? dip 37 ended after 140 s at 4.76 a second; 39 long dips had sunk to 4.32 by then, middle half 3.78 to 4.90
+   the long dips reached their own bottom 263 s after the start in the middle, 173 s at the soonest
+THE ZERO, all 26, the two with no throw put in at zero: 173 -31.3 x pitch, zero at 5.54; it says 24, 2, -4 mJy for that day's bottoms 4.76, 5.47, 5.66 (seen 9, under 3, under 3)
+THE ZERO, without those two: 182 -34.7 x pitch, zero at 5.24; it says 17, -8, -14 mJy for that day's bottoms 4.76, 5.47, 5.66 (seen 9, under 3, under 3)
+THE ZERO, without that whole day: 163 -27.4 x pitch, zero at 5.97; it says 33, 14, 8 mJy for that day's bottoms 4.76, 5.47, 5.66 (seen 9, under 3, under 3)
+THE ZERO, that day out, index 1 and 2: 155 -28.6 x pitch, zero at 5.41; it says 19, -2, -7 mJy for that day's bottoms 4.76, 5.47, 5.66 (seen 9, under 3, under 3)
+THE ZERO, that day out, index 3: 156 -18.2 x pitch, zero at 8.58; it says 69, 57, 53 mJy for that day's bottoms 4.76, 5.47, 5.66 (seen 9, under 3, under 3)
+   the long dips alone at 5.5 a second, days redrawn: 10 mJy, -92 to 86 (interval not proven) | the paper's form in seconds, mJy at 72, 82, 140 s: zero free (zero 483 s, rise 68 s) 0.0, 0.0, 0.0 | zero 140 s or less (zero 129 s, rise 227 s) 0.0, 0.0, 4.7 | the paper's cleanest (zero 50 s, rise 490 s) 4.8, 6.9, 18.4
+A DAY NOT SEEN, one vote a day, straight lines, 14 days: missed by 32.5 mJy with nothing, 21.3 with the bottom, 27.3 with the index, 15.7 with both
+A DAY NOT SEEN, one vote a day, straight lines, without the short-dip day: missed by 23.9 mJy with nothing, 24.4 with the bottom, 20.8 with the index, 18.4 with both
+
+== f522count
+lowest pitch against throw height, every full dip: 0.0255
+   the watch's own columns                             13 readings: one that unlikely turns up in 0.17 of shuffled days
+   every column                                        34 readings: one that unlikely turns up in 0.33 of shuffled days
+   every column, three measures of the throw          102 readings: one that unlikely turns up in 0.62 of shuffled days
+   every column, three measures, four sets of dips    408 readings: one that unlikely turns up in 0.95 of shuffled days
+
+== f522end
+28 whole dips, 16 pointing groups | just before the spike: pitch x1.11, light x1.26; the pitch goes as the light to the 0.61 power across the dips, so that light is a pitch spread of x1.15
+   dips over 200 s, spread of the pitch at one distance from the spike: 15 s x1.11, 30 s x1.10, 60 s x1.14, 100 s x1.11, 150 s x1.12, 200 s x1.14 | from the start: 15 s x1.11, 30 s x1.12, 60 s x1.11, 100 s x1.14
+THE SCALE: the paper's flare shape tops out at 0.653 of the height it prints (S_max), so on a flare's own top the line is 114 - 20.8 x pitch and their 2 mJy limit is 3.1 on the printed scale; its area is 0.52 x S_max x t0, as their own areas say (middle 0.52, middle half 0.52 to 0.52, all 32 flares; 0.79 if S_max were the top)
+CLASS THETA, MJD 50706 (astro-ph/0112044: dips 450 to 750 s, under 3 min apart, radio 5 to 30 mJy): one flare a dip, 780 s apart, t0 1160 s, is 7 to 39 mJy each; the seconds form at 450 and 750 s says zero free 0 and 93 | zero 140 s or less 72 and 89 | the paper's cleanest 61 and 83; the line needs bottoms at 4.3 to 5.3 a second
+CLASS ALPHA, bottoms 2.7, 2.7, 3.1 a second (astro-ph/0510061, table 4): the line says 76 to 89 mJy printed scale, 50 to 58 at the flare's own top; in print: infrared about 30 mJy after each, against 60 to 200 after their group 1 beta dips at 2.2 to 2.4 and about 30 after one beta dip at 2.2 for 60 s; radio moving between 10 and 30, 10 and 50, 5 and 35 mJy on MJD 50576, 50596, 50597
+
+== f522read
+as filed                 bottoms x1.00 to x1.00 of the filed ones | rank -0.60, without the short-dip day -0.50 | the two with no throw 5.47, 5.66
+jumps of 1.5% a second   bottoms x0.95 to x1.01 of the filed ones | rank -0.62, without the short-dip day -0.52 | the two with no throw 5.48, 5.53
+jumps of 6%              bottoms x0.98 to x1.02 of the filed ones | rank -0.62, without the short-dip day -0.52 | the two with no throw 5.53, 5.66
+floor at 1.1 a second    bottoms x1.00 to x1.00 of the filed ones | rank -0.62, without the short-dip day -0.52 | the two with no throw 5.47, 5.68
+windows of 8 s           bottoms x0.94 to x1.01 of the filed ones | rank -0.62, without the short-dip day -0.53 | the two with no throw 5.48, 5.48
+averaged over 31 s       bottoms x1.00 to x1.03 of the filed ones | rank -0.62, without the short-dip day -0.52 | the two with no throw 5.59, 5.77
+averaged over 5 s        bottoms x0.96 to x1.00 of the filed ones | rank -0.62, without the short-dip day -0.52 | the two with no throw 5.39, 5.50
+at the bottom the beat stands over its surroundings by 3 in 77% to 100% of the seconds, 24 dips
+
+== whicht1
+T1 after the run on file for 69 of 72 kept qubits, stamped ['2026-09-29 02:45']; the page and the chip map agree on the record before (largest gap 0.00 us)
+one record to the next: x1.06 in the middle, middle half x0.88 to x1.35, more than a factor 1.5 on 20
+q22: carry clock 97 us | T1 90 before, 190 after | clock over T1 1.08, 0.51
+q24: carry clock 64 us | T1 71 before, 182 after | clock over T1 0.90, 0.35
+T1 before the run (the page): clock over T1 0.43 in the middle [0.35, 0.53] (interval not proven), shorter on 23 of 24 | across gaps, blind to a loss at each shot: 0.59, share shorter 0.75, 16 readable
+   below the best rule, the 24                 (24): its own T1 -167.0 | half of T1 -70.1 | c x T1 -48.4 at 0.62 | one clock for all -23.8 at 95 us | T1 and one drain for all, by the microsecond 0.0 at 232 us | T1 and a loss at every shot -1.8 at 0.18 | a loss at every shot only -51.2 at 0.41
+   below the best rule, without q22, q24       (22): its own T1 -196.5 | half of T1 -0.2 | c x T1 0.0 at 0.49 | one clock for all -43.8 at 98 us | T1 and one drain for all, by the microsecond -2.3 at 201 us | T1 and a loss at every shot -1.6 at 0.21 | a loss at every shot only -56.0 at 0.40
+   below the best rule, without the 5 busiest  (19): its own T1 -131.6 | half of T1 -10.5 | c x T1 0.0 at 0.40 | one clock for all -34.0 at 82 us | T1 and one drain for all, by the microsecond -10.9 at 146 us | T1 and a loss at every shot -5.9 at 0.29 | a loss at every shot only -31.9 at 0.45
+   below the best rule, all 72                 (72): its own T1 -182.9 | half of T1 -81.7 | c x T1 -59.2 at 0.62 | one clock for all -3.8 at 91 us | T1 and one drain for all, by the microsecond 0.0 at 224 us | T1 and a loss at every shot -3.4 at 0.19 | a loss at every shot only -35.1 at 0.41
+T1 after the run: clock over T1 0.41 in the middle [0.35, 0.51] (interval not proven), shorter on 22 of 23 | across gaps, blind to a loss at each shot: 0.58, share shorter 0.88, 16 readable
+   below the best rule, the 24                 (23): its own T1 -284.2 | half of T1 -0.8 | c x T1 -0.0 at 0.49 | one clock for all -44.1 at 95 us | T1 and one drain for all, by the microsecond -0.5 at 194 us | T1 and a loss at every shot 0.0 at 0.22 | a loss at every shot only -71.3 at 0.40
+   below the best rule, without q22, q24       (21): its own T1 -185.6 | half of T1 -6.4 | c x T1 -6.5 at 0.51 | one clock for all -46.7 at 98 us | T1 and one drain for all, by the microsecond -4.3 at 201 us | T1 and a loss at every shot 0.0 at 0.21 | a loss at every shot only -59.1 at 0.38
+   below the best rule, without the 5 busiest  (18): its own T1 -96.9 | half of T1 -14.3 | c x T1 -12.6 at 0.45 | one clock for all -32.7 at 85 us | T1 and one drain for all, by the microsecond -7.8 at 168 us | T1 and a loss at every shot 0.0 at 0.26 | a loss at every shot only -31.0 at 0.45
+   below the best rule, all 72                 (69): its own T1 -299.3 | half of T1 -8.3 | c x T1 -7.8 at 0.49 | one clock for all -24.9 at 95 us | T1 and one drain for all, by the microsecond 0.0 at 187 us | T1 and a loss at every shot -1.5 at 0.22 | a loss at every shot only -55.9 at 0.41
+T1 middle of the two: clock over T1 0.44 in the middle [0.38, 0.53] (interval not proven), shorter on 22 of 23 | across gaps, blind to a loss at each shot: 0.55, share shorter 0.88, 16 readable
+   below the best rule, the 24                 (23): its own T1 -207.4 | half of T1 -11.5 | c x T1 -5.9 at 0.55 | one clock for all -50.5 at 95 us | T1 and one drain for all, by the microsecond -0.0 at 216 us | T1 and a loss at every shot 0.0 at 0.20 | a loss at every shot only -77.7 at 0.40
+   below the best rule, without q22, q24       (21): its own T1 -186.9 | half of T1 0.0 | c x T1 -0.1 at 0.49 | one clock for all -51.4 at 98 us | T1 and one drain for all, by the microsecond -5.9 at 209 us | T1 and a loss at every shot -3.3 at 0.21 | a loss at every shot only -63.7 at 0.38
+   below the best rule, without the 5 busiest  (18): its own T1 -104.4 | half of T1 -4.0 | c x T1 0.0 at 0.44 | one clock for all -34.5 at 85 us | T1 and one drain for all, by the microsecond -7.8 at 162 us | T1 and a loss at every shot -1.3 at 0.27 | a loss at every shot only -32.8 at 0.45
+   below the best rule, all 72                 (69): its own T1 -222.9 | half of T1 -19.9 | c x T1 -14.0 at 0.55 | one clock for all -31.8 at 95 us | T1 and one drain for all, by the microsecond 0.0 at 209 us | T1 and a loss at every shot -1.7 at 0.20 | a loss at every shot only -62.8 at 0.41
+
+== testa
+T1 before the run (the page)  all kept                         n 72 | own clock 0.61 of T1, one clock 93 us, own less one  -55.9 | T1 shuffled across qubits does as well 0.1199, second seed 0.1274
+T1 before the run (the page)  without the 10 that read 1 most  n 62 | own clock 0.42 of T1, one clock 81 us, own less one   +8.1 | T1 shuffled across qubits does as well 0.0480, second seed 0.0460
+T1 before the run (the page)  the busiest 24                   n 24 | own clock 0.61 of T1, one clock 93 us, own less one  -24.8 | T1 shuffled across qubits does as well 0.1149, second seed 0.1079
+T1 before the run (the page)  those without q22, q24           n 22 | own clock 0.49 of T1, one clock 97 us, own less one  +43.6 | T1 shuffled across qubits does as well 0.0025, second seed 0.0040
+T1 after the run              all kept                         n 69 | own clock 0.49 of T1, one clock 93 us, own less one  +16.7 | T1 shuffled across qubits does as well 0.0030, second seed 0.0035
+T1 after the run              without the 10 that read 1 most  n 59 | own clock 0.47 of T1, one clock 84 us, own less one   +1.5 | T1 shuffled across qubits does as well 0.0610, second seed 0.0555
+T1 after the run              the busiest 24                   n 23 | own clock 0.49 of T1, one clock 97 us, own less one  +44.0 | T1 shuffled across qubits does as well 0.0020, second seed 0.0005
+T1 after the run              those without q22, q24           n 21 | own clock 0.49 of T1, one clock 97 us, own less one  +40.3 | T1 shuffled across qubits does as well 0.0020, second seed 0.0040
+T1 middle of the two          all kept                         n 69 | own clock 0.55 of T1, one clock 93 us, own less one  +17.4 | T1 shuffled across qubits does as well 0.0065, second seed 0.0045
+T1 middle of the two          without the 10 that read 1 most  n 59 | own clock 0.45 of T1, one clock 84 us, own less one  +14.8 | T1 shuffled across qubits does as well 0.0230, second seed 0.0200
+T1 middle of the two          the busiest 24                   n 23 | own clock 0.55 of T1, one clock 97 us, own less one  +44.5 | T1 shuffled across qubits does as well 0.0030, second seed 0.0010
+T1 middle of the two          those without q22, q24           n 21 | own clock 0.50 of T1, one clock 97 us, own less one  +51.3 | T1 shuffled across qubits does as well 0.0010, second seed 0.0005
+
+== t1plants
+half of T1 less each rival, 150 worlds a truth, middle [middle 95% of worlds]; data: one clock for all 43 | T1 and one drain for all, by the microsecond -0 | T1 and a loss at every shot -1
+   truth half of T1                                   one clock for all 56 [-5, 121] | T1 and one drain for all, by the microsecond -0 [-35, 28] | T1 and a loss at every shot 7 [-32, 40] | clock across gaps 0.50 [0.39, 0.71]
+   truth one clock for all                            one clock for all -108 [-238, -35] | T1 and one drain for all, by the microsecond -79 [-158, -37] | T1 and a loss at every shot -69 [-153, -27] | clock across gaps 0.52 [0.39, 0.70]
+   truth T1 and one drain for all, by the microsecond one clock for all -8 [-87, 54] | T1 and one drain for all, by the microsecond -31 [-81, -0] | T1 and a loss at every shot -21 [-71, 15] | clock across gaps 0.52 [0.41, 0.64]
+   truth T1 and a loss at every shot                  one clock for all -4 [-84, 49] | T1 and one drain for all, by the microsecond -25 [-75, -1] | T1 and a loss at every shot -36 [-91, -5] | clock across gaps 0.88 [0.63, 1.30]
+
+== starts
+Clock's reader, start moved from 1 to 4 ms after the loudest instant, 34 mergers: pitch x1.03 [x1.01, x1.06], up in 26 | fade x0.80 [x0.73, x0.91] | count x0.81 [x0.75, x0.95], by more than 1.5 either way in 12, by 2 in 7 (intervals not proven)
+Clock's reader, start moved from 1 to 7 ms after the loudest instant, 18 mergers: pitch x1.08 [x1.03, x1.11], up in 15 | fade x0.71 [x0.61, x0.90] | count x0.77 [x0.66, x0.95], by more than 1.5 either way in 6, by 2 in 1 (intervals not proven)
+Clock's reader, start moved from 4 to 7 ms after the loudest instant, 18 mergers: pitch x1.03 [x0.99, x1.04], up in 13 | fade x0.80 [x0.70, x0.96] | count x0.79 [x0.72, x0.98], by more than 1.5 either way in 5, by 2 in 1 (intervals not proven)
+   the same 34 at 1 ms: log fade on log pitch -0.82 (Theil -0.90), count 1.11 in the middle
+   the same 34 at 4 ms: log fade on log pitch -0.86 (Theil -1.04), count 1.06 in the middle
+   4 ms is 0.30 to 1.37 of a ring's own cycles, 0.53 in the middle
+check_l's reader, start moved from 0 to 5 ms, 94 mergers: pitch x1.10 [x1.06, x1.13] (interval not proven), up by a tenth or more in 47, down in 2
+check_l's reader, start moved from 5 to 10 ms, 51 mergers: pitch x1.03 [x1.00, x1.05] (interval not proven), up by a tenth or more in 15, down in 1
+
+== f522days
+rules fixed on F522 (26 dips, 15 days, one vote a day): pitch 174.7 - 31.88 x pitch | seconds, height x (1 - exp(-(s - zero) / rise)): zero free: height 94.4, zero 482.8 s, rise 67.8 s, zero 140 s or less: height 95.5, zero 128.5 s, rise 227.5 s, the paper's cleanest: height 109.8, zero 50.0 s, rise 490.0 s | beats left out below 5.5 a second 97 x (1 - exp(-b / 388)) | pitch with the 100 s floor of astro-ph/0112044
+swing and level in mJy, the seen seconds laid end to end, one flare a dip at its real time (50371: only dips inside the radio hours)
+50371 \nu              in print Weak (2.8 pm 0.3 mJy)                          | lowest pitch: swing 0 level 0 | seconds, zero free: swing 0 level 0 | seconds, zero 140 s or less: swing 6 level 1 | seconds, the paper's cleanest: swing 41 level 13 | beats left out: swing 0 level 0 | pitch, dips over 100 s: swing 0 level 0 | 38 dips, 50 to 152 s, bottoms 6.27 to 7.63, light outside 3232
+50381 \nu              in print Oscillations (P sim 17 min, Delta S sim 60 mJy | lowest pitch: swing 67 level 26 | seconds, zero free: swing 61 level 24 | seconds, zero 140 s or less: swing 64 level 28 | seconds, the paper's cleanest: swing 70 level 34 | beats left out: swing 66 level 27 | pitch, dips over 100 s: swing 67 level 26 | 11 dips, 64 to 1958 s, bottoms 2.88 to 8.80, light outside 4170
+50576 \alpha           in print Slow modulation 10--30 mJy                     | lowest pitch: swing 72 level 38 | seconds, zero free: swing 67 level 36 | seconds, zero 140 s or less: swing 77 level 52 | seconds, the paper's cleanest: swing 78 level 54 | beats left out: swing 77 level 43 | pitch, dips over 100 s: swing 72 level 38 | 12 dips, 76 to 1944 s, bottoms 2.81 to 7.47, light outside 2076
+50596 \chi_4, \alpha   in print Slow modulation 10--50 mJy                     | lowest pitch: swing 53 level 29 | seconds, zero free: swing 56 level 33 | seconds, zero 140 s or less: swing 56 level 34 | seconds, the paper's cleanest: swing 65 level 40 | beats left out: swing 56 level 36 | pitch, dips over 100 s: swing 53 level 29 | 6 dips, 56 to 1368 s, bottoms 2.76 to 7.91, light outside 2504
+50698 \beta            in print Erratic oscillations (P sim 40, Delta S sim 70 | lowest pitch: swing 57 level 11 | seconds, zero free: swing 50 level 9 | seconds, zero 140 s or less: swing 57 level 11 | seconds, the paper's cleanest: swing 50 level 12 | beats left out: swing 52 level 10 | pitch, dips over 100 s: swing 57 level 11 | 10 dips, 64 to 579 s, bottoms 2.91 to 10.06, light outside 3665
+50706 \theta           in print Weakly variable 5--30 mJy                      | lowest pitch: swing 35 level 13 | seconds, zero free: swing 70 level 24 | seconds, zero 140 s or less: swing 78 level 33 | seconds, the paper's cleanest: swing 69 level 30 | beats left out: swing 34 level 10 | pitch, dips over 100 s: swing 35 level 13 | 23 dips, 94 to 1021 s, bottoms 4.11 to 7.65, light outside 4358
+50707 \theta           in print Weak decay 15 rightarrow 5 mJy                 | lowest pitch: swing 22 level 4 | seconds, zero free: swing 69 level 13 | seconds, zero 140 s or less: swing 69 level 18 | seconds, the paper's cleanest: swing 62 level 16 | beats left out: swing 18 level 3 | pitch, dips over 100 s: swing 22 level 4 | 7 dips, 443 to 647 s, bottoms 4.59 to 5.10, light outside 4084
+50751 \beta            in print Oscillations (P sim 22,  Delta S sim 90 mJy)   | lowest pitch: swing 56 level 38 | seconds, zero free: swing 52 level 34 | seconds, zero 140 s or less: swing 51 level 38 | seconds, the paper's cleanest: swing 48 level 35 | beats left out: swing 54 level 38 | pitch, dips over 100 s: swing 56 level 38 | 3 dips, 529 to 762 s, bottoms 2.54 to 2.97, light outside 5105
+51027 \rho             in print Weak (3.0 pm 0.3 mJy)                          | lowest pitch: swing 0 level 0 | seconds, zero free: swing 0 level 0 | seconds, zero 140 s or less: swing 0 level 0 | seconds, the paper's cleanest: swing 16 level 6 | beats left out: swing 0 level 0 | pitch, dips over 100 s: swing 0 level 0 | 20 dips, 54 to 70 s, bottoms 6.85 to 7.68, light outside 2357
+51342 \beta            in print Oscillations (P sim 29, Delta S sim 100 mJy)   | lowest pitch: swing 64 level 38 | seconds, zero free: swing 61 level 19 | seconds, zero 140 s or less: swing 57 level 34 | seconds, the paper's cleanest: swing 58 level 32 | beats left out: swing 59 level 33 | pitch, dips over 100 s: swing 64 level 38 | 5 dips, 170 to 996 s, bottoms 2.24 to 3.83, light outside 4734
+51352 \beta            in print Irregular oscillations 0--70 mJy               | lowest pitch: swing 48 level 28 | seconds, zero free: swing 53 level 36 | seconds, zero 140 s or less: swing 54 level 36 | seconds, the paper's cleanest: swing 58 level 39 | beats left out: swing 55 level 36 | pitch, dips over 100 s: swing 48 level 28 | 4 dips, 1184 to 1468 s, bottoms 2.90 to 3.36, light outside 4011
+51379 \beta            in print Irregular oscillations 0--70 mJy               | lowest pitch: swing 38 level 35 | seconds, zero free: swing 49 level 39 | seconds, zero 140 s or less: swing 58 level 50 | seconds, the paper's cleanest: swing 60 level 48 | beats left out: swing 49 level 42 | pitch, dips over 100 s: swing 38 level 35 | 3 dips, 338 to 1343 s, bottoms 3.16 to 4.82, light outside 4054
+51388 \rho             in print Weak (5.1 pm 0.3 mJy)                          | lowest pitch: swing 0 level 0 | seconds, zero free: swing 0 level 0 | seconds, zero 140 s or less: swing 4 level 0 | seconds, the paper's cleanest: swing 39 level 41 | beats left out: swing 0 level 0 | pitch, dips over 100 s: swing 0 level 0 | 85 dips, 55 to 145 s, bottoms 5.95 to 7.68, light outside 2851
+51394 \kappa           in print Weak (3.3 pm 0.4 mJy)                          | lowest pitch: swing 38 level 7 | seconds, zero free: swing 0 level 0 | seconds, zero 140 s or less: swing 0 level 0 | seconds, the paper's cleanest: swing 10 level 2 | beats left out: swing 14 level 2 | pitch, dips over 100 s: swing 0 level 0 | 4 dips, 65 to 89 s, bottoms 4.28 to 4.75, light outside 1932
+51399 \kappa           in print Weak (3.3 pm 0.7 mJy)                          | lowest pitch: swing 39 level 13 | seconds, zero free: swing 0 level 0 | seconds, zero 140 s or less: swing 0 level 0 | seconds, the paper's cleanest: swing 7 level 2 | beats left out: swing 12 level 3 | pitch, dips over 100 s: swing 0 level 0 | 8 dips, 60 to 87 s, bottoms 4.33 to 5.17, light outside 2072
+51476 \beta            in print Oscillations (P sim 22, Delta S sim 60 mJy)    | lowest pitch: swing 46 level 37 | seconds, zero free: swing 64 level 21 | seconds, zero 140 s or less: swing 67 level 51 | seconds, the paper's cleanest: swing 59 level 46 | beats left out: swing 45 level 35 | pitch, dips over 100 s: swing 46 level 37 | 7 dips, 210 to 870 s, bottoms 2.84 to 4.82, light outside 3612
+51484 \theta           in print Variable 15-40 mJy                             | lowest pitch: swing 35 level 29 | seconds, zero free: swing 51 level 25 | seconds, zero 140 s or less: swing 49 level 40 | seconds, the paper's cleanest: swing 40 level 38 | beats left out: swing 28 level 22 | pitch, dips over 100 s: swing 35 level 29 | 4 dips, 135 to 647 s, bottoms 3.77 to 4.38, light outside 4297
+FORWARD, all                         17 days | lowest pitch rank +0.65 (0.0064), misses by 25 mJy | seconds, zero free rank +0.43 (0.0853), misses by 27 mJy | seconds, zero 140 s or less rank +0.46 (0.0646), misses by 29 mJy | seconds, the paper's cleanest rank +0.43 (0.0865), misses by 31 mJy | beats left out rank +0.75 (0.0009), misses by 22 mJy | pitch, dips over 100 s rank +0.78 (0.0007), misses by 21 mJy
+FORWARD, days F522 never used        11 days | lowest pitch rank +0.43 (0.1889), misses by 26 mJy | seconds, zero free rank +0.71 (0.0199), misses by 29 mJy | seconds, zero 140 s or less rank +0.73 (0.0173), misses by 31 mJy | seconds, the paper's cleanest rank +0.68 (0.0271), misses by 34 mJy | beats left out rank +0.85 (0.0016), misses by 20 mJy | pitch, dips over 100 s rank +0.89 (0.0007), misses by 20 mJy
+FORWARD, days that threw             12 days | lowest pitch rank +0.38 (0.2164), misses by 25 mJy | seconds, zero free rank -0.59 (0.0490), misses by 33 mJy | seconds, zero 140 s or less rank -0.49 (0.1044), misses by 35 mJy | seconds, the paper's cleanest rank -0.54 (0.0766), misses by 33 mJy | beats left out rank +0.33 (0.2952), misses by 26 mJy | pitch, dips over 100 s rank +0.38 (0.2164), misses by 25 mJy
+FORWARD, longest dip 500 to 1,100 s   7 days | lowest pitch rank +0.95 (0.0030), misses by 21 mJy | seconds, zero free rank -0.45 (0.3177), misses by 37 mJy | seconds, zero 140 s or less rank -0.40 (0.3798), misses by 39 mJy | seconds, the paper's cleanest rank -0.40 (0.3798), misses by 36 mJy | beats left out rank +0.99 (0.0008), misses by 23 mJy | pitch, dips over 100 s rank +0.95 (0.0030), misses by 21 mJy
+FORWARD, days of short dips only      5 days | lowest pitch print flat, misses by 24 mJy | seconds, zero free print flat, misses by 0 mJy | seconds, zero 140 s or less print flat, misses by 3 mJy | seconds, the paper's cleanest print flat, misses by 27 mJy | beats left out print flat, misses by 8 mJy | pitch, dips over 100 s print flat, misses by 0 mJy
+FORWARD, all but alpha               15 days | lowest pitch rank +0.75 (0.0015), misses by 23 mJy | seconds, zero free rank +0.54 (0.0380), misses by 26 mJy | seconds, zero 140 s or less rank +0.54 (0.0389), misses by 27 mJy | seconds, the paper's cleanest rank +0.54 (0.0380), misses by 29 mJy | beats left out rank +0.91 (0.0001), misses by 18 mJy | pitch, dips over 100 s rank +0.91 (0.0000), misses by 18 mJy
+ONE NUMBER A DAY, lowest pitch, turned                                     all +0.81 (0.0002) | days F522 never used +0.82 (0.0031) | days that threw +0.54 (0.0669) | longest dip 500 to 1,100 s +0.95 (0.0030) | all but alpha +0.90 (0.0000)
+ONE NUMBER A DAY, longest dip, seconds                                     all +0.62 (0.0094) | days F522 never used +0.84 (0.0024) | days that threw -0.05 (0.8816) | longest dip 500 to 1,100 s +0.19 (0.6856) | all but alpha +0.73 (0.0022)
+ONE NUMBER A DAY, most beats left out                                      all +0.72 (0.0015) | days F522 never used +0.85 (0.0013) | days that threw +0.23 (0.4605) | longest dip 500 to 1,100 s +0.95 (0.0030) | all but alpha +0.87 (0.0001)
+ONE NUMBER A DAY, most light left out, in seconds of its own outside light all +0.76 (0.0006) | days F522 never used +0.86 (0.0014) | days that threw +0.36 (0.2509) | longest dip 500 to 1,100 s +0.99 (0.0008) | all but alpha +0.88 (0.0001)
+beats left out against light left out: all +0.97 | days F522 never used +0.96 | days that threw +0.94 | longest dip 500 to 1,100 s +0.93 | days of short dips only +0.78 | all but alpha +0.98
+THE BEAT GATE, theta 50706: kept 23 (top band over bottom 0.150, 537 s in the middle), dropped 54 (0.075, 112 s); longest dropped 227 s, 0.078, beat on 56%, reader 8.51 a second, tallest peak round the bottom 5.44
+THE BEAT GATE, theta 50707: kept 7 (top band over bottom 0.144, 563 s in the middle), dropped 21 (0.074, 125 s); longest dropped 3007 s, 0.130, beat on 57%, reader 5.37 a second, tallest peak round the bottom 2.06
+THE BEAT GATE, theta 51484: kept 4 (top band over bottom 0.084, 525 s in the middle), dropped 10 (0.039, 113 s); longest dropped 243 s, 0.038, beat on 51%, reader 8.34 a second, tallest peak round the bottom 5.62
+   of 34 theta dips kept, reader and tallest single peak agree within a tenth on 22 (bottoms 3.77 to 5.02); on the other 12 the tallest peak sits at 1.50 to 2.88
+
+== twofades
+planted beat: 6 a second, pitch over width 10, 4,000 counts a second, 12% flicker, 6,000 s; keeps step for 3.2 beats. With no fade at all that is a slip of 0.13 of a beat each beat
+fades, kicked again at random (a ring)   hump 0.55 to 0.56 wide | keeps step 0.55 to 0.56 s | height variation left after 0.25 s +0.64, after 0.6 s +0.19 | number 0.96, 0.92, 0.98 (planted 1.00)
+half fade, half wander                   hump 0.52 to 0.60 wide | keeps step 0.55 to 0.56 s | height variation left after 0.25 s +0.80, after 0.6 s +0.43 | number 0.48, 0.49, 0.51 (planted 0.50)
+a quarter fade                           hump 0.52 to 0.58 wide | keeps step 0.55 to 0.57 s | height variation left after 0.25 s +0.91, after 0.6 s +0.67 | number 0.23, 0.25, 0.24 (planted 0.25)
+height never moves, step wanders         hump 0.53 to 0.61 wide | keeps step 0.56 to 0.57 s | height variation left after 0.25 s +0.00, after 0.6 s -0.00 | number 0.00, 0.00, 0.00 (planted 0.00)
+the chip in the same form, T2 / (2 T1), idle neighbors: 0.382 kingston, 0.274 marrakesh (F490); a merger ring, one damped mode: 1 by definition; a hole beat: not read yet, the 1/128 s light on GRS 1915+105 is on disk
+
+== tick
+RANK WITH THE THROW                         found, 17 days | those that threw, 11 | asked, 10 days | infrared, 5 nights | 15 GHz, 17 flares | their 5 nights
+   light outside / lowest pitch             +0.94          | +0.85                | +0.94          | +1.00              | +0.69             | +0.70         
+   lowest pitch, turned                     +0.86          | +0.57                | +0.73          | +1.00              | +0.67             | +0.80         
+   light outside                            +0.70          | +0.47                | +0.67          | +0.80              | +0.61             | +0.60         
+   fall of the light, to the bottom         +0.93          | +0.82                | +0.93          | +1.00              | +0.80             | +0.70         
+   fall of the light, to the dip's middle   +0.93          | +0.88                | +0.90          | +1.00              | +0.88             | +0.90         
+   light outside x (7.3 - lowest pitch)     +0.95          | +0.88                | +0.98          | +1.00              | +0.71             | +0.70         
+   ONE MOMENT: light / pitch, at the bottom +0.72          | +0.15                | +0.33          | +0.90              | -0.03             | -0.20         
+   ONE MOMENT: light / beats, whole dip     +0.63          | +0.02                | +0.10          | +0.90              | -0.17             | -0.20         
+light^a over pitch^(1-a): found, 17 days: 0.1 +0.87 0.2 +0.93 0.3 +0.94 0.4 +0.94 0.5 +0.94 0.6 +0.93 0.7 +0.91 0.8 +0.83 0.9 +0.76 | asked, 10 days: 0.1 +0.79 0.2 +0.92 0.3 +0.92 0.4 +0.94 0.5 +0.94 0.6 +0.99 0.7 +0.98 0.8 +0.87 0.9 +0.77 | 15 GHz, 17 flares: 0.1 +0.71 0.2 +0.71 0.3 +0.68 0.4 +0.66 0.5 +0.69 0.6 +0.73 0.7 +0.79 0.8 +0.67 0.9 +0.65
+BOTH HALVES, found, 17 days     light at one pitch +0.65 (shuffled as strong 0.0039) | pitch at one light +0.84 (0.0001) | the two halves with each other +0.48
+BOTH HALVES, asked, 10 days     light at one pitch +0.90 (shuffled as strong 0.0005) | pitch at one light +0.91 (0.0003) | the two halves with each other +0.09
+BOTH HALVES, 15 GHz, 17 flares  light at one pitch +0.58 (shuffled as strong 0.0130) | pitch at one light +0.65 (0.0053) | the two halves with each other +0.29
+THE DETECTOR SETTING: found days 8 in setting 3 (+0.95), 9 in setting 4 (+0.94); asked days all in setting 5: True | setting 4 light scaled by 0.6 to 1.5: 0.6 +0.86 0.8 +0.93 1.0 +0.94 1.2 +0.95 1.5 +0.93
+LIGHT OUTSIDE TAKEN OTHERWISE, light per tick (days it can be taken): middle, as filed +0.94 (17), +0.94 (10), +0.69 (17) | lower quarter +0.91 (17), +0.85 (10), +0.71 (17) | upper quarter +0.89 (17), +0.85 (10), +0.70 (17) | whole day, dips in +0.86 (17), +0.52 (10), +0.61 (17) | 60 s before each long dip +0.94 (13), +0.61 (10), +0.57 (17)   (found, asked, single flares)
+HOW MANY SECONDS IT RESTS ON: 50576 alpha: 77 s (1% of the day), light 2076, middle half 966 to 4333: the line says 23, 0 to 72; threw 20 | 50596 chi_4, alpha: 239 s (8% of the day), light 2504, middle half 2238 to 3047: the line says 24, 20 to 35; threw 40 | 51306 kappa: 3763 s (98% of the day), light 3898, middle half 3352 to 4294: the line says 3, 0 to 5; threw 0 | 51394 kappa: 9451 s (97% of the day), light 1932, middle half 1309 to 3936: the line says 4, 0 to 31; threw 0 | 51399 kappa: 8299 s (94% of the day), light 2072, middle half 1331 to 4198: the line says 5, 0 to 33; threw 0 | 51885 : 279 s (20% of the day), light 4041, middle half 3440 to 4785: the line says 101, 82 to 123; threw 134 | 53296 : 96 s (5% of the day), light 3751, middle half 2975 to 4291: the line says 77, 56 to 91; threw 87 | 50583 : 32 s (0% of the day), light 1992, middle half 1258 to 2632: the line says 20, 5 to 33; threw 49 | 50583 : 32 s (0% of the day), light 1992, middle half 1258 to 2632: the line says 13, 0 to 25; threw 29
+ONLY WHERE LIGHT OUTSIDE IS SEEN FOR 300 s OR MORE: found, 17 days, 15 left: light per tick +0.92, pitch turned +0.93, fall to the bottom +0.92, fall to the middle +0.92 | asked, 10 days, 8 left: light per tick +0.90, pitch turned +0.74, fall to the bottom +0.88, fall to the middle +0.88 | 15 GHz, 17 flares, 15 left: light per tick +0.78, pitch turned +0.68, fall to the bottom +0.92, fall to the middle +0.93
+LINES FIXED ON THE 17 DAYS, miss in mJy: on them | on the 10 asked days as it stands, with one free scale | on the 17 flares as it stands, with one free scale
+   light outside / lowest pitch             10.9 | 17.9, 11.3 (x1.18) | 19.4, 14.9 (x0.79)
+   lowest pitch, turned                     15.1 | 18.1, 15.3 (x1.12) | 21.5, 18.0 (x0.79)
+   light outside                            23.7 | 49.2, 28.2 (x1.85) | 23.0, 21.2 (x0.83)
+   fall of the light, to the bottom         12.6 | 31.5, 21.7 (x1.34) | 21.1, 15.7 (x0.77)
+   fall of the light, to the dip's middle   14.1 | 30.0, 25.3 (x1.22) | 17.3, 13.5 (x0.81)
+   light outside x (7.3 - lowest pitch)     9.5 | 23.8, 11.2 (x1.30) | 18.9, 14.5 (x0.79)
+

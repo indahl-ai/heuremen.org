@@ -1,0 +1,4 @@
+ibm_kingston every seat in 24 days | by name 0.928 [0.911, 0.943] | middle losses 0.918 [0.903, 0.934] | middle neighbor 0.847 [0.829, 0.902] | kept 0.992 [0.991, 0.993] 0.988 to 0.996
+ibm_kingston 13 held out 24 days | by name 0.933 [0.914, 0.948] | middle losses 0.921 [0.908, 0.936] | middle neighbor 0.855 [0.832, 0.903] | kept 0.993 [0.992, 0.994] 0.988 to 0.996
+ibm_marrakesh every seat in 24 days | by name 0.955 [0.950, 0.965] | middle losses 0.955 [0.948, 0.960] | middle neighbor 0.905 [0.869, 0.929] | kept 0.993 [0.992, 0.994] 0.987 to 0.999
+ibm_marrakesh 13 held out 24 days | by name 0.955 [0.947, 0.965] | middle losses 0.948 [0.944, 0.961] | middle neighbor 0.902 [0.874, 0.945] | kept 0.993 [0.992, 0.994] 0.986 to 0.998

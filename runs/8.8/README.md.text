@@ -1,0 +1,19 @@
+Run files for finding 8.8: The oscillation of XTE J1118+480 keeps speeding up while its light rises and falls.
+
+Source: Our analysis of public RXTE data from 2000. The rise was first reported in arXiv:astro-ph/0006234. Run files.
+
+Scripts
+- shape1118.py
+
+What they printed
+- rerun.text
+- shape1118_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-f896dc7e
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

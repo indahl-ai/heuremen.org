@@ -1,0 +1,96 @@
+PLAN_GX339_2004.md with Addendum 1: THE ANSWER. Written after both plants and the star circles were read, before any 2004 tie was opened. second check, 30 Dec 2026.
+First setting = steps only, grid own. Chance = weakest of three clocks and seeds 1, 2. PASS: under 5 in 1,000 on one night, or under 1 in 100 for both joined.
+NOT THERE at 2010's strength: joined chance over 5 in 100 on every clock, and the plant caught 80 in 100 (plant3_both_out.txt: 200 of 200). Otherwise CANNOT TELL.
+Printed beside, not the test: 2010-style grid (clock), the marked runs out and alone, the other settings, the joined size that ignores angle (a lead), every run by name.
+
+GRID own (THE TEST)
+  night 1                            28 runs | series size 0.0065 at -142, chance 0.4720 0.4791 | picture size 0.0079 at -116, chance 0.3212 0.3246 | event size 0.0081 at  -29, chance 0.3048 0.3054 | WEAKEST 0.4791
+  night 2                            26 runs | series size 0.0015 at  -20, chance 0.9639 0.9642 | picture size 0.0032 at  -52, chance 0.8485 0.8551 | event size 0.0072 at   -7, chance 0.4482 0.4433 | WEAKEST 0.9642
+  both joined                        54 runs | series size 0.0031 at -131, chance 0.7205 0.7230 | picture size 0.0051 at -100, chance 0.4229 0.4247 | event size 0.0076 at  -19, chance 0.1456 0.1469 | WEAKEST 0.7230
+  VERDICT: NOT THERE at 2010's strength
+  night 1, edge runs out             25 runs | series size 0.0073 at -160, chance 0.4348 0.4292 | picture size 0.0086 at -135, chance 0.3151 0.3119 | event size 0.0104 at  -66, chance 0.1788 0.1775 | WEAKEST 0.4348
+  night 1, edge runs alone            3 runs | series size 0.0156 at  -64, chance 0.5622 0.5688 | picture size 0.0195 at  -45, chance 0.4094 0.4144 | event size 0.0418 at  +52, chance 0.0159 0.0162 | WEAKEST 0.5688
+  night 2, edge runs out             10 runs | series size 0.0041 at  +89, chance 0.8850 0.8871 | picture size 0.0020 at  +42, chance 0.9734 0.9709 | event size 0.0085 at  -27, chance 0.5971 0.5980 | WEAKEST 0.9734
+  night 2, edge runs alone           16 runs | series size 0.0051 at  -59, chance 0.7992 0.8020 | picture size 0.0063 at  -67, chance 0.7136 0.7161 | event size 0.0071 at  +14, chance 0.6555 0.6550 | WEAKEST 0.8020
+  both joined, edge runs out         35 runs | series size 0.0047 at -175, chance 0.6039 0.5986 | picture size 0.0052 at -134, chance 0.5314 0.5311 | event size 0.0094 at  -56, chance 0.1325 0.1328 | WEAKEST 0.6039
+  both joined, edge runs alone       19 runs | series size 0.0074 at  -61, chance 0.5494 0.5546 | picture size 0.0090 at  -57, chance 0.4186 0.4187 | event size 0.0138 at  +38, chance 0.1270 0.1296 | WEAKEST 0.5546
+
+GRID clock (2010-style, beside)
+  night 1                            28 runs | series size 0.0070 at -136, chance 0.4143 0.4129 | picture size 0.0063 at  -98, chance 0.4926 0.4933 | event size 0.0079 at  -24, chance 0.3272 0.3283 | WEAKEST 0.4933
+  night 2                            26 runs | series size 0.0014 at  -14, chance 0.9718 0.9720 | picture size 0.0037 at  -36, chance 0.8122 0.8131 | event size 0.0079 at  +13, chance 0.3740 0.3742 | WEAKEST 0.9720
+  both joined                        54 runs | series size 0.0034 at -127, chance 0.6690 0.6722 | picture size 0.0044 at  -78, chance 0.5218 0.5222 | event size 0.0075 at   -7, chance 0.1495 0.1542 | WEAKEST 0.6722
+  night 1, edge runs out             25 runs | series size 0.0078 at -149, chance 0.3833 0.3772 | picture size 0.0068 at -123, chance 0.4870 0.4837 | event size 0.0108 at  -60, chance 0.1582 0.1581 | WEAKEST 0.4870
+  night 1, edge runs alone            3 runs | series size 0.0121 at  -60, chance 0.7098 0.7126 | picture size 0.0206 at  -29, chance 0.3684 0.3708 | event size 0.0425 at  +63, chance 0.0143 0.0132 | WEAKEST 0.7126
+  night 2, edge runs out             10 runs | series size 0.0044 at  +90, chance 0.8684 0.8679 | picture size 0.0024 at  +24, chance 0.9610 0.9594 | event size 0.0100 at  -18, chance 0.4867 0.4909 | WEAKEST 0.9610
+  night 2, edge runs alone           16 runs | series size 0.0050 at  -60, chance 0.8087 0.8102 | picture size 0.0060 at  -53, chance 0.7373 0.7390 | event size 0.0086 at  +44, chance 0.5345 0.5328 | WEAKEST 0.8102
+  both joined, edge runs out         35 runs | series size 0.0048 at -164, chance 0.5942 0.5896 | picture size 0.0040 at -118, chance 0.6900 0.6916 | event size 0.0100 at  -48, chance 0.1014 0.1011 | WEAKEST 0.6916
+  both joined, edge runs alone       19 runs | series size 0.0065 at  -60, chance 0.6337 0.6332 | picture size 0.0090 at  -41, chance 0.4171 0.4214 | event size 0.0157 at  +55, chance 0.0691 0.0696 | WEAKEST 0.6337
+
+OTHER SETTINGS, grid own, both joined
+  .05 to .11                         54 runs | series size 0.0056 at  -71, chance 0.4701 0.4706 | picture size 0.0060 at  -51, chance 0.4138 0.4109 | event size 0.0065 at  -13, chance 0.3529 0.3527 | WEAKEST 0.4706
+  .03 to .13                         54 runs | series size 0.0065 at -148, chance 0.1569 0.1586 | picture size 0.0072 at -118, chance 0.0988 0.0990 | event size 0.0100 at  -32, chance 0.0130 0.0133 | WEAKEST 0.1586
+  .06 to .10                         54 runs | series size 0.0044 at -120, chance 0.7331 0.7405 | picture size 0.0056 at  -77, chance 0.5993 0.6055 | event size 0.0102 at  -33, chance 0.1903 0.1946 | WEAKEST 0.7405
+  loud beats                         54 runs | series size 0.0118 at -137, chance 0.0261 0.0253 | picture size 0.0137 at -111, chance 0.0068 0.0076 | event size 0.0141 at  -40, chance 0.0052 0.0054 | WEAKEST 0.0261
+  X echo off                         54 runs | series size 0.0023 at  +86, chance 0.8370 0.8396 | picture size 0.0009 at +149, chance 0.9754 0.9769 | event size 0.0013 at  +81, chance 0.9409 0.9397 | WEAKEST 0.9769
+  loud, echo off                     54 runs | series size 0.0023 at +123, chance 0.8667 0.8691 | picture size 0.0020 at +176, chance 0.8943 0.8968 | event size 0.0027 at -179, chance 0.8287 0.8262 | WEAKEST 0.8968
+
+LEAD, NOT A TEST: joined size ignoring angle, against slid copies
+  night 1  series 0.0346, slid copies 0.0342, chance 0.4418 | picture 0.0371, slid copies 0.0342, chance 0.2021 | event 0.0362, slid copies 0.0342, chance 0.2757
+  night 2  series 0.0378, slid copies 0.0351, chance 0.2367 | picture 0.0371, slid copies 0.0351, chance 0.2909 | event 0.0382, slid copies 0.0351, chance 0.1997
+  both     series 0.0361, slid copies 0.0346, chance 0.2788 | picture 0.0371, slid copies 0.0346, chance 0.1649 | event 0.0371, slid copies 0.0346, chance 0.1643
+
+EVERY RUN BY NAME, grid own: seconds both good; size, angle, own chance on each clock; * = circle crosses the window edge
+  night 1 S006    710 s | series 0.119 +144 0.139 | picture 0.095 -168 0.276 | event 0.082  -77 0.389
+  night 1 S007   3750 s | series 0.050 -163 0.133 | picture 0.051 -137 0.121 | event 0.047  -50 0.178
+  night 1 S008*  3750 s | series 0.015 +102 0.833 | picture 0.018 +121 0.792 | event 0.014 +149 0.869
+  night 1 S009   3686 s | series 0.002 -166 0.993 | picture 0.006 -116 0.963 | event 0.008  +34 0.953
+  night 1 S010   3626 s | series 0.007   +7 0.959 | picture 0.010   +5 0.927 | event 0.013  -14 0.865
+  night 1 S011    993 s | series 0.025 +156 0.879 | picture 0.044 -148 0.664 | event 0.041 -115 0.708
+  night 1 S401   3323 s | series 0.067  -98 0.033 | picture 0.058  -52 0.078 | event 0.056  -18 0.092
+  night 1 S402   3423 s | series 0.018 +104 0.793 | picture 0.014 +137 0.863 | event 0.017 +152 0.813
+  night 1 S403   3675 s | series 0.031   +5 0.458 | picture 0.036  +51 0.368 | event 0.035  +82 0.379
+  night 1 S404   3663 s | series 0.018 -152 0.777 | picture 0.020 -131 0.718 | event 0.026  -91 0.593
+  night 1 S405   3707 s | series 0.023  +64 0.636 | picture 0.031  +95 0.459 | event 0.041 +165 0.266
+  night 1 S408   3722 s | series 0.022 -112 0.664 | picture 0.025  -90 0.600 | event 0.027  -58 0.570
+  night 1 S409*  3671 s | series 0.069 -130 0.029 | picture 0.070 -104 0.024 | event 0.061  +35 0.058
+  night 1 S410*  3688 s | series 0.068   -3 0.023 | picture 0.068   +9 0.024 | event 0.070  +55 0.019
+  night 1 S411   3704 s | series 0.020 -140 0.715 | picture 0.026 -141 0.563 | event 0.016  -95 0.822
+  night 1 S412   3664 s | series 0.030 -108 0.510 | picture 0.035  -85 0.402 | event 0.038  -11 0.345
+  night 1 S413   3693 s | series 0.028 -173 0.521 | picture 0.040 -128 0.276 | event 0.049  -86 0.162
+  night 1 S414   3529 s | series 0.033 +165 0.459 | picture 0.031 +178 0.508 | event 0.031 -101 0.510
+  night 1 S415   3669 s | series 0.037 -122 0.357 | picture 0.044 -124 0.221 | event 0.038  -58 0.330
+  night 1 S416   3480 s | series 0.025 +129 0.610 | picture 0.026 +128 0.587 | event 0.028 -145 0.527
+  night 1 S417   3572 s | series 0.029  +18 0.537 | picture 0.029  +28 0.563 | event 0.024 +124 0.665
+  night 1 S418   3499 s | series 0.018  +90 0.784 | picture 0.010 +128 0.929 | event 0.022 +145 0.694
+  night 1 S419   3012 s | series 0.024 -108 0.680 | picture 0.042  -71 0.321 | event 0.049  -18 0.215
+  night 1 S420   2698 s | series 0.071  +47 0.066 | picture 0.067  +95 0.086 | event 0.037 -135 0.467
+  night 1 S421   1015 s | series 0.109 -169 0.112 | picture 0.114 -138 0.106 | event 0.099  -29 0.178
+  night 1 S422   1098 s | series 0.049  +96 0.565 | picture 0.063 +113 0.404 | event 0.049 +143 0.564
+  night 1 S423   1198 s | series 0.090  -59 0.127 | picture 0.098  -14 0.080 | event 0.073  +74 0.271
+  night 1 S424   1323 s | series 0.053  +78 0.457 | picture 0.044 +111 0.573 | event 0.056 +147 0.423
+  night 2 S007   3542 s | series 0.012  +11 0.887 | picture 0.015  +49 0.836 | event 0.019 +120 0.752
+  night 2 S008*  3576 s | series 0.071  +69 0.032 | picture 0.070 +112 0.034 | event 0.064 -125 0.061
+  night 2 S009   3444 s | series 0.018 +171 0.776 | picture 0.012 +163 0.898 | event 0.019  -60 0.763
+  night 2 S010*  3134 s | series 0.100 -108 0.002 | picture 0.097  -72 0.003 | event 0.077  +40 0.034
+  night 2 S011*   808 s | series 0.046  -42 0.655 | picture 0.035   -4 0.770 | event 0.036   +6 0.793
+  night 2 S401   3046 s | series 0.072  -45 0.027 | picture 0.069  -35 0.037 | event 0.074  +13 0.019
+  night 2 S402   3563 s | series 0.043  +34 0.255 | picture 0.040  +32 0.316 | event 0.034 +143 0.409
+  night 2 S403   3482 s | series 0.035 +107 0.376 | picture 0.033 +107 0.418 | event 0.033 +171 0.406
+  night 2 S404   3134 s | series 0.027 +153 0.590 | picture 0.036 +175 0.386 | event 0.059  -54 0.091
+  night 2 S405   3522 s | series 0.031  +54 0.483 | picture 0.028  +71 0.557 | event 0.023 +110 0.664
+  night 2 S408*  3550 s | series 0.022  +28 0.703 | picture 0.017  +45 0.794 | event 0.027  +95 0.573
+  night 2 S409*  3512 s | series 0.045 -125 0.220 | picture 0.050  -93 0.152 | event 0.059  -51 0.086
+  night 2 S411*  3446 s | series 0.037 -111 0.353 | picture 0.036  -65 0.374 | event 0.035  -11 0.400
+  night 2 S412   3548 s | series 0.026 -179 0.614 | picture 0.021 -155 0.741 | event 0.024  -78 0.649
+  night 2 S413   3386 s | series 0.010  -75 0.943 | picture 0.023  -54 0.703 | event 0.028   +1 0.582
+  night 2 S414   3340 s | series 0.039 -172 0.367 | picture 0.039 -140 0.361 | event 0.040  -65 0.341
+  night 2 S415*  3360 s | series 0.037  -39 0.382 | picture 0.032  -14 0.463 | event 0.038 +104 0.356
+  night 2 S416*  3192 s | series 0.028 +111 0.589 | picture 0.025 +171 0.673 | event 0.014  +63 0.863
+  night 2 S417*  2931 s | series 0.064  +55 0.078 | picture 0.062  +91 0.087 | event 0.060 +132 0.093
+  night 2 S418*  2796 s | series 0.010  -82 0.936 | picture 0.008  -78 0.960 | event 0.010  -35 0.937
+  night 2 S419*  3234 s | series 0.003 +148 0.993 | picture 0.010 +145 0.938 | event 0.011 -159 0.918
+  night 2 S420*  2874 s | series 0.043  -91 0.281 | picture 0.042  -71 0.306 | event 0.043  -15 0.301
+  night 2 S421*    76 s | series 0.287   -1 0.249 | picture 0.314   +4 0.211 | event 0.209 +165 0.522
+  night 2 S422*  1018 s | series 0.088 +173 0.173 | picture 0.086 -133 0.190 | event 0.078  -15 0.249
+  night 2 S423*  1196 s | series 0.026  +48 0.850 | picture 0.030  +78 0.808 | event 0.017 +172 0.935
+  night 2 S424*  1362 s | series 0.056  +66 0.412 | picture 0.045 +123 0.573 | event 0.059 -150 0.368

@@ -1,0 +1,22 @@
+Run files for finding 8.1: After an outburst, near-infrared and radio light stays missing, then comes back.
+
+Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. Run files.
+
+Scripts
+- ah55_joules.py
+- ah55_dark.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- ah55_dark_out.text
+- ah55_joules_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-017b88ce
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

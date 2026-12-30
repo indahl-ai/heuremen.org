@@ -1,0 +1,10 @@
+kingston pulses 4 pairs 48
+  turn per pulse, signed  -12.3287 [-14.0168, -7.3603] n48
+  turn per pulse, size    12.3287 [7.0992, 14.0168] n48
+  entanglement no light   0.7009 [0.6378, 0.7387] n48 | with light 0.6787 [0.6150, 0.7243] n48
+  loss, pair by pair (all) 0.0075 [0.0012, 0.0144] n48 | only pairs that had some 0.0085 [0.0035, 0.0147] n46 | gap of medians 0.0222 | fell in 31 rose in 15
+marrakesh pulses 4 pairs 48
+  turn per pulse, signed  -5.1456 [-8.1184, -3.9558] n48
+  turn per pulse, size    5.3542 [4.4546, 8.4863] n48
+  entanglement no light   0.3881 [0.3303, 0.5227] n48 | with light 0.3823 [0.3022, 0.4626] n48
+  loss, pair by pair (all) 0.0033 [0.0000, 0.0146] n48 | only pairs that had some 0.0075 [0.0019, 0.0182] n42 | gap of medians 0.0058 | fell in 30 rose in 12

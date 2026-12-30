@@ -1,0 +1,16 @@
+Run files for finding 1.11: Neighbors shift even when the pulsed qubits start in their lowest state.
+
+Source: Our data, IBM processors, October 2026. Run files.
+
+What they printed
+- hit_state_out.text
+- second_check.text
+
+Numbers on the page that these files do not print as such: 0.2. Some are sums, rounded sizes or settings.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-f548bd5f
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

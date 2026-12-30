@@ -1,0 +1,20 @@
+Run files for finding 2.16: On Rigetti Cepheus, stronger light costs neighbors more than their time.
+
+Source: Our data, Rigetti Cepheus, 100 neighbors, 4 October 2026. Run files.
+
+Scripts
+- rigetti_first_leg.py
+
+What they printed
+- rerun.text
+- second_check.text
+- rigetti_first_leg_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: L, rigetti_look_triangle, rigetti_triangle_c.
+
+The finding: https://heuremen.org/findings.html#f-247b7b65
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

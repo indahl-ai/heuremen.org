@@ -1,0 +1,21 @@
+Run files for finding 1.57: When a pulsed qubit jumps above its normal two states, its neighbor can lose signal in the same shot.
+
+Source: Our data, IBM kingston, marrakesh and fez, 22 October 2026. Run files.
+
+Scripts
+- above_neighbor.py
+
+What they printed
+- rerun2.text
+- second_check.text
+- above_neighbor_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: AL, AP, above_lights, above_piles, qubit_columns, shut_runs, touch_match.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-b087016a
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

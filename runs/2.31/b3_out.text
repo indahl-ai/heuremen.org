@@ -1,0 +1,40 @@
+six runs 152
+  10 us runs 152: seen 8.3 [6.7, 9.6] IBM 8.0 | seen less IBM in squared angle zero inside | share nothing 1.2 [0.7, 1.6] | pair by pair on IBM 0.92 [0.68, 1.15], dealt 0.20
+  20 us runs 152: seen 16.7 [15.4, 17.9] IBM 15.6 | seen less IBM in squared angle zero inside | share nothing 1.6 [1.0, 2.0] | pair by pair on IBM 0.99 [0.87, 1.11], dealt 0.41
+  30 us runs 152: seen 24.6 [22.9, 26.3] IBM 23.9 | seen less IBM in squared angle zero inside | share nothing 2.3 [1.8, 2.8] | pair by pair on IBM 0.85 [0.75, 0.95], dealt 0.22
+  60 us runs 146: seen 45.0 [38.8, 50.9] IBM 51.8 | seen less IBM in squared angle not zero | share nothing 4.1 [3.1, 4.9] | pair by pair on IBM 0.32 [0.19, 0.61], dealt 0.14
+aachen runs 18
+  10 us runs 18: seen 9.4 [3.8, 13.0] IBM 5.9 | seen less IBM in squared angle zero inside | share nothing -0.2 [-1.5, 1.5] | pair by pair on IBM 2.29 [0.66, 4.43], dealt 1.75
+  20 us runs 18: seen 13.9 [10.7, 16.6] IBM 11.2 | seen less IBM in squared angle zero inside | share nothing 1.1 [-1.1, 2.1] | pair by pair on IBM 1.26 [0.90, 1.65], dealt 0.64
+  30 us runs 18: seen 21.2 [18.9, 23.5] IBM 18.1 | seen less IBM in squared angle not zero | share nothing 1.9 [1.1, 2.5] | pair by pair on IBM 1.16 [1.01, 1.34], dealt 0.79
+  60 us runs 18: seen 39.1 [35.3, 42.9] IBM 40.5 | seen less IBM in squared angle zero inside | share nothing 4.1 [2.5, 5.3] | pair by pair on IBM 0.94 [0.85, 1.03], dealt 0.37
+boston runs 9
+  10 us runs 9: seen 7.6 [4.7, 9.6] IBM 7.2 | seen less IBM in squared angle zero inside | share nothing -0.6 [-1.6, 1.4] | pair by pair on IBM 1.04 [0.45, 1.67], dealt 0.65
+  20 us runs 9: seen 13.0 [10.8, 14.8] IBM 14.8 | seen less IBM in squared angle zero inside | share nothing 1.3 [-1.6, 2.6] | pair by pair on IBM 0.76 [0.48, 1.06], dealt 0.75
+  30 us runs 9: seen 21.3 [19.8, 22.5] IBM 22.4 | seen less IBM in squared angle zero inside | share nothing 1.8 [-1.0, 2.7] | pair by pair on IBM 0.90 [0.80, 0.99], dealt 0.85
+  60 us runs 9: seen 51.5 [48.7, 54.1] IBM 53.3 | seen less IBM in squared angle zero inside | share nothing 4.7 [3.1, 6.0] | pair by pair on IBM 0.89 [0.85, 0.96], dealt 0.69
+fez runs 16
+  10 us runs 16: seen 12.5 [9.6, 15.1] IBM 11.0 | seen less IBM in squared angle zero inside | share nothing 0.8 [-2.1, 2.4] | pair by pair on IBM 1.19 [0.53, 1.78], dealt 0.73
+  20 us runs 16: seen 23.1 [19.9, 25.9] IBM 22.7 | seen less IBM in squared angle zero inside | share nothing 2.8 [1.0, 3.9] | pair by pair on IBM 0.93 [0.71, 1.15], dealt 0.46
+  30 us runs 16: seen 38.7 [33.2, 43.5] IBM 38.2 | seen less IBM in squared angle zero inside | share nothing 2.9 [-1.3, 4.4] | pair by pair on IBM 0.98 [0.81, 1.13], dealt 0.40
+  60 us runs 16: seen 71.4 [31.2, 93.7] IBM 45.0 | seen less IBM in squared angle not zero | share nothing 6.2 [-0.8, 8.7] | pair by pair on IBM 0.67 [0.46, 1.00], dealt 0.01
+kingston runs 40
+  10 us runs 40: seen 4.7 [-4.5, 8.1] IBM 7.9 | seen less IBM in squared angle zero inside | share nothing 1.2 [-0.7, 1.8] | pair by pair on IBM 0.24 [-0.31, 0.79], dealt 0.15
+  20 us runs 40: seen 15.8 [13.7, 17.7] IBM 16.1 | seen less IBM in squared angle zero inside | share nothing 1.4 [-0.7, 2.1] | pair by pair on IBM 0.79 [0.56, 1.07], dealt 0.61
+  30 us runs 40: seen 24.4 [22.2, 26.5] IBM 25.2 | seen less IBM in squared angle zero inside | share nothing 2.3 [0.6, 3.4] | pair by pair on IBM 0.60 [0.41, 0.88], dealt 0.49
+  60 us runs 37: seen 47.7 [42.3, 52.5] IBM 63.0 | seen less IBM in squared angle not zero | share nothing 3.9 [1.5, 5.5] | pair by pair on IBM 0.13 [0.06, 0.43], dealt 0.08
+marrakesh runs 26
+  10 us runs 26: seen 4.9 [-7.0, 9.9] IBM 7.6 | seen less IBM in squared angle zero inside | share nothing 1.7 [0.2, 2.4] | pair by pair on IBM 0.56 [-0.95, 2.07], dealt 0.77
+  20 us runs 26: seen 17.5 [12.1, 21.0] IBM 15.3 | seen less IBM in squared angle zero inside | share nothing -0.5 [-2.1, 2.0] | pair by pair on IBM 1.31 [0.93, 1.73], dealt 1.47
+  30 us runs 26: seen 24.8 [19.4, 29.1] IBM 24.1 | seen less IBM in squared angle zero inside | share nothing 3.4 [2.2, 4.3] | pair by pair on IBM 0.92 [0.63, 1.23], dealt 0.88
+  60 us runs 26: seen 31.7 [-14.7, 46.5] IBM 59.7 | seen less IBM in squared angle not zero | share nothing 2.9 [-3.4, 5.4] | pair by pair on IBM 0.30 [0.11, 0.50], dealt 0.29
+phoenix runs 14
+  10 us runs 14: seen 29.8 [28.2, 31.2] IBM 53.9 | seen less IBM in squared angle not zero | share nothing 3.8 [2.6, 4.6] | pair by pair on IBM 0.05 [0.04, 0.06], dealt 0.04
+  20 us runs 14: seen 61.0 [58.5, 63.5] IBM -66.7 | seen less IBM in squared angle not zero | share nothing 7.5 [5.6, 8.9] | pair by pair on IBM -0.05 [-0.07, -0.04], dealt -0.01
+  30 us runs 14: seen 64.7 [54.7, 74.4] IBM 51.5 | seen less IBM in squared angle not zero | share nothing 13.5 [9.3, 16.8] | pair by pair on IBM 0.41 [0.25, 0.61], dealt -0.12
+  60 us runs 14: seen 32.6 [20.8, 43.4] IBM 48.6 | seen less IBM in squared angle zero inside | share nothing 6.0 [-4.6, 10.2] | pair by pair on IBM -0.02 [-0.06, 0.01], dealt 0.01
+pittsburgh runs 43
+  10 us runs 43: seen 10.0 [8.3, 11.5] IBM 7.8 | seen less IBM in squared angle not zero | share nothing 1.5 [0.9, 1.9] | pair by pair on IBM 0.93 [0.68, 1.19], dealt 0.09
+  20 us runs 43: seen 16.0 [14.5, 17.3] IBM 13.7 | seen less IBM in squared angle not zero | share nothing 1.7 [0.9, 2.3] | pair by pair on IBM 1.17 [1.01, 1.33], dealt 0.25
+  30 us runs 43: seen 19.3 [17.4, 20.9] IBM 17.0 | seen less IBM in squared angle not zero | share nothing 1.4 [-0.7, 2.2] | pair by pair on IBM 0.89 [0.78, 1.01], dealt 0.08
+  60 us runs 40: seen 36.2 [30.3, 40.6] IBM 40.4 | seen less IBM in squared angle not zero | share nothing 3.7 [2.5, 4.8] | pair by pair on IBM 0.61 [0.48, 0.78], dealt 0.17

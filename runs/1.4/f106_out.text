@@ -1,0 +1,36 @@
+length job ibm_fez L1 arms {'S': 16, 'B': 8}
+length job ibm_fez_r2 L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston_r2 L1 arms {'S': 16, 'B': 8}
+length job ibm_marrakesh L1 arms {'S': 16, 'B': 8}
+
+fez: runs 13, pulsed qubits with one-reader neighbors 58, of them inside the chip 46
+  inside pulsed qubit, all sides     readings  203: minus  160 plus   43, middle -0.37 | pairs   91: clear minus  34, clear plus  0
+   side left                         readings   57: minus   50 plus    7, middle -0.44 | pairs   21: clear minus   7, clear plus  0
+   side right                        readings   65: minus   45 plus   20, middle -0.25 | pairs   20: clear minus   2, clear plus  0
+   side above                        readings   60: minus   51 plus    9, middle -0.38 | pairs   28: clear minus  11, clear plus  0
+   side below                        readings   49: minus   36 plus   13, middle -0.70 | pairs   31: clear minus  18, clear plus  0
+  edge pulsed qubit                  readings   63: minus   52 plus   11, middle -0.40 | pairs   17: clear minus   8, clear plus  0
+  no pulsed qubit within 2.0        readings 713: minus 394 plus 319, middle -0.03, clear minus 32 clear plus 1
+  every clear plus reading (run, pair pulsed>neighbor, deg, errors, branch checked): none
+
+kingston: runs 11, pulsed qubits with one-reader neighbors 58, of them inside the chip 46
+  inside pulsed qubit, all sides     readings  170: minus  150 plus   20, middle -1.02 | pairs   91: clear minus  48, clear plus  2
+   side left                         readings   47: minus   44 plus    3, middle -2.65 | pairs   21: clear minus  10, clear plus  0
+   side right                        readings   53: minus   50 plus    3, middle -0.97 | pairs   20: clear minus  11, clear plus  0
+   side above                        readings   51: minus   40 plus   11, middle -1.28 | pairs   28: clear minus  12, clear plus  1
+   side below                        readings   45: minus   40 plus    5, middle -1.26 | pairs   31: clear minus  20, clear plus  1
+  edge pulsed qubit                  readings   53: minus   53 plus    0, middle -2.85 | pairs   17: clear minus  14, clear plus  0
+  no pulsed qubit within 2.0        readings 534: minus 295 plus 239, middle -0.03, clear minus 60 clear plus 1
+  every clear plus reading (run, pair pulsed>neighbor, deg, errors, branch checked): REACH_c71 q93>q113 +1.7 z3 NO | REACH_c90 q69>q49 +15.8 z110 NO
+
+marrakesh: runs 9, pulsed qubits with one-reader neighbors 58, of them inside the chip 46
+  inside pulsed qubit, all sides     readings  134: minus  103 plus   31, middle -0.81 | pairs   91: clear minus  40, clear plus  5
+   side left                         readings   35: minus   25 plus   10, middle -0.85 | pairs   21: clear minus   7, clear plus  2
+   side right                        readings   37: minus   28 plus    9, middle -0.62 | pairs   20: clear minus   8, clear plus  0
+   side above                        readings   41: minus   32 plus    9, middle -0.65 | pairs   28: clear minus  11, clear plus  1
+   side below                        readings   39: minus   31 plus    8, middle -1.41 | pairs   31: clear minus  18, clear plus  3
+  edge pulsed qubit                  readings   37: minus   36 plus    1, middle -2.63 | pairs   17: clear minus  13, clear plus  0
+  no pulsed qubit within 2.0        readings 534: minus 310 plus 224, middle -0.05, clear minus 51 clear plus 1
+  every clear plus reading (run, pair pulsed>neighbor, deg, errors, branch checked): CR10 q123>q121 +4.5 z14 NO | DIST_ball q41>q61 +17.6 z36 NO | DIST_ball q47>q67 +19.3 z100 NO | REACH_c90 q69>q49 +6.1 z34 NO | REACH_c90 q84>q96 +18.0 z3 NO

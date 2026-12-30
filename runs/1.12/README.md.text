@@ -1,0 +1,16 @@
+Run files for finding 1.12: On marrakesh, and slightly on fez, the pulsed qubit's starting state changes the size of the shift.
+
+Source: Our data, 22 October 2026. Run files.
+
+Scripts
+- analyze_excitation.py
+
+What they printed
+- rerun.text
+- results_excitation.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: analyze.
+
+The finding: https://heuremen.org/findings.html#f-335cbd41
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

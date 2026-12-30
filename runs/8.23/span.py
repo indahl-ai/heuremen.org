@@ -1,0 +1,4 @@
+# Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+src=open('four.py').read().split("f=np.array([o in FOUR")[0]; exec(src.replace("os.path.abspath(__file__)","os.path.abspath('four.py')"))
+a,b=y[:5],y[-5:]; print('hard visits',n,'MJD %.0f to %.0f'%(t[0],t[-1]),'beat first five %.3f, last five %.3f'%(10**np.median(a),10**np.median(b)),'light %.1f to %.1f'%(10**x.min(),10**x.max()))
+i=[(k,j) for k in range(n) for j in range(k) if abs(x[k]-x[j])<=.03 and t[k]-t[j]>=60]; r=[y[k]-y[j] for k,j in i]; print('pairs at one brightness (7 in 100), 60 days or more apart:',len(r),'beat later over earlier: middle x%.2f, lowest x%.2f, highest x%.2f, faster in %d'%(10**np.median(r),10**min(r),10**max(r),sum(v>0 for v in r)),'| visits in them',len({q for v in i for q in v}))

@@ -1,0 +1,25 @@
+Run files for finding 1.47: The energy equation holds through 32 pulses on kingston.
+
+Source: Our data, IBM kingston, October 2026, three runs. Run files.
+
+Scripts
+- energy_equation.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- second_check.text
+- f448_out.text
+- energy_equation_out.text
+
+Numbers on the page that these files do not print as such: 1. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: equation, mp.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-2a14e5d8
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

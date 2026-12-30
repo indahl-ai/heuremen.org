@@ -1,0 +1,26 @@
+4.16 headline_run fez all in 5.9 on 28 of 48 | held out 6.2 [3.2, 11.0] on 27 of 46, swapped partners 25.0, light does nothing 71.4, HIT
+4.16 headline_run kingston all in 4.9 on 35 of 48 | held out 4.4 [3.2, 6.4] on 34 of 46, swapped partners 59.3, light does nothing 111.0, HIT
+4.16 headline_run marrakesh all in 7.5 on 21 of 48 | held out 7.5 [5.2, 16.2] on 19 of 42, swapped partners 55.9, light does nothing 95.0, HIT
+4.16 entangle_run marrakesh all in 14.7 on 17 of 48 | held out 13.9 [9.5, 18.9] on 15 of 42, swapped partners 46.6, light does nothing 106.2, HIT
+4.43 fez pulsed 39 held [] left out by the cut [] | held out: qubits 39 called 0.669, seen 0.678, miss +0.009 [+0.003, +0.014] | if pulses 9 on did nothing: miss -0.140
+4.43 kingston pulsed 39 held [] left out by the cut [0] | held out: qubits 38 called 0.680, seen 0.682, miss +0.002 [-0.002, +0.006] | if pulses 9 on did nothing: miss -0.139
+4.43 marrakesh pulsed 39 held [111, 119] left out by the cut [63, 82] | held out: qubits 35 called 0.531, seen 0.545, miss +0.014 [+0.009, +0.019] | if pulses 9 on did nothing: miss -0.177
+4.43 pittsburgh pulsed 39 held [] left out by the cut [] | held out: qubits 39 called 0.758, seen 0.765, miss +0.006 [+0.001, +0.011] | if pulses 9 on did nothing: miss -0.098
+5.28 FEZ all in 78 of 88 | held out 75 of 85 gone 0
+5.28 KINGSTON all in 81 of 85 | held out 78 of 82 gone 0
+5.28 MARRAKESH all in 76 of 88 | held out 69 of 80 gone 0
+4.50 marrakesh q22 | open neighbors 2 of 2: q21 0.55, q23 0.61 | PLAIN 1 TAKES IT TOO | excited 0.05 +- 0.02, above 0.03 +- 0.01
+4.50 marrakesh q100 | open neighbors 1 of 1: q101 0.63 | CAN'T TELL | excited 0.22 +- 0.14, above 0.03 +- 0.02
+4.50 marrakesh q14 | open neighbors 0 of 2:  | CAN'T TELL | no readable open neighbor
+4.50 marrakesh q42 | open neighbors 2 of 2: q41 0.31, q43 0.48 | CAN'T TELL | excited 0.62 +- 0.55, above -0.02 +- 0.06
+4.50 marrakesh q154 | open neighbors 2 of 2: q153 0.76, q155 0.72 | CAN'T TELL | excited 0.71 +- 0.21, above 0.11 +- 0.08
+4.50 marrakesh q32 | open neighbors 2 of 2: q31 0.59, q33 0.70 | CAN'T TELL | excited 0.46 +- 0.21, above 0.83 +- 0.29
+4.50 marrakesh q85 | open neighbors 1 of 3: q77 0.48 | CAN'T TELL | excited 0.66 +- 0.29, above 0.12 +- 0.48
+4.50 marrakesh q53 | open neighbors 3 of 3: q39 0.25, q52 0.63, q54 0.78 | ABOVE TAKES IT | excited 0.89 +- 0.09, above -0.12 +- 0.21
+4.50 marrakesh q97 | open neighbors 2 of 2: q87 0.71, q107 0.71 | CAN'T TELL | excited 0.39 +- 0.29, above 0.03 +- 0.26
+4.50 kingston q145 | open neighbors 1 of 2: q146 0.02 | CAN'T TELL | no readable open neighbor
+4.50 kingston q85 | open neighbors 1 of 3: q77 0.79 | CAN'T TELL | excited 0.73 +- 0.26, above 0.05 +- 0.04
+4.50 kingston q35 | open neighbors 2 of 2: q19 0.86, q34 0.80 | ABOVE TAKES IT | excited 1.02 +- 0.08, above 0.04 +- 0.07
+4.50 fez q66 | open neighbors 2 of 2: q65 0.57, q67 0.33 | CAN'T TELL | excited 0.61 +- 0.33, above 0.34 +- 0.15
+4.50 fez q74 | open neighbors 2 of 2: q73 0.71, q75 0.52 | CAN'T TELL | excited 0.64 +- 0.24, above 0.30 +- 0.18
+4.50 fez q129 | open neighbors 3 of 3: q118 0.73, q128 0.66, q130 0.85 | CAN'T TELL | excited 0.68 +- 0.15, above 0.40 +- 0.28

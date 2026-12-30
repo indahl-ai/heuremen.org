@@ -1,0 +1,19 @@
+spectators 92; repeat floor in this task (OFF2 against OFF, rms ln ratio; not below 0.0059): 0.0083; units: ONE task
+--- TONE against NO TONE
+cepheus: runs 1, spectators 92 | pulse/wait N=1: 0.980, N=2: 0.976, N=3: 0.983, N=4: 1.008, N=6: 0.960, N=8: 0.995 | run-by-N points below 1: 5, above: 1
+CALL 13a cepheus (pulse keeps less than the wait): HIT | mean ln ratio over N, 95% [-0.0322, -0.0027]
+CALL 13b cepheus (size per pulse): MISS | c = +0.0029, 95% [-0.0002, +0.0066] seed1001 [-0.0005, +0.0065], line [0.0120, 0.0480]
+CALL 13c cepheus (grows with N): CANNOT_TELL | share of draws where linear fits better than one-off 0.155, than quadratic 0.916
+--- TONE against MISSED TONE
+cepheus: runs 1, spectators 92 | pulse/wait N=1: 0.983, N=2: 0.981, N=3: 0.963, N=4: 1.007, N=6: 0.965, N=8: 0.981 | run-by-N points below 1: 5, above: 1
+CALL 13a cepheus (pulse keeps less than the wait): HIT | mean ln ratio over N, 95% [-0.0351, -0.0065]
+CALL 13b cepheus (size per pulse): MISS | c = +0.0039, 95% [+0.0009, +0.0074] seed1001 [+0.0007, +0.0074], line [0.0120, 0.0480]
+CALL 13c cepheus (grows with N): CANNOT_TELL | share of draws where linear fits better than one-off 0.268, than quadratic 0.921
+--- MISSED TONE against NO TONE (placebo)
+cepheus: runs 1, spectators 92 | pulse/wait N=1: 0.997, N=2: 0.995, N=3: 1.020, N=4: 1.001, N=6: 0.995, N=8: 1.014 | run-by-N points below 1: 3, above: 3
+CALL 13a cepheus (pulse keeps less than the wait): CANNOT_TELL | mean ln ratio over N, 95% [-0.0077, +0.0145]
+CALL 13b cepheus (size per pulse): MISS | c = -0.0010, 95% [-0.0037, +0.0016] seed1001 [-0.0040, +0.0016], line [0.0120, 0.0480]
+CALL 13c cepheus (grows with N): CANNOT_TELL | share of draws where linear fits better than one-off 0.620, than quadratic 0.416
+TURN ON-OFF: median -0.22 deg/slot [-0.59, -0.09] seed2 [-0.53, -0.09], 65 spectators | CALL turn: MISS (line -3.06 to -0.765)
+TURN ON-DET: median -0.11 deg/slot [-0.40, +0.17] seed2 [-0.40, +0.17], 67 spectators | CALL turn: MISS (line -3.06 to -0.765)
+TURN DET-OFF: median -0.20 deg/slot [-0.35, +0.13] seed2 [-0.35, +0.14], 65 spectators

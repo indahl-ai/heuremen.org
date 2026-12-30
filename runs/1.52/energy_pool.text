@@ -1,0 +1,9 @@
+fez length_run job dbd4pu0c77vs7387cihg {'submitted_utc': '2026-10-22T17:50:48Z'} pulsed 39 L {'L1': 415, 'L2': 335}
+fez length_repeat/r2/fez job dbdc44vi0auc73cqr2gg {'submitted_utc': '2026-10-23T02:10:27Z'} pulsed 39 L {'L1': 415, 'L2': 335}
+  POOLED n 39 average 0.68 (0.61 to 0.75) | middle 0.64 (0.49 to 0.79) | each run, average ['0.75 (0.65 to 0.88)', '0.62 (0.54 to 0.70)']
+kingston length_run job dbd4po1gv2cc738hc370 {'submitted_utc': '2026-10-22T17:50:24Z'} pulsed 39 L {'L1': 545, 'L2': 345}
+kingston length_repeat job dbdc0s8c77vs73etknb0 {'submitted_utc': '2026-10-23T02:03:29Z'} pulsed 39 L {'L1': 545, 'L2': 345}
+kingston length_repeat/r2/kingston job dbdc41ni0auc73cqr2c0 {'submitted_utc': '2026-10-23T02:10:14Z'} pulsed 39 L {'L1': 545, 'L2': 345}
+  POOLED n 39 average 0.56 (0.48 to 0.64) | middle 0.46 (0.37 to 0.76) | each run, average ['0.60 (0.52 to 0.70)', '0.54 (0.46 to 0.64)', '0.53 (0.42 to 0.66)']
+marrakesh length_run job dbd4pqvi0auc7394mpn0 {'submitted_utc': '2026-10-22T17:50:35Z'} pulsed 39 L {'L1': 671, 'L2': 471}
+  POOLED n 37 average 0.66 (0.59 to 0.75) | middle 0.60 (0.48 to 0.78) | each run, average ['0.66 (0.59 to 0.74)']

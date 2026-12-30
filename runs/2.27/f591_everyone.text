@@ -1,0 +1,69 @@
+
+== fez 21 Oct: 39 pulsed, 117 neighbors read | partner pairs 28, partner gives back past 3 errors 1, past 2 errors 3, under -3 errors 0; sum of partner gains -0.004
+   partners by name, gain (errors): q10<q14 +0.0037(+3.5) q146<q142 +0.0027(+3.0) q93<q89 +0.0104(+2.3) q133<q129 +0.0029(+1.4) q115<q111 +0.0006(+1.3) q107<q103 +0.0026(+1.2) q124<q120 +0.0013(+1.2) q62<q66 +0.0019(+1.1) q15<q11 +0.0017(+1.0) q88<q92 +0.0006(+0.8) q104<q100 +0.0006(+0.8) q67<q63 +0.0009(+0.7) q141<q145 +0.0010(+0.6) q43<q47 +0.0005(+0.5) q81<q85 -0.0000(-0.0) q127<q123 -0.0002(-0.3) q21<q25 -0.0003(-0.3) q49<q53 -0.0009(-0.6) q153<q149 -0.0012(-0.8) q46<q42 -0.0023(-1.1) q31<q35 -0.0013(-1.2) q86<q82 -0.0021(-1.3) q64<q60 -0.0019(-1.3) q3<q7 -0.0037(-1.5) q26<q22 -0.0015(-1.7) q28<q32 -0.0025(-1.9) q131<q135 -0.0021(-2.2) q150<q154 -0.0148(-2.7)
+   neighbors that lost over 0.1: 11
+   q3 dark 0.800 lit 0.414 lost +0.386(19) | back: touching [4] +0.004(0.002) | with partner 7 +0.000 | all pulsed +0.003(0.011)
+   q86 dark 0.760 lit 0.431 lost +0.329(16) | back: touching [85] +0.035(0.007) | with partner 82 +0.035 | all pulsed +0.027(0.012)
+   q64 dark 0.676 lit 0.384 lost +0.291(14) | back: touching [63] +0.003(0.002) | with partner 60 +0.001 | all pulsed +0.001(0.012)
+   q141 dark 0.774 lit 0.546 lost +0.228(12) | back: touching [142] +0.003(0.001) | with partner 145 +0.004 | all pulsed -0.004(0.008)
+   q130 dark 0.829 lit 0.616 lost +0.213(11) | back: touching [129] +0.021(0.004) | with partner None +0.021 | all pulsed +0.036(0.009)
+   q33 dark 0.697 lit 0.531 lost +0.166(8) | back: touching [32] +0.014(0.009) | with partner None +0.014 | all pulsed +0.036(0.011)
+   q109 dark 0.594 lit 0.435 lost +0.159(8) | back: touching [] +0.000(0.000) | with partner None +0.000 | all pulsed +0.026(0.011)
+   q128 dark 0.649 lit 0.504 lost +0.145(7) | back: touching [129] -0.001(0.003) | with partner None -0.001 | all pulsed +0.004(0.010)
+   q153 dark 0.623 lit 0.481 lost +0.143(7) | back: touching [154] +0.011(0.003) | with partner 149 +0.010 | all pulsed +0.019(0.009)
+   q88 dark 0.839 lit 0.698 lost +0.141(8) | back: touching [89] +0.001(0.001) | with partner 92 +0.002 | all pulsed -0.005(0.006)
+   q118 dark 0.713 lit 0.573 lost +0.139(7) | back: touching [129] -0.001(0.002) | with partner None -0.001 | all pulsed +0.012(0.009)
+   ALL neighbors, touching lights give back past 3 errors: q6 +0.011 q12 +0.009 q17 +0.048 q18 +0.034 q24 +0.007 q29 +0.029 q49 +0.023 q54 +0.021 q56 +0.017 q61 +0.009 q62 +0.010 q69 +0.007 q71 +0.005 q73 +0.012 q75 +0.015 q84 +0.008 q86 +0.035 q87 +0.013 q90 +0.030 q95 +0.007 q98 +0.025 q107 +0.052 q115 +0.011 q121 +0.018 q127 +0.027 q130 +0.021 q131 +0.015 q134 +0.016 q144 +0.055 q151 +0.012 q153 +0.011
+
+== kingston 21 Oct: 39 pulsed, 117 neighbors read | partner pairs 28, partner gives back past 3 errors 1, past 2 errors 4, under -3 errors 0; sum of partner gains +0.002
+   partners by name, gain (errors): q131<q135 +0.0041(+3.5) q49<q53 +0.0030(+3.0) q141<q145 +0.0014(+2.5) q107<q103 +0.0013(+2.5) q127<q123 +0.0011(+1.9) q88<q92 +0.0069(+1.4) q104<q100 +0.0009(+1.1) q26<q22 +0.0006(+0.8) q86<q82 +0.0030(+0.7) q153<q149 +0.0013(+0.7) q146<q142 +0.0062(+0.5) q21<q25 +0.0003(+0.4) q28<q32 +0.0001(+0.1) q93<q89 +0.0003(+0.1) q3<q7 +0.0001(+0.1) q15<q11 -0.0001(-0.2) q150<q154 -0.0001(-0.2) q133<q129 -0.0006(-0.6) q43<q47 -0.0004(-0.6) q62<q66 -0.0007(-0.9) q81<q85 -0.0033(-0.9) q10<q14 -0.0052(-1.2) q115<q111 -0.0092(-1.6) q31<q35 -0.0018(-1.7) q124<q120 -0.0017(-1.8) q67<q63 -0.0019(-1.8) q46<q42 -0.0018(-1.9) q64<q60 -0.0017(-2.1)
+   neighbors that lost over 0.1: 12
+   q81 dark 0.812 lit 0.198 lost +0.614(30) | back: touching [82] +0.004(0.004) | with partner 85 -0.001 | all pulsed -0.004(0.016)
+   q147 dark 0.844 lit 0.584 lost +0.261(14) | back: touching [137] +0.005(0.002) | with partner None +0.005 | all pulsed +0.023(0.008)
+   q96 dark 0.851 lit 0.639 lost +0.212(11) | back: touching [103] -0.000(0.001) | with partner None -0.000 | all pulsed +0.006(0.007)
+   q150 dark 0.860 lit 0.672 lost +0.188(10) | back: touching [149] +0.001(0.001) | with partner 154 +0.001 | all pulsed +0.004(0.006)
+   q86 dark 0.368 lit 0.216 lost +0.153(7) | back: touching [85] +0.008(0.005) | with partner 82 +0.013 | all pulsed +0.012(0.016)
+   q93 dark 0.549 lit 0.412 lost +0.137(7) | back: touching [92] +0.003(0.003) | with partner 89 +0.004 | all pulsed -0.003(0.011)
+   q98 dark 0.659 lit 0.533 lost +0.125(6) | back: touching [111] +0.006(0.002) | with partner None +0.006 | all pulsed +0.009(0.008)
+   q104 dark 0.855 lit 0.734 lost +0.122(7) | back: touching [103] +0.004(0.001) | with partner 100 +0.005 | all pulsed +0.004(0.006)
+   q58 dark 0.807 lit 0.688 lost +0.118(6) | back: touching [] +0.000(0.000) | with partner None +0.000 | all pulsed -0.013(0.007)
+   q136 dark 0.883 lit 0.767 lost +0.116(6) | back: touching [123] +0.011(0.003) | with partner None +0.011 | all pulsed +0.031(0.006)
+   q130 dark 0.196 lit 0.081 lost +0.115(5) | back: touching [129] +0.014(0.006) | with partner None +0.014 | all pulsed +0.024(0.020)
+   q67 dark 0.816 lit 0.705 lost +0.111(6) | back: touching [66] +0.006(0.002) | with partner 63 +0.004 | all pulsed +0.002(0.006)
+   ALL neighbors, touching lights give back past 3 errors: q1 +0.006 q6 +0.007 q8 +0.007 q13 +0.008 q15 +0.010 q17 +0.017 q18 +0.020 q34 +0.008 q46 +0.012 q49 +0.008 q56 +0.007 q57 +0.005 q61 +0.010 q62 +0.006 q73 +0.009 q77 +0.013 q83 +0.005 q84 +0.016 q90 +0.012 q98 +0.006 q101 +0.007 q102 +0.006 q104 +0.004 q105 +0.010 q110 +0.004 q118 +0.010 q122 +0.009 q127 +0.016 q136 +0.011 q141 +0.006 q143 +0.006 q144 +0.009 q151 +0.014
+
+== kingston 22 Oct: 39 pulsed, 117 neighbors read | partner pairs 28, partner gives back past 3 errors 0, past 2 errors 2, under -3 errors 1; sum of partner gains -0.016
+   partners by name, gain (errors): q115<q111 +0.0135(+2.9) q46<q42 +0.0004(+2.1) q124<q120 +0.0005(+2.0) q67<q63 +0.0009(+1.8) q15<q11 +0.0004(+1.7) q93<q89 +0.0004(+1.0) q133<q129 +0.0003(+0.7) q21<q25 +0.0002(+0.5) q62<q66 +0.0001(+0.2) q26<q22 +0.0001(+0.2) q150<q154 +0.0000(+0.2) q3<q7 -0.0000(-0.0) q88<q92 -0.0004(-0.2) q31<q35 -0.0001(-0.2) q43<q47 -0.0001(-0.2) q81<q85 -0.0011(-0.4) q28<q32 -0.0003(-0.7) q131<q135 -0.0017(-0.8) q127<q123 -0.0005(-1.0) q107<q103 -0.0006(-1.1) q141<q145 -0.0004(-1.2) q153<q149 -0.0004(-1.2) q10<q14 -0.0021(-1.6) q49<q53 -0.0007(-1.6) q104<q100 -0.0011(-1.8) q64<q60 -0.0009(-2.0) q146<q142 -0.0100(-2.1) q86<q82 -0.0124(-4.9)
+   neighbors that lost over 0.1: 15
+   q81 dark 0.840 lit 0.197 lost +0.643(50) | back: touching [82] -0.002(0.002) | with partner 85 -0.004 | all pulsed -0.002(0.010)
+   q96 dark 0.840 lit 0.618 lost +0.222(18) | back: touching [103] +0.005(0.001) | with partner None +0.005 | all pulsed +0.005(0.003)
+   q147 dark 0.838 lit 0.624 lost +0.215(18) | back: touching [137] +0.003(0.001) | with partner None +0.003 | all pulsed +0.022(0.003)
+   q93 dark 0.804 lit 0.591 lost +0.213(17) | back: touching [92] +0.005(0.002) | with partner 89 +0.005 | all pulsed -0.000(0.004)
+   q98 dark 0.677 lit 0.521 lost +0.156(12) | back: touching [111] +0.006(0.001) | with partner None +0.006 | all pulsed +0.011(0.004)
+   q150 dark 0.871 lit 0.716 lost +0.156(13) | back: touching [149] +0.002(0.001) | with partner 154 +0.002 | all pulsed +0.002(0.003)
+   q67 dark 0.721 lit 0.567 lost +0.154(12) | back: touching [66] +0.008(0.002) | with partner 63 +0.008 | all pulsed +0.016(0.004)
+   q86 dark 0.372 lit 0.237 lost +0.135(10) | back: touching [85] +0.001(0.002) | with partner 82 -0.012 | all pulsed +0.016(0.008)
+   q124 dark 0.816 lit 0.683 lost +0.133(11) | back: touching [123] +0.003(0.001) | with partner 120 +0.004 | all pulsed +0.004(0.003)
+   q136 dark 0.878 lit 0.744 lost +0.133(11) | back: touching [123] +0.009(0.002) | with partner None +0.009 | all pulsed +0.016(0.003)
+   q116 dark 0.764 lit 0.634 lost +0.130(10) | back: touching [] +0.000(0.000) | with partner None +0.000 | all pulsed +0.010(0.004)
+   q104 dark 0.828 lit 0.700 lost +0.128(11) | back: touching [103] +0.003(0.001) | with partner 100 +0.002 | all pulsed +0.010(0.003)
+   q107 dark 0.774 lit 0.649 lost +0.125(10) | back: touching [97] +0.003(0.001) | with partner 103 +0.002 | all pulsed +0.003(0.003)
+   q65 dark 0.816 lit 0.707 lost +0.108(9) | back: touching [66] +0.009(0.002) | with partner None +0.009 | all pulsed +0.012(0.003)
+   q127 dark 0.880 lit 0.774 lost +0.106(9) | back: touching [137] +0.008(0.001) | with partner 123 +0.008 | all pulsed +0.001(0.003)
+   ALL neighbors, touching lights give back past 3 errors: q1 +0.008 q3 +0.011 q5 +0.007 q6 +0.005 q8 +0.009 q13 +0.005 q15 +0.006 q17 +0.012 q18 +0.014 q19 +0.006 q21 +0.003 q23 +0.005 q24 +0.003 q26 +0.003 q31 +0.003 q33 +0.005 q34 +0.004 q39 +0.004 q41 +0.003 q46 +0.009 q49 +0.006 q52 +0.003 q54 +0.005 q56 +0.006 q57 +0.004 q61 +0.008 q62 +0.007 q64 +0.005 q65 +0.009 q67 +0.008 q71 +0.006 q73 +0.005 q75 +0.006 q77 +0.010 q83 +0.004 q84 +0.011 q87 +0.006 q90 +0.009 q91 +0.011 q93 +0.005 q95 +0.005 q96 +0.005 q98 +0.006 q101 +0.008 q102 +0.011 q110 +0.003 q118 +0.004 q122 +0.007 q124 +0.003 q125 +0.008 q127 +0.008 q133 +0.003 q134 +0.006 q136 +0.009 q141 +0.003 q143 +0.008 q144 +0.006 q147 +0.003 q148 +0.003 q151 +0.006 q153 +0.003 q155 +0.010
+
+== marrakesh 21 Oct: 39 pulsed, 117 neighbors read | partner pairs 28, partner gives back past 3 errors 0, past 2 errors 7, under -3 errors 0; sum of partner gains +0.062
+   partners by name, gain (errors): q64<q60 +0.0035(+2.6) q127<q123 +0.0192(+2.3) q124<q120 +0.0040(+2.3) q86<q82 +0.0050(+2.3) q107<q103 +0.0023(+2.3) q67<q63 +0.0029(+2.0) q150<q154 +0.0039(+2.0) q153<q149 +0.0019(+1.9) q81<q85 +0.0114(+1.3) q62<q66 +0.0029(+1.3) q88<q92 +0.0164(+1.2) q21<q25 +0.0014(+1.2) q28<q32 +0.0024(+1.1) q3<q7 +0.0007(+0.8) q146<q142 +0.0009(+0.7) q46<q42 +0.0010(+0.6) q26<q22 +0.0006(+0.1) q141<q145 +0.0000(+0.0) q49<q53 +0.0001(+0.0) q131<q135 -0.0001(-0.1) q93<q89 -0.0003(-0.3) q115<q111 -0.0004(-0.4) q104<q100 -0.0051(-0.8) q43<q47 -0.0013(-0.8) q10<q14 -0.0008(-0.9) q31<q35 -0.0023(-1.3) q15<q11 -0.0051(-2.5) q133<q129 -0.0033(-2.6)
+   neighbors that lost over 0.1: 8
+   q88 dark 0.636 lit 0.038 lost +0.598(28) | back: touching [89] -0.007(0.008) | with partner 92 +0.016 | all pulsed -0.016(0.021)
+   q136 dark 0.502 lit 0.000 lost +0.502(23) | back: touching [123] +0.017(0.012) | with partner None +0.017 | all pulsed -0.013(0.022)
+   q96 dark 0.318 lit 0.025 lost +0.293(13) | back: touching [103] -0.020(0.011) | with partner None -0.020 | all pulsed -0.012(0.022)
+   q131 dark 0.709 lit 0.425 lost +0.284(14) | back: touching [138] +0.002(0.003) | with partner 135 +0.003 | all pulsed -0.019(0.011)
+   q104 dark 0.453 lit 0.171 lost +0.282(13) | back: touching [103] +0.034(0.009) | with partner 100 +0.030 | all pulsed +0.029(0.018)
+   q133 dark 0.712 lit 0.503 lost +0.209(10) | back: touching [119] +0.007(0.003) | with partner 129 +0.003 | all pulsed +0.015(0.010)
+   q113 dark 0.428 lit 0.267 lost +0.161(7) | back: touching [119] +0.200(0.019) | with partner None +0.200 | all pulsed +0.206(0.018)
+   q118 dark 0.614 lit 0.479 lost +0.135(7) | back: touching [129] +0.015(0.004) | with partner None +0.015 | all pulsed +0.023(0.010)
+   ALL neighbors, touching lights give back past 3 errors: q1 +0.011 q5 +0.012 q8 +0.012 q10 +0.010 q12 +0.014 q18 +0.011 q19 +0.006 q23 +0.010 q24 +0.010 q33 +0.008 q43 +0.012 q49 +0.014 q57 +0.012 q67 +0.013 q69 +0.006 q71 +0.008 q73 +0.009 q77 +0.010 q86 +0.006 q87 +0.007 q91 +0.009 q93 +0.014 q95 +0.008 q104 +0.034 q110 +0.009 q112 +0.009 q113 +0.200 q115 +0.009 q118 +0.015 q125 +0.010 q128 +0.015 q141 +0.005 q143 +0.009 q155 +0.009
+
+TOTAL over the four runs: 46 times a neighbor lost over 0.1, 9.83 lost in all | back: touching +0.46, with partner +0.46, all pulsed +0.59
+largest single giveback among them: marrakesh 21 Oct q113 lost 0.161 back 0.206, fez 21 Oct q130 lost 0.213 back 0.036, fez 21 Oct q33 lost 0.166 back 0.036, fez 21 Oct q86 lost 0.329 back 0.035, marrakesh 21 Oct q104 lost 0.282 back 0.034, kingston 21 Oct q136 lost 0.116 back 0.031

@@ -1,0 +1,41 @@
+second check, second check. rerun: q91 21.9 degrees, falling could give 1.3. Follows
+FILE ~/work/second check/second/rr/chain.txt a2d79bed4febc74d
+
+#### fez
+ seat 1, 12 names: loss a pulse -0.01 in 100 [-0.26, +0.23]
+ seat 2, 13 names: loss a pulse +0.07 in 100 [-0.25, +0.38]
+ SOUND'S BITE, first less second: -0.08 in 100 a pulse [-0.47, +0.33]
+   q61  turn 3.4 deg a pulse, loss at most 0.94 in 100 a pulse -> misses at least 0.2 a pulse, each at most 18.1 deg | at least 7 misses for each fall of the light
+   q109 turn 2.3 deg a pulse, loss at most 1.28 in 100 a pulse -> misses at least 0.1 a pulse, each at most 36.8 deg | at least 2 misses for each fall of the light
+
+#### fez next day
+ seat 1, 12 names: loss a pulse +0.12 in 100 [-0.06, +0.33]
+ seat 2, 13 names: loss a pulse +0.13 in 100 [-0.18, +0.44]
+ SOUND'S BITE, first less second: -0.02 in 100 a pulse [-0.37, +0.36]
+   q61  turn 5.5 deg a pulse, loss at most 0.96 in 100 a pulse -> misses at least 0.5 a pulse, each at most 11.5 deg | at least 19 misses for each fall of the light
+   q109 turn 2.4 deg a pulse, loss at most 0.91 in 100 a pulse -> misses at least 0.1 a pulse, each at most 25.3 deg | at least 4 misses for each fall of the light
+
+#### kingston
+ seat 1, 12 names: loss a pulse -0.03 in 100 [-0.20, +0.15]
+ seat 2, 13 names: loss a pulse -0.20 in 100 [-0.40, +0.00]
+ SOUND'S BITE, first less second: +0.17 in 100 a pulse [-0.10, +0.44]
+   q43  turn 3.4 deg a pulse, loss at most 0.91 in 100 a pulse -> misses at least 0.2 a pulse, each at most 17.9 deg | at least 9 misses for each fall of the light
+   q55  turn 21.0 deg a pulse, loss at most 1.13 in 100 a pulse -> misses at least 5.9 a pulse, each at most 3.5 deg | at least 271 misses for each fall of the light
+   q61  turn 14.0 deg a pulse, loss at most 0.82 in 100 a pulse -> misses at least 3.6 a pulse, each at most 3.8 deg | at least 166 misses for each fall of the light
+   q83  turn 3.7 deg a pulse, loss at most 0.86 in 100 a pulse -> misses at least 0.2 a pulse, each at most 15.2 deg | at least 11 misses for each fall of the light
+   q91  turn 21.9 deg a pulse, loss at most 0.95 in 100 a pulse -> misses at least 7.7 a pulse, each at most 2.9 deg | at least 350 misses for each fall of the light
+   q109 turn 5.2 deg a pulse, loss at most 0.86 in 100 a pulse -> misses at least 0.5 a pulse, each at most 10.8 deg | at least 22 misses for each fall of the light
+
+#### marrakesh
+ seat 1, 11 names: loss a pulse +0.14 in 100 [-0.14, +0.39]
+ seat 2, 12 names: loss a pulse +0.04 in 100 [-0.40, +0.55]
+ SOUND'S BITE, first less second: +0.10 in 100 a pulse [-0.46, +0.60]
+   q43  turn 3.7 deg a pulse, loss at most 1.11 in 100 a pulse -> misses at least 0.2 a pulse, each at most 19.8 deg | at least 5 misses for each fall of the light
+   q55  turn 3.7 deg a pulse, loss at most 1.78 in 100 a pulse -> misses at least 0.1 a pulse, each at most 31.8 deg | at least 3 misses for each fall of the light
+   q61  turn 15.7 deg a pulse, loss at most 3.70 in 100 a pulse -> misses at least 1.0 a pulse, each at most 15.4 deg | at least 30 misses for each fall of the light
+   q109 turn 2.6 deg a pulse, loss at most 1.08 in 100 a pulse -> misses at least 0.1 a pulse, each at most 27.1 deg | at least 3 misses for each fall of the light
+   q143 turn 3.0 deg a pulse, loss at most 1.40 in 100 a pulse -> misses at least 0.1 a pulse, each at most 30.4 deg | at least 3 misses for each fall of the light
+
+ALL FOUR RUNS: first +0.05, second +0.01, sound's bite +0.04 in 100 a pulse [-0.15, +0.24]
+IF THE FIELD CAME ONLY WHEN THE LIT QUBIT FALLS: most it could turn anybody, degrees a pulse: fez 1.5, kingston 1.3, marrakesh 2.0
+

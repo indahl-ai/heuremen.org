@@ -1,0 +1,9 @@
+six, all 152 runs | 10us seen 7.7 IBM 8.1 n152 ; 20us seen 18.7 IBM 16.5 n152 ; 30us seen 28.0 IBM 26.0 n152 ; 60us seen 41.0 IBM 49.6 n146 ; 
+six, 901-903 out 152 runs | 10us seen 7.7 IBM 8.1 n152 ; 20us seen 18.7 IBM 16.5 n152 ; 30us seen 28.0 IBM 26.0 n152 ; 60us seen 41.0 IBM 49.6 n146 ; 
+aachen 18 runs | 10us seen -6.4 IBM 5.2 n18 ; 20us seen 12.6 IBM 10.0 n18 ; 30us seen 20.1 IBM 16.1 n18 ; 60us seen 35.2 IBM 37.1 n18 ; 
+boston 9 runs | 10us seen 10.4 IBM 7.3 n9 ; 20us seen 13.1 IBM 14.8 n9 ; 30us seen 21.7 IBM 22.5 n9 ; 60us seen 55.0 IBM 52.8 n9 ; 
+fez 16 runs | 10us seen 12.9 IBM 11.5 n16 ; 20us seen 23.5 IBM 22.7 n16 ; 30us seen 39.4 IBM 39.9 n16 ; 60us seen 28.4 IBM -5.7 n16 ; 
+kingston 40 runs | 10us seen 2.0 IBM 8.2 n40 ; 20us seen 18.8 IBM 16.8 n40 ; 30us seen 28.8 IBM 26.1 n40 ; 60us seen 55.3 IBM 67.0 n37 ; 
+marrakesh 26 runs | 10us seen 6.9 IBM 7.5 n26 ; 20us seen 20.1 IBM 15.2 n26 ; 30us seen 27.3 IBM 23.6 n26 ; 60us seen 29.5 IBM 58.5 n26 ; 
+phoenix 14 runs | 10us seen 30.3 IBM 51.3 n14 ; 20us seen 62.8 IBM -81.4 n14 ; 30us seen 67.4 IBM 50.3 n14 ; 60us seen 30.5 IBM 50.0 n14 ; 
+pittsburgh 43 runs | 10us seen 10.5 IBM 7.9 n43 ; 20us seen 18.8 IBM 16.9 n43 ; 30us seen 26.5 IBM 24.6 n43 ; 60us seen 34.4 IBM 37.0 n40 ; 

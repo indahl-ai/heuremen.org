@@ -1,0 +1,193 @@
+CLOCK, 25 Dec 2026, LL191: kingston's T2 over twice T1 is on file at .382 (F170). As one qubit's T1 moves from day to day, does its T2 keep the ratio? By T2T1_HOLD_RULE.md.
+Modes: plants (T1 is real, every T2 is made up, no real T1-to-T2 link is worked out) | open (needs the pass file). 
+least days 30, slides at least 14 shared days, 200 slides
+
+ibm_kingston: 155 qubits, 184 days, 2026-03-23 to 2026-12-02 | repeats of the last number left blank: 0
+  NO TIE                   seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 4 | dealt pairs steadier: 10 of 154 | slope past the known tie: 0 | slope, middle -0.01, known tie alone 0.50 | wander, middle 0.468, slid 0.468
+      day-to-day steps, no word: steadier 3 | past the known tie 0 | slope, middle -0.01, known tie alone 0.49
+  NO TIE                   seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 7 | dealt pairs steadier: 5 of 154 | slope past the known tie: 0 | slope, middle 0.00, known tie alone 0.50 | wander, middle 0.470, slid 0.473
+      day-to-day steps, no word: steadier 6 | past the known tie 0 | slope, middle 0.01, known tie alone 0.49
+  NO TIE                   seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 11 | dealt pairs steadier: 9 of 154 | slope past the known tie: 0 | slope, middle 0.01, known tie alone 0.49 | wander, middle 0.463, slid 0.468
+      day-to-day steps, no word: steadier 5 | past the known tie 0 | slope, middle 0.01, known tie alone 0.49
+  KNOWN TIE ONLY           seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 143 | dealt pairs steadier: 16 of 154 | slope past the known tie: 14 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.302, slid 0.410
+      day-to-day steps, no word: steadier 139 | past the known tie 13 | slope, middle 0.47, known tie alone 0.46
+  KNOWN TIE ONLY           seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 149 | dealt pairs steadier: 8 of 154 | slope past the known tie: 7 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.305, slid 0.409
+      day-to-day steps, no word: steadier 142 | past the known tie 6 | slope, middle 0.46, known tie alone 0.46
+  KNOWN TIE ONLY           seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 150 | dealt pairs steadier: 7 of 154 | slope past the known tie: 11 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.297, slid 0.405
+      day-to-day steps, no word: steadier 146 | past the known tie 10 | slope, middle 0.46, known tie alone 0.45
+  LOCKED, HALF THE QUBITS  seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 150 | dealt pairs steadier: 10 of 154 | slope past the known tie: 88 | slope, middle 0.90, known tie alone 0.45 | wander, middle 0.263, slid 0.452
+      day-to-day steps, no word: steadier 150 | past the known tie 90 | slope, middle 0.90, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 149 | dealt pairs steadier: 11 of 154 | slope past the known tie: 80 | slope, middle 0.57, known tie alone 0.45 | wander, middle 0.269, slid 0.445
+      day-to-day steps, no word: steadier 151 | past the known tie 79 | slope, middle 0.61, known tie alone 0.45
+  LOCKED, HALF THE QUBITS  seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 151 | dealt pairs steadier: 9 of 154 | slope past the known tie: 83 | slope, middle 0.91, known tie alone 0.45 | wander, middle 0.263, slid 0.443
+      day-to-day steps, no word: steadier 150 | past the known tie 83 | slope, middle 0.91, known tie alone 0.45
+  LOCKED, ALL              seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 17 of 154 | slope past the known tie: 154 | slope, middle 0.99, known tie alone 0.45 | wander, middle 0.230, slid 0.481
+      day-to-day steps, no word: steadier 154 | past the known tie 154 | slope, middle 0.99, known tie alone 0.46
+  LOCKED, ALL              seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 20 of 154 | slope past the known tie: 154 | slope, middle 1.00, known tie alone 0.45 | wander, middle 0.228, slid 0.480
+      day-to-day steps, no word: steadier 154 | past the known tie 154 | slope, middle 1.01, known tie alone 0.46
+  LOCKED, ALL              seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 18 of 154 | slope past the known tie: 154 | slope, middle 1.00, known tie alone 0.45 | wander, middle 0.233, slid 0.486
+      day-to-day steps, no word: steadier 154 | past the known tie 154 | slope, middle 1.01, known tie alone 0.45
+  BOTH DRIFT SLOWLY        seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 24 of 154 | slope past the known tie: 151 | slope, middle 0.71, known tie alone 0.39 | wander, middle 0.301, slid 0.697
+      day-to-day steps, no word: steadier 148 | past the known tie 10 | slope, middle 0.48, known tie alone 0.46
+  BOTH DRIFT SLOWLY        seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 22 of 154 | slope past the known tie: 151 | slope, middle 0.71, known tie alone 0.39 | wander, middle 0.305, slid 0.699
+      day-to-day steps, no word: steadier 150 | past the known tie 12 | slope, middle 0.47, known tie alone 0.46
+  BOTH DRIFT SLOWLY        seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 33 of 155 | slope past the known tie: 152 | slope, middle 0.71, known tie alone 0.40 | wander, middle 0.306, slid 0.693
+      day-to-day steps, no word: steadier 148 | past the known tie 17 | slope, middle 0.48, known tie alone 0.46
+  MISREAD TOGETHER         seed 1 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 11 of 154 | slope past the known tie: 135 | slope, middle 0.59, known tie alone 0.45 | wander, middle 0.299, slid 0.502
+      day-to-day steps, no word: steadier 154 | past the known tie 120 | slope, middle 0.60, known tie alone 0.45
+  MISREAD TOGETHER         seed 2 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 10 of 154 | slope past the known tie: 133 | slope, middle 0.60, known tie alone 0.45 | wander, middle 0.305, slid 0.510
+      day-to-day steps, no word: steadier 154 | past the known tie 115 | slope, middle 0.60, known tie alone 0.45
+  MISREAD TOGETHER         seed 3 ibm_kingston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 13 of 155 | slope past the known tie: 135 | slope, middle 0.59, known tie alone 0.45 | wander, middle 0.305, slid 0.508
+      day-to-day steps, no word: steadier 154 | past the known tie 123 | slope, middle 0.61, known tie alone 0.45
+
+ibm_fez: 156 qubits, 189 days, 2025-10-21 to 2026-12-02 | repeats of the last number left blank: 0
+  NO TIE                   seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 8 | dealt pairs steadier: 10 of 155 | slope past the known tie: 0 | slope, middle -0.01, known tie alone 0.49 | wander, middle 0.477, slid 0.485
+      day-to-day steps, no word: steadier 5 | past the known tie 0 | slope, middle -0.01, known tie alone 0.49
+  NO TIE                   seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 6 | dealt pairs steadier: 4 of 155 | slope past the known tie: 0 | slope, middle 0.00, known tie alone 0.50 | wander, middle 0.485, slid 0.484
+      day-to-day steps, no word: steadier 7 | past the known tie 0 | slope, middle 0.01, known tie alone 0.49
+  NO TIE                   seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 12 | dealt pairs steadier: 9 of 155 | slope past the known tie: 0 | slope, middle 0.01, known tie alone 0.50 | wander, middle 0.480, slid 0.482
+      day-to-day steps, no word: steadier 10 | past the known tie 0 | slope, middle 0.02, known tie alone 0.50
+  KNOWN TIE ONLY           seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 148 | dealt pairs steadier: 12 of 155 | slope past the known tie: 11 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.312, slid 0.434
+      day-to-day steps, no word: steadier 150 | past the known tie 9 | slope, middle 0.47, known tie alone 0.46
+  KNOWN TIE ONLY           seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 13 of 155 | slope past the known tie: 8 | slope, middle 0.45, known tie alone 0.46 | wander, middle 0.313, slid 0.433
+      day-to-day steps, no word: steadier 144 | past the known tie 6 | slope, middle 0.45, known tie alone 0.46
+  KNOWN TIE ONLY           seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 13 of 155 | slope past the known tie: 7 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.315, slid 0.432
+      day-to-day steps, no word: steadier 150 | past the known tie 7 | slope, middle 0.46, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 9 of 155 | slope past the known tie: 75 | slope, middle 0.54, known tie alone 0.45 | wander, middle 0.273, slid 0.472
+      day-to-day steps, no word: steadier 154 | past the known tie 74 | slope, middle 0.57, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 15 of 155 | slope past the known tie: 84 | slope, middle 0.85, known tie alone 0.45 | wander, middle 0.271, slid 0.471
+      day-to-day steps, no word: steadier 148 | past the known tie 84 | slope, middle 0.82, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 10 of 155 | slope past the known tie: 74 | slope, middle 0.53, known tie alone 0.45 | wander, middle 0.277, slid 0.461
+      day-to-day steps, no word: steadier 153 | past the known tie 73 | slope, middle 0.53, known tie alone 0.45
+  LOCKED, ALL              seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 11 of 155 | slope past the known tie: 155 | slope, middle 1.00, known tie alone 0.45 | wander, middle 0.231, slid 0.517
+      day-to-day steps, no word: steadier 155 | past the known tie 155 | slope, middle 0.99, known tie alone 0.45
+  LOCKED, ALL              seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 14 of 155 | slope past the known tie: 155 | slope, middle 0.99, known tie alone 0.45 | wander, middle 0.237, slid 0.521
+      day-to-day steps, no word: steadier 155 | past the known tie 155 | slope, middle 0.98, known tie alone 0.46
+  LOCKED, ALL              seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 11 of 155 | slope past the known tie: 155 | slope, middle 1.00, known tie alone 0.45 | wander, middle 0.233, slid 0.522
+      day-to-day steps, no word: steadier 155 | past the known tie 155 | slope, middle 1.00, known tie alone 0.46
+  BOTH DRIFT SLOWLY        seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 22 of 155 | slope past the known tie: 150 | slope, middle 0.70, known tie alone 0.40 | wander, middle 0.317, slid 0.716
+      day-to-day steps, no word: steadier 153 | past the known tie 14 | slope, middle 0.48, known tie alone 0.46
+  BOTH DRIFT SLOWLY        seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 22 of 155 | slope past the known tie: 151 | slope, middle 0.70, known tie alone 0.40 | wander, middle 0.319, slid 0.700
+      day-to-day steps, no word: steadier 152 | past the known tie 10 | slope, middle 0.46, known tie alone 0.46
+  BOTH DRIFT SLOWLY        seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 23 of 155 | slope past the known tie: 155 | slope, middle 0.69, known tie alone 0.39 | wander, middle 0.313, slid 0.700
+      day-to-day steps, no word: steadier 151 | past the known tie 17 | slope, middle 0.47, known tie alone 0.46
+  MISREAD TOGETHER         seed 1 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 14 of 155 | slope past the known tie: 131 | slope, middle 0.58, known tie alone 0.45 | wander, middle 0.313, slid 0.525
+      day-to-day steps, no word: steadier 155 | past the known tie 114 | slope, middle 0.59, known tie alone 0.45
+  MISREAD TOGETHER         seed 2 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 6 of 155 | slope past the known tie: 129 | slope, middle 0.59, known tie alone 0.44 | wander, middle 0.315, slid 0.528
+      day-to-day steps, no word: steadier 155 | past the known tie 112 | slope, middle 0.58, known tie alone 0.45
+  MISREAD TOGETHER         seed 3 ibm_fez: 155 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 8 of 155 | slope past the known tie: 130 | slope, middle 0.57, known tie alone 0.45 | wander, middle 0.317, slid 0.522
+      day-to-day steps, no word: steadier 155 | past the known tie 105 | slope, middle 0.58, known tie alone 0.45
+
+ibm_marrakesh: 156 qubits, 189 days, 2025-07-12 to 2026-12-02 | repeats of the last number left blank: 0
+  NO TIE                   seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 11 | dealt pairs steadier: 4 of 151 | slope past the known tie: 0 | slope, middle 0.00, known tie alone 0.54 | wander, middle 0.501, slid 0.511
+      day-to-day steps, no word: steadier 8 | past the known tie 0 | slope, middle -0.01, known tie alone 0.53
+  NO TIE                   seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 13 | dealt pairs steadier: 9 of 151 | slope past the known tie: 0 | slope, middle -0.01, known tie alone 0.54 | wander, middle 0.510, slid 0.513
+      day-to-day steps, no word: steadier 10 | past the known tie 0 | slope, middle -0.02, known tie alone 0.53
+  NO TIE                   seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 7 | dealt pairs steadier: 8 of 151 | slope past the known tie: 0 | slope, middle 0.01, known tie alone 0.54 | wander, middle 0.505, slid 0.506
+      day-to-day steps, no word: steadier 10 | past the known tie 0 | slope, middle 0.02, known tie alone 0.53
+  KNOWN TIE ONLY           seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 148 | dealt pairs steadier: 7 of 151 | slope past the known tie: 9 | slope, middle 0.50, known tie alone 0.50 | wander, middle 0.324, slid 0.467
+      day-to-day steps, no word: steadier 146 | past the known tie 4 | slope, middle 0.50, known tie alone 0.49
+  KNOWN TIE ONLY           seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 146 | dealt pairs steadier: 6 of 151 | slope past the known tie: 6 | slope, middle 0.50, known tie alone 0.49 | wander, middle 0.328, slid 0.465
+      day-to-day steps, no word: steadier 147 | past the known tie 7 | slope, middle 0.50, known tie alone 0.49
+  KNOWN TIE ONLY           seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 8 of 151 | slope past the known tie: 10 | slope, middle 0.49, known tie alone 0.50 | wander, middle 0.329, slid 0.463
+      day-to-day steps, no word: steadier 149 | past the known tie 3 | slope, middle 0.50, known tie alone 0.49
+  LOCKED, HALF THE QUBITS  seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 6 of 151 | slope past the known tie: 75 | slope, middle 0.60, known tie alone 0.49 | wander, middle 0.268, slid 0.492
+      day-to-day steps, no word: steadier 148 | past the known tie 70 | slope, middle 0.61, known tie alone 0.49
+  LOCKED, HALF THE QUBITS  seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 150 | dealt pairs steadier: 4 of 151 | slope past the known tie: 80 | slope, middle 0.90, known tie alone 0.48 | wander, middle 0.267, slid 0.511
+      day-to-day steps, no word: steadier 146 | past the known tie 80 | slope, middle 0.87, known tie alone 0.49
+  LOCKED, HALF THE QUBITS  seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 151 | dealt pairs steadier: 12 of 151 | slope past the known tie: 73 | slope, middle 0.58, known tie alone 0.49 | wander, middle 0.281, slid 0.501
+      day-to-day steps, no word: steadier 151 | past the known tie 69 | slope, middle 0.59, known tie alone 0.49
+  LOCKED, ALL              seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 10 of 151 | slope past the known tie: 153 | slope, middle 1.00, known tie alone 0.48 | wander, middle 0.234, slid 0.554
+      day-to-day steps, no word: steadier 153 | past the known tie 153 | slope, middle 0.99, known tie alone 0.48
+  LOCKED, ALL              seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 12 of 151 | slope past the known tie: 153 | slope, middle 0.99, known tie alone 0.48 | wander, middle 0.235, slid 0.555
+      day-to-day steps, no word: steadier 153 | past the known tie 153 | slope, middle 0.99, known tie alone 0.48
+  LOCKED, ALL              seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 9 of 151 | slope past the known tie: 153 | slope, middle 1.00, known tie alone 0.48 | wander, middle 0.236, slid 0.555
+      day-to-day steps, no word: steadier 153 | past the known tie 153 | slope, middle 1.00, known tie alone 0.48
+  BOTH DRIFT SLOWLY        seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 19 of 151 | slope past the known tie: 151 | slope, middle 0.68, known tie alone 0.43 | wander, middle 0.326, slid 0.735
+      day-to-day steps, no word: steadier 151 | past the known tie 12 | slope, middle 0.52, known tie alone 0.49
+  BOTH DRIFT SLOWLY        seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 17 of 151 | slope past the known tie: 147 | slope, middle 0.68, known tie alone 0.44 | wander, middle 0.328, slid 0.724
+      day-to-day steps, no word: steadier 152 | past the known tie 7 | slope, middle 0.51, known tie alone 0.49
+  BOTH DRIFT SLOWLY        seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 20 of 151 | slope past the known tie: 146 | slope, middle 0.68, known tie alone 0.43 | wander, middle 0.328, slid 0.731
+      day-to-day steps, no word: steadier 146 | past the known tie 19 | slope, middle 0.51, known tie alone 0.49
+  MISREAD TOGETHER         seed 1 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 16 of 151 | slope past the known tie: 130 | slope, middle 0.59, known tie alone 0.48 | wander, middle 0.325, slid 0.558
+      day-to-day steps, no word: steadier 153 | past the known tie 95 | slope, middle 0.59, known tie alone 0.48
+  MISREAD TOGETHER         seed 2 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 10 of 151 | slope past the known tie: 124 | slope, middle 0.59, known tie alone 0.48 | wander, middle 0.322, slid 0.552
+      day-to-day steps, no word: steadier 153 | past the known tie 97 | slope, middle 0.60, known tie alone 0.48
+  MISREAD TOGETHER         seed 3 ibm_marrakesh: 153 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 12 of 151 | slope past the known tie: 119 | slope, middle 0.59, known tie alone 0.48 | wander, middle 0.327, slid 0.552
+      day-to-day steps, no word: steadier 153 | past the known tie 97 | slope, middle 0.59, known tie alone 0.48
+
+ibm_pittsburgh: 156 qubits, 168 days, 2026-04-02 to 2026-12-01 | repeats of the last number left blank: 0
+  NO TIE                   seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 5 | dealt pairs steadier: 5 of 156 | slope past the known tie: 0 | slope, middle 0.00, known tie alone 0.51 | wander, middle 0.443, slid 0.440
+      day-to-day steps, no word: steadier 6 | past the known tie 0 | slope, middle 0.00, known tie alone 0.51
+  NO TIE                   seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 10 | dealt pairs steadier: 12 of 156 | slope past the known tie: 0 | slope, middle -0.01, known tie alone 0.52 | wander, middle 0.448, slid 0.443
+      day-to-day steps, no word: steadier 4 | past the known tie 0 | slope, middle -0.01, known tie alone 0.51
+  NO TIE                   seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 11 | dealt pairs steadier: 11 of 156 | slope past the known tie: 0 | slope, middle 0.00, known tie alone 0.52 | wander, middle 0.438, slid 0.442
+      day-to-day steps, no word: steadier 9 | past the known tie 0 | slope, middle 0.01, known tie alone 0.51
+  KNOWN TIE ONLY           seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 137 | dealt pairs steadier: 9 of 156 | slope past the known tie: 13 | slope, middle 0.47, known tie alone 0.47 | wander, middle 0.288, slid 0.366
+      day-to-day steps, no word: steadier 133 | past the known tie 12 | slope, middle 0.49, known tie alone 0.48
+  KNOWN TIE ONLY           seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 135 | dealt pairs steadier: 7 of 156 | slope past the known tie: 13 | slope, middle 0.48, known tie alone 0.47 | wander, middle 0.288, slid 0.371
+      day-to-day steps, no word: steadier 123 | past the known tie 8 | slope, middle 0.49, known tie alone 0.47
+  KNOWN TIE ONLY           seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 134 | dealt pairs steadier: 12 of 156 | slope past the known tie: 13 | slope, middle 0.47, known tie alone 0.47 | wander, middle 0.295, slid 0.366
+      day-to-day steps, no word: steadier 122 | past the known tie 14 | slope, middle 0.47, known tie alone 0.48
+  LOCKED, HALF THE QUBITS  seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 148 | dealt pairs steadier: 13 of 156 | slope past the known tie: 76 | slope, middle 0.57, known tie alone 0.47 | wander, middle 0.259, slid 0.391
+      day-to-day steps, no word: steadier 145 | past the known tie 75 | slope, middle 0.60, known tie alone 0.47
+  LOCKED, HALF THE QUBITS  seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 145 | dealt pairs steadier: 6 of 156 | slope past the known tie: 77 | slope, middle 0.59, known tie alone 0.46 | wander, middle 0.262, slid 0.388
+      day-to-day steps, no word: steadier 142 | past the known tie 75 | slope, middle 0.61, known tie alone 0.47
+  LOCKED, HALF THE QUBITS  seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 146 | dealt pairs steadier: 15 of 156 | slope past the known tie: 88 | slope, middle 0.89, known tie alone 0.47 | wander, middle 0.252, slid 0.393
+      day-to-day steps, no word: steadier 138 | past the known tie 89 | slope, middle 0.84, known tie alone 0.47
+  LOCKED, ALL              seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 156 | dealt pairs steadier: 18 of 156 | slope past the known tie: 155 | slope, middle 1.00, known tie alone 0.46 | wander, middle 0.233, slid 0.410
+      day-to-day steps, no word: steadier 155 | past the known tie 154 | slope, middle 1.00, known tie alone 0.47
+  LOCKED, ALL              seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 10 of 156 | slope past the known tie: 154 | slope, middle 0.99, known tie alone 0.46 | wander, middle 0.232, slid 0.414
+      day-to-day steps, no word: steadier 154 | past the known tie 154 | slope, middle 1.01, known tie alone 0.47
+  LOCKED, ALL              seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 12 of 156 | slope past the known tie: 154 | slope, middle 0.99, known tie alone 0.46 | wander, middle 0.232, slid 0.412
+      day-to-day steps, no word: steadier 153 | past the known tie 153 | slope, middle 1.00, known tie alone 0.47
+  BOTH DRIFT SLOWLY        seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 26 of 156 | slope past the known tie: 150 | slope, middle 0.75, known tie alone 0.40 | wander, middle 0.289, slid 0.664
+      day-to-day steps, no word: steadier 133 | past the known tie 15 | slope, middle 0.50, known tie alone 0.47
+  BOTH DRIFT SLOWLY        seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 155 | dealt pairs steadier: 27 of 156 | slope past the known tie: 148 | slope, middle 0.75, known tie alone 0.39 | wander, middle 0.286, slid 0.660
+      day-to-day steps, no word: steadier 141 | past the known tie 21 | slope, middle 0.50, known tie alone 0.47
+  BOTH DRIFT SLOWLY        seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 21 of 156 | slope past the known tie: 149 | slope, middle 0.76, known tie alone 0.39 | wander, middle 0.288, slid 0.671
+      day-to-day steps, no word: steadier 134 | past the known tie 19 | slope, middle 0.51, known tie alone 0.47
+  MISREAD TOGETHER         seed 1 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 156 | dealt pairs steadier: 8 of 156 | slope past the known tie: 138 | slope, middle 0.63, known tie alone 0.45 | wander, middle 0.285, slid 0.472
+      day-to-day steps, no word: steadier 155 | past the known tie 130 | slope, middle 0.64, known tie alone 0.46
+  MISREAD TOGETHER         seed 2 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 156 | dealt pairs steadier: 11 of 156 | slope past the known tie: 132 | slope, middle 0.64, known tie alone 0.45 | wander, middle 0.289, slid 0.478
+      day-to-day steps, no word: steadier 156 | past the known tie 127 | slope, middle 0.65, known tie alone 0.45
+  MISREAD TOGETHER         seed 3 ibm_pittsburgh: 156 qubits | ratio steadier than its own slides: 156 | dealt pairs steadier: 10 of 156 | slope past the known tie: 138 | slope, middle 0.63, known tie alone 0.45 | wander, middle 0.291, slid 0.474
+      day-to-day steps, no word: steadier 155 | past the known tie 123 | slope, middle 0.65, known tie alone 0.45
+
+ibm_boston: 156 qubits, 150 days, 2026-04-12 to 2026-12-02 | repeats of the last number left blank: 0
+  NO TIE                   seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 6 | dealt pairs steadier: 4 of 154 | slope past the known tie: 0 | slope, middle 0.01, known tie alone 0.49 | wander, middle 0.418, slid 0.412
+      day-to-day steps, no word: steadier 7 | past the known tie 0 | slope, middle 0.04, known tie alone 0.48
+  NO TIE                   seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 9 | dealt pairs steadier: 9 of 154 | slope past the known tie: 0 | slope, middle -0.02, known tie alone 0.49 | wander, middle 0.421, slid 0.413
+      day-to-day steps, no word: steadier 5 | past the known tie 0 | slope, middle -0.02, known tie alone 0.48
+  NO TIE                   seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 8 | dealt pairs steadier: 11 of 154 | slope past the known tie: 1 | slope, middle 0.02, known tie alone 0.49 | wander, middle 0.423, slid 0.418
+      day-to-day steps, no word: steadier 7 | past the known tie 0 | slope, middle 0.02, known tie alone 0.48
+  KNOWN TIE ONLY           seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 96 | dealt pairs steadier: 12 of 154 | slope past the known tie: 14 | slope, middle 0.47, known tie alone 0.46 | wander, middle 0.279, slid 0.332
+      day-to-day steps, no word: steadier 95 | past the known tie 10 | slope, middle 0.48, known tie alone 0.46
+  KNOWN TIE ONLY           seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 110 | dealt pairs steadier: 11 of 154 | slope past the known tie: 11 | slope, middle 0.46, known tie alone 0.46 | wander, middle 0.283, slid 0.336
+      day-to-day steps, no word: steadier 88 | past the known tie 9 | slope, middle 0.47, known tie alone 0.46
+  KNOWN TIE ONLY           seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 100 | dealt pairs steadier: 7 of 154 | slope past the known tie: 8 | slope, middle 0.47, known tie alone 0.45 | wander, middle 0.277, slid 0.332
+      day-to-day steps, no word: steadier 82 | past the known tie 4 | slope, middle 0.46, known tie alone 0.45
+  LOCKED, HALF THE QUBITS  seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 128 | dealt pairs steadier: 13 of 154 | slope past the known tie: 85 | slope, middle 0.67, known tie alone 0.45 | wander, middle 0.257, slid 0.355
+      day-to-day steps, no word: steadier 123 | past the known tie 84 | slope, middle 0.72, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 138 | dealt pairs steadier: 13 of 154 | slope past the known tie: 84 | slope, middle 0.80, known tie alone 0.45 | wander, middle 0.252, slid 0.353
+      day-to-day steps, no word: steadier 122 | past the known tie 80 | slope, middle 0.76, known tie alone 0.46
+  LOCKED, HALF THE QUBITS  seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 135 | dealt pairs steadier: 9 of 154 | slope past the known tie: 92 | slope, middle 0.90, known tie alone 0.45 | wander, middle 0.245, slid 0.353
+      day-to-day steps, no word: steadier 123 | past the known tie 89 | slope, middle 0.83, known tie alone 0.45
+  LOCKED, ALL              seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 152 | dealt pairs steadier: 11 of 154 | slope past the known tie: 153 | slope, middle 1.00, known tie alone 0.44 | wander, middle 0.231, slid 0.370
+      day-to-day steps, no word: steadier 151 | past the known tie 151 | slope, middle 0.99, known tie alone 0.45
+  LOCKED, ALL              seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 151 | dealt pairs steadier: 11 of 154 | slope past the known tie: 154 | slope, middle 0.99, known tie alone 0.44 | wander, middle 0.232, slid 0.370
+      day-to-day steps, no word: steadier 151 | past the known tie 152 | slope, middle 0.99, known tie alone 0.45
+  LOCKED, ALL              seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 6 of 154 | slope past the known tie: 154 | slope, middle 0.99, known tie alone 0.44 | wander, middle 0.229, slid 0.365
+      day-to-day steps, no word: steadier 151 | past the known tie 152 | slope, middle 1.01, known tie alone 0.45
+  BOTH DRIFT SLOWLY        seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 32 of 153 | slope past the known tie: 149 | slope, middle 0.80, known tie alone 0.36 | wander, middle 0.277, slid 0.659
+      day-to-day steps, no word: steadier 125 | past the known tie 18 | slope, middle 0.50, known tie alone 0.45
+  BOTH DRIFT SLOWLY        seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 26 of 154 | slope past the known tie: 149 | slope, middle 0.81, known tie alone 0.36 | wander, middle 0.280, slid 0.673
+      day-to-day steps, no word: steadier 115 | past the known tie 22 | slope, middle 0.53, known tie alone 0.45
+  BOTH DRIFT SLOWLY        seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 26 of 154 | slope past the known tie: 150 | slope, middle 0.81, known tie alone 0.36 | wander, middle 0.277, slid 0.665
+      day-to-day steps, no word: steadier 114 | past the known tie 16 | slope, middle 0.50, known tie alone 0.46
+  MISREAD TOGETHER         seed 1 ibm_boston: 154 qubits | ratio steadier than its own slides: 153 | dealt pairs steadier: 11 of 153 | slope past the known tie: 136 | slope, middle 0.68, known tie alone 0.44 | wander, middle 0.276, slid 0.446
+      day-to-day steps, no word: steadier 153 | past the known tie 130 | slope, middle 0.70, known tie alone 0.44
+  MISREAD TOGETHER         seed 2 ibm_boston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 8 of 154 | slope past the known tie: 144 | slope, middle 0.68, known tie alone 0.43 | wander, middle 0.280, slid 0.450
+      day-to-day steps, no word: steadier 153 | past the known tie 137 | slope, middle 0.71, known tie alone 0.44
+  MISREAD TOGETHER         seed 3 ibm_boston: 154 qubits | ratio steadier than its own slides: 154 | dealt pairs steadier: 7 of 154 | slope past the known tie: 133 | slope, middle 0.66, known tie alone 0.43 | wander, middle 0.278, slid 0.441
+      day-to-day steps, no word: steadier 154 | past the known tie 124 | slope, middle 0.68, known tie alone 0.44

@@ -1,0 +1,6 @@
+3.2 recounted, second check, 30 Dec 2026: how many of Manacitra's fez readout errors (Zenodo 24404529) fall inside our nearest hourly check's 99.9% range. Exact (Clopper-Pearson) ranges; our counts taken as 1,000 shots a state, which gives back the range printed in check_m/last_ride/s4/outside.txt for marrakesh q52.
+check of the ruler: 12 in 1,000 gives [0.0037, 0.028] (printed there: 0.0037, 0.028)
+whole counts at 1,000 shots: True | their shots a state 4000 | ours less theirs -23.8 minutes
+reads 1 when 0: 156 of 156 inside | outside: []
+reads 0 when 1: 155 of 156 inside | outside: [('q38', 0.0115, 0.026)]
+together 311 of 312

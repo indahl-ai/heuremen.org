@@ -1,0 +1,218 @@
+marrakesh q22 WORD: PLAIN 1 TAKES IT TOO | ABOVE 8901, ONE 1614 | KEPT squared with ABOVE 0.03 +- 0.01, with ONE 0.05 +- 0.02 | lights-off arrows q21 0.55, q23 0.61 | COULD BE THE READING: q23
+    with every neighbor in, faint ones too: ABOVE 0.03 +- 0.01, ONE 0.05 +- 0.02
+    scored on rows where both piles fit: ABOVE 0.03 +- 0.01, ONE 0.05 +- 0.02
+    q21, 4 flashes: with ABOVE 0.16 long, turned +17 | with ONE 0.23 long, turned -36
+    q21, 8 flashes: with ABOVE 0.05 long, turned +122 | with ONE 0.13 long, turned -155
+    q21 reading guard: far from both spots, light in ZERO 0.0163, ONE 0.0898, ABOVE 0.0568 | its 0 and 1 clouds, ZERO +0.01+0.01i +0.99+0.01i, ONE +0.01+0.01i +0.99+0.02i, ABOVE +0.02+0.01i +0.99+0.01i | moved with ABOVE, in spreads (luck gives about) 0.07 (0.02), 0.11 (0.02)
+    q23, 4 flashes: with ABOVE 0.25 long, turned -32 | with ONE 0.26 long, turned -34
+    q23, 8 flashes: with ABOVE 0.15 long, turned +27 | with ONE 0.28 long, turned -1
+    q23 reading guard: far from both spots, light in ZERO 0.0121, ONE 0.1450, ABOVE 0.0802 | its 0 and 1 clouds, ZERO -0.01+0.02i +0.99+0.01i, ONE -0.03+0.01i +1.10+0.14i, ABOVE -0.02+0.01i +1.13+0.13i | moved with ABOVE, in spreads (luck gives about) 0.04 (0.03), 0.76 (0.02)
+    out at the first flash: yes, START | ABOVE 3057, ONE 748 | KEPT squared ABOVE 0.16 +- 0.02, ONE 0.09 +- 0.04
+    out at the first flash: no, LATER | ABOVE 5844, ONE 866 | KEPT squared ABOVE 0.01 +- 0.00, ONE 0.03 +- 0.03
+    miss rate, not out between two outs: 1448 of 31849
+marrakesh q100 WORD: CAN'T TELL | ABOVE 1354, ONE 277 | KEPT squared with ABOVE 0.02 +- 0.02, with ONE 0.22 +- 0.14 | lights-off arrows q101 0.63
+    with every neighbor in, faint ones too: ABOVE 0.02 +- 0.02, ONE 0.22 +- 0.14
+    scored on rows where both piles fit: ABOVE 0.03 +- 0.02, ONE 0.22 +- 0.14
+    q101, 4 flashes: with ABOVE 0.21 long, turned +21 | with ONE 0.58 long, turned -28
+    q101, 8 flashes: with ABOVE 0.10 long, turned +61 | with ONE 0.34 long, turned -41
+    q101 reading guard: far from both spots, light in ZERO 0.0121, ONE 0.0469, ABOVE 0.0451 | its 0 and 1 clouds, ZERO -0.00+0.00i +1.00-0.00i, ONE +0.01-0.02i +0.97+0.04i, ABOVE +0.01+0.00i +0.98+0.04i | moved with ABOVE, in spreads (luck gives about) 0.04 (0.06), 0.27 (0.06)
+    out at the first flash: yes, START | ABOVE 257, ONE 123 | KEPT squared ABOVE 0.01 +- 0.08, ONE 0.38 +- 0.28
+    out at the first flash: no, LATER | ABOVE 1097, ONE 154 | KEPT squared ABOVE 0.02 +- 0.03, ONE 0.04 +- 0.16
+    miss rate, not out between two outs: 135 of 3787
+marrakesh q14 WORD: CAN'T TELL | ABOVE 669, ONE 174 | KEPT squared with ABOVE 0.08 +- 0.04, with ONE 0.63 +- 0.21 | lights-off arrows q13 0.73, q15 0.45
+    with every neighbor in, faint ones too: ABOVE 0.08 +- 0.04, ONE 0.63 +- 0.21
+    scored on rows where both piles fit: ABOVE 0.08 +- 0.04, ONE 0.63 +- 0.21
+    q13, 4 flashes: with ABOVE 0.38 long, turned -27 | with ONE 0.87 long, turned -12
+    q13, 8 flashes: with ABOVE 0.29 long, turned -10 | with ONE 0.75 long, turned -32
+    q13 reading guard: far from both spots, light in ZERO 0.0087, ONE 0.0920, ABOVE 0.0493 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.00-0.01i, ONE +0.06+0.01i +1.03+0.03i, ABOVE +0.03+0.03i +1.01+0.01i | moved with ABOVE, in spreads (luck gives about) 0.17 (0.10), 0.11 (0.08)
+    q15, 4 flashes: with ABOVE 0.00 long, turned -30 | with ONE 0.87 long, turned -18
+    q15, 8 flashes: with ABOVE 0.09 long, turned -30 | with ONE 0.60 long, turned -73
+    q15 reading guard: far from both spots, light in ZERO 0.0136, ONE 0.0632, ABOVE 0.0882 | its 0 and 1 clouds, ZERO +0.01+0.01i +0.99+0.00i, ONE -0.01-0.00i +1.00+0.04i, ABOVE +0.01+0.01i +1.01+0.04i | moved with ABOVE, in spreads (luck gives about) 0.02 (0.09), 0.32 (0.09)
+    out at the first flash: yes, START | ABOVE 191, ONE 104 | KEPT squared ABOVE 0.11 +- 0.10, ONE 0.77 +- 0.29
+    out at the first flash: no, LATER | ABOVE 478, ONE 70 | KEPT squared ABOVE 0.05 +- 0.05, ONE 0.33 +- 0.36
+    miss rate, not out between two outs: 13 of 2027
+marrakesh q42 WORD: CAN'T TELL | ABOVE 422, ONE 74 | KEPT squared with ABOVE -0.02 +- 0.06, with ONE 0.62 +- 0.55 | lights-off arrows q41 0.31, q43 0.48
+    with every neighbor in, faint ones too: ABOVE -0.02 +- 0.06, ONE 0.62 +- 0.55
+    scored on rows where both piles fit: ABOVE -0.02 +- 0.06, ONE 0.62 +- 0.55
+    q41, 4 flashes: with ABOVE 0.17 long, turned +49 | with ONE 0.68 long, turned +72
+    q41, 8 flashes: with ABOVE 0.00 long, turned -139 | with ONE 0.00 long, turned +34
+    q41 reading guard: far from both spots, light in ZERO 0.0132, ONE 0.0135, ABOVE 0.0118 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.00+0.00i, ONE +0.00-0.03i +1.01+0.04i, ABOVE +0.01-0.00i +1.01+0.00i | moved with ABOVE, in spreads (luck gives about) 0.03 (0.11), 0.07 (0.11)
+    q43, 4 flashes: with ABOVE 0.00 long, turned -139 | with ONE 1.37 long, turned -22
+    q43, 8 flashes: with ABOVE 0.00 long, turned -162 | with ONE 0.00 long, turned -34
+    q43 reading guard: far from both spots, light in ZERO 0.0191, ONE 0.2432, ABOVE 0.0569 | its 0 and 1 clouds, ZERO -0.00+0.01i +0.99-0.00i, ONE -0.01-0.01i +1.04+0.11i, ABOVE +0.01+0.00i +1.00+0.04i | moved with ABOVE, in spreads (luck gives about) 0.13 (0.11), 0.48 (0.11)
+    out at the first flash: yes, START | ABOVE 94, ONE 47 | KEPT squared ABOVE 0.16 +- 0.28, ONE 0.40 +- 0.69
+    out at the first flash: no, LATER | ABOVE 328, ONE 27 | KEPT squared ABOVE 0.00 +- 0.09, ONE 0.53 +- 1.54
+    miss rate, not out between two outs: 132 of 1314
+marrakesh q154 WORD: CAN'T TELL | ABOVE 305, ONE 154 | KEPT squared with ABOVE 0.08 +- 0.06, with ONE 0.73 +- 0.21 | lights-off arrows q153 0.76, q155 0.72
+    with every neighbor in, faint ones too: ABOVE 0.08 +- 0.06, ONE 0.73 +- 0.21
+    scored on rows where both piles fit: ABOVE 0.11 +- 0.08, ONE 0.71 +- 0.21
+    q153, 4 flashes: with ABOVE 0.50 long, turned -16 | with ONE 0.93 long, turned -1
+    q153, 8 flashes: with ABOVE 0.00 long, turned +101 | with ONE 0.67 long, turned -22
+    q153 reading guard: far from both spots, light in ZERO 0.0159, ONE 0.0195, ABOVE 0.0262 | its 0 and 1 clouds, ZERO +0.00+0.00i +1.00+0.01i, ONE -0.01-0.01i +1.00-0.00i, ABOVE +0.01-0.01i +1.00+0.01i | moved with ABOVE, in spreads (luck gives about) 0.14 (0.13), 0.06 (0.13)
+    q155, 4 flashes: with ABOVE 0.43 long, turned -163 | with ONE 0.92 long, turned -31
+    q155, 8 flashes: with ABOVE 0.00 long, turned +155 | with ONE 0.80 long, turned -37
+    q155 reading guard: far from both spots, light in ZERO 0.0065, ONE 0.0130, ABOVE 0.0197 | its 0 and 1 clouds, ZERO -0.00+0.00i +1.00+0.00i, ONE +0.04+0.02i +0.97-0.02i, ABOVE -0.02-0.01i +0.97+0.06i | moved with ABOVE, in spreads (luck gives about) 0.10 (0.12), 0.27 (0.14)
+    out at the first flash: yes, START | ABOVE 106, ONE 134 | KEPT squared ABOVE 0.46 +- 0.23, ONE 0.74 +- 0.23
+    out at the first flash: no, LATER | ABOVE 199, ONE 20 | KEPT squared ABOVE 0.10 +- 0.10, ONE 0.08 +- 0.85
+    miss rate, not out between two outs: 4 of 1340
+marrakesh q32 WORD: CAN'T TELL | ABOVE 115, ONE 146 | KEPT squared with ABOVE 0.83 +- 0.29, with ONE 0.45 +- 0.21 | lights-off arrows q31 0.59, q33 0.70
+    with every neighbor in, faint ones too: ABOVE 0.83 +- 0.29, ONE 0.45 +- 0.21
+    scored on rows where both piles fit: ABOVE 0.83 +- 0.29, ONE 0.46 +- 0.21
+    q31, 4 flashes: with ABOVE 0.54 long, turned -13 | with ONE 0.83 long, turned -11
+    q31, 8 flashes: with ABOVE 0.75 long, turned +49 | with ONE 0.64 long, turned +18
+    q31 reading guard: far from both spots, light in ZERO 0.0117, ONE 0.0068, ABOVE 0.0174 | its 0 and 1 clouds, ZERO -0.01+0.01i +1.00+0.01i, ONE +0.02+0.03i +0.99-0.02i, ABOVE +0.03-0.04i +0.92-0.00i | moved with ABOVE, in spreads (luck gives about) 0.39 (0.23), 0.50 (0.19)
+    q33, 4 flashes: with ABOVE 1.05 long, turned -38 | with ONE 0.66 long, turned -32
+    q33, 8 flashes: with ABOVE 1.07 long, turned -58 | with ONE 0.55 long, turned -39
+    q33 reading guard: far from both spots, light in ZERO 0.0154, ONE 0.0137, ABOVE 0.0261 | its 0 and 1 clouds, ZERO +0.01+0.02i +1.00+0.01i, ONE +0.04+0.00i +1.00-0.03i, ABOVE +0.02+0.02i +0.99+0.03i | moved with ABOVE, in spreads (luck gives about) 0.12 (0.19), 0.21 (0.23)
+    out at the first flash: yes, START | ABOVE 86, ONE 111 | KEPT squared ABOVE 0.68 +- 0.32, ONE 0.39 +- 0.25
+    out at the first flash: no, LATER | ABOVE 29, ONE 35 | KEPT squared ABOVE 0.77 +- 0.81, ONE 0.79 +- 0.80
+    miss rate, not out between two outs: 42 of 1095
+marrakesh q85 WORD: ABOVE TAKES IT | ABOVE 82, ONE 349 | KEPT squared with ABOVE 0.09 +- 0.21, with ONE 0.87 +- 0.14 | lights-off arrows q77 0.48, q84 0.73, q86 0.38 | COULD BE THE READING: q86
+    with every neighbor in, faint ones too: ABOVE 0.09 +- 0.21, ONE 0.87 +- 0.14
+    scored on rows where both piles fit: ABOVE 0.09 +- 0.21, ONE 0.86 +- 0.14
+    q77, 4 flashes: with ABOVE 0.57 long, turned -66 | with ONE 0.90 long, turned -23
+    q77, 8 flashes: with ABOVE 0.00 long, turned +50 | with ONE 0.66 long, turned -19
+    q77 reading guard: far from both spots, light in ZERO 0.0190, ONE 0.0430, ABOVE 0.0732 | its 0 and 1 clouds, ZERO +0.00-0.00i +1.00-0.00i, ONE -0.01+0.01i +1.00+0.00i, ABOVE +0.01+0.04i +0.99+0.01i | moved with ABOVE, in spreads (luck gives about) 0.46 (0.27), 0.15 (0.23)
+    q84, 4 flashes: with ABOVE 0.00 long, turned -53 | with ONE 0.95 long, turned -15
+    q84, 8 flashes: with ABOVE 0.43 long, turned -169 | with ONE 0.96 long, turned -29
+    q84 reading guard: far from both spots, light in ZERO 0.0171, ONE 0.0229, ABOVE 0.0488 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.00+0.00i, ONE -0.02+0.00i +1.02+0.01i, ABOVE +0.02+0.01i +0.96+0.01i | moved with ABOVE, in spreads (luck gives about) 0.10 (0.24), 0.33 (0.25)
+    q86, 4 flashes: with ABOVE 0.24 long, turned +74 | with ONE 1.13 long, turned -19
+    q86, 8 flashes: with ABOVE 0.66 long, turned -20 | with ONE 0.49 long, turned -60
+    q86 reading guard: far from both spots, light in ZERO 0.0200, ONE 0.0287, ABOVE 0.0976 | its 0 and 1 clouds, ZERO +0.00+0.01i +1.00+0.00i, ONE +0.02+0.02i +0.99+0.01i, ABOVE +0.04-0.08i +0.96+0.09i | moved with ABOVE, in spreads (luck gives about) 0.65 (0.27), 1.14 (0.23)
+    out at the first flash: yes, START | ABOVE 76, ONE 310 | KEPT squared ABOVE 0.08 +- 0.22, ONE 0.88 +- 0.15
+    out at the first flash: no, LATER | ABOVE 6, ONE 39 | KEPT squared ABOVE -0.81 +- 2.78, ONE 0.40 +- 0.50
+    miss rate, not out between two outs: 70 of 1705
+marrakesh q53 WORD: ABOVE TAKES IT | ABOVE 49, ONE 903 | KEPT squared with ABOVE -0.12 +- 0.21 (only 49 shots), with ONE 0.87 +- 0.08 | lights-off arrows q39 0.25, q52 0.63, q54 0.78
+    with every neighbor in, faint ones too: ABOVE -0.16 +- 0.21, ONE 0.85 +- 0.08
+    scored on rows where both piles fit: ABOVE -0.12 +- 0.21, ONE 0.89 +- 0.09
+    q52, 4 flashes: with ABOVE 0.00 long, turned -52 | with ONE 1.02 long, turned -7
+    q52, 8 flashes: with ABOVE 0.00 long, turned -135 | with ONE 0.83 long, turned -33
+    q52 reading guard: far from both spots, light in ZERO 0.0183, ONE 0.0221, ABOVE 0.0816 | its 0 and 1 clouds, ZERO +0.00+0.00i +1.00-0.00i, ONE +0.00-0.00i +1.00-0.00i, ABOVE -0.03-0.01i +1.00-0.03i | moved with ABOVE, in spreads (luck gives about) 0.37 (0.35), 0.26 (0.29)
+    q54, 4 flashes: with ABOVE 0.00 long, turned +163 | with ONE 0.94 long, turned -13
+    q54, 8 flashes: with ABOVE 0.00 long, turned +177 | with ONE 0.88 long, turned -44
+    q54 reading guard: far from both spots, light in ZERO 0.0137, ONE 0.0188, ABOVE 0.0204 | its 0 and 1 clouds, ZERO -0.00+0.00i +1.00-0.00i, ONE -0.00+0.01i +1.01+0.01i, ABOVE -0.01+0.01i +0.96-0.02i | moved with ABOVE, in spreads (luck gives about) 0.08 (0.31), 0.37 (0.33)
+    out at the first flash: yes, START | ABOVE 42, ONE 870 | KEPT squared ABOVE -0.07 +- 0.27, ONE 0.90 +- 0.09
+    out at the first flash: no, LATER | ABOVE 7, ONE 33 | KEPT squared ABOVE -0.85 +- 1.45, ONE 0.07 +- 0.41
+    miss rate, not out between two outs: 1 of 3752
+marrakesh q97 WORD: CAN'T TELL | ABOVE 47, ONE 58 | KEPT squared with ABOVE 0.03 +- 0.26 (only 47 shots), with ONE 0.39 +- 0.29 | lights-off arrows q87 0.71, q107 0.71 | COULD BE THE READING: q87 (few shots: luck alone moves it this far), q107 (few shots: luck alone moves it this far)
+    with every neighbor in, faint ones too: ABOVE 0.03 +- 0.26, ONE 0.39 +- 0.29
+    scored on rows where both piles fit: ABOVE 0.03 +- 0.26, ONE 0.39 +- 0.29
+    q87, 4 flashes: with ABOVE 0.00 long, turned +72 | with ONE 0.50 long, turned +50
+    q87, 8 flashes: with ABOVE 0.55 long, turned -130 | with ONE 0.84 long, turned -51
+    q87 reading guard: far from both spots, light in ZERO 0.0199, ONE 0.1034, ABOVE 0.1277 | its 0 and 1 clouds, ZERO -0.00+0.00i +1.00+0.00i, ONE +0.00-0.03i +1.02+0.02i, ABOVE -0.04-0.00i +1.03+0.04i | moved with ABOVE, in spreads (luck gives about) 0.50 (0.39), 0.66 (0.28)
+    q107, 4 flashes: with ABOVE 0.36 long, turned -19 | with ONE 0.73 long, turned +5
+    q107, 8 flashes: with ABOVE 0.00 long, turned -85 | with ONE 0.29 long, turned +7
+    q107 reading guard: far from both spots, light in ZERO 0.0200, ONE 0.0690, ABOVE 0.0638 | its 0 and 1 clouds, ZERO +0.01+0.01i +1.00+0.01i, ONE +0.03-0.03i +0.98-0.04i, ABOVE +0.01-0.00i +1.04+0.03i | moved with ABOVE, in spreads (luck gives about) 0.12 (0.31), 0.57 (0.33)
+    out at the first flash: yes, START | ABOVE 29, ONE 41 | KEPT squared ABOVE 0.11 +- 0.42, ONE 0.16 +- 0.32
+    out at the first flash: no, LATER | ABOVE 18, ONE 17 | KEPT squared ABOVE -0.43 +- 0.62, ONE 1.05 +- 0.94
+    miss rate, not out between two outs: 2 of 388
+kingston q145 WORD: ABOVE TAKES IT | ABOVE 1044, ONE 392 | KEPT squared with ABOVE -0.00 +- 0.01, with ONE 0.83 +- 0.15 | lights-off arrows q144 0.87, q146 0.02
+    with every neighbor in, faint ones too: ABOVE -0.00 +- 0.01, ONE 0.83 +- 0.15
+    scored on rows where both piles fit: ABOVE -0.00 +- 0.01, ONE 0.85 +- 0.16
+    q144, 4 flashes: with ABOVE 0.00 long, turned -106 | with ONE 1.16 long, turned -23
+    q144, 8 flashes: with ABOVE 0.07 long, turned -69 | with ONE 0.76 long, turned -11
+    q144 reading guard: far from both spots, light in ZERO 0.0106, ONE 0.0204, ABOVE 0.0182 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00-0.00i, ONE -0.02+0.02i +1.01+0.01i, ABOVE +0.02-0.01i +1.01+0.00i | moved with ABOVE, in spreads (luck gives about) 0.10 (0.07), 0.04 (0.07)
+    out at the first flash: yes, START | ABOVE 394, ONE 121 | KEPT squared ABOVE 0.02 +- 0.04, ONE 0.94 +- 0.30
+    out at the first flash: no, LATER | ABOVE 650, ONE 271 | KEPT squared ABOVE 0.01 +- 0.02, ONE 0.75 +- 0.18
+    miss rate, not out between two outs: 2 of 4182
+kingston q85 WORD: ABOVE TAKES IT | ABOVE 522, ONE 142 | KEPT squared with ABOVE 0.02 +- 0.03, with ONE 0.88 +- 0.21 | lights-off arrows q77 0.79, q84 0.65, q86 0.39
+    with every neighbor in, faint ones too: ABOVE 0.02 +- 0.03, ONE 0.88 +- 0.21
+    scored on rows where both piles fit: ABOVE 0.02 +- 0.03, ONE 0.88 +- 0.21
+    q77, 4 flashes: with ABOVE 0.21 long, turned -149 | with ONE 0.97 long, turned -4
+    q77, 8 flashes: with ABOVE 0.23 long, turned -113 | with ONE 0.74 long, turned -28
+    q77 reading guard: far from both spots, light in ZERO 0.0124, ONE 0.0282, ABOVE 0.0096 | its 0 and 1 clouds, ZERO +0.00+0.00i +1.00+0.00i, ONE +0.02-0.02i +1.01+0.01i, ABOVE -0.01+0.01i +0.99+0.00i | moved with ABOVE, in spreads (luck gives about) 0.12 (0.09), 0.08 (0.10)
+    q84, 4 flashes: with ABOVE 0.00 long, turned -26 | with ONE 0.83 long, turned -14
+    q84, 8 flashes: with ABOVE 0.00 long, turned +146 | with ONE 0.71 long, turned -29
+    q84 reading guard: far from both spots, light in ZERO 0.0105, ONE 0.0141, ABOVE 0.0287 | its 0 and 1 clouds, ZERO -0.00+0.00i +1.00+0.00i, ONE -0.04-0.03i +1.02+0.01i, ABOVE -0.00+0.02i +0.97+0.01i | moved with ABOVE, in spreads (luck gives about) 0.10 (0.10), 0.20 (0.10)
+    q86, 4 flashes: with ABOVE 0.00 long, turned -132 | with ONE 1.74 long, turned -33
+    q86, 8 flashes: with ABOVE 0.55 long, turned -129 | with ONE 1.88 long, turned +0
+    q86 reading guard: far from both spots, light in ZERO 0.0118, ONE 0.0211, ABOVE 0.0096 | its 0 and 1 clouds, ZERO +0.00+0.00i +1.00-0.00i, ONE -0.01-0.00i +1.01+0.01i, ABOVE -0.01+0.02i +1.00-0.01i | moved with ABOVE, in spreads (luck gives about) 0.16 (0.10), 0.05 (0.10)
+    out at the first flash: yes, START | ABOVE 179, ONE 74 | KEPT squared ABOVE 0.13 +- 0.09, ONE 0.59 +- 0.27
+    out at the first flash: no, LATER | ABOVE 343, ONE 68 | KEPT squared ABOVE 0.03 +- 0.04, ONE 1.11 +- 0.38
+    miss rate, not out between two outs: 6 of 1842
+kingston q35 WORD: ABOVE TAKES IT | ABOVE 176, ONE 843 | KEPT squared with ABOVE 0.05 +- 0.07, with ONE 1.00 +- 0.08 | lights-off arrows q19 0.86, q34 0.80
+    with every neighbor in, faint ones too: ABOVE 0.05 +- 0.07, ONE 1.00 +- 0.08
+    scored on rows where both piles fit: ABOVE 0.04 +- 0.07, ONE 1.02 +- 0.08
+    q19, 4 flashes: with ABOVE 0.00 long, turned +176 | with ONE 0.95 long, turned -15
+    q19, 8 flashes: with ABOVE 0.41 long, turned -136 | with ONE 1.05 long, turned -25
+    q19 reading guard: far from both spots, light in ZERO 0.0096, ONE 0.0095, ABOVE 0.0170 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00+0.00i, ONE +0.02+0.00i +1.01+0.01i, ABOVE +0.01+0.01i +1.00-0.01i | moved with ABOVE, in spreads (luck gives about) 0.11 (0.15), 0.09 (0.19)
+    q34, 4 flashes: with ABOVE 0.11 long, turned -150 | with ONE 0.97 long, turned -14
+    q34, 8 flashes: with ABOVE 0.15 long, turned -31 | with ONE 1.05 long, turned -21
+    q34 reading guard: far from both spots, light in ZERO 0.0067, ONE 0.0071, ABOVE 0.0057 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.01-0.00i, ONE +0.01-0.02i +1.01-0.00i, ABOVE +0.02+0.02i +0.99-0.00i | moved with ABOVE, in spreads (luck gives about) 0.11 (0.17), 0.13 (0.17)
+    out at the first flash: yes, START | ABOVE 70, ONE 701 | KEPT squared ABOVE -0.05 +- 0.11, ONE 0.96 +- 0.09
+    out at the first flash: no, LATER | ABOVE 106, ONE 142 | KEPT squared ABOVE 0.19 +- 0.14, ONE 1.16 +- 0.23
+    miss rate, not out between two outs: 505 of 3248
+kingston q14 control, no word | ABOVE 1, ONE 374 | KEPT squared with ABOVE too few (only 1 shots), with ONE 0.90 +- 0.11 | lights-off arrows q13 0.82, q15 0.87 | COULD BE THE READING: q13 (few shots: luck alone moves it this far), q15 (few shots: luck alone moves it this far)
+    with every neighbor in, faint ones too: ABOVE too few, ONE 0.90 +- 0.11
+    q13, 4 flashes: with ABOVE too few | with ONE 0.91 long, turned -16
+    q13, 8 flashes: with ABOVE too few | with ONE 0.94 long, turned -38
+    q13 reading guard: far from both spots, light in ZERO 0.0105, ONE 0.0160, ABOVE 0.0000 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00-0.00i, ONE -0.00-0.01i +1.00+0.01i, ABOVE none +0.88-0.11i | moved with ABOVE, in spreads (luck gives about) none, 0.98 (1.57)
+    q15, 4 flashes: with ABOVE too few | with ONE 1.00 long, turned -16
+    q15, 8 flashes: with ABOVE too few | with ONE 0.94 long, turned -38
+    q15 reading guard: far from both spots, light in ZERO 0.0117, ONE 0.0027, ABOVE 0.0000 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00-0.00i, ONE -0.02-0.01i +1.01-0.00i, ABOVE none +0.95-0.18i | moved with ABOVE, in spreads (luck gives about) none, 1.16 (1.57)
+    out at the first flash: yes, START | ABOVE 0, ONE 234 | KEPT squared ABOVE too few, ONE 0.81 +- 0.13
+    out at the first flash: no, LATER | ABOVE 1, ONE 140 | KEPT squared ABOVE too few, ONE 1.05 +- 0.20
+    miss rate, not out between two outs: 252 of 1082
+kingston q22 control, no word | ABOVE 0, ONE 232 | KEPT squared with ABOVE too few (only 0 shots), with ONE 1.12 +- 0.17 | lights-off arrows q21 0.87, q23 0.67
+    with every neighbor in, faint ones too: ABOVE too few, ONE 1.12 +- 0.17
+    q21, 4 flashes: with ABOVE too few | with ONE 1.06 long, turned -15
+    q21, 8 flashes: with ABOVE too few | with ONE 1.13 long, turned -4
+    q21 reading guard: far from both spots, light in ZERO 0.0124, ONE 0.0086, ABOVE nan | its 0 and 1 clouds, ZERO +0.02-0.00i +1.00-0.00i, ONE +0.03+0.03i +0.99+0.02i, ABOVE none none | moved with ABOVE, in spreads (luck gives about) none, none
+    q23, 4 flashes: with ABOVE too few | with ONE 0.88 long, turned -20
+    q23, 8 flashes: with ABOVE too few | with ONE 1.28 long, turned -24
+    q23 reading guard: far from both spots, light in ZERO 0.0123, ONE 0.0086, ABOVE nan | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00-0.00i, ONE +0.01-0.01i +1.00+0.00i, ABOVE none none | moved with ABOVE, in spreads (luck gives about) none, none
+    out at the first flash: yes, START | ABOVE 0, ONE 204 | KEPT squared ABOVE too few, ONE 1.14 +- 0.19
+    out at the first flash: no, LATER | ABOVE 0, ONE 28 | KEPT squared ABOVE too few, ONE 0.86 +- 0.58
+    miss rate, not out between two outs: 82 of 791
+kingston q142 control, no word | ABOVE 12, ONE 179 | KEPT squared with ABOVE 1.48 +- 2.03 (only 12 shots), with ONE 0.95 +- 0.22 | lights-off arrows q141 0.70, q143 0.55 | COULD BE THE READING: q141 (few shots: luck alone moves it this far), q143 (few shots: luck alone moves it this far)
+    with every neighbor in, faint ones too: ABOVE 1.48 +- 2.03, ONE 0.95 +- 0.22
+    scored on rows where both piles fit: ABOVE 1.48 +- 2.03, ONE 0.83 +- 0.32
+    q141, 4 flashes: with ABOVE too few | with ONE 0.96 long, turned -13
+    q141, 8 flashes: with ABOVE 1.47 long, turned -8 | with ONE 0.77 long, turned -41
+    q141 reading guard: far from both spots, light in ZERO 0.0137, ONE 0.0279, ABOVE 0.0000 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.00+0.00i, ONE -0.00+0.00i +1.01+0.02i, ABOVE -0.08+0.38i +0.99-0.01i | moved with ABOVE, in spreads (luck gives about) 2.74 (1.57), 0.17 (0.47)
+    q143, 4 flashes: with ABOVE too few | with ONE 1.07 long, turned -17
+    q143, 8 flashes: with ABOVE 0.60 long, turned +4 | with ONE 1.11 long, turned -46
+    q143 reading guard: far from both spots, light in ZERO 0.0117, ONE 0.0000, ABOVE 0.0000 | its 0 and 1 clouds, ZERO -0.00+0.01i +1.00+0.01i, ONE -0.02+0.02i +1.00-0.00i, ABOVE -0.17+0.03i +1.03+0.07i | moved with ABOVE, in spreads (luck gives about) 1.03 (0.91), 0.48 (0.52)
+    out at the first flash: yes, START | ABOVE 4, ONE 139 | KEPT squared ABOVE 0.27 +- 5.13, ONE 1.14 +- 0.28
+    out at the first flash: no, LATER | ABOVE 8, ONE 40 | KEPT squared ABOVE 1.12 +- 2.60, ONE 0.28 +- 0.44
+    miss rate, not out between two outs: 128 of 665
+fez q66 WORD: CAN'T TELL | ABOVE 301, ONE 135 | KEPT squared with ABOVE 0.36 +- 0.15, with ONE 0.61 +- 0.33 | lights-off arrows q65 0.57, q67 0.33
+    with every neighbor in, faint ones too: ABOVE 0.36 +- 0.15, ONE 0.61 +- 0.33
+    scored on rows where both piles fit: ABOVE 0.34 +- 0.15, ONE 0.61 +- 0.33
+    q65, 4 flashes: with ABOVE 0.94 long, turned +77 | with ONE 0.79 long, turned -8
+    q65, 8 flashes: with ABOVE 0.00 long, turned -72 | with ONE 0.90 long, turned +15
+    q65 reading guard: far from both spots, light in ZERO 0.0065, ONE 0.0000, ABOVE 0.0000 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.02+0.00i, ONE +0.07+0.01i +0.98-0.01i, ABOVE +0.02-0.01i +1.02-0.01i | moved with ABOVE, in spreads (luck gives about) 0.06 (0.13), 0.04 (0.13)
+    q67, 4 flashes: with ABOVE 0.00 long, turned -61 | with ONE 0.78 long, turned -25
+    q67, 8 flashes: with ABOVE 1.02 long, turned -155 | with ONE 0.00 long, turned -59
+    q67 reading guard: far from both spots, light in ZERO 0.0075, ONE 0.0000, ABOVE 0.0299 | its 0 and 1 clouds, ZERO +0.00+0.00i +1.00+0.00i, ONE +0.10+0.02i +0.96+0.01i, ABOVE +0.03-0.02i +1.00-0.00i | moved with ABOVE, in spreads (luck gives about) 0.15 (0.12), 0.01 (0.14)
+    out at the first flash: yes, START | ABOVE 82, ONE 91 | KEPT squared ABOVE 0.10 +- 0.30, ONE 0.88 +- 0.47
+    out at the first flash: no, LATER | ABOVE 219, ONE 44 | KEPT squared ABOVE 0.47 +- 0.21, ONE -0.12 +- 0.54
+    miss rate, not out between two outs: 116 of 1359
+fez q74 WORD: CAN'T TELL | ABOVE 117, ONE 122 | KEPT squared with ABOVE 0.28 +- 0.17, with ONE 0.62 +- 0.23 | lights-off arrows q73 0.71, q75 0.52
+    with every neighbor in, faint ones too: ABOVE 0.28 +- 0.17, ONE 0.62 +- 0.23
+    scored on rows where both piles fit: ABOVE 0.30 +- 0.18, ONE 0.64 +- 0.24
+    q73, 4 flashes: with ABOVE 0.57 long, turned +30 | with ONE 0.86 long, turned +20
+    q73, 8 flashes: with ABOVE 0.62 long, turned +23 | with ONE 0.20 long, turned -84
+    q73 reading guard: far from both spots, light in ZERO 0.0091, ONE 0.0082, ABOVE 0.0085 | its 0 and 1 clouds, ZERO +0.00-0.00i +1.00+0.00i, ONE +0.04-0.00i +1.02+0.00i, ABOVE -0.03-0.02i +0.97+0.05i | moved with ABOVE, in spreads (luck gives about) 0.20 (0.24), 0.32 (0.18)
+    q75, 4 flashes: with ABOVE 0.00 long, turned -5 | with ONE 1.09 long, turned -12
+    q75, 8 flashes: with ABOVE 0.86 long, turned +51 | with ONE 0.74 long, turned -61
+    q75 reading guard: far from both spots, light in ZERO 0.0104, ONE 0.0164, ABOVE 0.0085 | its 0 and 1 clouds, ZERO +0.00-0.00i +1.00+0.00i, ONE +0.01-0.01i +1.00-0.06i, ABOVE +0.01-0.02i +0.96-0.01i | moved with ABOVE, in spreads (luck gives about) 0.09 (0.20), 0.30 (0.21)
+    out at the first flash: yes, START | ABOVE 73, ONE 92 | KEPT squared ABOVE 0.42 +- 0.27, ONE 0.65 +- 0.28
+    out at the first flash: no, LATER | ABOVE 44, ONE 30 | KEPT squared ABOVE 0.04 +- 0.31, ONE 0.20 +- 0.63
+    miss rate, not out between two outs: 30 of 930
+fez q129 WORD: CAN'T TELL | ABOVE 47, ONE 158 | KEPT squared with ABOVE 0.41 +- 0.28 (only 47 shots), with ONE 0.70 +- 0.15 | lights-off arrows q118 0.73, q128 0.66, q130 0.85
+    with every neighbor in, faint ones too: ABOVE 0.41 +- 0.28, ONE 0.70 +- 0.15
+    scored on rows where both piles fit: ABOVE 0.40 +- 0.28, ONE 0.68 +- 0.15
+    q118, 4 flashes: with ABOVE 0.57 long, turned +4 | with ONE 0.86 long, turned -34
+    q118, 8 flashes: with ABOVE 0.75 long, turned -104 | with ONE 0.94 long, turned -15
+    q118 reading guard: far from both spots, light in ZERO 0.0149, ONE 0.0127, ABOVE 0.0000 | its 0 and 1 clouds, ZERO +0.01-0.00i +1.00-0.00i, ONE +0.01+0.01i +0.99-0.01i, ABOVE +0.01+0.01i +1.06+0.00i | moved with ABOVE, in spreads (luck gives about) 0.06 (0.36), 0.41 (0.30)
+    q128, 4 flashes: with ABOVE 0.98 long, turned -1 | with ONE 0.52 long, turned -33
+    q128, 8 flashes: with ABOVE 0.00 long, turned -13 | with ONE 1.04 long, turned -15
+    q128 reading guard: far from both spots, light in ZERO 0.0076, ONE 0.0063, ABOVE 0.0000 | its 0 and 1 clouds, ZERO -0.00-0.01i +1.01+0.00i, ONE -0.01+0.00i +1.00-0.01i, ABOVE -0.06-0.02i +1.02+0.02i | moved with ABOVE, in spreads (luck gives about) 0.30 (0.42), 0.13 (0.27)
+    q130, 4 flashes: with ABOVE 0.83 long, turned -67 | with ONE 0.72 long, turned -19
+    q130, 8 flashes: with ABOVE 0.00 long, turned +99 | with ONE 0.89 long, turned -57
+    q130 reading guard: far from both spots, light in ZERO 0.0136, ONE 0.0253, ABOVE 0.0426 | its 0 and 1 clouds, ZERO +0.01+0.00i +1.00+0.00i, ONE +0.00-0.01i +0.99+0.02i, ABOVE -0.00-0.00i +1.02+0.00i | moved with ABOVE, in spreads (luck gives about) 0.08 (0.34), 0.19 (0.31)
+    out at the first flash: yes, START | ABOVE 25, ONE 117 | KEPT squared ABOVE 0.42 +- 0.47, ONE 0.74 +- 0.18
+    out at the first flash: no, LATER | ABOVE 22, ONE 41 | KEPT squared ABOVE 0.26 +- 0.48, ONE 0.53 +- 0.33
+    miss rate, not out between two outs: 136 of 781
+ALL 15 LIGHTS: OURS HOLDS, SPLIT BY NAME (against: marrakesh q22) | ONE less ABOVE +0.49 +- 0.10 | least with one out +0.47 +- 0.10 | marked COULD BE THE READING: marrakesh q22, marrakesh q85, marrakesh q97 (luck could do it)

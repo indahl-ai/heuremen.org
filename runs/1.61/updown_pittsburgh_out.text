@@ -1,0 +1,33 @@
+901 121 neighbors; whole turn per look, middle size, by links to the nearest read qubit: {1: (43, 1.74, 'signed', 0.74), 2: (45, 0.26, 'signed', 0.13), 3: (23, 0.57, 'signed', 0.5), 4: (8, 1.49, 'signed', 1.49)}
+902 120 neighbors; whole turn per look, middle size, by links to the nearest read qubit: {1: (43, 1.13, 'signed', 1.01), 2: (45, 0.32, 'signed', 0.15), 3: (22, 0.63, 'signed', 0.43), 4: (8, 1.2, 'signed', 1.2)}
+903 120 neighbors; whole turn per look, middle size, by links to the nearest read qubit: {1: (40, 1.56, 'signed', 1.24), 2: (46, 0.27, 'signed', 0.17), 3: (23, 0.84, 'signed', 0.84), 4: (9, 1.56, 'signed', 0.47)}
+
+g BY LINKS: pairs, weighted mean g, its width (1 sd), spread over width (1 = nothing there), same for coherence
+  1: 151, +2.671 deg, 0.414, 1.36; coherence 1.95; one pair's width, middle 7.50
+  2: 245, -0.015 deg, 0.168, 1.06; coherence 1.04; one pair's width, middle 4.88
+  3: 305, -0.242 deg, 0.207, 0.94; coherence 1.05; one pair's width, middle 7.06
+  4: 362, +0.077 deg, 0.234, 1.03; coherence 1.05; one pair's width, middle 7.86
+  5: 462, -0.031 deg, 0.175, 1.00; coherence 1.05; one pair's width, middle 6.48
+
+b: DOES THE TURN NEED THE QUBIT UP? (1 = yes, 0 = no)
+  neighbors with a read qubit within 2 links: b = +0.059, width 0.105, 253 neighbor-runs; by run [(np.float64(0.036), np.float64(0.174)), (np.float64(0.236), np.float64(0.185)), (np.float64(-0.095), np.float64(0.186))] ; plants {0: np.float64(-0.09), 0.5: np.float64(0.46), 1: np.float64(1.16)}
+  of those, none wired to one: b = -0.345, width 0.152, 133 neighbor-runs; by run [(np.float64(-0.382), np.float64(0.268)), (np.float64(0.014), np.float64(0.244)), (np.float64(-0.792), np.float64(0.284))] ; plants {0: np.float64(-0.1), 0.5: np.float64(0.54), 1: np.float64(1.09)}
+
+WHOLE TURN BY NAME over 1.5 deg: {'q150': ([-71.61, 9.34, -70.28], '1 links'), 'q117': ([26.32, 29.15, -1.63], '2 links'), 'q98': ([17.16, 17.7, 16.9], '1 links'), 'q31': ([-22.53, -14.11, 8.99], '1 links'), 'q58': ([13.6, 13.54, 13.72], '2 links'), 'q57': ([18.87, -21.62, 12.74], '3 links'), 'q106': ([13.14, 12.25, 8.42], '2 links'), 'q86': ([11.58, 11.74, 13.39], '2 links'), 'q42': ([11.28, 11.43, 11.84], '1 links'), 'q70': ([11.14, 11.13, 10.47], '1 links'), 'q11': ([10.11, 0.34, 14.75], '1 links'), 'q36': ([-34.96, -9.9, 9.98], '3 links'), 'q118': ([8.07, 8.29, 8.24], '2 links'), 'q130': ([7.47, 7.3, 7.45], '2 links'), 'q35': ([5.88, 6.53, 6.12], '1 links'), 'q121': ([10.08, -5.31, -27.2], '1 links'), 'q103': ([4.89, 3.98, 5.05], '1 links'), 'q113': ([10.63, 2.04, 4.64], '2 links'), 'q59': ([4.08, 3.5, 3.97], '1 links'), 'q68': ([3.86, 3.72, 4.27], '1 links'), 'q146': ([3.05, 3.54, 3.98], '4 links'), 'q53': ([3.51, 4.23, 3.05], '1 links'), 'q90': ([4.68, 3.35, 2.9], '2 links'), 'q27': ([1.44, 3.05, 4.12], '4 links'), 'q49': ([4.58, 0.79, 2.79], '1 links'), 'q30': ([2.78, 2.52, 3.12], '2 links'), 'q33': ([3.11, 2.53, 2.75], '1 links'), 'q128': ([2.95, 2.71, 0.97], '2 links'), 'q13': ([2.18, 3.12, 2.41], '1 links'), 'q63': ([3.34, 2.41, 2.22], '1 links'), 'q15': ([2.9, 2.36, 1.67], '1 links'), 'q25': ([2.6, 1.82, 2.29], '4 links'), 'q109': ([1.74, 3.5, 2.24], '1 links'), 'q38': ([2.18, 3.35, 1.28], '2 links'), 'q101': ([1.8, 1.01, 1.92], '1 links'), 'q81': ([-2.18, 1.78, 1.94], '1 links'), 'q148': ([1.77, 1.82, 1.25], '3 links'), 'q74': ([1.68, 1.72, 1.56], '3 links'), 'q1': ([3.62, 1.13, 1.67], '1 links')}
+read qubits [33, 33, 32] ; of them never up in some count, so nothing to compare: [0, 1, 2]
+
+LOUDEST OF 325 PAIRS (over 4 widths: 3; chance expects about 0.02)
+  q60 > q76, 2 links: g -32.11 (7.38) deg a look up, runs [np.float64(-4.01), np.float64(-121.19), np.float64(-30.96)]; whole turn 0.12
+  q56 > q63, 1 links: g -15.13 (3.67) deg a look up, runs [np.float64(-5.06), np.float64(-17.16), np.float64(-22.37)]; whole turn 2.66
+  q50 > q58, 2 links: g -15.19 (3.71) deg a look up, runs [np.float64(-12.75), np.float64(-10.2), np.float64(-25.35)]; whole turn 13.62
+  q54 > q51, 3 links: g -19.73 (5.53) deg a look up, runs [np.float64(-25.72), np.float64(-8.23), np.float64(-19.99)]; whole turn 0.78
+  q39 > q53, 1 links: g +6.22 (1.87) deg a look up, runs [np.float64(10.77), np.float64(5.22), np.float64(1.83)]; whole turn 3.59
+  q69 > q91, 4 links: g +10.06 (3.28) deg a look up, runs [np.float64(-1.68), np.float64(-2.82), np.float64(23.0)]; whole turn 0.09
+  q32 > q33, 1 links: g +3.48 (1.17) deg a look up, runs [np.float64(2.63), np.float64(4.16), np.float64(3.87)]; whole turn 2.79
+  q80 > q81, 1 links: g +9.16 (3.28) deg a look up, runs [np.float64(18.77), np.float64(8.93), np.float64(4.01)]; whole turn 0.51
+  q102 > q101, 1 links: g +4.74 (1.71) deg a look up, runs [np.float64(6.41), np.float64(5.78), np.float64(2.91)]; whole turn 1.58
+  q4 > q6, 2 links: g -31.47 (12.08) deg a look up, runs [np.float64(4.66), np.float64(-117.62), np.float64(-30.05)]; whole turn 0.32
+  q50 > q70, 4 links: g -9.43 (3.80) deg a look up, runs [np.float64(-7.98), np.float64(-14.15), np.float64(-5.44)]; whole turn 10.91
+  q82 > q77, 4 links: g -7.91 (3.40) deg a look up, runs [np.float64(-11.46), np.float64(-5.01), np.float64(-2.86)]; whole turn 0.43
+  q50 > q46, 4 links: g -8.24 (3.56) deg a look up, runs [np.float64(-6.61), np.float64(-7.14), np.float64(-11.72)]; whole turn 0.08
+  q50 > q49, 1 links: g -12.18 (5.27) deg a look up, runs [np.float64(-14.14), np.float64(-5.72), np.float64(-9.19)]; whole turn 2.72

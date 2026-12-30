@@ -1,0 +1,21 @@
+Run files for finding 2.28: Some lost coherence is two frequencies averaged together.
+
+Source: Our data, IBM fez and kingston, October 2026, no pulses in the circuits. Run files.
+
+Scripts
+- census_raw.py
+
+What they printed
+- rerun.text
+- second_check.text
+- census_three_names_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: C, J, shot_jumps.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-515698e0
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

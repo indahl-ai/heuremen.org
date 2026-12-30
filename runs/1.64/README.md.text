@@ -1,0 +1,27 @@
+Run files for finding 1.64: A few neighbors carry most of the signal lost beyond waiting, and they are the same ones for six weeks.
+
+Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, with 21 and 22 October. Run files.
+
+Scripts
+- names.py
+- mine.py
+- mine2.py
+- mine3.py
+
+What they printed
+- names_out.text
+- mine_out.text
+- mine2_out.text
+- mine3_out.text
+
+Numbers on the page that these files do not print as such: 78, 99.8, 99.6, 90, 62, 74. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-2f4d10cf
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

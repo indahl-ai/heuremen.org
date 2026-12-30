@@ -1,0 +1,7 @@
+kingston q6 0.319 to 0.675 off: 0:+1 2:+26 4:+55 8:+112 16:-135 | on: 0:-3 2:+3 4:+1 8:+0 16:+1
+kingston q77 0.000 to 0.438 off: 0:+1 2:-15 4:-32 8:-64 16:-126 | on: 0:-0 2:-1 4:+0 8:+3 16:+0
+name | length, all shots together | split at the hop | shuffled gain | the shots' share on the stretch
+flips-off label used: ['off'] waits [8]
+   kingston q6     0.481 | 0.798 | 0.000 | 0.36
+   kingston q77    0.741 | 0.873 | 0.000 | 0.44
+   fez q93         0.055 | 0.302 | 0.001 | 0.28

@@ -1,0 +1,4 @@
+SECOND CHECK, blind. b92d562f  HOLDS
+Own code from the raw file: ~/work/check_f/last_ride/rerun2/own5.py, own5_out.txt. Medians -0.068 [-0.17, 0.06], -0.285 [-0.40, -0.06], -3.379 [-4.40, -1.08]. Touching check: own.py, on the per-qubit file.
+The top group is 8 qubits, q83 q101 q102 q109 q130 q131 q150 q151. One qubit with no pulsed qubit nearby, q40, still turned 3.27.
+Matched waits on both sides. FOLLOWS.

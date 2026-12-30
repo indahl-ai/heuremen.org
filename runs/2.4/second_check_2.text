@@ -1,0 +1,23 @@
+second check, 26 Dec. own reader, bits counted as whole numbers, gives the page: kingston 0.9915, 30 of 30; marrakesh 0.9893, 29 of 30. My earlier line used the script with the bit fault and is void. But the page leaves out 3 seats on kingston and 7 on marrakesh and doesn't say so. Two are far off: q86 on kingston kept 0.58, q113 on marrakesh 0.12. Add to the evidence: "This leaves out three qubits on kingston and seven on marrakesh that we had set aside. With all 117 in, the medians are 0.990 and 0.988."
+WORDING READ: {"n": "5.4", "claim": "After eight pulses, neighbors keep about 99% of an equal wait, week after week.", "evidence": "We ran the same test on 30 occasions on each processor over six weeks. The median was 0.992 (0.990 to 0.993) on kingston and 0.989 (0.985 to 0.990) on marrakesh. All 30 kingston runs and 29 of the 30 on marrakesh were within 2% of the wait.", "shows": "What it shows: Doubling the pulses still leaves neighbors within about 1% of the wait.", "source": "Our data, IBM kingston and marrakesh, 31 October to 11 December 2026."}
+SOURCE ~/work/second check/second/own54_out.txt 9af7c30772a4be17
+ibm_kingston | every seat | middle of 30 runs 0.9909 [0.9894, 0.9927] | within 2 in 100: 30 | days 0.981 to 0.997
+ibm_kingston | wait above .15 | middle of 30 runs 0.9905 [0.9894, 0.9919] | within 2 in 100: 30 | days 0.983 to 0.997
+ibm_kingston | wait above .15, held seats out | middle of 30 runs 0.9910 [0.9897, 0.9929] | within 2 in 100: 30 | days 0.983 to 0.997
+ibm_marrakesh | every seat | middle of 30 runs 0.9879 [0.9861, 0.9903] | within 2 in 100: 29 | days 0.974 to 0.996
+ibm_marrakesh | wait above .15 | middle of 30 runs 0.9875 [0.9855, 0.9900] | within 2 in 100: 29 | days 0.974 to 0.996
+ibm_marrakesh | wait above .15, held seats out | middle of 30 runs 0.9873 [0.9852, 0.9898] | within 2 in 100: 29 | days 0.974 to 0.996
+-- held seats out, as the page has it (84, 86, 144; and on marrakesh 13, 15, 111, 113, 115, 119)
+ibm_kingston left out: [84, 86, 144] of 117 | 0.9915 [0.9902, 0.9931] | within 2 in 100: 30
+   q84: middle 0.987 over 30 runs with a wait signal above .15
+   q86: middle 0.575 over 28 runs with a wait signal above .15
+   q144: middle 0.971 over 30 runs with a wait signal above .15
+ibm_marrakesh left out: [13, 15, 84, 86, 113, 115, 144] of 117 | 0.9893 [0.9854, 0.9905] | within 2 in 100: 29
+   q13: middle 1.008 over 30 runs with a wait signal above .15
+   q15: middle 0.917 over 30 runs with a wait signal above .15
+   q84: middle 0.990 over 29 runs with a wait signal above .15
+   q86: middle 1.005 over 29 runs with a wait signal above .15
+   q113: middle 0.118 over 30 runs with a wait signal above .15
+   q115: middle 0.987 over 30 runs with a wait signal above .15
+   q144: middle 0.992 over 29 runs with a wait signal above .15
+

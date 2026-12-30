@@ -1,0 +1,2 @@
+ibm_kingston fires 24 (2026-11-02 to 2026-12-02), targets/fire 117, steps [1, 4], readout 545 dt | median coherence kept 0.9925 [0.9912, 0.9931] (95% percentile bootstrap over fires, 5000 draws, seed 20261220) | fires within 0.98-1.02: 24 of 24 | range 0.9885-0.9960
+ibm_marrakesh fires 24 (2026-11-02 to 2026-12-02), targets/fire 117, steps [1, 4], readout 671 dt | median coherence kept 0.9930 [0.9916, 0.9936] (95% percentile bootstrap over fires, 5000 draws, seed 20261220) | fires within 0.98-1.02: 24 of 24 | range 0.9871-0.9985

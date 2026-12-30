@@ -1,0 +1,9 @@
+second check, second check. kingston rerun: 20 of 20. The marrakesh drop is read from our saved result, not rerun: 0.64 of the 21 October size on all 24 days, 0.62 to 0.70. Follows
+FILE ~/work/second check/second/rr/check_l/out_hs.txt 2f390adf6776d9a4
+POST-HOC-INFORMED | CALL 8a kingston TURN: HIT | fires 20: HIT 20, MISS 0, CANNOT_TELL 0
+POST-HOC-INFORMED | CALL 8d kingston DRIFT: CANNOT_TELL | slope +0.0071 deg/day [-0.0044, 0.0152] | median miss 21 Oct kappa 1.71, same-day 1.67
+POST-HOC-INFORMED | CALL 8a marrakesh TURN: NOT DECIDED (known-good failed; drift only, ADDENDUM rule 2)
+POST-HOC-INFORMED | CALL 8d marrakesh DRIFT: CANNOT_TELL | slope -0.0426 deg/day [-0.0956, 0.0245] | median miss 21 Oct kappa 9.31, same-day 1.99
+FILE ~/repo/index/stacks/holes_prereg_20261219/RESULT_FOUR_CHIP_DAILY_pool.txt 4c75d5b4176c1a20
+ MARRAKESH daily turn ratio (vs 21 Oct committed): median 0.642, 95% bootstrap over days [0.635, 0.654] (seeds 1 and 2 agree), range 0.619-0.696; first day 0.637, last day 0.685. It sits at the 31 Oct and 3 Nov value (0.625, 0.635; band +-0.1) for the whole month: BELOW 1 on every day (max 0.696). Post-hoc trend with date: rho -0.02, P 0.93 (slope 0.0000 per day): the step is PERMANENT for at least 33 days (31 Oct to 2 Dec), no recovery.
+FINDINGS DRAFT: ibm_marrakesh's turn per look held at 0.642 of its 21 Oct size [0.635,0.654] on 24 daily tables 2 Nov-2 Dec (range 0.619-0.696, no trend), kingston at 0.983; no stated field tracks marrakesh's daily value; a fleet-wide calibration step 23-28 Oct is on the record (marrakesh, pittsburgh, phoenix thresholds; boston and pittsburgh readout errors x2-4; fez zz and gate_error); no second chip has a paired turn. INTERNAL; post-hoc: the fleet pattern.

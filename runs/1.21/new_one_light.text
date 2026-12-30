@@ -1,0 +1,37 @@
+## fez control_run dbck9v424mrc73cjqiig arms [('C', 1), ('C', 10)] keys ['K1', 'K10'] lit [0] shots a setting 2000
+  q1, 1 links: 8 pulses turn -0.7, error 2.5 | halves +2.4 -3.7 | arrow left dark 0.70 
+  q2, 2 links: 8 pulses turn +0.3, error 2.1 | halves -2.2 +2.7 | arrow left dark 0.84 
+  q3, 3 links: 8 pulses turn -0.3, error 2.4 | halves -0.8 +0.2 | arrow left dark 0.78 
+  q5, 5 links: 8 pulses turn +4.6, error 2.4 | halves +4.8 +4.4 | arrow left dark 0.77 
+  q16, 4 links: 8 pulses turn +5.7, error 2.4 | halves +3.9 +7.7 | arrow left dark 0.76 
+  q23, 5 links: 8 pulses turn -10.0, error 2.3 | halves -4.8 -15.2 | arrow left dark 0.77 SHIFTS
+  past 6 links: 0 of 111 over 3 errors
+## fez dose_repeat dbdbv9vi0auc73cqqqt0 arms [('C', 1), ('C', 10)] keys ['K1', 'K10'] lit [0] shots a setting 2000
+  q1, 1 links: 8 pulses turn +1.2, error 2.8 | halves +2.7 -0.2 | arrow left dark 0.66 
+  q2, 2 links: 8 pulses turn +0.7, error 2.1 | halves +0.1 +1.3 | arrow left dark 0.85 
+  q3, 3 links: 8 pulses turn -4.3, error 2.3 | halves -4.7 -3.8 | arrow left dark 0.82 
+  q5, 5 links: 8 pulses turn -1.2, error 2.4 | halves -2.0 -0.3 | arrow left dark 0.76 
+  q16, 4 links: 8 pulses turn -0.9, error 2.4 | halves +0.3 -2.0 | arrow left dark 0.77 
+  q23, 5 links: 8 pulses turn -3.4, error 2.3 | halves -3.5 -3.3 | arrow left dark 0.80 
+  past 6 links: 0 of 111 over 3 errors
+## kingston control_run dbck8c9gv2cc73eahbc0 arms [('C', 1), ('C', 10)] keys ['K1', 'K10'] lit [0] shots a setting 2000
+  q1, 1 links: 8 pulses turn -33.1, error 2.1 | halves -32.2 -34.0 | arrow left dark 0.88 SHIFTS
+  q2, 2 links: 8 pulses turn -3.7, error 2.4 | halves -5.9 -1.5 | arrow left dark 0.78 
+  q3, 3 links: 8 pulses turn -20.2, error 2.1 | halves -15.0 -25.3 | arrow left dark 0.86 SHIFTS
+  q5, 5 links: 8 pulses turn +1.9, error 2.4 | halves +4.0 -0.1 | arrow left dark 0.76 
+  q16, 4 links: 8 pulses turn -9.4, error 2.3 | halves -6.1 -12.7 | arrow left dark 0.79 SHIFTS
+  q20, 8 links: 8 pulses turn -29.1, error 5.4 | halves -21.4 -36.8 | arrow left dark 0.34 SHIFTS
+  q21, 7 links: 8 pulses turn -33.9, error 2.2 | halves -31.2 -36.7 | arrow left dark 0.84 SHIFTS
+  q23, 5 links: 8 pulses turn -142.2, error 2.6 | halves -143.8 -140.5 | arrow left dark 0.71 SHIFTS
+  q36, 8 links: 8 pulses turn -33.6, error 6.0 | halves -26.2 -40.0 | arrow left dark 0.29 SHIFTS
+  past 6 links: 3 of 111 over 3 errors
+## marrakesh control_run dbck95c24mrc73cjqgi0 arms [('C', 1), ('C', 10)] keys ['K1', 'K10'] lit [0] shots a setting 2000
+  q1, 1 links: 8 pulses turn -27.0, error 2.4 | halves -26.8 -27.2 | arrow left dark 0.74 SHIFTS
+  q2, 2 links: 8 pulses turn -2.7, error 2.7 | halves -4.1 -1.1 | arrow left dark 0.67 
+  q3, 3 links: 8 pulses turn -19.9, error 2.3 | halves -18.2 -21.6 | arrow left dark 0.78 SHIFTS
+  q5, 5 links: 8 pulses turn -2.7, error 2.2 | halves -2.2 -3.1 | arrow left dark 0.83 
+  q16, 4 links: 8 pulses turn -7.7, error 2.9 | halves -9.2 -6.2 | arrow left dark 0.63 
+  q20, 8 links: 8 pulses turn -37.1, error 3.5 | halves -40.6 -33.4 | arrow left dark 0.51 SHIFTS
+  q21, 7 links: 8 pulses turn -28.1, error 3.1 | halves -23.8 -32.0 | arrow left dark 0.59 SHIFTS
+  q23, 5 links: 8 pulses turn -77.7, error 2.6 | halves -81.5 -73.7 | arrow left dark 0.69 SHIFTS
+  past 6 links: 2 of 111 over 3 errors

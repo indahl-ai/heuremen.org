@@ -1,0 +1,10 @@
+row keys ['run', 'chip', 'date', 'q', 'k', 'k0', 'k1']
+4.6
+   ibm_fez RVI_ibm_fez all in 108 of 117 = 0.923 | held out 105 of 114 = 0.921
+   ibm_kingston RVI_ibm_kingston all in 109 of 117 = 0.932 | held out 107 of 114 = 0.939
+   ibm_marrakesh RVI_ibm_marrakesh all in 95 of 117 = 0.812 | held out 90 of 110 = 0.818
+   ibm_pittsburgh RVI_ibm_pittsburgh all in 106 of 117 = 0.906 | held out 103 of 114 = 0.904
+4.35, own unpacking of the 31 October run
+   ibm_kingston turn over 10 deg a pulse: all in 23 of 117 | held out 23 of 114 | largest it can read is 22.5, largest seen 21.2 | within 1 deg of the line, held out 6
+   ibm_marrakesh turn over 10 deg a pulse: all in 15 of 117 | held out 14 of 110 | largest it can read is 22.5, largest seen 20.9 | within 1 deg of the line, held out 5
+4.33 second layout, chance of a gap this wide: held out 0.0054 | all in 0.0056

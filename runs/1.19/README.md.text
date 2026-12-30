@@ -1,0 +1,20 @@
+Run files for finding 1.19: The shift grows with the number of pulsed qubits nearby.
+
+Source: Our data, IBM fez, 22 October 2026, a repeat of the previous day's design. Run files.
+
+Scripts
+- read_confirm.py
+
+What they printed
+- rerun.text
+- second_check.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-b92d562f
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

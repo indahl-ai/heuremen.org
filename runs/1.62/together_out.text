@@ -1,0 +1,8 @@
+  1 to 1 links: same look [np.int64(60), np.int64(80), np.int64(69)] against [47.6, 70.3, 52.0] expected; ratio 1.23 (chance width 0.08); one look apart 1.43
+  2 to 2 links: same look [np.int64(126), np.int64(145), np.int64(121)] against [86.0, 100.2, 93.6] expected; ratio 1.40 (chance width 0.06); one look apart 1.25
+  3 to 4 links: same look [np.int64(221), np.int64(309), np.int64(237)] against [191.0, 218.8, 204.7] expected; ratio 1.25 (chance width 0.04); one look apart 1.17
+  5 to 8 links: same look [np.int64(1283), np.int64(1570), np.int64(1527)] against [979.5, 1187.8, 1099.1] expected; ratio 1.34 (chance width 0.02); one look apart 1.30
+  9 to 99 links: same look [np.int64(3722), np.int64(4474), np.int64(4200)] against [2858.4, 3452.8, 3149.2] expected; ratio 1.31 (chance width 0.01); one look apart 1.27
+  q58 before its fall, looks -8 to -1, x1000: [[15, 3, 14, 14, 2, 5, 7, -12], [7, 11, 8, 14, 9, 11, 7, -7], [7, -3, 8, 3, 17, 10, 2, -20]] width [np.float64(5.0), np.float64(5.5), np.float64(5.0)]
+  q45 before its fall, looks -8 to -1, x1000: [[17, 23, -14, 14, -24, -7, -11, -62], [-8, -7, -11, -7, -10, -12, -13, -66], [2, -16, -8, -7, 1, -1, -1, -33]] width [np.float64(16.7), np.float64(14.9), np.float64(16.1)]
+  q116 before its fall, looks -8 to -1, x1000: [[11, -11, -1, -4, 5, 4, 7, -40], [-3, -6, -5, 22, 14, 8, -9, -49], [11, -11, -9, 23, 1, 7, 15, -57]] width [np.float64(9.5), np.float64(10.2), np.float64(10.3)]

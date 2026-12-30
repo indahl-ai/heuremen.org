@@ -1,0 +1,24 @@
+Run files for finding 1.27: Each pulse still turns a neighbor by the same amount after 81 pulses.
+
+Source: Our data, IBM fez, kingston and marrakesh, 21 October 2026. Run files.
+
+Scripts
+- t81.py
+
+What they printed
+- rerun.text
+- t81_everyone.text
+- t81_out.text
+- 2.15.text
+
+Numbers on the page that these files do not print as such: 93, 105, 246, 351, 74. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: held.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-7e310145
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

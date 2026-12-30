@@ -1,0 +1,21 @@
+Run files for finding 8.3: The radio light of MAXI J1820+070 trails its X-rays longer on the way back.
+
+Source: Our analysis of public Swift BAT X-ray data and published radio readings, 2018. Run files.
+
+Scripts
+- ah33_time.py
+- ah33_time_diff.py
+
+What they printed
+- rerun.text
+- ah33_time_out.text
+- ah33_time_diff_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-9d044f51
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

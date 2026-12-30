@@ -1,0 +1,8 @@
+47 neighbors; middle turn at half, three quarters, full strength [-0.79 -1.53 -1.77] share of full [0.45 0.87 1.  ]
+to reach 0.64: strength 0.61 of full; 95% (seeds 1, 2; share unreadable) [([0.29, 0.85], np.float64(0.0)), ([0.3, 0.85], np.float64(0.0))]
+to reach 0.63: strength 0.61 of full; 95% (seeds 1, 2; share unreadable) [([0.29, 0.85], np.float64(0.0)), ([0.29, 0.84], np.float64(0.0))]
+to reach 0.62: strength 0.60 of full; 95% (seeds 1, 2; share unreadable) [([0.28, 0.84], np.float64(0.0)), ([0.29, 0.84], np.float64(0.0))]
+to reach 0.59: strength 0.58 of full; 95% (seeds 1, 2; share unreadable) [([0.27, 0.83], np.float64(0.0)), ([0.27, 0.83], np.float64(0.0))]
+to reach 0.68: strength 0.64 of full; 95% (seeds 1, 2; share unreadable) [([0.31, 0.87], np.float64(0.0)), ([0.32, 0.87], np.float64(0.0))]
+half strength, by name, turn over full-strength turn: all [-0.32  0.33  0.72] shrank 34 of 47 | larger-turn half [0.27 0.44 0.85] shrank 21 of 24
+three quarters strength, by name, turn over full-strength turn: all [0.03 0.62 1.  ] shrank 30 of 47 | larger-turn half [0.33 0.62 0.81] shrank 20 of 24

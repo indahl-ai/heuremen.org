@@ -1,0 +1,48 @@
+Bite place held at | 12 zeros raw | 12 quiet nights either side | 10 clearly lit | misfit zeros / quiet / lit
+loose | -0.41 to 0.67, middle 0.21 | 0.29 to 1.35, middle 0.88 | 2.13 to 4.28, middle 3.07 | 400 / 236 / 406 | 105 to 106: 0.94 to 0.26; 117 to 118: 0.67 to 3.05
+8.4 | -0.13 to 0.13, middle 0.00 | -0.54 to 0.13, middle -0.21 | -0.81 to 1.77, middle 0.36 | 423 / 533 / 997 | 105 to 106: -0.02 to 0.08; 117 to 118: -0.02 to -0.30
+8.6 | 0.09 to 0.47, middle 0.32 | -0.05 to 0.45, middle 0.19 | -0.63 to 2.73, middle 1.51 | 414 / 380 / 752 | 105 to 106: 0.35 to 0.47; 117 to 118: 0.37 to 0.82
+8.8 | 0.27 to 0.80, middle 0.55 | 0.40 to 0.74, middle 0.50 | -0.18 to 3.47, middle 2.43 | 434 / 285 / 574 | 105 to 106: 0.69 to 0.80; 117 to 118: 0.71 to 1.88
+9.0 | 0.43 to 1.08, middle 0.77 | 0.75 to 1.04, middle 0.93 | 0.81 to 4.28, middle 3.06 | 480 / 249 / 484 | 105 to 106: 1.00 to 1.08; 117 to 118: 1.01 to 2.75
+9.2 | 0.57 to 1.30, middle 0.97 | 0.95 to 1.37, middle 1.24 | 1.92 to 4.77, middle 3.43 | 547 / 273 / 515 | 105 to 106: 1.26 to 1.30; 117 to 118: 1.26 to 3.35
+9.4 | 0.69 to 1.47, middle 1.13 | 1.11 to 1.73, middle 1.44 | 2.37 to 4.90, middle 3.50 | 630 / 352 / 671 | 105 to 106: 1.49 to 1.47; 117 to 118: 1.47 to 3.60
+
+Force NO line: misfit added, bite loose | place held at 9.03 (4 = 2 errors, 9 = 3)
+ZERO 106 +0 | +13 | place loose beats held by 12 | share held 45 eV
+ZERO 107 +0 | +8 | place loose beats held by 11 | share held 35 eV
+ZERO 108 +1 | +9 | place loose beats held by 17 | share held 37 eV
+ZERO 109 +0 | +6 | place loose beats held by 7 | share held 30 eV
+ZERO 110 +0 | +2 | place loose beats held by 3 | share held 21 eV
+ZERO 111 +0 | +5 | place loose beats held by 11 | share held 27 eV
+ZERO 112 +1 | +7 | place loose beats held by 7 | share held 31 eV
+ZERO 113 +1 | +2 | place loose beats held by 1 | share held 18 eV
+ZERO 114 +1 | +5 | place loose beats held by 3 | share held 29 eV
+ZERO 115 +1 | +9 | place loose beats held by 9 | share held 37 eV
+ZERO 116 +0 | +3 | place loose beats held by 5 | share held 22 eV
+ZERO 117 +2 | +9 | place loose beats held by 3 | share held 38 eV
+QUIET 102 +9 | +11 | place loose beats held by 0 | share held 43 eV
+QUIET 103 +8 | +11 | place loose beats held by 0 | share held 43 eV
+QUIET 104 +5 | +8 | place loose beats held by 0 | share held 34 eV
+QUIET 105 +6 | +11 | place loose beats held by 0 | share held 42 eV
+QUIET 120 +10 | +7 | place loose beats held by 3 | share held 33 eV
+QUIET 121 +3 | +8 | place loose beats held by 1 | share held 35 eV
+QUIET 122 +4 | +9 | place loose beats held by 1 | share held 38 eV
+QUIET 123 +0 | +5 | place loose beats held by 5 | share held 28 eV
+QUIET 125 +9 | +8 | place loose beats held by 2 | share held 36 eV
+QUIET 126 +5 | +6 | place loose beats held by 0 | share held 31 eV
+QUIET 127 +4 | +7 | place loose beats held by 0 | share held 32 eV
+QUIET 128 +4 | +6 | place loose beats held by 0 | share held 30 eV
+LIT 100 +26 | +13 | place loose beats held by 13 | share held 55 eV
+LIT 101 +37 | +44 | place loose beats held by 0 | share held 109 eV
+LIT 118 +31 | +35 | place loose beats held by 1 | share held 95 eV
+LIT 119 +46 | +60 | place loose beats held by 0 | share held 131 eV
+LIT 130 +26 | +13 | place loose beats held by 14 | share held 56 eV
+LIT 131 +23 | +5 | place loose beats held by 21 | share held 36 eV
+LIT 146 +42 | +68 | place loose beats held by 6 | share held 149 eV
+LIT 147 +43 | +66 | place loose beats held by 7 | share held 143 eV
+LIT 148 +45 | +65 | place loose beats held by 6 | share held 138 eV
+LIT 149 +50 | +79 | place loose beats held by 7 | share held 162 eV
+
+Paper raw against mine loose, nights the paper prints above .5: ratio
+100 2.2  101 1.8  105 1.6  118 1.8  119 1.9  120 2.5  125 2.1  130 2.2  131 2.1  146 2.0  147 1.6  148 1.9  149 1.8  
+A 1 percent bump as wide as the line is worth 13 eV

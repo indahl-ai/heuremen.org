@@ -1,0 +1,8 @@
+second check, second check. own code gives the same middles, 1.494 1.491 1.511 1.452. But that is the middle of 100 neighbors: with the light off 51 of 100 land within 5 in 100 of 1.5, at the strongest 28. New claim: "The typical neighbor on Rigetti Cepheus times a pulse slot almost exactly." Add to evidence: "These are medians of 100 neighbors. With the light off, half of them read between 1.38 and 1.54. At the strongest light, half read between 0.71 and 1.57." New shows: "Together, untouched qubits can work as a stopwatch. One by one they scatter, and more so in strong light."
+FILE ~/work/second check/second/rr/ceph.txt 5fb95dff54c76a22
+clocks 100 pulsed 7 turn a microsecond, middle -38.5
+strength 0.0 middle 1.4937 middle half [1.376 1.54 ] within 5 in 100 of 1.5: 51 of 100
+strength 0.03 middle 1.4911 middle half [1.351 1.552] within 5 in 100 of 1.5: 47 of 100
+strength 0.045 middle 1.5114 middle half [1.286 1.575] within 5 in 100 of 1.5: 42 of 100
+strength 0.06 middle 1.4518 middle half [0.71  1.574] within 5 in 100 of 1.5: 28 of 100
+

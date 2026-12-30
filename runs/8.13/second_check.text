@@ -1,0 +1,7 @@
+second check, second check. rerun of the two-spacecraft read, same output: tallest at 92, 4.8, in turns 24 to 31. The 3,000 made copies were not rerun and are not on the page. Follows
+FILE ~/work/second check/second/rr/star/rb.txt 9966af7879a3a749
+   part 6             turns 24-31: in step   2.7  size  3.4  step  -38 deg | 93 at 3.4 | in step 0, size 0 of 297
+   parts 3-5          turns 24-31: in step   2.0  size  2.1  step  -20 deg | 92 at 3.5 | in step 0, size 5 of 297
+   parts 3-6          turns 24-31: in step   3.2  size  3.7  step  -31 deg | 92 at 4.8 | in step 0, size 0 of 297
+   the rest, 0 1 2 7  turns 24-31: in step   1.5  size  1.5  step   -6 deg | 104 at 1.7 | in step 8, size 42 of 297
+beat by beat, parts 3-6, turns 24-31, size: 84:1.3 85:1.4 86:1.2 87:1.3 88:1.6 89:1.9 90:3.0 91:3.8 92:4.8 93:3.7 94:2.3 95:1.0 96:1.1 97:1.5 98:0.4 99:1.0 100:1.2 101:1.1 102:1.9 103:2.6

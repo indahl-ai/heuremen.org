@@ -1,0 +1,6 @@
+length job ibm_fez L1 arms {'S': 16, 'B': 8}
+length job ibm_fez_r2 L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston L1 arms {'S': 16, 'B': 8}
+length job ibm_kingston_r2 L1 arms {'S': 16, 'B': 8}
+length job ibm_marrakesh L1 arms {'S': 16, 'B': 8}

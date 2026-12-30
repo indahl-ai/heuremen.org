@@ -1,0 +1,12 @@
+one 0.25 one link away: n 22 middle 0.998 [0.983, 1.014] down on 11
+one 0.5 one link away: n 22 middle 0.999 [0.991, 1.013] down on 12
+one 1 one link away: n 22 middle 1.001 [0.990, 1.015] down on 11
+one 2 one link away: n 22 middle 1.023 [0.993, 1.051] down on 9
+one 4 one link away: n 21 middle 1.008 [0.980, 1.085] down on 9
+one 6 one link away: n 19 middle 1.051 [0.978, 1.096] down on 7
+two 0.25 one link away: n 22 middle 0.993 [0.979, 1.009] down on 15
+two 0.5 one link away: n 22 middle 1.000 [0.986, 1.019] down on 11
+two 1 one link away: n 22 middle 0.990 [0.956, 1.025] down on 13
+two 2 one link away: n 22 middle 1.010 [0.955, 1.020] down on 9
+two 4 one link away: n 21 middle 0.880 [0.813, 0.928] down on 19
+two 6 one link away: n 19 middle 0.899 [0.602, 1.000] down on 13

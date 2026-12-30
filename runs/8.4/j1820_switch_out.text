@@ -1,0 +1,262 @@
+PLANT. this script 54cac0e47a8bc91b | counts a316a438e4f3288e
+FLOORS WITH NO BEAT, 60: gain over a floor with a broad hump allowed reaches 3.8 in the middle, 9.6 in 95 of 100, 10.3 at most; "found" below means a gain over 25
+BEATS PLANTED, by strength (share of the light): found within 10 in 100 of the pitch | wrong pitch with that gain | printed range holds the planted pitch, found ones, every one
+   0.3 in 100: 4 of 60 | 0 | 4 of 4, 55 of 60
+   0.5 in 100: 8 of 60 | 0 | 7 of 8, 52 of 60
+   1.0 in 100: 27 of 60 | 0 | 26 of 27, 58 of 60
+   2.0 in 100: 51 of 60 | 0 | 50 of 51, 59 of 60
+   found ones: 87 of 90 = 0.97, allowed 0.91 to 0.99: the range is proven
+WAITS PLANTED, read at 2 to 3 a second, 62 to 134 stretches, seven groups: planted ms and share in step | read, middle | held by the 95 in 100 range
+    0 ms: in step 0.95: -4 ms, share read 1.01, held 16 of 20 | in step 0.75: -4 ms, share read 0.81, held 20 of 20 | in step 0.55: +3 ms, share read 0.58, held 19 of 20
+   10 ms: in step 0.95: +12 ms, share read 0.95, held 20 of 20 | in step 0.75: +9 ms, share read 0.80, held 17 of 20 | in step 0.55: +8 ms, share read 0.49, held 19 of 20
+   35 ms: in step 0.95: +36 ms, share read 0.94, held 19 of 20 | in step 0.75: +35 ms, share read 0.76, held 19 of 20 | in step 0.55: +35 ms, share read 0.54, held 20 of 20
+   85 ms: in step 0.95: +84 ms, share read 0.87, held 19 of 20 | in step 0.75: +88 ms, share read 0.74, held 18 of 20 | in step 0.55: +81 ms, share read 0.57, held 19 of 20
+   all: 225 of 240 = 0.94, allowed 0.90 to 0.96: the range is proven
+SHAPES PLANTED at the strengths of the hours after the switch, 800 or 930 stretches, read over 0.25 to 8.25 a second: planted | named best | how far the true one sits behind the best (2 log odds), middle and most | the runner-up, middle | no wait at all, middle
+   one wait: one wait 13, held and let go 17 | 0.1, 4.4 | 0.2 | 216
+   one turn: one turn 23, leaking 7 | 0.0, 7.5 | 5.1 | 110
+   held and let go: held and let go 30 | 0.0, 0.0 | 37.4 | 123
+   leaking: one turn 1, held and let go 5, leaking 24 | 0.0, 5.9 | 3.7 | 64
+   held and let go against leaking (2 log odds for the first): planted leaking gives at most +5, planted held gives +41 in the middle, +2 at least
+   the one wait (read at 0.25 to 3.25): its range holds the planted one 28 of 30, allowed 0.79 to 0.98: the range is proven
+   the held time: its range holds the planted one 27 of 30, allowed 0.74 to 0.97: the range is proven
+   where the turn first falls under zero: planted leaking (it never truly does) 4.3 to 13.6, middle 6.6, 1 of 30 at 4.5 a second or lower | planted held, over half a cycle of the held time: middle x1.01, all x0.84 to x1.18
+SHAPES PLANTED at the strengths of the climb, 1,061 stretches: planted | named best | how far the true one sits behind the best (2 log odds), middle and most
+   one wait: one wait 1, held and let go 20, leaking 9 | 0.3, 2.9
+   one turn: one turn 30 | 0.0, 0.0
+   held and let go: held and let go 28, leaking 2 | 0.0, 1.6
+   leaking: held and let go 1, leaking 29 | 0.0, 2.3
+   leaking against held and let go (2 log odds for the first): planted held gives at most +2, planted leaking gives +22 in the middle, -2 at least
+KNOWN. this script 54cac0e47a8bc91b | counts a316a438e4f3288e
+5 JULY, one detector group: the printed beats (arXiv 1912.07625) | printed | mine [95 in 100], the pointing nearest
+   58304.27 | 2.09 | 2.12 [2.06, 2.22] at 58304.2786
+   58304.28 | 2.00 | 2.12 [2.06, 2.22] at 58304.2786
+   58304.28 | 2.12 | 2.12 [2.06, 2.22] at 58304.2786
+   58304.65 | 2.93 | 2.98 [2.90, 3.06] at 58304.6480
+   58304.71 | 3.15 | 3.18 [3.07, 3.32] at 58304.7134
+   58304.72 | 3.19 | 3.18 [3.07, 3.32] at 58304.7134
+   58304.91 | 3.44 | 3.85 [3.75, 3.96] at 58304.9128
+   58304.91 | 3.93 | 3.85 [3.75, 3.96] at 58304.9128
+6 JULY, seven groups: the 13 printed beats (arXiv 2307.12728) | printed | mine [95 in 100], the pointing nearest | how far soft light runs behind hard at the beat, turns: printed | mine, one error
+   58305.027 C | 4.44 +- 0.07 |  4.44 [4.33, 4.57] at 58305.0339 | -0.027 | +0.001 +- 0.003
+   58305.091 C | 4.64 +- 0.05 |  4.71 [4.58, 4.84] at 58305.0982 | -0.011 | +0.002 +- 0.003
+   58305.156 C | 5.01 +- 0.05 |  5.13 [4.99, 5.27] at 58305.1625 | -0.010 | +0.012 +- 0.004
+   58305.220 C | 5.50 +- 0.05 |  5.59 [5.44, 5.74] at 58305.2269 | -0.019 | +0.010 +- 0.004
+   58305.285 C | 5.83 +- 0.05 |  5.92 [5.76, 6.08] at 58305.2990 | +0.014 | +0.019 +- 0.003
+   58305.351 C | 6.04 +- 0.06 |  6.09 [5.92, 6.25] at 58305.3634 | +0.025 | +0.019 +- 0.003
+   58305.415 C | 6.56 +- 0.11 |  6.63 [6.45, 6.81] at 58305.4276 | +0.035 | +0.025 +- 0.004
+   58305.479 C | 6.34 +- 0.05 |  6.45 [6.27, 6.62] at 58305.4883 | +0.043 | +0.024 +- 0.005
+   58305.545 C | 7.20 +- 0.20 |  7.07 [6.84, 7.39] at 58305.5563 | +0.054 | +0.031 +- 0.005
+   58305.610 C | 7.70 +- 0.30 |  8.33 [7.85, 17.94] at 58305.6205 | -0.127 | +0.013 +- 0.008
+   58305.671 B | 4.23 +- 0.04 |  4.20 [4.09, 4.31] at 58305.6830 | +0.116 | +0.083 +- 0.007
+   58305.738 B | 3.98 +- 0.04 |  3.97 [3.86, 4.07] at 58305.7494 | +0.124 | +0.123 +- 0.006
+   58305.802 B | 3.14 +- 0.17 |  3.41 [1.02, 19.55] at 58305.8052 | +0.191 | +0.095 +- 0.058
+   beat, mine over printed: middle x1.014, all between x0.982 and x1.087 | turn, mine less printed in their joint error (their bands are 0.5 to 2 and 2 to 12 keV): +2.2 +1.4 +1.9 +2.6 +0.5 -0.6 -0.8 -1.2 -1.7 +1.7 -2.8 -0.1 -1.2
+BEAT. this script 54cac0e47a8bc91b | counts a316a438e4f3288e
+1200120196: 8433 s on target, 8304 read (98.5 in 100); a packet lost in some group in 601 s, in every group in 601 s
+1200120197: 26035 s on target, 25728 read (98.8 in 100); a packet lost in some group in 1009 s, in every group in 949 s
+1200120198: 28837 s on target, 28544 read (99.0 in 100); a packet lost in some group in 455 s, in every group in 377 s
+LEDGER J1820 beat, pieces of 20 minutes at most: 64 on file = 58 used + 6 kept apart (gap in every group 5, at the event ceiling 1)
+    kept apart, gap in every group: 7 reads 58304.7220: light 55.75, all light 3.571 [0.903, 21.576] a second, gain 6.3, 2.815 in 100
+    kept apart, gap in every group: 32 reads 58305.4905: light 107.50, all light 3.807 [0.845, 18.176] a second, gain 6.3, 1.450 in 100
+    kept apart, gap in every group: 33 reads 58305.5639: light 120.86, all light 4.390 [0.865, 21.949] a second, gain 3.4, 0.914 in 100
+    kept apart, gap in every group: 34 reads 58305.8928: light 180.11, all light 6.312 [2.910, 6.940] a second, gain 10.5, 2.342 in 100
+    kept apart, gap in every group: 63 reads 58306.3905: light 171.71, all light 2.540 [0.832, 21.239] a second, gain 5.9, 3.966 in 100
+    kept apart, at the event ceiling: 31 reads 58305.8653: light 11.57, all light 24.000 [23.357, 24.000] a second, gain 172.0, 19.752 in 100
+READ. this script 54cac0e47a8bc91b | counts a316a438e4f3288e
+
+1. THE BEAT, twenty minutes at a time, every piece in | light 2 to 8 keV, counts a detector a second | color, 8 to 12 over 2 to 8 keV, thousandths | per band: beat [95 in 100], gain, strength in 100; "none" = gain under 25, its best guess beside it
+   58304.2786   62 |   57.5 | 8.87 | all 2.12 [2.06, 2.22] gain 140, 3.19 | hard 2.10 [2.01, 2.17] gain 84, 8.71 | soft 2.14 [2.06, 2.23] gain 121, 2.82
+   58304.6480   84 |   63.7 | 7.73 | all 2.98 [2.90, 3.06] gain 233, 2.69 | hard 2.90 [2.82, 2.98] gain 100, 6.31 | soft 2.98 [2.90, 3.06] gain 194, 2.05
+   58304.7134   90 |   57.7 | 7.03 | all 3.18 [3.07, 3.32] gain 222, 2.46 | hard 3.25 [3.16, 3.33] gain 95, 5.94 | soft 3.16 [3.07, 3.24] gain 158, 2.07
+   58304.9049   71 |   82.1 | 6.96 | all 3.85 [3.75, 3.96] gain 148, 1.90 | hard 3.79 [3.65, 3.95] gain 40, 4.72 | soft 3.85 [3.75, 3.96] gain 103, 1.67
+   58304.9209   70 |   80.9 | 6.06 | all 3.85 [3.75, 3.96] gain 70, 1.68 | hard none, 3.83 [3.65, 3.96] gain 25, 4.57 | soft 3.85 [3.75, 3.96] gain 45, 1.43
+   58304.9693   71 |   86.5 | 6.28 | all 4.18 [4.01, 4.31] gain 73, 2.24 | hard 4.13 [3.97, 4.31] gain 37, 5.84 | soft 4.16 [3.98, 4.31] gain 40, 1.90
+   58304.9850   71 |   87.8 | 5.66 | all 4.20 [4.09, 4.32] gain 64, 2.00 | hard none, 4.20 [4.04, 4.34] gain 18, 4.04 | soft 4.25 [4.09, 4.43] gain 36, 1.77
+   58304.7220    1 (gap) |   55.8 | 7.03 | all none, 3.57 [0.90, 21.58] gain 6, 2.81 | hard none, 4.65 [0.87, 21.84] gain 5, 5.26 | soft none, 5.06 [0.92, 21.12] gain 4, 2.53
+   58305.0339   74 |   91.3 | 6.21 | all 4.45 [4.33, 4.57] gain 516, 1.98 | hard 4.53 [4.34, 4.70] gain 194, 4.34 | soft 4.45 [4.33, 4.57] gain 412, 1.69
+   58305.0982   73 |   93.5 | 5.91 | all 4.71 [4.58, 4.84] gain 588, 1.95 | hard 4.71 [4.58, 4.84] gain 268, 4.46 | soft 4.71 [4.58, 4.84] gain 431, 1.65
+   58305.1625   73 |  100.0 | 4.96 | all 5.13 [4.99, 5.27] gain 361, 1.69 | hard 5.14 [4.99, 5.34] gain 111, 2.87 | soft 5.13 [4.99, 5.27] gain 289, 1.47
+   58305.2269   73 |  105.5 | 4.66 | all 5.59 [5.44, 5.74] gain 307, 1.30 | hard 5.61 [5.44, 5.86] gain 68, 2.53 | soft 5.59 [5.44, 5.74] gain 263, 1.13
+   58305.2908   69 |  109.8 | 4.47 | all 5.92 [5.76, 6.08] gain 197, 1.12 | hard 11.85 [5.80, 12.47] gain 46, 3.04 | soft 5.92 [5.76, 6.08] gain 140, 0.96
+   58305.3072   69 |  109.3 | 4.38 | all 5.92 [5.76, 6.08] gain 235, 1.14 | hard 12.08 [11.65, 12.43] gain 60, 3.29 | soft 5.76 [5.59, 5.94] gain 179, 0.99
+   58305.3552   69 |  110.3 | 4.87 | all 5.92 [5.76, 6.08] gain 295, 1.47 | hard 6.21 [5.94, 6.43] gain 63, 3.16 | soft 5.92 [5.76, 6.08] gain 222, 1.27
+   58305.3715   69 |  113.9 | 4.27 | all 6.26 [6.10, 6.44] gain 224, 0.90 | hard 12.91 [12.45, 13.49] gain 44, 3.22 | soft 6.26 [6.10, 6.44] gain 173, 0.95
+   58305.4194   67 |  115.8 | 4.19 | all 6.45 [6.27, 6.62] gain 178, 0.84 | hard 13.17 [12.81, 13.53] gain 59, 2.75 | soft 6.44 [6.26, 6.62] gain 128, 0.88
+   58305.4359   67 |  119.2 | 3.99 | all 6.63 [6.45, 6.82] gain 164, 0.80 | hard 13.83 [13.22, 14.35] gain 38, 2.89 | soft 6.63 [6.45, 6.81] gain 127, 0.70
+   58305.4883  102 |  115.0 | 4.41 | all 6.45 [6.27, 6.62] gain 289, 1.03 | hard 13.17 [12.81, 13.53] gain 96, 3.19 | soft 6.45 [6.27, 6.62] gain 212, 0.91
+   58305.5481   67 |  120.1 | 4.09 | all 6.87 [6.64, 7.18] gain 81, 0.66 | hard 14.42 [13.75, 15.13] gain 30, 3.16 | soft 6.83 [6.64, 7.01] gain 60, 0.69
+   58305.5646   66 |  124.4 | 3.76 | all 7.24 [7.03, 7.53] gain 57, 0.59 | hard none, 15.40 [4.69, 16.26] gain 17, 2.88; hump at 4.4 gain 35 | soft 7.22 [7.03, 7.43] gain 31, 0.53
+   58305.6119   62 |  131.1 | 3.71 | all none, 16.85 [7.49, 18.14] gain 13, 0.79 | hard 16.09 [15.60, 16.68] gain 40, 2.46 | soft none, 7.52 [3.66, 7.86] gain 16, 0.47
+   58305.6291   61 |  136.6 | 3.35 | all none, 8.21 [7.75, 8.81] gain 14, 0.61 | hard none, 1.79 [1.59, 16.32] gain -1, 1.80 | soft none, 7.99 [7.65, 8.33] gain 18, 0.61
+   58305.6758   57 |  153.2 | 3.12 | all none, 2.19 [2.06, 4.52] gain 19, 0.61 | hard 2.19 [2.09, 4.54] gain 35, 2.25 | soft none, 4.47 [1.85, 16.21] gain 11, 0.43
+   58305.6902   57 |  175.8 | 3.02 | all 4.20 [4.08, 4.31] gain 169, 0.91 | hard 4.20 [4.08, 4.31] gain 411, 3.59 | soft 4.17 [3.99, 4.31] gain 38, 0.59
+   58305.7410   66 |  177.4 | 2.93 | all 4.01 [3.86, 4.18] gain 118, 0.86 | hard 4.08 [3.97, 4.19] gain 303, 3.39 | soft none, 3.97 [3.80, 4.16] gain 22, 0.48
+   58305.7579   65 |  177.2 | 2.75 | all 3.96 [3.83, 4.07] gain 50, 0.75 | hard 3.86 [3.75, 3.98] gain 240, 3.10 | soft none, 3.99 [3.66, 4.32] gain 6, 0.53
+   58305.8052   75 |  178.3 | 3.08 | all none, 3.41 [1.02, 19.55] gain 3, 0.48 | hard 3.36 [3.25, 3.51] gain 31, 1.86 | soft none, 6.99 [0.92, 20.86] gain 5, 0.26
+   58305.8714   60 |  180.9 | 2.51 | all none, 2.22 [0.92, 21.45] gain 6, 0.23 | hard none, 4.82 [0.88, 21.69] gain 1, 0.98 | soft none, 3.83 [0.90, 21.59] gain 6, 0.16
+   58305.8872   59 |  180.4 | 2.49 | all none, 4.79 [0.85, 22.17] gain -0, 0.40 | hard none, 5.29 [0.87, 21.98] gain -3, 1.14 | soft none, 4.74 [0.83, 23.46] gain 4, 0.39
+   58305.9396  107 |  180.0 | 2.60 | all none, 1.84 [0.92, 20.96] gain 5, 0.18 | hard none, 2.63 [2.34, 5.88] gain 8, 1.23 | soft none, 3.58 [0.91, 21.25] gain 6, 0.20
+   58305.8653    1 (ceiling) |   11.6 | 2.29 | all 24.00 [23.36, 24.00] gain 172, 19.75 | hard 23.99 [23.34, 24.00] gain 57, 19.71 | soft 24.00 [23.36, 24.00] gain 173, 19.80
+   58305.4905    1 (gap) |  107.5 | 3.97 | all none, 3.81 [0.84, 18.18] gain 6, 1.45 | hard none, 4.44 [0.86, 21.11] gain 6, 3.19 | soft none, 1.94 [0.83, 19.46] gain 6, 3.48
+   58305.5639    1 (gap) |  120.9 | 3.60 | all none, 4.39 [0.86, 21.95] gain 3, 0.91 | hard none, 4.45 [0.86, 21.95] gain 4, 2.47 | soft none, 4.67 [0.87, 22.03] gain 4, 0.91
+   58305.8928    1 (gap) |  180.1 | 2.88 | all none, 6.31 [2.91, 6.94] gain 10, 2.34 | hard none, 5.17 [0.89, 21.95] gain 3, 2.32 | soft none, 6.35 [2.95, 6.97] gain 10, 2.49
+   58306.0157   63 |  180.5 | 2.57 | all none, 3.63 [0.90, 21.31] gain 1, 0.48 | hard none, 3.33 [3.04, 3.66] gain -5, 1.88; hump at 3.3 gain 35 | soft none, 3.65 [0.90, 21.42] gain 1, 0.49
+   58306.0801   62 |  181.1 | 2.46 | all none, 4.67 [0.84, 21.68] gain 3, 0.22 | hard none, 4.49 [0.94, 20.19] gain -2, 1.16 | soft none, 3.63 [0.85, 22.12] gain 3, 0.23
+   58306.1272   67 |  181.9 | 2.53 | all none, 2.23 [0.92, 20.70] gain 1, 0.18 | hard none, 2.88 [1.25, 15.24] gain 5, 1.24 | soft none, 2.45 [0.84, 20.67] gain -1, 0.44
+   58306.1914   65 |  183.5 | 2.39 | all none, 3.98 [0.87, 20.92] gain 1, 0.22 | hard none, 5.07 [0.83, 21.01] gain 2, 1.18 | soft none, 3.66 [0.99, 19.45] gain 0, 0.38
+   58306.2084   65 |  182.6 | 2.43 | all none, 5.85 [0.89, 20.95] gain 4, 0.42 | hard none, 5.72 [0.91, 20.73] gain 5, 0.76 | soft none, 4.52 [0.87, 21.86] gain 5, 0.17
+   58306.2557   65 |  180.6 | 2.51 | all none, 2.40 [0.87, 21.55] gain 2, 0.18 | hard none, 4.16 [0.98, 19.60] gain 4, 1.19 | soft none, 2.25 [0.90, 21.06] gain 0, 0.17
+   58306.2729   64 |  180.7 | 2.49 | all none, 6.15 [0.93, 20.51] gain -1, 0.56 | hard none, 5.78 [2.60, 6.44] gain 3, 1.73 | soft none, 4.89 [0.89, 21.44] gain 6, 0.26
+   58306.3201   65 |  180.7 | 2.43 | all none, 5.35 [0.88, 21.40] gain 0, 0.47 | hard none, 2.95 [0.95, 20.84] gain 6, 0.93 | soft none, 3.36 [0.87, 21.46] gain 3, 0.26
+   58306.3371   65 |  182.2 | 2.46 | all none, 5.09 [0.89, 21.39] gain 4, 0.31 | hard none, 5.00 [0.89, 21.16] gain -0, 1.36 | soft none, 3.81 [0.89, 21.49] gain 5, 0.31
+   58306.3843   64 |  181.4 | 2.43 | all none, 2.40 [0.92, 20.70] gain 6, 0.22 | hard none, 3.56 [0.87, 21.28] gain 5, 0.89 | soft none, 3.31 [0.88, 21.73] gain 2, 0.18
+   58306.4018   63 |  181.3 | 2.42 | all none, 3.04 [1.03, 18.40] gain 9, 0.27 | hard none, 2.97 [2.13, 9.32] gain 9, 0.84 | soft none, 5.90 [0.93, 20.61] gain 7, 0.35
+   58306.4486   63 |  170.0 | 2.03 | all none, 1.29 [0.98, 20.05] gain 8, 0.23 | hard none, 7.57 [0.99, 19.91] gain 0, 1.14 | soft none, 2.31 [0.91, 21.07] gain 8, 0.23
+   58306.4659   63 |  173.8 | 2.13 | all none, 6.24 [1.14, 16.77] gain -0, 0.56 | hard none, 5.29 [0.90, 21.23] gain 0, 0.64 | soft none, 5.90 [1.22, 15.95] gain 4, 0.48
+   58306.5129   63 |  159.8 | 2.00 | all none, 4.94 [0.91, 22.14] gain 2, 0.43 | hard none, 7.17 [6.63, 7.83] gain 10, 1.55 | soft none, 6.01 [0.95, 21.35] gain 4, 0.39
+   58306.5304   63 |  166.5 | 2.01 | all none, 5.88 [0.89, 22.08] gain 3, 0.32 | hard none, 6.94 [0.96, 19.34] gain 3, 1.35 | soft none, 5.36 [0.87, 22.11] gain 4, 0.29
+   58306.5771   61 |  155.0 | 1.84 | all none, 9.15 [8.35, 9.60] gain 10, 0.63 | hard none, 4.50 [0.83, 21.81] gain 5, 0.64 | soft none, 9.22 [8.33, 9.80] gain 10, 0.56
+   58306.5945   61 |  154.3 | 1.78 | all none, 9.76 [8.82, 10.68] gain 7, 0.73 | hard none, 4.56 [0.89, 21.54] gain 6, 0.49 | soft none, 9.70 [8.64, 10.61] gain 8, 0.65
+   58306.6416   62 |  154.1 | 1.81 | all none, 8.81 [7.99, 9.53] gain 3, 0.76 | hard none, 6.12 [0.89, 21.59] gain 6, 0.84 | soft none, 8.95 [8.01, 9.58] gain 4, 0.77
+   58306.6585   62 |  155.4 | 1.74 | all none, 9.03 [8.59, 9.47] gain 20, 0.59 | hard none, 5.53 [0.93, 23.36] gain 7, 0.76 | soft none, 9.06 [4.48, 9.51] gain 22, 0.58
+   58306.7058   61 |  156.4 | 1.72 | all none, 8.52 [1.00, 19.16] gain 1, 0.64 | hard none, 5.81 [0.83, 21.83] gain 6, 0.75 | soft none, 7.95 [0.94, 20.90] gain 2, 0.60
+   58306.7227   60 |  154.9 | 1.82 | all none, 8.31 [0.90, 21.07] gain 4, 0.37 | hard none, 1.71 [0.93, 16.68] gain 5, 0.99 | soft none, 8.65 [0.96, 19.59] gain 8, 0.41
+   58306.7700   59 |  154.1 | 1.90 | all none, 9.02 [1.24, 15.21] gain 2, 0.64 | hard none, 6.18 [0.86, 22.15] gain 4, 0.95 | soft none, 8.78 [1.14, 16.14] gain 5, 0.41
+   58306.7864   59 |  154.6 | 1.81 | all none, 9.08 [0.93, 21.36] gain 1, 0.48 | hard none, 5.12 [0.87, 22.17] gain 5, 0.87 | soft none, 9.07 [3.81, 10.13] gain 4, 0.74
+   58306.8344   59 |  154.1 | 2.04 | all none, 9.72 [8.88, 10.45] gain 6, 0.73 | hard none, 2.66 [0.96, 20.28] gain 6, 0.63 | soft none, 9.56 [3.76, 10.56] gain 10, 0.60
+   58306.8508   58 |  155.0 | 1.75 | all none, 9.44 [8.64, 10.10] gain 5, 0.66 | hard none, 5.67 [0.93, 20.30] gain 2, 1.60 | soft none, 9.45 [2.72, 10.47] gain 5, 0.63
+   58306.8986   58 |  154.1 | 2.08 | all none, 9.21 [1.50, 10.11] gain 4, 0.70 | hard none, 5.01 [0.90, 21.36] gain 0, 1.55 | soft none, 9.47 [4.50, 10.18] gain 4, 0.77
+   58306.9148   57 |  154.9 | 1.85 | all none, 9.37 [8.64, 9.89] gain 6, 0.65 | hard none, 6.60 [0.84, 21.18] gain 4, 1.21 | soft none, 9.34 [7.81, 9.89] gain 7, 0.68
+   58306.9715  107 |  155.6 | 1.93 | all none, 9.15 [8.63, 9.79] gain 8, 0.72; hump at 8.8 gain 29 | hard none, 4.10 [0.89, 21.41] gain 3, 0.64 | soft none, 9.10 [8.60, 9.73] gain 9, 0.78; hump at 8.8 gain 32
+   58306.3905    1 (gap) |  171.7 | 2.51 | all none, 2.54 [0.83, 21.24] gain 6, 3.97 | hard none, 3.92 [0.88, 21.64] gain 4, 2.76 | soft none, 3.08 [0.82, 21.52] gain 5, 3.71
+
+2. THE BEAT ON THE LIGHT, every piece's whole weight in, power of the light [95 in 100, interval not proven]
+   5 July (counted light, one group)   7 pieces, light 54.3 to 82.5: all light: light^+1.8 [+1.7, +1.9], color^-1.1 [-1.4, -1.0]
+   6 July, climbing                   15 pieces, light 91.3 to 136.6: all light: light^+1.5 [+1.4, +1.6], color^-1.2 [-1.4, -1.1]
+   7 July, a beat is back             13 pieces, light 154.1 to 156.4: all light: light^-3.0 [-8.1, +2.5], color^+0.2 [-0.2, +0.5]
+   6 July's hard rows read the overtone from 58305.29 on (it outshines the beat in hard light: twice the pitch), so no power is printed for them
+
+3. STACKED BY LEVEL (cut in the gaps between pointings; the beat climbs through the first one, so that stack is smeared): strongest peak, then a second with the first kept | pitch, sharpness, gain, strength in 100
+   climbing                 all  1061 stretches | 12.44, q3.5, gain 713, 1.11 | 4.84, q3.5, gain 284, 0.97
+   climbing                 hard 1061 stretches | 13.17, q3.5, gain 366, 2.78 | 4.57, q3.5, gain 271, 2.56
+   climbing                 soft 1061 stretches | 5.92, q3.5, gain 456, 0.82 | 4.57, q6, gain 169, 0.64
+   the switch pointing      all   114 stretches | 4.20, q6, gain 247, 0.84 | 9.62, q6, gain 13, 0.30
+   the switch pointing      hard  114 stretches | 4.20, q6, gain 798, 3.28 | 2.11, q3.5, gain 19, 1.18
+   the switch pointing      soft  114 stretches | 4.20, q6, gain 53, 0.58 | 10.18, q10, gain 8, 0.22
+   narrow beat, jet lights  all   206 stretches | 3.96, q6, gain 304, 0.70 | 18.56, q18, gain 8, 0.23
+   narrow beat, jet lights  hard  206 stretches | 3.96, q6, gain 1322, 2.85 | 3.85, q3.5, gain 11, 1.68
+   narrow beat, jet lights  soft  206 stretches | 3.96, q6, gain 38, 0.44 | 18.03, q18, gain 9, 0.25
+   steady, no beat printed  all   934 stretches | 5.59, q3.5, gain 27, 0.40 | 1.26, q10, gain 14, 0.15
+   steady, no beat printed  hard  934 stretches | 2.81, q3.5, gain 76, 1.04 | 4.08, q3.5, gain 27, 0.78
+   steady, no beat printed  soft  934 stretches | 1.23, q18, gain 11, 0.13 | 2.24, q3.5, gain 9, 0.29
+   light falling            all   252 stretches | 6.26, q3.5, gain 13, 0.42 | 11.75, q18, gain 5, 0.16
+   light falling            hard  252 stretches | 7.44, q3.5, gain 31, 1.50 | 2.30, q3.5, gain 5, 0.68
+   light falling            soft  252 stretches | 6.09, q6, gain 14, 0.32 | 9.08, q18, gain 4, 0.22
+   a beat is back           all   824 stretches | 9.08, q3.5, gain 221, 0.70 | 1.30, q18, gain 21, 0.14
+   a beat is back           hard  824 stretches | 6.63, q3.5, gain 20, 0.90 | 0.98, q18, gain 7, 0.29
+   a beat is back           soft  824 stretches | 9.35, q6, gain 209, 0.62 | 1.30, q18, gain 23, 0.16
+
+4. HOW FAR THE SOFT LIGHT RUNS BEHIND THE HARD, 2 to 3 a second, pointing by pointing, ms [95 in 100] | share in step | swing of each light, in 100 a root(cycle a second) | the control: this stretch's hard light with the last one's soft light, in step over its error
+   58305.0339  74 | light  91.3 color 6.21 |  +10 [+7, +12] | 0.98 | soft 1.42 hard 4.72 | 0.4
+   58305.0982  73 | light  93.5 color 5.91 |   +9 [+6, +12] | 0.96 | soft 1.36 hard 4.38 | 0.6
+   58305.1625  73 | light 100.0 color 4.96 |   +4 [+1, +7] | 0.95 | soft 1.23 hard 4.17 | 1.5
+   58305.2269  72 | light 105.5 color 4.66 |   +7 [+4, +11] | 0.96 | soft 1.11 hard 3.73 | 0.7
+   58305.2990 138 | light 109.6 color 4.43 |   +7 [+4, +10] | 0.95 | soft 1.06 hard 3.63 | 1.5
+   58305.3634 138 | light 112.1 color 4.57 |   +6 [+3, +8] | 0.95 | soft 1.04 hard 3.42 | 1.2
+   58305.4276 134 | light 117.5 color 4.09 |   +8 [+6, +11] | 0.96 | soft 0.92 hard 3.22 | 0.4
+   58305.4883 102 | light 115.0 color 4.41 |   +9 [+5, +13] | 0.96 | soft 0.93 hard 3.21 | 1.8
+   58305.5563 133 | light 122.2 color 3.92 |  +11 [+7, +15] | 0.95 | soft 0.77 hard 2.85 | 0.6
+   58305.6205 123 | light 133.8 color 3.52 |  +10 [+5, +15] | 0.92 | soft 0.69 hard 2.66 | 1.1
+   CLIMBING: its 10 pointings agree (chi2 16 for 9): 8 +- 0 ms
+   58305.6830 114 | light 164.5 color 3.07 |  +22 [+15, +29] | 0.94 | soft 0.45 hard 1.83 | 2.8
+   THE SWITCH POINTING: one pointing
+   58305.7494 129 | light 177.3 color 2.84 |  +30 [+11, +48] | 0.67 | soft 0.29 hard 1.04 | 0.6
+   58305.8052  75 | light 178.3 color 3.08 |  +40 [+13, +64] | 0.67 | soft 0.38 hard 0.97 | 1.4
+   NARROW BEAT, JET LIGHTS: its 2 pointings agree (chi2 0 for 1): 34 +- 8 ms
+   58305.8792 119 | light 180.7 color 2.50 |  +53 [+21, +82] | 0.91 | soft 0.26 hard 0.87 | 0.7
+   58305.9396 107 | light 180.0 color 2.60 |  +39 [+9, +67] | 0.73 | soft 0.31 hard 1.13 | 0.9
+   58306.0157  63 | light 180.5 color 2.57 |  +28 [-8, +58] | 0.76 | soft 0.29 hard 1.26 | 1.4
+   58306.0801  62 | light 181.0 color 2.46 |  +74 [+42, +107] | 0.77 | soft 0.32 hard 1.01 | 1.4
+   58306.1272  67 | light 181.9 color 2.53 |  +65 [+21, +109] | 0.57 | soft 0.40 hard 0.94 | 1.1
+   58306.1999 130 | light 183.0 color 2.41 |  +15 [-12, +38] | 0.83 | soft 0.32 hard 0.87 | 1.1
+   58306.2642 129 | light 180.6 color 2.50 |  +63 [+32, +91] | 0.71 | soft 0.35 hard 0.91 | 1.5
+   58306.3286 130 | light 181.4 color 2.44 |  +59 [+26, +99] | 0.76 | soft 0.27 hard 0.80 | 1.1
+   58306.3930 127 | light 181.4 color 2.43 |  +19 [-9, +43] | 1.65 | soft 0.25 hard 0.59 | 1.9
+   STEADY, NO BEAT PRINTED: its 9 pointings DISAGREE, no single number (chi2 17 for 8): 15 to 74 ms, middle 53
+   58306.4572 126 | light 171.9 color 2.08 |   +8 [-46, +54] | nan | soft 0.00 hard 0.80 | 0.1
+   58306.5217 126 | light 163.1 color 2.01 |  +50 [-20, +134] | 0.43 | soft 0.26 hard 0.85 | 0.8
+   LIGHT FALLING: its 2 pointings agree (chi2 1 for 1): 21 +- 22 ms
+   58306.5858 122 | light 154.6 color 1.81 |  +91 [+67, +112] | 0.88 | soft 0.34 hard 1.09 | 0.6
+   58306.6501 124 | light 154.8 color 1.78 | +107 [+77, +141] | 0.60 | soft 0.36 hard 1.03 | 0.9
+   58306.7142 121 | light 155.7 color 1.77 |  +64 [+33, +89] | 0.74 | soft 0.36 hard 1.02 | 1.2
+   58306.7782 118 | light 154.4 color 1.85 |  +79 [+47, +111] | 0.78 | soft 0.25 hard 1.09 | 1.3
+   58306.8425 117 | light 154.6 color 1.90 |  +59 [-21, +156] | 0.37 | soft 0.28 hard 1.08 | 1.1
+   58306.9066 115 | light 154.5 color 1.96 |  +99 [+73, +124] | 0.79 | soft 0.33 hard 1.03 | 1.4
+   58306.9715 107 | light 155.6 color 1.93 |  +82 [+57, +107] | 1.08 | soft 0.26 hard 1.04 | 1.1
+   A BEAT IS BACK: its 7 pointings agree (chi2 6 for 6): 86 +- 5 ms
+
+5. THE SAME, PITCH BY PITCH AND LEVEL BY LEVEL: turn (share of a cycle, plus = soft later) and its error; then which shape carries it, 0.25 to 8.25 a second, every bin in
+   CLIMBING, 1061 stretches: 0.25 to 0.5: +0.004 (0.002) | 0.5 to 1: +0.010 (0.001) | 1 to 1.5: +0.016 (0.001) | 1.5 to 2: +0.013 (0.002) | 2 to 3: +0.020 (0.001) | 3 to 4: +0.025 (0.001) | 4 to 5: +0.021 (0.001) | 5 to 6: +0.020 (0.002) | 6 to 8: +0.022 (0.002) | 8 to 10: +0.019 (0.002) | 10 to 16: +0.028 (0.001)
+      best: leaking (misfit 26 on 32 bins) | behind it, 2 log odds: one wait 122, one turn 49, held and let go 22, leaking 0; no wait at all 787 | one wait 4 ms, one turn 0.019, held 0.14 for 54 ms, leaking 0.26 over 46 ms
+      below 3.25 a second alone, one wait 8 [7, 9] ms, one turn 19 behind it
+   THE SWITCH POINTING, 114 stretches: 0.25 to 0.5: -0.042 (0.022) | 0.5 to 1: +0.010 (0.016) | 1 to 1.5: +0.034 (0.016) | 1.5 to 2: +0.006 (0.013) | 2 to 3: +0.055 (0.009) | 3 to 4: +0.074 (0.011) | 4 to 5: +0.082 (0.007) | 5 to 6: +0.027 (0.014) | 6 to 8: +0.048 (0.015) | 8 to 10: +0.009 (0.018) | 10 to 16: +0.007 (0.028)
+      best: leaking (misfit 53 on 32 bins) | behind it, 2 log odds: one wait 23, one turn 27, held and let go 1, leaking 0; no wait at all 158 | one wait 13 ms, one turn 0.052, held 0.32 for 60 ms, leaking 0.56 over 52 ms
+      held time 60 [52, 67] ms | below 3.25 a second alone, one wait 19 [13, 26] ms, one turn 13 behind it
+   NARROW BEAT, JET LIGHTS, 206 stretches: 0.25 to 0.5: -0.042 (0.037) | 0.5 to 1: +0.028 (0.029) | 1 to 1.5: +0.004 (0.027) | 1.5 to 2: +0.074 (0.036) | 2 to 3: +0.085 (0.019) | 3 to 4: +0.127 (0.010) | 4 to 5: +0.097 (0.009) | 5 to 6: +0.055 (0.039) | 6 to 8: +0.066 (0.020) | 8 to 10: +0.024 (0.032) | 10 to 16: +0.007 (0.051)
+      best: leaking (misfit 38 on 32 bins) | behind it, 2 log odds: one wait 36, one turn 23, held and let go 3, leaking 0; no wait at all 203 | one wait 22 ms, one turn 0.091, held 0.42 for 65 ms, leaking 0.74 over 82 ms
+      held time 65 [60, 69] ms | below 3.25 a second alone, one wait 28 [15, 41] ms, one turn 6 behind it
+   STEADY, NO BEAT PRINTED, 934 stretches: 0.25 to 0.5: +0.041 (0.030) | 0.5 to 1: +0.005 (0.032) | 1 to 1.5: +0.006 (0.023) | 1.5 to 2: +0.059 (0.024) | 2 to 3: +0.106 (0.014) | 3 to 4: +0.104 (0.018) | 4 to 5: +0.044 (0.015) | 5 to 6: -0.002 (0.016) | 6 to 8: +0.058 (0.016) | 8 to 10: +0.116 (0.023) | 10 to 16: +0.079 (0.059)
+      best: leaking (misfit 57 on 32 bins) | behind it, 2 log odds: one wait 31, one turn 9, held and let go 23, leaking 0; no wait at all 78 | one wait 11 ms, one turn 0.055, held 0.26 for 67 ms, leaking 0.60 over 110 ms
+      below 3.25 a second alone, one wait 38 [29, 47] ms, one turn 16 behind it
+   LIGHT FALLING, 252 stretches: 0.25 to 0.5: +0.029 (0.041) | 0.5 to 1: +0.058 (0.046) | 1 to 1.5: -0.011 (0.048) | 1.5 to 2: +0.109 (0.090) | 2 to 3: +0.064 (0.061) | 3 to 4: +0.032 (0.035) | 4 to 5: -0.038 (0.131) | 5 to 6: +0.110 (0.048) | 6 to 8: +0.065 (0.040) | 8 to 10: +0.094 (0.061) | 10 to 16: -0.124 (0.139)
+      best: leaking (misfit 31 on 32 bins) | behind it, 2 log odds: one wait 0, one turn 0, held and let go 0, leaking 0; no wait at all 10 | one wait 12 ms, one turn 0.048, held 0.34 for 27 ms, leaking 0.64 over 28 ms
+      held time 27 [8, 121] ms | below 3.25 a second alone, one wait 20 [-1, 40] ms, one turn -1 behind it
+   A BEAT IS BACK, 824 stretches: 0.25 to 0.5: +0.040 (0.020) | 0.5 to 1: +0.078 (0.022) | 1 to 1.5: +0.104 (0.028) | 1.5 to 2: +0.141 (0.017) | 2 to 3: +0.210 (0.014) | 3 to 4: +0.116 (0.040) | 4 to 5: -0.093 (0.026) | 5 to 6: -0.083 (0.048) | 6 to 8: +0.008 (0.025) | 8 to 10: +0.046 (0.019) | 10 to 16: +0.041 (0.025)
+      best: held and let go (misfit 58 on 32 bins) | behind it, 2 log odds: one wait 94, one turn 90, held and let go 0, leaking 48; no wait at all 182 | one wait 84 ms, one turn 0.107, held 0.48 for 147 ms, leaking 0.86 over 246 ms
+      held time 147 [135, 159] ms | below 3.25 a second alone, one wait 86 [76, 95] ms, one turn 52 behind it
+   A BEAT IS BACK, FIRST HALF, 485 stretches: 0.25 to 0.5: +0.069 (0.024) | 0.5 to 1: +0.087 (0.023) | 1 to 1.5: +0.072 (0.042) | 1.5 to 2: +0.159 (0.022) | 2 to 3: +0.210 (0.017) | 3 to 4: +0.150 (0.045) | 4 to 5: -0.100 (0.040) | 5 to 6: -0.016 (0.051) | 6 to 8: -0.004 (0.030) | 8 to 10: +0.030 (0.024) | 10 to 16: +0.070 (0.040)
+      best: held and let go (misfit 47 on 32 bins) | behind it, 2 log odds: one wait 64, one turn 54, held and let go 0, leaking 25; no wait at all 122 | one wait 115 ms, one turn 0.112, held 0.48 for 137 ms, leaking 0.88 over 300 ms
+      held time 137 [128, 154] ms | below 3.25 a second alone, one wait 88 [77, 100] ms, one turn 27 behind it
+   A BEAT IS BACK, SECOND HALF, 339 stretches: 0.25 to 0.5: -0.006 (0.028) | 0.5 to 1: +0.055 (0.054) | 1 to 1.5: +0.134 (0.036) | 1.5 to 2: +0.116 (0.027) | 2 to 3: +0.210 (0.024) | 3 to 4: +0.056 (0.070) | 4 to 5: -0.085 (0.036) | 5 to 6: -0.194 (0.073) | 6 to 8: +0.034 (0.055) | 8 to 10: +0.067 (0.030) | 10 to 16: +0.016 (0.029)
+      best: held and let go (misfit 33 on 32 bins) | behind it, 2 log odds: one wait 48, one turn 50, held and let go 0, leaking 35; no wait at all 72 | one wait 79 ms, one turn 0.093, held 0.48 for 150 ms, leaking 0.82 over 186 ms
+      held time 150 [134, 168] ms | below 3.25 a second alone, one wait 82 [65, 98] ms, one turn 25 behind it
+   held and let go over leaking, 2 log odds: climbing -22 | the switch pointing -1 | narrow beat, jet lights -3 | steady, no beat printed -23 | light falling -0 | a beat is back +48 | a beat is back, first half +25 | a beat is back, second half +35 (planted leaking reaches +5 at most, planted held falls to +2 at least; at the climb's loudness planted held favors leaking by 2 at most, planted leaking by -2 at least: plants.json)
+   other fair choices of bins (from, to, wide), held and let go over leaking and over one turn, held time in ms:
+      climbing: 0.25 to 6.25 by 0.25: -3, +44, 69 | 0.5 to 8 by 0.5: -20, +2, 53 | 0.25 to 12.25 by 0.25: -79, -39, 35 | 0.25 to 16.25 by 0.5: -61, -40, 26 | 1 to 8 by 0.25: -20, -6, 54
+      the switch pointing: 0.25 to 6.25 by 0.25: +11, +38, 81 | 0.5 to 8 by 0.5: -1, +14, 61 | 0.25 to 12.25 by 0.25: -7, +21, 56 | 0.25 to 16.25 by 0.5: -5, +22, 57 | 1 to 8 by 0.25: -1, +9, 61
+      narrow beat, jet lights: 0.25 to 6.25 by 0.25: +6, +29, 91 | 0.5 to 8 by 0.5: -6, +8, 64 | 0.25 to 12.25 by 0.25: -13, +14, 64 | 0.25 to 16.25 by 0.5: -23, +0, 64 | 1 to 8 by 0.25: -6, +4, 64
+      steady, no beat printed: 0.25 to 6.25 by 0.25: +10, +21, 92 | 0.5 to 8 by 0.5: -18, -8, 73 | 0.25 to 12.25 by 0.25: -20, -16, 29 | 0.25 to 16.25 by 0.5: -22, -16, 22 | 1 to 8 by 0.25: -20, -11, 72
+      light falling: 0.25 to 6.25 by 0.25: +0, +1, 33 | 0.5 to 8 by 0.5: +0, +0, 34 | 0.25 to 12.25 by 0.25: -0, +0, 28 | 0.25 to 16.25 by 0.5: +4, +3, 46 | 1 to 8 by 0.25: +0, +1, 32
+      a beat is back: 0.25 to 6.25 by 0.25: +51, +87, 159 | 0.5 to 8 by 0.5: +56, +77, 153 | 0.25 to 12.25 by 0.25: +20, +72, 129 | 0.25 to 16.25 by 0.5: +17, +65, 142 | 1 to 8 by 0.25: +48, +66, 154
+
+6. WHERE THE SOFT LIGHT STOPS RUNNING BEHIND (first half cycle a second with the turn under zero, from 1.5 up; 16 = never) [95 in 100 of the stretches drawn again, interval not proven]: a bigger share of steady or in-step light cannot move this pitch. Weak light finds a false one: see the leaking plants
+   climbing                     16.0 [16.0, 16.0], never in 100 of 100 draws
+   the switch pointing          8.6 [5.3, 11.3], never in 0 of 100 draws
+   narrow beat, jet lights      9.8 [5.1, 10.8], never in 0 of 100 draws
+   steady, no beat printed      5.6 [5.1, 13.1], never in 0 of 100 draws
+   light falling                6.6 [2.1, 9.8], never in 0 of 100 draws
+   a beat is back               4.1 [3.8, 4.3], never in 0 of 100 draws
+   a beat is back, first half   4.1 [3.8, 4.6], never in 0 of 100 draws
+   a beat is back, second half  4.1 [3.3, 4.6], never in 0 of 100 draws
+
+7. WHAT THE WAIT GOES WITH, one number a pointing (2 to 3 a second, error as measured plus a shared scatter fitted in): wait = A x^p, p [95 in 100, interval not proven] | misfit, 2 log odds behind the best
+   color: -2.6 [-3.0, -2.3] | 0 behind
+   light: +2.1 [+0.8, +4.0] | 51 behind
+   soft over hard light: -3.2 [-6.6, -0.7] | 55 behind
+   hours since the radio flare began, before it counted as 0.5: +0.5 [+0.4, +0.6] | 17 behind
+
+8. THREE SEATS. Witness: the hole's own beat. Observer: NICER's seconds. Time: the radio flare, 58305.773 +- 0.006 to its peak at 58305.957 (Homan and others 2020)
+   climbing                 wait 9 ms in the middle | beat 5.92: 0.05 of a beat
+   the switch pointing      wait 22 ms in the middle | beat 4.20: 0.09 of a beat
+   narrow beat, jet lights  wait 35 ms in the middle | beat 3.96: 0.14 of a beat
+   steady, no beat printed  wait 53 ms in the middle | beat 5.59: 0.29 of a beat
+   light falling            wait 29 ms in the middle | no beat stands (gain 13): the witness seat is empty
+   a beat is back           wait 82 ms in the middle | beat 9.08: 0.74 of a beat
+LEDGER J1820 6 and 7 July, 16 s stretches: 3396 on file = 3391 used + 5 kept apart (a packet lost in every group 4, at the event ceiling 1)
+    kept apart, a packet lost in every group: 1608 reads 58305.4905, light 108, 11.4 in 100 of flicker a root(cycle a second) at 0.5 to 1.5 in soft light, 12.3 in hard
+    kept apart, a packet lost in every group: 1609 reads 58305.5639, light 121, 8.0 in 100 of flicker a root(cycle a second) at 0.5 to 1.5 in soft light, 8.4 in hard
+    kept apart, a packet lost in every group: 1610 reads 58305.8928, light 180, 8.0 in 100 of flicker a root(cycle a second) at 0.5 to 1.5 in soft light, 8.1 in hard
+    kept apart, a packet lost in every group: 3395 reads 58306.3905, light 172, 11.1 in 100 of flicker a root(cycle a second) at 0.5 to 1.5 in soft light, 11.3 in hard
+    kept apart, at the event ceiling: 1381 reads 58305.8653, light 12, 1.0 in 100 of flicker a root(cycle a second) at 0.5 to 1.5 in soft light, 1.7 in hard
+no relativity-built number used

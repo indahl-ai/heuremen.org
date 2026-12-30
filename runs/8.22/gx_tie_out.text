@@ -1,0 +1,75 @@
+GX 339-4, 28 March 2010: DOES THE LIGHT, DOUBLED, KEEP STEP WITH THE X-RAYS, two for one, in the light that was held until 30 Dec? Prospecting, defined after F608, F613, F619 (infrared, same day) were read.
+OURS: each step stacks on the last, so the light's slow step squared (.04 to .12 a second) follows the X-ray's step at double (.08 to .24).
+SEATS: infrared (telescope on the ground), visible V 1, V 2 and ultraviolet U 1, U 1b, U 4, U 5 (camera on the X-ray spacecraft). One night, one hole; stretches are separate times.
+MEASURE: tie = sum of light-step^2 x conj(X-ray step), steps only (each divided by its own size), over half-seconds good in both. Length 0 to 1, and an angle.
+NULL 1, SLID TIME: the same pair slid by 100 s or more, every 7 s. Score = (length - slid mean)/slid spread; share = slides as long or longer.
+NULL 2, X-RAY ECHO: the X-ray's own slow step squared is taken off the X-ray's double step first (one complex number, fitted). What's left must still follow the light if the light carries its own part.
+NULL 3, LIGHT ECHO: light-step^2 against the light's own double step; an ordinary lopsided wave in the light shows here.
+LIFT, the bent answer's mark, by lift_try's recipe: light loudness against X-ray level, both below .03, light level taken off both; slid the same way. A bend lifts, ours doesn't.
+Beside each: slow step against slow step, one for one.
+
+infrared: 4496 s good in both
+   two for one        +0.219  angle   -14  score +11.32  slid as big 0.001
+   after X-ray echo   +0.215  angle   -14  score +11.09  slid as big 0.001
+   X-ray echo alone   +0.081  angle   -26  score  +3.01  slid as big 0.009
+   light echo alone   +0.028  angle  +122  score  -0.09  slid as big 0.506
+   one for one        +0.033  angle   +46  score  -0.28  slid as big 0.570
+   lift               -0.040  angle    +0  score  -0.79  slid as big 0.794
+
+faint star (check): 4496 s good in both
+   two for one        +0.077  angle  -137  score  +3.15  slid as big 0.004
+   after X-ray echo   +0.078  angle  -138  score  +3.30  slid as big 0.004
+   X-ray echo alone   +0.081  angle   -26  score  +3.01  slid as big 0.009
+   light echo alone   +0.009  angle   -67  score  -1.31  slid as big 0.918
+   one for one        +0.017  angle  +151  score  -1.10  slid as big 0.871
+   lift               -0.020  angle    +0  score  -0.44  slid as big 0.683
+
+V1: 2460 s good in both
+   two for one        +0.163  angle  -149  score  +5.26  slid as big 0.002
+   after X-ray echo   +0.162  angle  -149  score  +5.23  slid as big 0.002
+   X-ray echo alone   +0.050  angle   -50  score  +0.11  slid as big 0.423
+   light echo alone   +0.073  angle    +4  score  +2.16  slid as big 0.029
+   one for one        +0.122  angle   -26  score  +2.29  slid as big 0.011
+   lift               +0.003  angle    +0  score  +0.05  slid as big 0.477
+
+V2: 2490 s good in both
+   two for one        +0.027  angle  -159  score  -0.66  slid as big 0.718
+   after X-ray echo   +0.022  angle  -165  score  -0.88  slid as big 0.800
+   X-ray echo alone   +0.081  angle   -39  score  +1.54  slid as big 0.083
+   light echo alone   +0.040  angle   -26  score  +0.24  slid as big 0.390
+   one for one        +0.048  angle   -19  score  -0.18  slid as big 0.532
+   lift               +0.056  angle    +0  score  +0.76  slid as big 0.235
+
+U1: 544 s good in both
+   two for one        +0.056  angle  +131  score  -0.69  slid as big 0.747
+   after X-ray echo   +0.058  angle  +121  score  -0.67  slid as big 0.707
+   X-ray echo alone   +0.068  angle   -12  score  -0.53  slid as big 0.627
+   light echo alone   +0.058  angle  -103  score  -0.42  slid as big 0.613
+   one for one        +0.095  angle   +72  score  -0.31  slid as big 0.533
+   lift               +0.047  angle    +0  score  +0.18  slid as big 0.423
+
+U1b: 1702 s good in both
+   two for one        +0.043  angle  +160  score  -0.35  slid as big 0.586
+   after X-ray echo   +0.044  angle  +160  score  -0.32  slid as big 0.582
+   X-ray echo alone   +0.073  angle   -40  score  +0.61  slid as big 0.256
+   light echo alone   +0.083  angle  +101  score  +1.67  slid as big 0.084
+   one for one        +0.028  angle   -64  score  -1.08  slid as big 0.852
+   lift               -0.031  angle    +0  score  -0.34  slid as big 0.630
+
+U4: 2226 s good in both
+   two for one        +0.060  angle  +177  score  +0.84  slid as big 0.193
+   after X-ray echo   +0.053  angle  +169  score  +0.51  slid as big 0.293
+   X-ray echo alone   +0.134  angle   -37  score  +3.06  slid as big 0.013
+   light echo alone   +0.034  angle   -57  score  -0.16  slid as big 0.536
+   one for one        +0.126  angle   -60  score  +2.65  slid as big 0.018
+   lift               -0.019  angle    +0  score  -0.26  slid as big 0.567
+
+U5: 2192 s good in both
+   two for one        +0.063  angle  -149  score  +0.74  slid as big 0.238
+   after X-ray echo   +0.062  angle  -147  score  +0.70  slid as big 0.241
+   X-ray echo alone   +0.084  angle   -60  score  +1.34  slid as big 0.118
+   light echo alone   +0.045  angle  -123  score  +0.45  slid as big 0.318
+   one for one        +0.028  angle  -125  score  -0.94  slid as big 0.815
+   lift               -0.052  angle    +0  score  -0.77  slid as big 0.776
+
+LOOKS: 8 rows x 6 measures = 48

@@ -1,0 +1,12 @@
+words on the page	where they come from	words in the printout, or the sum
+4 times in 10,000	gx_second_ruler_out.txt	SIX TOGETHER, seed 1: 0.088 at -151, chance 0.00035
+1 time in 86	gx_second_ruler_out.txt	SIX TOGETHER, seed 1: 0.050 at -155, chance 0.01155
+1 of 60 tries	gx_two_lights_out.txt	chance under .01 in 0.02
+2 times in 10,000	gx_together_out.txt	any angle 0.068 at -162, chance 0.00020
+15 to 72 times in 100	answer_out.txt	both joined                        54 runs | series size 0.0031 at -131, chance 0.7205 0.7230
+15 to 72 times in 100	answer_out.txt	event size 0.0076 at  -19, chance 0.1456 0.1469 | WEAKEST 0.7230
+200 of 200 trials	plant3_both_out.txt	PASS by the rule: 200 (100 in 100)
+5% of the light in 173	plant3_both_out.txt	PASS by the rule: 173 (86 in 100)
+against 7.4% in 2010	flicker_after_out.txt	JOINED light: swing +7.36 in 100
+5 in 1,000 and 3 in 100	answer_out.txt	chance 0.0052 0.0054 | WEAKEST 0.0261
+above 80 in 100	answer_out.txt	chance 0.8287 0.8262 | WEAKEST 0.8968

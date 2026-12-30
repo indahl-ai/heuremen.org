@@ -1,0 +1,45 @@
+GX 339-4: THE SIX HELD STRETCHES TOGETHER, along the angle the infrared gave. Defined after gx_tie.py was read, so the angles had been seen.
+A. ALONG THE INFRARED'S ANGLE: each stretch's tie is turned by the infrared's own angle, and its real part taken. Weighed by good seconds. Null: every stretch slid by its own random amount (100 s or more), 20,000 draws, two seeds.
+B. ANY ONE ANGLE: length of the weighed complex sum, same draws.
+C. LEAVE ONE OUT, by name.
+D. PLANT: the infrared night itself, real light and real X-rays, cut to each stretch's length and dimmed to its shot noise. What would each stretch show if the visible carried the infrared's tie? Other X-ray pieces slid = the plant's own null.
+E. LIFT BOTH WAYS, summed the same way: an upward bend lifts, a bend that levels off drops, a pure step tie does neither.
+infrared tie 0.219 at -14 degrees; faint star in the same frames 0.077 at -137
+
+BY NAME, along the infrared angle
+   V1   2460 s  -0.115  -3.29 errors
+   V2   2490 s  -0.022  -0.66 errors
+   U1   544 s  -0.046  -0.66 errors
+   U1b  1702 s  -0.043  -1.02 errors
+   U4   2226 s  -0.059  -1.75 errors
+   U5   2192 s  -0.044  -1.23 errors
+
+A and B, all six, two seeds
+   along it -0.057, -3.68 errors, chance 0.99980 | any angle 0.068 at -162, chance 0.00020
+   along it -0.057, -3.65 errors, chance 0.99990 | any angle 0.068 at -162, chance 0.00010
+C, without each
+   without V1   -0.042, -2.42 errors, chance 0.99170 | any angle 0.044 at -174, chance 0.03980
+   without V2   -0.067, -3.84 errors, chance 0.99985 | any angle 0.079 at -162, chance 0.00005
+   without U1   -0.058, -3.68 errors, chance 1.00000 | any angle 0.070 at -160, chance 0.00005
+   without U1b  -0.060, -3.61 errors, chance 0.99995 | any angle 0.074 at -158, chance 0.00010
+   without U4   -0.057, -3.27 errors, chance 0.99970 | any angle 0.071 at -158, chance 0.00010
+   without U5   -0.060, -3.49 errors, chance 0.99975 | any angle 0.069 at -164, chance 0.00025
+
+D, the infrared night dimmed to each stretch
+   V1   would show +0.090 (spread 0.043); did show -0.115
+   V2   would show +0.102 (spread 0.028); did show -0.022
+   U1   would show +0.075 (spread 0.073); did show -0.046
+   U1b  would show +0.072 (spread 0.046); did show -0.043
+   U4   would show +0.081 (spread 0.038); did show -0.059
+   U5   would show +0.077 (spread 0.036); did show -0.044
+   all six, by seconds: would show +0.085, did show -0.057
+
+E, lift by name and together
+   infrared  -0.040  -0.81 errors
+   V1        +0.003  +0.05 errors
+   V2        +0.056  +0.77 errors
+   U1        +0.047  +0.23 errors
+   U1b       -0.031  -0.35 errors
+   U4        -0.019  -0.25 errors
+   U5        -0.052  -0.78 errors
+   six together -0.003, slid middle +0.001, 95 in 100 of slides -0.062 to +0.066; as high 0.542, as low 0.458

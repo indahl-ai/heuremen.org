@@ -1,0 +1,23 @@
+Run files for finding 1.62: Light pulses leave the link between most wired neighbors as it was.
+
+Source: Our data, IBM kingston and pittsburgh, 7 October 2026. Run files.
+
+Scripts
+- link.py
+- links_daily.py
+- together.py
+
+What they printed
+- link_out.text
+- links_daily_out.text
+- together_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: dark, fall.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-f9fa1307
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

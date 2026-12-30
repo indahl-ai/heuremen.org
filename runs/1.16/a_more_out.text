@@ -1,0 +1,50 @@
+HERO: name | per pulse all | per pulse from 2 and 4 only | times eight from 2 and 4 | miss next day (error)
+fez 33 -10.3 -9.9 -79.4 | full miss -0.4 (3.0) | 2,4 miss -3.6 (5.5)
+fez 141 -7.2 -7.3 -58.6 | full miss -0.3 (3.5) | 2,4 miss 0.8 (5.8)
+kingston 23 -18.1 -18.2 -145.3 | full miss 0.8 (3.2) | 2,4 miss 0.9 (5.4)
+kingston 12 -20.4 -20.6 -164.5 | full miss -2.1 (2.9) | 2,4 miss -0.5 (5.3)
+marrakesh 40 -20.7 -21.3 -170.1 | full miss -0.3 (3.3) | 2,4 miss 4.5 (5.6)
+marrakesh 61 -17.0 -17.1 -136.8 | full miss -1.4 (4.2) | 2,4 miss -0.3 (6.4)
+kingston 9 -14.4 -14.6 -116.6 | full miss 3.4 (4.0) | 2,4 miss 4.8 (6.1)
+kingston 116 -5.5 -5.6 -45.0 | full miss 1.9 (3.2) | 2,4 miss 3.0 (5.7)
+1.16 on IBM: coherence with 39 qubits held excited over 39 in ground, no pulse; median ratio, 95% range
+  fez all steps 4 not wired n 31 1.002 (0.995 to 1.007)
+  fez all steps 4 wired n 85 0.999 (0.991 to 1.006)
+  fez all steps 8 not wired n 30 0.994 (0.986 to 1.008)
+  fez all steps 8 wired n 81 0.985 (0.978 to 0.990)
+  fez set-aside out steps 4 not wired n 31 1.002 (0.995 to 1.007)
+  fez set-aside out steps 4 wired n 82 0.998 (0.990 to 1.005)
+  fez set-aside out steps 8 not wired n 30 0.994 (0.986 to 1.008)
+  fez set-aside out steps 8 wired n 78 0.985 (0.980 to 0.990)
+  step length dt 415
+  kingston all steps 4 not wired n 30 1.001 (0.990 to 1.010)
+  kingston all steps 4 wired n 83 0.997 (0.992 to 1.004)
+  kingston all steps 8 not wired n 31 0.996 (0.989 to 1.010)
+  kingston all steps 8 wired n 78 0.997 (0.992 to 1.004)
+  kingston set-aside out steps 4 not wired n 30 1.001 (0.990 to 1.010)
+  kingston set-aside out steps 4 wired n 80 0.998 (0.993 to 1.005)
+  kingston set-aside out steps 8 not wired n 31 0.996 (0.989 to 1.010)
+  kingston set-aside out steps 8 wired n 75 0.995 (0.991 to 1.002)
+  step length dt 545
+  marrakesh all steps 4 not wired n 29 0.991 (0.987 to 1.003)
+  marrakesh all steps 4 wired n 82 0.995 (0.989 to 1.000)
+  marrakesh all steps 8 not wired n 29 0.990 (0.974 to 1.008)
+  marrakesh all steps 8 wired n 78 0.981 (0.971 to 0.992)
+  marrakesh set-aside out steps 4 not wired n 29 0.991 (0.987 to 1.003)
+  marrakesh set-aside out steps 4 wired n 75 0.995 (0.989 to 1.000)
+  marrakesh set-aside out steps 8 not wired n 29 0.990 (0.974 to 1.008)
+  marrakesh set-aside out steps 8 wired n 71 0.983 (0.973 to 0.996)
+  step length dt 671
+1.14 raw turn beyond tone off by pulses 1 2 3 4 6, signal kept at .06
+ q13 0.045: [5.0, -5.0, 17.0, -27.0, -9.0] 0.06: [6.0, 2.0, 17.0, -36.0, 1.0] [0.82, 0.54, 0.37, 0.44, 0.56]
+ q95 0.045: [-2.0, -3.0, -17.0, -12.0, -17.0] 0.06: [0.0, -14.0, -21.0, -25.0, -23.0] [0.74, 0.61, 0.49, 0.41, 0.26]
+ q105 0.045: [2.0, -3.0, -2.0, 1.0, -19.0] 0.06: [0.0, -4.0, -4.0, -8.0, -11.0] [0.8, 0.62, 0.55, 0.42, 0.3]
+ q6 0.045: [-17.0, -44.0, -37.0, -86.0, -62.0] 0.06: [19.0, 42.0, -1.0, 80.0, -14.0] [0.44, 0.05, 0.29, 0.41, 0.39]
+ q23 0.045: [-3.0, -9.0, -15.0, -4.0, -15.0] 0.06: [2.0, -16.0, -23.0, 3.0, -15.0] [0.65, 0.46, 0.44, 0.25, 0.26]
+ q56 0.045: [-7.0, -14.0, -5.0, -10.0, 20.0] 0.06: [-8.0, -11.0, -9.0, -52.0, -27.0] [0.52, 0.33, 0.17, 0.07, 0.1]
+ q36 0.045: [-4.0, 5.0, 0.0, -4.0, -14.0] 0.06: [-0.0, 12.0, -46.0, -75.0, -1.0] [0.49, 0.26, 0.08, 0.23, 0.23]
+ q81 0.045: [-2.0, -6.0, -2.0, -3.0, -8.0] 0.06: [-3.0, -9.0, -13.0, -14.0, -8.0] [0.71, 0.59, 0.43, 0.42, 0.33]
+ q48 0.045: [0.0, 1.0, 2.0, 8.0, -8.0] 0.06: [-5.0, -2.0, 2.0, 19.0, 9.0] [0.45, 0.28, 0.26, 0.22, 0.17]
+ q66 0.045: [1.0, -17.0, -2.0, -23.0, -13.0] 0.06: [1.0, -7.0, -5.0, 10.0, -15.0] [0.37, 0.26, 0.2, 0.15, 0.05]
+ q28 0.045: [-7.0, -3.0, -14.0, -21.0, -9.0] 0.06: [-1.0, 29.0, -177.0, -76.0, -5.0] [0.47, 0.23, 0.11, 0.34, 0.38]
+ q71 0.045: [4.0, -9.0, -8.0, -37.0, -33.0] 0.06: [-3.0, -7.0, -12.0, -54.0, -75.0] [0.68, 0.68, 0.55, 0.47, 0.35]

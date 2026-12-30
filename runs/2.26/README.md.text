@@ -1,0 +1,24 @@
+Run files for finding 2.26: Keeping only some later results can leave an earlier reading negative.
+
+Source: Our data, IBM fez and marrakesh, 22 October 2026. Run files.
+
+Scripts
+- analyze_threebox.py
+
+What they printed
+- results_threebox_ibm_fez.text
+- 5.28_threebox.text
+- results_threebox_marrakesh.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: tb_common.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-ba563d91
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

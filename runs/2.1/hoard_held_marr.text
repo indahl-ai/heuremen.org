@@ -1,0 +1,17 @@
+runs read 171; dropped {}
+chip        runs days | coherence after k looks / matched idle, median over runs [runs within 0.95-1.05 / runs]: k=2   k=4   k=6/8  k=9   k=16  k=32
+aachen       18    2 | 0.986[18/18]  0.995[18/18]  0.993[21/21]  0.991[15/15]  1.008[3/3]  0.909[1/3]
+boston        9    4 | 0.992[9/9]  0.999[9/9]  1.001[12/12]  0.997[6/6]  1.001[3/3]  0.973[2/3]
+fez          16    3 | 0.978[16/16]  0.981[15/16]  0.985[18/19]  0.997[13/13]  0.964[2/3]  0.819[0/3]
+kingston     40    3 | 0.982[40/40]  0.986[40/40]  0.989[45/46]  0.988[17/19]  1.007[17/21]  0.805[2/15]
+marrakesh    26    3 | 0.958[18/26]  0.979[24/26]  0.974[24/30]  0.964[15/22]  0.960[3/4]  0.784[0/4]
+phoenix      16    2 | 1.053[5/12]  1.053[6/14]  1.056[9/22]  1.024[4/6]  0.965[4/10]  1.054[3/10]
+pittsburgh   46    5 | 0.979[43/43]  0.990[43/43]  0.990[46/46]  0.983[36/37]  0.983[10/12]  0.847[0/6]
+all chips, k<=9: median 0.985, IQR 0.975-0.996, within 0.95-1.05: 890 of 967
+aachen inside 108 of 108 above 0 below 0
+boston inside 54 of 54 above 0 below 0
+fez inside 93 of 96 above 0 below 3
+kingston inside 213 of 216 above 0 below 3
+marrakesh inside 124 of 156 above 0 below 32
+phoenix inside 44 of 82 above 37 below 1
+pittsburgh inside 254 of 255 above 0 below 1

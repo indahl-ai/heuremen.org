@@ -1,0 +1,206 @@
+LEDGER of their light: 196791 whole pieces of 8 s in their views, 196161 read, 630 apart (a gap inside the 8 s, or a color with no light)
+LEDGER silent stretches of the record: 3387 on file = 3230 used + 157 kept apart (a slow beat, read by its own reader in mode slow 133, never read by the first tracker (holes in the light), listed one by one in mode three 17, no whole 8 s with light in it 7)
+SILENT BLOCKS OF 64 S: 20310, 1295384 s, on 427 days (215 of them also hold a standing beat). Standing blocks beside: 44549 on 713 days
+
+WHAT THE HUMP'S PITCH GOES WITH INSIDE A DAY (pitch = the day's own number x caller to a power). Gain = 2 x log likelihood over a pitch that stands still in the day
+  hump 0.17 of its pitch wide
+    soft light               power +0.60 [+0.50, +0.65], gain  11360; helps on 142 days by 14018, hurts on 213 by 2658, of 427
+    middle light             power +0.50 [+0.40, +0.55], gain   9931; helps on 142 days by 12773, hurts on 208 by 2842, of 427
+    hard light               power +0.50 [+0.00, +0.60], gain   2512; helps on 132 days by 6669, hurts on 231 by 4157, of 427
+    all light                power +0.60 [+0.40, +0.65], gain   9180; helps on 140 days by 12275, hurts on 217 by 3095, of 427
+    hard share               power -1.15 [-1.40, -0.60], gain   4840; helps on 146 days by 8214, hurts on 215 by 3374, of 427
+    seconds into the silence power +0.00 [+0.00, +0.00], gain      0; helps on 0 days by 0, hurts on 0 by 0, of 427
+  hump 0.67 of its pitch wide
+    soft light               power +0.60, gain   4238; helps on 122 days by 6262, hurts on 191 by 2024, of 427
+    middle light             power +0.50, gain   3789; helps on 125 days by 5905, hurts on 196 by 2116, of 427
+    hard light               power +0.40, gain    526; helps on 122 days by 2948, hurts on 200 by 2422, of 427
+    all light                power +0.50, gain   3524; helps on 122 days by 5472, hurts on 191 by 1948, of 427
+    hard share               power -0.80, gain   2445; helps on 148 days by 3823, hurts on 182 by 1377, of 427
+    seconds into the silence power +0.00, gain      0; helps on 0 days by 0, hurts on 0 by 0, of 427
+  hump 0.33 of its pitch wide
+    soft light               power +0.60, gain   8398; helps on 138 days by 10878, hurts on 195 by 2479, of 427
+    middle light             power +0.50, gain   7531; helps on 140 days by 10063, hurts on 193 by 2532, of 427
+    hard light               power +0.50, gain   1898; helps on 136 days by 5607, hurts on 217 by 3710, of 427
+    all light                power +0.60, gain   6878; helps on 136 days by 9675, hurts on 191 by 2797, of 427
+    hard share               power -1.10, gain   3835; helps on 150 days by 6692, hurts on 215 by 2857, of 427
+    seconds into the silence power +0.00, gain      0; helps on 0 days by 0, hurts on 0 by 0, of 427
+  hump 0.08 of its pitch wide
+    soft light               power +0.60, gain  10087; helps on 122 days by 13255, hurts on 231 by 3167, of 427
+    middle light             power +0.50, gain   8483; helps on 133 days by 11814, hurts on 229 by 3332, of 427
+    hard light               power +0.50, gain   1305; helps on 135 days by 5835, hurts on 237 by 4530, of 427
+    all light                power +0.60, gain   7772; helps on 136 days by 11309, hurts on 230 by 3537, of 427
+    hard share               power -1.10, gain   3272; helps on 146 days by 6878, hurts on 231 by 3605, of 427
+    seconds into the silence power +0.00, gain      0; helps on 0 days by 0, hurts on 0 by 0, of 427
+LEDGER of their light: 196791 whole pieces of 8 s in their views, 196161 read, 630 apart (a gap inside the 8 s, or a color with no light)
+  EVERY SILENT STRETCH IN, the slow beats too (a sixth wide; 24374 blocks, 482 days)
+    soft light               power +0.60, gain   8648; helps on 148 days by 14161, hurts on 249 by 5513, of 482
+    middle light             power +0.50, gain   9585; helps on 148 days by 12826, hurts on 249 by 3240, of 482
+    hard light               power +0.50, gain   1692; helps on 136 days by 6677, hurts on 274 by 4985, of 482
+    all light                power +0.60, gain   8837; helps on 146 days by 12332, hurts on 259 by 3495, of 482
+    hard share               power -1.20, gain   1921; helps on 153 days by 8419, hurts on 254 by 6498, of 482
+    seconds into the silence power +0.00, gain      0; helps on 0 days by 0, hurts on 0 by 0, of 482
+
+SECONDS SINCE THE LAST TICK, on the 1557 blocks (119 days) that have a tick before them in the same view, beside the others on the same blocks:
+    soft light               power +0.70 [+0.00, +0.70], gain    491; helps on 31 days by 853, hurts on 62 by 362, of 119
+    hard share               power -0.65 [-1.55, +0.25], gain     27; helps on 36 days by 273, hurts on 47 by 246, of 119
+    seconds into the silence power +0.00 [+0.00, +0.20], gain      0; helps on 0 days by 0, hurts on 0 by 0, of 119
+    seconds since the tick   power +0.00 [+0.00, +0.40], gain      0; helps on 0 days by 0, hurts on 0 by 0, of 119
+
+TWO CALLERS TOGETHER, over the soft light alone:
+    soft light +0.9 with hard light               -0.4: gain +1869
+    soft light +1.2 with all light                -0.6: gain +904
+    soft light +0.5 with hard share               -0.4: gain +1943
+    soft light +0.6 with seconds into the silence -0.0: gain +0
+
+CHANCE: the soft light handed round inside each day (200 times) gains 0 in the middle and 0 at most; the real one 11360
+
+BY KIND OF SILENCE, soft light as the caller:
+    HARD, 16 of 100 or more       4047 blocks on 192 days: power +0.65 [+0.60, +0.65], gain  12029 over steady's 40761; helps on 63 days by 12598, hurts on 71 by 569
+    SOFT, under 16               16263 blocks on 368 days: power +0.00 [+0.00, +0.00], gain      0 over steady's 34987; helps on 0 days by 0, hurts on 0 by 0
+    after a tick                  1043 blocks on 115 days: power +0.00 [+0.00, +0.80], gain      0 over steady's 2556; helps on 0 days by 0, hurts on 0 by 0
+    after another stretch         4845 blocks on 205 days: power +0.60 [+0.35, +0.65], gain   4863 over steady's 25450; helps on 59 days by 6029, hurts on 94 by 1166
+    nothing in the 30 s before   14422 blocks on 357 days: power +0.60 [+0.50, +0.70], gain   3419 over steady's 50229; helps on 116 days by 5298, hurts on 169 by 1879
+
+THE STANDING BEAT BY THE SAME READER:
+    soft light  0 to 99: 44549 blocks on 713 days: power +0.75 [+0.75, +0.85], gain 904876 over steady's 4801316
+    soft light  0 to  6: 32363 blocks on 585 days: power +0.80 [+0.70, +0.90], gain 587066 over steady's 3875630
+    soft light  6 to 10: 10110 blocks on 338 days: power +0.70 [+0.65, +1.00], gain 143221 over steady's 1037614
+    soft light 10 to 99:  2076 blocks on 148 days: power +0.65 [+0.40, +0.80], gain 12253 over steady's 218362
+
+IS IT THE SAME CLOCK? the silent hump's pitch over the pitch of the same day's standing beat at the same soft light (power 0.60, standing blocks with soft light 6 or more)
+    HARD, 16 of 100 or more      x1.04 [1.00, 1.08] on 109 days with both; gain 36653 there, 33429 at x1.00, 47391 with every day's pitch free
+    SOFT, under 16               x1.04 [1.00, 1.27] on 152 days with both; gain 6745 there, 6400 at x1.00, 12089 with every day's pitch free
+    after a tick                 x0.55 [0.43, 1.08] on 105 days with both; gain 815 there, 756 at x1.00, 2167 with every day's pitch free
+    no tick before               x1.04 [1.00, 1.08] on 156 days with both; gain 42619 there, 39074 at x1.00, 56739 with every day's pitch free
+    HARD, with another day's standing beat in place of its own, best factor found again, 2000 deals: 18008 in the middle, 28174 at most, as much as its own (36653) in 0.0000; whole moods of days dealt (39 of them): 19629, 30986 at most, 0.0000
+
+FROM DAY TO DAY, one vote a day, the pitch at soft light 10 in the HARD silences (192 days, no day left out for being faint): with the day's standing beat at soft light 10 rank +0.52 (0.0000) on 109 days; with the day's release beat -0.05 (0.6833) on 59
+
+    day by day (gain 20 or more is printed, the rest summed; all are in the file of mode stretch)
+    50202:  8.44 a second at soft light 10, gain    71,  36 blocks; standing beat none that day; release beat none
+    50253:  6.91 a second at soft light 10, gain   229,  14 blocks; standing beat 7.19; release beat 9.24
+    50270:  9.52 a second at soft light 10, gain    35,   1 blocks; standing beat 8.11; release beat 7.56
+    50271:  7.19 a second at soft light 10, gain   549,  29 blocks; standing beat 8.79; release beat 8.06
+    50315:  6.64 a second at soft light 10, gain  2440,  55 blocks; standing beat 6.38; release beat none
+    50324:  6.38 a second at soft light 10, gain  1477,  88 blocks; standing beat 6.13; release beat none
+    50326:  6.38 a second at soft light 10, gain  2819,  98 blocks; standing beat 6.13; release beat none
+    50329:  9.52 a second at soft light 10, gain    90,   1 blocks; standing beat 7.49; release beat 7.41
+    50333:  6.13 a second at soft light 10, gain  1514,  41 blocks; standing beat 6.13; release beat none
+    50345:  3.64 a second at soft light 10, gain    22,   8 blocks; standing beat 8.44; release beat 6.47
+    50357:  4.82 a second at soft light 10, gain    55,   6 blocks; standing beat 8.44; release beat 5.62
+    50381:  4.28 a second at soft light 10, gain    59,   2 blocks; standing beat 7.79; release beat 7.27
+    50617:  8.79 a second at soft light 10, gain    25,   8 blocks; standing beat none that day; release beat 4.35
+    50627:  7.79 a second at soft light 10, gain    67,  16 blocks; standing beat 2.44; release beat 4.80
+    50628:  3.36 a second at soft light 10, gain    46,  11 blocks; standing beat 7.79; release beat 4.86
+    50639:  6.13 a second at soft light 10, gain   109,  22 blocks; standing beat none that day; release beat 5.23
+    50641:  6.38 a second at soft light 10, gain   182,  22 blocks; standing beat none that day; release beat 5.45
+    50674:  3.11 a second at soft light 10, gain    23,  10 blocks; standing beat 7.79; release beat 5.63
+    50675:  7.49 a second at soft light 10, gain    71,  10 blocks; standing beat 7.79; release beat 5.95
+    50706:  6.38 a second at soft light 10, gain   587,  26 blocks; standing beat 6.91; release beat 9.28
+    50707:  6.91 a second at soft light 10, gain  3623, 178 blocks; standing beat 6.91; release beat 9.58
+    50708:  6.91 a second at soft light 10, gain  6202, 375 blocks; standing beat 6.13; release beat none
+    50709:  6.91 a second at soft light 10, gain  4129, 174 blocks; standing beat 6.13; release beat none
+    50720:  7.19 a second at soft light 10, gain   911,  52 blocks; standing beat 6.13; release beat none
+    50724:  6.64 a second at soft light 10, gain  1350,  52 blocks; standing beat 6.64; release beat none
+    50726:  6.64 a second at soft light 10, gain  1509,  60 blocks; standing beat 6.64; release beat none
+    50769:  5.02 a second at soft light 10, gain    21,   3 blocks; standing beat none that day; release beat none
+    51119: 12.59 a second at soft light 10, gain   115,   1 blocks; standing beat none that day; release beat 6.44
+    51316:  6.13 a second at soft light 10, gain    30,   4 blocks; standing beat 7.19; release beat 6.14
+    51487:  6.38 a second at soft light 10, gain  2215, 119 blocks; standing beat 6.13; release beat none
+    51488:  6.13 a second at soft light 10, gain  1002,  49 blocks; standing beat 6.13; release beat 9.70
+    51489:  6.13 a second at soft light 10, gain   396,  21 blocks; standing beat 6.13; release beat 9.64
+    51491:  6.38 a second at soft light 10, gain  1348,  81 blocks; standing beat 6.38; release beat 9.36
+    51497:  6.64 a second at soft light 10, gain  1824, 107 blocks; standing beat 6.38; release beat none
+    51513:  6.13 a second at soft light 10, gain  1195,  73 blocks; standing beat 6.13; release beat none
+    52260:  7.79 a second at soft light 10, gain    24,  35 blocks; standing beat none that day; release beat none
+    52270:  7.49 a second at soft light 10, gain   227,   5 blocks; standing beat 6.91; release beat 8.95
+    52284:  7.49 a second at soft light 10, gain   156,  10 blocks; standing beat 7.19; release beat none
+    52289:  2.00 a second at soft light 10, gain    26,  20 blocks; standing beat none that day; release beat none
+    52364:  6.64 a second at soft light 10, gain   490,   9 blocks; standing beat 6.38; release beat none
+    52372:  6.38 a second at soft light 10, gain   580,  18 blocks; standing beat 5.66; release beat none
+    52380:  6.13 a second at soft light 10, gain   135,   8 blocks; standing beat 5.89; release beat 9.90
+    52689: 10.73 a second at soft light 10, gain   313,  11 blocks; standing beat 9.52; release beat none
+    52705: 12.59 a second at soft light 10, gain   150, 108 blocks; standing beat 11.62; release beat none
+    52933:  3.50 a second at soft light 10, gain   161,  69 blocks; standing beat none that day; release beat none
+    52988: 10.73 a second at soft light 10, gain    27,  27 blocks; standing beat none that day; release beat none
+    52996:  8.11 a second at soft light 10, gain   126,   4 blocks; standing beat 7.79; release beat none
+    53010:  7.19 a second at soft light 10, gain    49,  45 blocks; standing beat none that day; release beat none
+    53013:  7.49 a second at soft light 10, gain    57,  67 blocks; standing beat none that day; release beat none
+    53021:  9.14 a second at soft light 10, gain    33,  30 blocks; standing beat none that day; release beat none
+    53029:  5.22 a second at soft light 10, gain    37,  46 blocks; standing beat none that day; release beat none
+    53037:  9.52 a second at soft light 10, gain    37,   7 blocks; standing beat 10.73; release beat none
+    53068:  7.19 a second at soft light 10, gain   187,  13 blocks; standing beat 6.91; release beat none
+    53139:  5.89 a second at soft light 10, gain  1534,  64 blocks; standing beat 5.66; release beat none
+    53400:  9.14 a second at soft light 10, gain   107,   3 blocks; standing beat 8.11; release beat none
+    53422:  7.79 a second at soft light 10, gain   529,   5 blocks; standing beat 5.66; release beat none
+    53486:  6.38 a second at soft light 10, gain   112,  10 blocks; standing beat 6.38; release beat none
+    53488:  7.19 a second at soft light 10, gain   890,  63 blocks; standing beat 7.49; release beat none
+    53494:  6.38 a second at soft light 10, gain   143,   4 blocks; standing beat 6.13; release beat 9.78
+    53621:  9.14 a second at soft light 10, gain    86,   8 blocks; standing beat 8.79; release beat none
+    53627:  6.13 a second at soft light 10, gain    29,  27 blocks; standing beat none that day; release beat none
+    53640:  9.14 a second at soft light 10, gain    55,  97 blocks; standing beat 8.79; release beat none
+    53661:  6.64 a second at soft light 10, gain  1225,  14 blocks; standing beat 5.66; release beat none
+    53901: 10.73 a second at soft light 10, gain    66,   7 blocks; standing beat none that day; release beat none
+    53927:  3.36 a second at soft light 10, gain    26,   1 blocks; standing beat 8.11; release beat 7.78
+    53970:  9.14 a second at soft light 10, gain    75,   4 blocks; standing beat 8.79; release beat none
+    53998:  8.79 a second at soft light 10, gain    28,   2 blocks; standing beat 8.44; release beat none
+    54001:  9.52 a second at soft light 10, gain    46,   3 blocks; standing beat 9.91; release beat none
+    54297:  6.38 a second at soft light 10, gain    65,   5 blocks; standing beat none that day; release beat none
+    54352:  8.44 a second at soft light 10, gain    41,  54 blocks; standing beat none that day; release beat none
+    54358:  5.89 a second at soft light 10, gain    27,  24 blocks; standing beat none that day; release beat none
+    54363: 12.59 a second at soft light 10, gain    24,  21 blocks; standing beat none that day; release beat none
+    54366:  8.44 a second at soft light 10, gain   285,  16 blocks; standing beat 8.79; release beat none
+    54367:  9.91 a second at soft light 10, gain   261,  14 blocks; standing beat 12.10; release beat none
+    54368:  8.44 a second at soft light 10, gain   371,  19 blocks; standing beat 9.52; release beat none
+    54370:  8.11 a second at soft light 10, gain    43,  43 blocks; standing beat none that day; release beat none
+    54371: 10.73 a second at soft light 10, gain    41,  48 blocks; standing beat none that day; release beat none
+    54376:  9.14 a second at soft light 10, gain    76,   8 blocks; standing beat none that day; release beat none
+    54383:  9.14 a second at soft light 10, gain    32,   4 blocks; standing beat none that day; release beat none
+    54391:  5.02 a second at soft light 10, gain    23,  27 blocks; standing beat none that day; release beat none
+    54411: 10.31 a second at soft light 10, gain    28,  29 blocks; standing beat none that day; release beat none
+    54416: 11.62 a second at soft light 10, gain    59,  70 blocks; standing beat none that day; release beat none
+    54458:  8.11 a second at soft light 10, gain    48,  51 blocks; standing beat none that day; release beat none
+    54467: 12.10 a second at soft light 10, gain    42,  48 blocks; standing beat none that day; release beat none
+    54471:  8.11 a second at soft light 10, gain   203,  14 blocks; standing beat 8.44; release beat none
+    54480:  8.79 a second at soft light 10, gain   109,   7 blocks; standing beat 7.49; release beat none
+    54493:  7.79 a second at soft light 10, gain    27,  22 blocks; standing beat none that day; release beat none
+    54501:  7.79 a second at soft light 10, gain    26,  17 blocks; standing beat none that day; release beat none
+    54543: 10.31 a second at soft light 10, gain    29,  33 blocks; standing beat none that day; release beat none
+    54558: 11.62 a second at soft light 10, gain    25,  26 blocks; standing beat none that day; release beat none
+    54576:  8.11 a second at soft light 10, gain   135,  15 blocks; standing beat none that day; release beat none
+    54656:  6.38 a second at soft light 10, gain    85,   5 blocks; standing beat 6.38; release beat 8.33
+    54660:  5.89 a second at soft light 10, gain   438,  29 blocks; standing beat none that day; release beat none
+    54661:  5.89 a second at soft light 10, gain   315,  16 blocks; standing beat none that day; release beat none
+    54669:  5.89 a second at soft light 10, gain   783,  81 blocks; standing beat none that day; release beat none
+    54788:  9.91 a second at soft light 10, gain   101,   4 blocks; standing beat 9.91; release beat none
+    54797:  9.14 a second at soft light 10, gain    42,   1 blocks; standing beat 8.79; release beat none
+    54810:  9.14 a second at soft light 10, gain    28,   1 blocks; standing beat 8.44; release beat none
+    54820:  9.14 a second at soft light 10, gain   152,  11 blocks; standing beat 9.52; release beat none
+    54942:  9.91 a second at soft light 10, gain    92,   5 blocks; standing beat 9.52; release beat none
+    54984:  9.52 a second at soft light 10, gain    82,   5 blocks; standing beat 9.91; release beat none
+    55158:  6.91 a second at soft light 10, gain   368,  12 blocks; standing beat 9.14; release beat none
+    55202: 10.73 a second at soft light 10, gain   125,   8 blocks; standing beat none that day; release beat none
+    55243:  9.91 a second at soft light 10, gain    46,   3 blocks; standing beat 9.91; release beat none
+    55250:  9.91 a second at soft light 10, gain    95,   5 blocks; standing beat 9.91; release beat none
+    55319:  9.91 a second at soft light 10, gain    47,   3 blocks; standing beat 9.52; release beat none
+    55347:  9.52 a second at soft light 10, gain    96,   4 blocks; standing beat 9.52; release beat none
+    55392:  7.79 a second at soft light 10, gain    33,   1 blocks; standing beat 8.44; release beat 6.36
+    55523: 10.31 a second at soft light 10, gain    56,   2 blocks; standing beat none that day; release beat none
+    55529: 11.17 a second at soft light 10, gain    22,   1 blocks; standing beat none that day; release beat none
+    55535: 11.62 a second at soft light 10, gain   117,   6 blocks; standing beat none that day; release beat none
+    55548: 10.31 a second at soft light 10, gain   192,   8 blocks; standing beat none that day; release beat none
+    55571:  9.14 a second at soft light 10, gain    57,   3 blocks; standing beat 4.63; release beat none
+    55579:  9.52 a second at soft light 10, gain   127,   8 blocks; standing beat 9.14; release beat none
+    55586:  9.14 a second at soft light 10, gain    48,   2 blocks; standing beat 9.14; release beat none
+    55679: 10.31 a second at soft light 10, gain    28,   2 blocks; standing beat none that day; release beat none
+    55725: 10.73 a second at soft light 10, gain    96,   4 blocks; standing beat 9.91; release beat none
+    55733: 10.73 a second at soft light 10, gain   542,  33 blocks; standing beat 9.52; release beat 5.81
+    55734:  9.91 a second at soft light 10, gain   115,   3 blocks; standing beat 9.91; release beat 6.91
+    55810:  8.79 a second at soft light 10, gain    27,   2 blocks; standing beat none that day; release beat 7.29
+    55850:  6.13 a second at soft light 10, gain    31,  14 blocks; standing beat none that day; release beat none
+    55873:  6.91 a second at soft light 10, gain   549,  32 blocks; standing beat 6.64; release beat none
+    55895:  6.64 a second at soft light 10, gain   846,  39 blocks; standing beat none that day; release beat none
+    69 more days with gains of 17 9 11 5 5 10 19 10 5 7 7 2 18 7 3 7 16 14 9 18 7 13 13 10 19 11 7 20 8 3 8 8 9 15 17 7 12 15 9 11 5 17 2 14 11 14 10 15 9 2 7 19 12 17 11 20 16 13 17 5 7 5 5 10 4 7 16 2 2
+
+things looked at: 54
+RECEIPT grs1915_hump.py pitch sha256 965cde34e3da73d4 | with the 24 scripts it pulls in 9288c074ee3af044 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0), the 8 s pieces (8835a9ebaf8be569) | exit 0, 2026-12-23 07:49

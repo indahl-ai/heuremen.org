@@ -1,0 +1,18 @@
+Run files for finding 8.9: Radio and infrared flares from GRS 1915+105 came only with the deep slowdowns of its oscillation.
+
+Source: Our analysis of public RXTE data with published radio and infrared curves, ten nights from 1996 to 2002. Run files.
+
+Scripts
+- grs1915_shot_gate.py
+
+What they printed
+- grs1915_shot_gate_bins_out.text
+- grs1915_shot_gate_ends_out.text
+- grs1915_shot_gate_forms_out.text
+- grs1915_shot_gate_plain_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-4f7d5b85
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

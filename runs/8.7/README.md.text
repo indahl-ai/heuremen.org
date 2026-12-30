@@ -1,0 +1,23 @@
+Run files for finding 8.7: GRS 1915+105 speeds up in even steps as a flare approaches.
+
+Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
+
+Scripts
+- grs1915_countdown.py
+
+What they printed
+- grs1915_countdown_read.text
+- grs1915_countdown_apart_out.text
+- grs1915_countdown_light_out.text
+- grs1915_countdown_read_out.text
+- grs1915_countdown_release_out.text
+- grs1915_countdown_tracker_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-81847581
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

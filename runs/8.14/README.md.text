@@ -1,0 +1,21 @@
+Run files for finding 8.14: Gamma rays and X-rays from two galaxies match best on the same day.
+
+Source: Our analysis of public HAWC gamma-ray data (above 2 and 3 TeV) and Swift BAT X-ray data (15 to 50 keV), November 2014 to April 2016. Run files.
+
+Scripts
+- ah73_braid.py
+
+What they printed
+- ah73_braid_421_out.text
+- braid_421.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 501, 479. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-a7fa6c22
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

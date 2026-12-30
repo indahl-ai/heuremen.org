@@ -1,0 +1,6 @@
+ibm_kingston copy A: protected > 4 sigma: q147 1.486 (6.2s, idle 0.471)
+ibm_kingston copy B: protected > 4 sigma: q147 1.462 (5.9s, idle 0.468)
+  ibm_kingston protected in BOTH copies: [147]
+ibm_marrakesh copy A: protected > 4 sigma: 
+ibm_marrakesh copy B: protected > 4 sigma: 
+  ibm_marrakesh protected in BOTH copies: []

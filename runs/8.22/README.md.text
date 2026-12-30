@@ -1,0 +1,34 @@
+Run files for finding 8.22: GX 339-4's visible and ultraviolet light kept the same 2 to 1 beat with its X-rays in 2010, but not in 2004.
+
+Source: Public telescope data, XMM-Newton observation 0654130401 and the infrared night of finding 8.11. Our analysis. Run files.
+
+Scripts
+- gx_tie.py
+- gx_together.py
+- gx_two_lights.py
+- gx_second_ruler.py
+- answer.py
+- tie.py
+- plant3.py
+- flicker_after.py
+- load_xmm.py
+
+What they printed
+- gx_second_ruler_out.text
+- gx_together_out.text
+- gx_two_lights_out.text
+- answer_out.text
+- flicker_after_out.text
+- plant3_both_out.text
+- gx_tie_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 210, 360. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: T, plant.
+
+The finding: https://heuremen.org/findings.html#f-444852ee
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

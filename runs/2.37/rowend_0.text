@@ -1,0 +1,5 @@
+ibm_fez CLAIM records 566 unread 0 qubits end 16 interior 111 dropped 1 | R 1.384 | seed 20261212 [0.572,1.937] CANNOT_TELL (STRADDLES_EDGE) | seed 7 [0.513,1.907] CANNOT_TELL (STRADDLES_EDGE)
+ibm_pittsburgh CLAIM records 538 unread 0 qubits end 16 interior 112 dropped 0 | R 1.316 | seed 20261212 [1.074,1.525] ABOVE | seed 7 [1.078,1.515] ABOVE
+ibm_boston CLAIM records 555 unread 0 qubits end 16 interior 112 dropped 0 | R 1.303 | seed 20261212 [1.128,1.508] ABOVE | seed 7 [1.128,1.501] ABOVE
+ibm_kingston report records 560 unread 0 qubits end 16 interior 111 dropped 1 | R 1.139 | seed 20261212 [0.516,2.304] CANNOT_TELL (STRADDLES_EDGE) | seed 7 [0.521,2.352] CANNOT_TELL (STRADDLES_EDGE)
+ibm_marrakesh report records 264 unread 0 qubits end 16 interior 112 dropped 0 | R 0.673 | seed 20261212 [0.534,1.076] CANNOT_TELL (STRADDLES_EDGE) | seed 7 [0.540,1.049] CANNOT_TELL (STRADDLES_EDGE)

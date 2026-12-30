@@ -1,0 +1,5 @@
+SECOND CHECK, blind. 6c01fa87  FIX
+21 Oct script rerun through its own gate: 0.76 (0.15). 22 Oct: q77_walk.py not rerun, because it also reads q84 and q86; saved printout says 0.55 (0.13), and q77_again.py check refits the same shots at 0.52 (0.12).
+Like for like on 21 Oct, two or more pulses: 0.64 (0.19). Held with no turning: 0.21 and 0.43.
+Short against long: DISCO/holes/short_flash_after_out.txt, q85 on q77 TWO UP: long -60 a flash = -28 a us; short -42 (-49 to -34) = -30 a us. The one-or-more rows say the same: -31 and -36.
+Plain waiting: a qubit sitting above its normal states shifts its neighbor by known coupling, with or without light on it. This run cannot tell those apart. STRETCH as worded.

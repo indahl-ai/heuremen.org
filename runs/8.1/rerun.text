@@ -1,0 +1,129 @@
+AH55, THE JOULES. Energy as it lands on one square meter here; no distance until part 5, no mass anywhere. Brackets are 95%, proven on planted holds, with the cited factors' own errors in them. A number with no bracket is a middle only; the days, own beats and share of all that was due over the fall get their proven brackets from ah55_days.py, the share missing while held from ah55_dark.py, the seconds watched from ah55_filled.py.
+
+1. THE FACTORS
+   GX 339-4: one count (4 to 9 keV, a detector) = 1.29e-14 W/m2 of 3 to 9 keV light, middle of 55 shared days, 95% of them x0.92 to x1.07
+   one photon: X-ray 5 keV, 0.248 nm, 8.01e-16 J | near-infrared 1.65 um, 1.82e+14 Hz, 1.20e-19 J | radio 3.33 cm, 9 GHz, 5.96e-24 J | radio 1.93 cm, 15.5 GHz, 1.03e-23 J
+
+2. THE HOLD, from the flicker's return until the wave is back on its own way-up line: energy kept back, the X-ray energy of the same stretch, the share, the photons
+  GX 339-4 2002/03 near-infrared 1.65 um
+     dark for 2980 | 16146 thousand own beats (in the band | no top edge), 34.6 of our days, while 1.2e-06 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 1e-07 [7.4e-08, 1.4e-07] J/m2 = 0.088 [0.065, 0.12] of that X-ray, 0.027 [0.02, 0.036] of the whole X-ray band | 0.66 of everything the line called due over the whole fall on file, day 0 to day 69, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 8.5e+11 [6.1e+11, 1.2e+12] a square meter, 5.9e+02 [4.3e+02, 7.9e+02] for each X-ray photon | given back later 0.012 [-0.058, 0.1] of what was held, then x1.06 of the line
+     readings: 179 on the way up of this hole, 30 of this wave on this fall, 23 X-ray readings inside the hold, longest stretch filled in between them 5.0 days
+  GX 339-4 2004/05 near-infrared 1.65 um
+     dark for 2485 | 17407 thousand own beats (in the band | no top edge), 24.0 of our days, while 1.2e-06 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 6.1e-08 [4.8e-08, 7.6e-08] J/m2 = 0.053 [0.04, 0.07] of that X-ray, 0.016 [0.012, 0.021] of the whole X-ray band | 0.53 of everything the line called due over the whole fall on file, day 0 to day 65, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 5.1e+11 [4e+11, 6.3e+11] a square meter, 3.5e+02 [2.7e+02, 4.6e+02] for each X-ray photon | given back later 0.18 [0.057, 0.31] of what was held, then x1.33 of the line
+     readings: 179 on the way up of this hole, 49 of this wave on this fall, 13 X-ray readings inside the hold, longest stretch filled in between them 3.6 days
+  GX 339-4 2006/07 near-infrared 1.65 um
+     dark for 2097 | 7646 thousand own beats (in the band | no top edge), 28.6 of our days, while 1.1e-06 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 9.1e-08 [6.6e-08, 1.3e-07] J/m2 = 0.085 [0.061, 0.12] of that X-ray, 0.026 [0.018, 0.036] of the whole X-ray band | 0.56 of everything the line called due over the whole fall on file, day 0 to day 54, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 7.5e+11 [5.5e+11, 1e+12] a square meter, 5.7e+02 [4e+02, 7.8e+02] for each X-ray photon | given back later -0.066 [-0.17, 0.057] of what was held, then x0.87 of the line
+     readings: 179 on the way up of this hole, 25 of this wave on this fall, 39 X-ray readings inside the hold, longest stretch filled in between them 1.7 days
+  GX 339-4 2010/11 near-infrared 1.65 um
+     dark for 1344 | 4861 thousand own beats (in the band | no top edge), 18.5 of our days, while 5.5e-07 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 4.8e-08 [3.7e-08, 6.4e-08] J/m2 = 0.089 [0.069, 0.12] of that X-ray, 0.027 [0.021, 0.035] of the whole X-ray band | 0.52 of everything the line called due over the whole fall on file, day 0 to day 62, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 4e+11 [3.1e+11, 5.3e+11] a square meter, 5.9e+02 [4.6e+02, 7.7e+02] for each X-ray photon | given back later 0.024 [-0.1, 0.17] of what was held, then x0.98 of the line
+     readings: 179 on the way up of this hole, 73 of this wave on this fall, 10 X-ray readings inside the hold, longest stretch filled in between them 3.2 days
+  GX 339-4 2004/05 radio 3.33 cm (no visit near the return: the jet is put at 3% of its line there, as on the falls that have one)
+     dark for 2219 | 17017 thousand own beats (in the band | no top edge), 17.4 of our days, while 9.2e-07 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 3.6e-13 [1.8e-14, 5.2e-13] J/m2 = 4.4e-07 [2.2e-07, 7.5e-07] of that X-ray, 1.3e-07 [6.7e-08, 2.3e-07] of the whole X-ray band | 0.46 of everything the line called due over the whole fall on file, day 0 to day 42, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 6.1e+10 [3e+09, 8.7e+10] a square meter, 59 [30, 1e+02] for each X-ray photon | given back later 0.62 [0.37, 35] of what was held, then x1.61 of the line
+     readings: 25 on the way up of this hole, 9 of this wave on this fall, 6 X-ray readings inside the hold, longest stretch filled in between them 3.6 days
+  GX 339-4 2006/07 radio 3.33 cm (no visit near the return: the jet is put at 3% of its line there, as on the falls that have one)
+     dark for 1826 | 7317 thousand own beats (in the band | no top edge), 18.4 of our days, while 8.4e-07 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 3e-13 [2.1e-14, 4.6e-13] J/m2 = 3.9e-07 [1.8e-07, 7.4e-07] of that X-ray, 1.2e-07 [5.4e-08, 2.2e-07] of the whole X-ray band | 0.53 of everything the line called due over the whole fall on file, day 0 to day 35, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 5e+10 [3.6e+09, 7.8e+10] a square meter, 53 [24, 99] for each X-ray photon | given back later 0.74 [0.32, 46] of what was held, then x2.18 of the line
+     readings: 25 on the way up of this hole, 3 of this wave on this fall, 26 X-ray readings inside the hold, longest stretch filled in between them 1.5 days
+  GX 339-4 2010/11 radio 3.33 cm
+     dark for 1020 | 4335 thousand own beats (in the band | no top edge), 10.8 of our days, while 3.9e-07 J/m2 of X-ray went by (3 to 9 keV)
+     kept back 2.4e-13 [1.8e-13, 3.1e-13] J/m2 = 6.3e-07 [5.1e-07, 7.9e-07] of that X-ray, 1.9e-07 [1.6e-07, 2.4e-07] of the whole X-ray band | 0.33 of everything the line called due over the whole fall on file, day 0 to day 48, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 4.1e+10 [3.1e+10, 5.2e+10] a square meter, 85 [69, 1.1e+02] for each X-ray photon | given back later 0.81 [0.38, 1.4] of what was held, then x1.29 of the line
+     readings: 25 on the way up of this hole, 13 of this wave on this fall, 5 X-ray readings inside the hold, longest stretch filled in between them 3.2 days
+  MAXI J1820+070 2018 radio 1.93 cm
+     dark for 464 thousand own beats (NICER), 7.1 of our days, while 3.2e-06 J/m2 of X-ray went by (2 to 10 keV)
+     kept back 2.3e-12 [1.7e-12, 3e-12] J/m2 = 7.2e-07 [5.3e-07, 9.8e-07] of that X-ray, 2.1e-07 [1.6e-07, 2.9e-07] of the whole X-ray band | 0.49 of everything the line called due over the whole fall on file, day 0 to day 53, so the length of the file sets it (how dark the hold is while it lasts: ah55_dark.py)
+     photons kept back 2.2e+11 [1.6e+11, 2.9e+11] a square meter, 56 [42, 77] for each X-ray photon | given back later 0.57 [0.0035, 1] of what was held, then x2.01 of the line
+     readings: 67 on the way up of this hole, 70 of this wave on this fall, 4 X-ray readings inside the hold, longest stretch filled in between them 3.3 days
+
+   the share again, other fair choices of the way-up line (middles only; first is the one above): which nights end the way up, how the line bends, which X-ray counts it is laid on
+     to the color mark, bent, 4 to 9 keV        2002/03 near-infrared 1.65 um 0.088 | 2004/05 near-infrared 1.65 um 0.053 | 2006/07 near-infrared 1.65 um 0.0856 | 2010/11 near-infrared 1.65 um 0.0885 | 2004/05 radio 3.33 cm 4.42e-07 | 2006/07 radio 3.33 cm 4e-07 | 2010/11 radio 3.33 cm 6.36e-07 | J1820 2018 radio 1.93 cm 7.2e-07
+     to 0.8 of its best, bent, 4 to 9 keV       2002/03 near-infrared 1.65 um 0.0864 | 2004/05 near-infrared 1.65 um 0.0515 | 2006/07 near-infrared 1.65 um 0.0884 | 2010/11 near-infrared 1.65 um 0.0888
+     AH46's windows, bent, 4 to 9 keV           2002/03 near-infrared 1.65 um 0.0842 | 2004/05 near-infrared 1.65 um 0.0645 | 2006/07 near-infrared 1.65 um 0.095 | 2010/11 near-infrared 1.65 um 0.098
+     to the color mark, straight, 4 to 9 keV    2002/03 near-infrared 1.65 um 0.0489 | 2004/05 near-infrared 1.65 um 0.0518 | 2006/07 near-infrared 1.65 um 0.0493 | 2010/11 near-infrared 1.65 um 0.0659 | 2004/05 radio 3.33 cm 5.04e-07 | 2006/07 radio 3.33 cm 6.7e-07 | 2010/11 radio 3.33 cm 8.8e-07 | J1820 2018 radio 1.93 cm 7e-07
+     to the color mark, bent, 9 to 20 keV       2002/03 near-infrared 1.65 um 0.0539 | 2004/05 near-infrared 1.65 um 0.0383 | 2006/07 near-infrared 1.65 um 0.06 | 2010/11 near-infrared 1.65 um 0.0656 | 2004/05 radio 3.33 cm 2.43e-07 | 2006/07 radio 3.33 cm 2.44e-07 | 2010/11 radio 3.33 cm 3.85e-07
+
+3. EVERY READING ON FILE, on the same lines: seen over due
+   near-infrared 1.65 um  GX 339-4        quiet, or no outburst named     309 readings,  152 with X-ray | seen over due x0.87 (middle two thirds x0.57 to x1.15) | share of the X-ray light 0.22 (0.11 to 0.35), 152 of them
+   near-infrared 1.65 um  GX 339-4        way up                          179 readings,  179 with X-ray | seen over due x1.02 (middle two thirds x0.87 to x1.22) | share of the X-ray light 0.05 (0.022 to 0.27), 179 of them
+   near-infrared 1.65 um  GX 339-4        past the color mark, going out    7 readings,    7 with X-ray | seen over due x0.56 (middle two thirds x0.47 to x0.59) | share of the X-ray light 0.02 (0.0093 to 0.026), 7 of them
+   near-infrared 1.65 um  GX 339-4        bright, the jet dark            322 readings,  314 with X-ray | seen over due x0.12 (middle two thirds x0.08 to x0.15) | share of the X-ray light 0.0042 (0.0017 to 0.009), 314 of them
+   near-infrared 1.65 um  GX 339-4        coming back                     177 readings,  175 with X-ray | seen over due x0.91 (middle two thirds x0.13 to x1.27) | share of the X-ray light 0.16 (0.01 to 0.29), 175 of them
+   near-infrared 1.65 um  GX 339-4        2006 flare-up up                 39 readings,   39 with X-ray | seen over due x1.02 (middle two thirds x0.94 to x1.12) | share of the X-ray light 0.1 (0.093 to 0.12), 39 of them
+   near-infrared 1.65 um  GX 339-4        2006 flare-up down               33 readings,   33 with X-ray | seen over due x1.04 (middle two thirds x0.71 to x1.40) | share of the X-ray light 0.24 (0.18 to 0.31), 33 of them
+   near-infrared 1.65 um  GX 339-4        2008 flare-up up                 44 readings,   21 with X-ray | seen over due x1.23 (middle two thirds x1.06 to x1.36) | share of the X-ray light 0.22 (0.18 to 0.26), 21 of them
+   near-infrared 1.65 um  GX 339-4        2008 flare-up down               48 readings,   14 with X-ray | seen over due x1.44 (middle two thirds x1.22 to x1.64) | share of the X-ray light 0.32 (0.25 to 0.38), 14 of them
+   near-infrared 1.65 um  GX 339-4        2009 flare-up up                 18 readings,    4 with X-ray | seen over due x1.10 (middle two thirds x1.08 to x1.17) | share of the X-ray light 0.15 (0.13 to 0.16), 4 of them
+   near-infrared 1.65 um  GX 339-4        2009 flare-up down               67 readings,    7 with X-ray | seen over due x1.06 (middle two thirds x1.01 to x1.11) | share of the X-ray light 0.092 (0.088 to 0.1), 7 of them
+   radio 3.33 cm          GX 339-4        quiet, or no outburst named      28 readings,   17 with X-ray | seen over due x0.98 (middle two thirds x0.46 to x1.47) | share of the X-ray light 9.6e-07 (3.2e-07 to 2.8e-06), 17 of them
+   radio 3.33 cm          GX 339-4        way up                           26 readings,   25 with X-ray | seen over due x1.00 (middle two thirds x0.92 to x1.08) | share of the X-ray light 5e-07 (4.4e-07 to 6.5e-07), 25 of them
+   radio 3.33 cm          GX 339-4        coming back                      38 readings,   38 with X-ray | seen over due x1.51 (middle two thirds x0.92 to x2.02) | share of the X-ray light 1.8e-06 (1.2e-06 to 2.6e-06), 38 of them
+   radio 3.33 cm          GX 339-4        2008 flare-up up                  3 readings,    3 with X-ray | seen over due x1.04 (middle two thirds x1.03 to x1.10) | share of the X-ray light 1.3e-06 (1.2e-06 to 1.4e-06), 3 of them
+   radio 3.33 cm          GX 339-4        2008 flare-up down                3 readings,    1 with X-ray | seen over due x0.99 (middle two thirds x0.99 to x0.99) | share of the X-ray light 1.9e-06 (1.9e-06 to 1.9e-06), 1 of them
+   radio 3.33 cm          GX 339-4        2009 flare-up down                1 readings,    0 with X-ray | seen over due none to lay it on | share of the X-ray light no X-ray flux on file
+   radio 3.33 cm          GX 339-4        bright, the jet dark              2 readings,    2 with X-ray, 1 of them limits | seen over due x0.02 (middle two thirds x0.01 to x0.03) | share of the X-ray light 1.1e-08 (5e-09 to 1.8e-08), 2 of them
+   radio 1.93 cm          MAXI J1820+070  way up                           58 readings,   58 with X-ray | seen over due x1.01 (middle two thirds x0.89 to x1.23) | share of the X-ray light 3.6e-07 (3.1e-07 to 4.2e-07), 37 of them
+   radio 1.93 cm          MAXI J1820+070  bright, the jet dark             49 readings,   45 with X-ray, 1 of them limits | seen over due x0.01 (middle two thirds x0.01 to x0.01) | share of the X-ray light 5.5e-09 (3.1e-09 to 1.2e-08), 41 of them
+   radio 1.93 cm          MAXI J1820+070  coming back                      70 readings,   47 with X-ray, 1 of them limits | seen over due x1.89 (middle two thirds x0.50 to x2.46) | share of the X-ray light 5.8e-07 (2.5e-07 to 1.4e-06), 23 of them
+   radio 1.93 cm          MAXI J1820+070  the flare-ups after             150 readings,   99 with X-ray, 65 of them limits | seen over due x2.66 (middle two thirds x1.94 to x3.41) | share of the X-ray light no X-ray flux on file
+LEDGER AH55 both waves: 1671 on file = 522 used + 1149 kept apart (2006 flare-up down 33, 2006 flare-up up 39, 2008 flare-up down 15, 2008 flare-up up 24, 2009 flare-up down 7, 2009 flare-up up 4, bright, the jet dark 361, no X-ray near it 391, past the color mark, going out 7, quiet, or no outburst named 169, the flare-ups after 99)
+
+   coming back, reading to reading (about nine a hold; all of them in raw/ah55/readings.tsv): own beats since the flicker, thousand (days) | X-ray, then seen and due, W/m2
+     GX 339-4 2002/03 near-infrared 1.65 um
+        101 (0.6 d): X 3.6e-13, seen 3.8e-15, due 4.0e-14 = x0.10 | 791 (4.6 d): X 5.0e-13, seen 5.5e-15, due 4.6e-14 = x0.12 | 1488 (9.6 d): X 5.4e-13, seen 4.2e-15, due 4.8e-14 = x0.09 | 2248 (18.5 d): X 4.2e-13, seen 4.1e-15, due 4.2e-14 = x0.10 | 2734 (26.5 d): X 2.7e-13, seen 6.3e-15, due 3.4e-14 = x0.19 | 3001 (35.6 d): X 1.2e-13, seen 1.4e-14, due 2.1e-14 = x0.67 | nan (45.4 d): X 6.7e-14, seen 1.5e-14, due 1.4e-14 = x1.05 | nan (59.5 d): X 3.3e-14, seen 9.3e-15, due 8.5e-15 = x1.08 | nan (71.4 d): X 1.9e-14, seen 6.2e-15, due 5.4e-15 = x1.15
+     GX 339-4 2004/05 near-infrared 1.65 um
+        9 (0.1 d): X 4.5e-13, seen 6.1e-15, due 3.3e-14 = x0.19 | 1172 (6.0 d): X 7.1e-13, seen 4.6e-15, due 4.1e-14 = x0.11 | 1911 (13.1 d): X 6.4e-13, seen 3.8e-15, due 3.9e-14 = x0.10 | 2425 (22.0 d): X 3.3e-13, seen 1.3e-14, due 2.8e-14 = x0.46 | 2622 (31.0 d): X 1.4e-13, seen 1.8e-14, due 1.7e-14 = x1.05 | 2723 (40.0 d): X 7.7e-14, seen 1.6e-14, due 1.2e-14 = x1.34 | nan (50.0 d): X 4.3e-14, seen 1.4e-14, due 7.9e-15 = x1.74 | nan (60.9 d): X 2.6e-14, seen 8.0e-15, due 5.3e-15 = x1.50 | nan (66.9 d): X 1.7e-14, seen 5.3e-15, due 3.7e-15 = x1.42
+     GX 339-4 2006/07 near-infrared 1.65 um
+        507 (3.3 d): X 5.4e-13, seen 4.0e-15, due 5.1e-14 = x0.08 | 1617 (14.3 d): X 4.8e-13, seen 5.3e-15, due 4.8e-14 = x0.11 | 1860 (19.3 d): X 3.2e-13, seen 1.0e-14, due 4.0e-14 = x0.25 | 2091 (28.3 d): X 1.7e-13, seen 1.7e-14, due 2.7e-14 = x0.64 | 2161 (32.3 d): X 1.3e-13, seen 1.9e-14, due 2.4e-14 = x0.79 | 2288 (41.2 d): X 1.2e-13, seen 2.1e-14, due 2.3e-14 = x0.92 | nan (47.2 d): X 1.2e-13, seen 2.1e-14, due 2.3e-14 = x0.93 | nan (50.2 d): X 1.3e-13, seen 2.1e-14, due 2.4e-14 = x0.89 | nan (54.2 d): X 1.6e-13, seen 2.4e-14, due 2.6e-14 = x0.91
+     GX 339-4 2010/11 near-infrared 1.65 um
+        50 (0.3 d): X 4.3e-13, seen 3.9e-15, due 4.1e-14 = x0.09 | 1338 (18.3 d): X 1.4e-13, seen 1.1e-14, due 2.2e-14 = x0.51 | 1402 (20.4 d): X 1.1e-13, seen 1.4e-14, due 1.9e-14 = x0.72 | 1513 (24.4 d): X 8.5e-14, seen 1.4e-14, due 1.6e-14 = x0.86 | 1609 (28.4 d): X 6.7e-14, seen 1.5e-14, due 1.4e-14 = x1.11 | 1735 (34.4 d): X 5.0e-14, seen 1.2e-14, due 1.1e-14 = x1.12 | 1900 (43.3 d): X 3.1e-14, seen 4.7e-16, due 7.8e-15 = x0.06 | nan (54.4 d): X 1.8e-14, seen 5.9e-15, due 5.0e-15 = x1.18 | nan (64.3 d): X nan, seen 3.9e-15, due nan = xnan
+     GX 339-4 2004/05 radio 3.33 cm
+        2368 (20.4 d): X 3.8e-13, seen 4.3e-19, due 2.3e-19 = x1.88 | 2468 (23.4 d): X 2.8e-13, seen 3.8e-19, due 1.9e-19 = x2.02 | 2560 (27.3 d): X 1.9e-13, seen 3.1e-19, due 1.5e-19 = x2.07 | 2580 (28.3 d): X 1.7e-13, seen 3.0e-19, due 1.4e-19 = x2.10 | 2596 (29.3 d): X 1.6e-13, seen 2.6e-19, due 1.4e-19 = x1.91 | 2644 (32.6 d): X 1.3e-13, seen 1.7e-19, due 1.2e-19 = x1.40 | 2656 (33.6 d): X 1.2e-13, seen 1.8e-19, due 1.2e-19 = x1.49 | 2680 (35.6 d): X 1.0e-13, seen 1.5e-19, due 1.1e-19 = x1.37 | 2738 (41.6 d): X 7.3e-14, seen 9.0e-20, due 9.7e-20 = x0.93
+     GX 339-4 2006/07 radio 3.33 cm
+        1995 (23.7 d): X 2.1e-13, seen 3.9e-19, due 1.4e-19 = x2.82 | 2118 (29.7 d): X 1.5e-13, seen 2.4e-19, due 1.2e-19 = x2.05 | 2198 (34.7 d): X 1.3e-13, seen 1.8e-19, due 1.1e-19 = x1.68 | nan (48.7 d): X 1.3e-13, seen 1.5e-19, due 1.1e-19 = x1.42 | nan (52.5 d): X 1.4e-13, seen 1.8e-19, due 1.1e-19 = x1.62
+     GX 339-4 2010/11 radio 3.33 cm
+        596 (4.9 d): X 4.4e-13, seen 3.5e-20, due 3.2e-19 = x0.11 | 1072 (11.8 d): X 3.1e-13, seen 3.8e-19, due 2.6e-19 = x1.44 | 1174 (14.0 d): X 2.4e-13, seen 3.5e-19, due 2.3e-19 = x1.54 | 1359 (19.0 d): X 1.3e-13, seen 3.5e-19, due 1.6e-19 = x2.11 | 1468 (22.7 d): X 9.6e-14, seen 2.7e-19, due 1.4e-19 = x1.88 | 1637 (29.7 d): X 6.3e-14, seen 1.5e-19, due 1.2e-19 = x1.24 | 1710 (33.1 d): X 5.2e-14, seen 1.1e-19, due 1.1e-19 = x1.02 | nan (46.0 d): X 2.6e-14, seen 6.7e-20, due 9.0e-20 = x0.74 | nan (47.9 d): X 2.3e-14, seen 6.8e-20, due 8.8e-20 = x0.78
+     MAXI J1820+070 2018 radio 1.93 cm
+        243 (3.0 d): X 5.1e-12, seen 5.7e-19, due 4.3e-18 = x0.13 | 464 (7.0 d): X 3.4e-12, seen 1.6e-18, due 2.6e-18 = x0.61 | 724 (15.0 d): X 1.1e-12, seen 1.4e-18, due 7.4e-19 = x1.86 | 863 (26.0 d): X nan, seen 6.2e-19, due 3.5e-19 = x1.76 | 952 (35.9 d): X nan, seen 5.2e-19, due 2.2e-19 = x2.39 | 982 (46.6 d): X nan, seen 3.4e-19, due 1.2e-19 = x2.86 | 1008 (59.8 d): X nan, seen 1.6e-19, due nan = xnan | 1026 (85.6 d): X nan, seen 2.7e-20, due nan = xnan | 1043 (111.6 d): X nan, seen 4.5e-20, due nan = xnan
+
+4. THE CONTROL AND THE WHOLE DARK STRETCH
+   the same sum on flare-ups that never went bright, from their brightest X-ray reading down: near-infrared kept back over the X-ray energy of the same stretch (nothing held reads 0; not proven)
+     2006 flare-up, never bright: -0.011 [-0.021, -0.000] of the X-ray energy over 87 days down, 33 nights, 33 with X-ray
+     2008 flare-up, never bright: -0.015 [-0.033, +0.003] of the X-ray energy over 77 days down, 48 nights, 14 with X-ray
+     2009 flare-up, never bright: -0.001 [-0.021, +0.023] of the X-ray energy over 98 days down, 67 nights, 7 with X-ray
+   the whole dark stretch, from the last night the jet was on until the flicker is back: near-infrared the line calls due less what came, if the way-up line held through the bright phase (over the lines: its X-ray is the disk's there; brackets not proven)
+     2002/03: 2.2e-06 [1.8e-06, 2.5e-06] J/m2 not sent over 318 days, 0.023 [0.02, 0.027] of the 9.22e-05 J/m2 of X-ray; 43% of those days have a near-infrared night within 2 days
+     2004/05: 9.7e-07 [8.4e-07, 1.1e-06] J/m2 not sent over 243 days, 0.028 [0.024, 0.032] of the 3.48e-05 J/m2 of X-ray; 46% of those days have a near-infrared night within 2 days
+     2006/07: 6.2e-07 [5.4e-07, 7.3e-07] J/m2 not sent over 90 days, 0.026 [0.023, 0.031] of the 2.37e-05 J/m2 of X-ray; 83% of those days have a near-infrared night within 2 days
+     2010/11: 1.6e-06 [1.4e-06, 1.8e-06] J/m2 not sent over 299 days, 0.034 [0.03, 0.038] of the 4.66e-05 J/m2 of X-ray; 55% of those days have a near-infrared night within 2 days
+   the switch itself, way up: the last night at half its best or more, the first under a quarter after it, every night between; the light gone is the best of the last 20 lit days less the faintest of the first five dark nights
+     2002/03: lit to MJD 52400.2, dark from MJD 52402.3, so inside 2.0 days; 76.4 mJy, 1.39e-13 W/m2, down to 4.4 mJy, 7.92e-15 W/m2; the light that went out is 0.019 of the 3 to 9 keV light on the first dark night (6.78e-12 W/m2) | over its best, night by night: 52400.2 x0.60 52401.3 x0.31 52402.3 x0.13 52403.2 x0.08 52404.3 x0.06 52405.3 x0.06 52406.2 x0.06
+     2004/05: lit to MJD 53218.1, dark from MJD 53230.1, so inside 12.0 days; 19.9 mJy, 3.62e-14 W/m2, down to 2.5 mJy, 4.60e-15 W/m2; the light that went out is 0.016 of the 3 to 9 keV light on the first dark night (2.02e-12 W/m2) | over its best, night by night: 53218.1 x0.71 53230.1 x0.18 53231.1 x0.17 53244.1 x0.11 53245.1 x0.19 53246.1 x0.15
+     2006/07: lit to MJD 54138.4, dark from MJD 54147.3, so inside 9.0 days; 80.0 mJy, 1.45e-13 W/m2, down to 3.8 mJy, 6.90e-15 W/m2; the light that went out is 0.018 of the 3 to 9 keV light on the first dark night (7.78e-12 W/m2) | over its best, night by night: 54138.4 x0.63 54139.4 x0.42 54147.3 x0.05 54148.4 x0.10 54155.4 x0.06 54156.4 x0.05 54158.4 x0.05
+     2010/11: lit to MJD 55295.4, dark from MJD 55297.3, so inside 1.9 days; 65.9 mJy, 1.20e-13 W/m2, down to 5.1 mJy, 9.27e-15 W/m2; the light that went out is 0.021 of the 3 to 9 keV light on the first dark night (5.28e-12 W/m2) | over its best, night by night: 55295.4 x0.52 55296.3 x0.39 55297.3 x0.24 55299.2 x0.10 55299.3 x0.09 55300.3 x0.10 55301.2 x0.08
+   MAXI J1820+070, the five nights read at 1.65 um after its jet came back (dust out, zero point 980 Jy)
+     776 thousand own beats, 19.2 days, MJD 58406.0: near-infrared 2.86e-14 W/m2 | X-ray 2 to 10 keV 6.22e-13, 15 to 50 keV 6.76e-13 | radio 1.93 cm 8.19e-19 | shares of the 2 to 10 keV light 0.046 and 1.3e-06
+     787 thousand own beats, 20.2 days, MJD 58407.0: near-infrared 2.78e-14 W/m2 | X-ray 2 to 10 keV 5.54e-13, 15 to 50 keV 6.21e-13 | radio 1.93 cm 7.65e-19 | shares of the 2 to 10 keV light 0.05 and 1.4e-06
+     799 thousand own beats, 21.1 days, MJD 58408.0: near-infrared 2.52e-14 W/m2 | X-ray 2 to 10 keV 4.93e-13, 15 to 50 keV 4.49e-13 | radio 1.93 cm 7.18e-19 | shares of the 2 to 10 keV light 0.051 and 1.5e-06
+     813 thousand own beats, 22.2 days, MJD 58409.0: near-infrared 2.48e-14 W/m2 | X-ray 2 to 10 keV 4.37e-13, 15 to 50 keV 3.17e-13 | radio 1.93 cm 7.21e-19 | shares of the 2 to 10 keV light 0.057 and 1.7e-06
+     846 thousand own beats, 24.2 days, MJD 58411.0: near-infrared 2.22e-14 W/m2 | X-ray 2 to 10 keV none (the figure ends MJD 58410.5), 15 to 50 keV 9.68e-14 | radio 1.93 cm 6.56e-19 | shares of the 2 to 10 keV light - and -
+
+5. AT THE SOURCE: MAXI J1820+070 by its parallax, 2.96 +- 0.33 kpc, as if sent out evenly to all sides (brackets carry the distance's error; the X-ray ones are not proven on plants)
+     radio kept back, J                               2.4e+29 [1.4e+29, 3.9e+29]
+     X-ray the same stretch, 2 to 10 keV, J           3.4e+35 [1.9e+35, 5.4e+35]
+     X-ray the same stretch, 1 to 100 keV, J          1.1e+36 [6.3e+35, 1.8e+36]
+     radio photons kept back                          2.4e+52 [1.3e+52, 3.8e+52]
+     near-infrared 1.65 um on MJD 58406.0, W          3e+27 [1.9e+27, 4.4e+27]
+     X-ray 2 to 10 keV that day, W                    6.6e+28 [4.1e+28, 9.6e+28]
+     radio 1.93 cm that day, W                        8.6e+22 [5.4e+22, 1.3e+23]
+     brightest 2 to 10 keV light, W                   6e+30 [3.7e+30, 8.7e+30]

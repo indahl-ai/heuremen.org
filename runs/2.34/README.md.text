@@ -1,0 +1,15 @@
+Run files for finding 2.34: The typical neighbor on Rigetti Cepheus times a pulse slot almost exactly.
+
+Source: Calculated. Our data, Rigetti Cepheus, 4 October 2026. Run files.
+
+What they printed
+- second_check.text
+- ceph.text
+
+Data the reading uses
+- lookTri2.npz
+
+Numbers on the page that these files do not print as such: 36. Some are sums, rounded sizes or settings.
+
+The finding: https://heuremen.org/findings.html#f-7d074049
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

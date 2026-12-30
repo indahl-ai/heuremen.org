@@ -1,0 +1,16 @@
+kingston biggest gainers (name, kept, wait signal): [(121, 1.22, 0.17), (146, 1.16, 0.02), (131, 1.12, 0.29), (130, 1.02, 0.46), (37, 1.01, 0.71), (46, 1.01, 0.82), (48, 1.01, 0.53)]
+   wait signal at least 0.00: n 117, losers 14 | net 1.04 gross 0.78
+   wait signal at least 0.10: n 116, losers 14 | net 0.96 gross 0.78
+   wait signal at least 0.15: n 116, losers 14 | net 0.96 gross 0.78
+   wait signal at least 0.20: n 115, losers 14 | net 0.86 gross 0.78
+   wait signal at least 0.25: n 115, losers 14 | net 0.86 gross 0.78
+   wait signal at least 0.30: n 113, losers 14 | net 0.84 gross 0.80
+   wait signal at least 0.40: n 112, losers 13 | net 0.83 gross 0.79
+marrakesh biggest gainers (name, kept, wait signal): [(81, 1.01, 0.26), (108, 1.01, 0.69), (102, 1.01, 0.6), (44, 1.01, 0.79), (121, 1.01, 0.78), (148, 1.01, 0.78), (2, 1.01, 0.86)]
+   wait signal at least 0.00: n 117, losers 12 | net 0.84 gross 0.82
+   wait signal at least 0.10: n 116, losers 12 | net 0.85 gross 0.82
+   wait signal at least 0.15: n 115, losers 11 | net 0.85 gross 0.82
+   wait signal at least 0.20: n 113, losers 11 | net 0.86 gross 0.83
+   wait signal at least 0.25: n 113, losers 11 | net 0.86 gross 0.83
+   wait signal at least 0.30: n 110, losers 11 | net 0.86 gross 0.84
+   wait signal at least 0.40: n 110, losers 11 | net 0.86 gross 0.84

@@ -1,0 +1,75 @@
+
+##### fez: window 415, quarters 100/203/100, flip 6 (units of 4 ns). An even push would leave -0.007 | turn known without a rival (gap 9): off 117, on 117 of 117
+  turn a pulse, size, middle: flips off 1.52, on 0.14 | over 5 errors: off 82, on 10 | chi-square a neighbor (3 free), middle: off 2.0, on 2.5
+  every seat in 117: left with flips on, even +0.046 [0.014 0.072] | shot +0.050 [0.012 0.08 ] | middle +0.055 [0.021 0.084]
+  set-aside out 114: left with flips on, even +0.045 [0.013 0.072] | shot +0.050 [0.012 0.08 ] | middle +0.049 [0.009 0.076]
+    without the 1 biggest turners: even +0.047, shot +0.050
+    without the 3 biggest turners: even +0.029, shot +0.025
+    without the 5 biggest turners: even +0.019, shot +0.020
+    without the 10 biggest turners: even +0.033, shot +0.035
+  clear turners 82: other way with flips on 29 (clearly 7), same way 53 (clearly 17)
+    clearly the same way: [(2, np.float64(-1.77), np.float64(-0.3)), (16, np.float64(-5.13), np.float64(-0.73)), (19, np.float64(-17.04), np.float64(-0.78)), (33, np.float64(-10.41), np.float64(-0.63)), (36, np.float64(-6.06), np.float64(-0.58)), (39, np.float64(-3.3), np.float64(-0.34)), (56, np.float64(-12.27), np.float64(-1.67)), (76, np.float64(-3.92), np.float64(-0.53)), (86, np.float64(-3.26), np.float64(-0.71)), (94, np.float64(-4.85), np.float64(-0.37)), (96, np.float64(-5.79), np.float64(-0.43)), (112, np.float64(-4.94), np.float64(-0.59)), (114, np.float64(-4.9), np.float64(-0.41)), (115, np.float64(-2.66), np.float64(-0.33)), (116, np.float64(-2.68), np.float64(-0.46)), (139, np.float64(-7.01), np.float64(-0.42)), (141, np.float64(-7.88), np.float64(-0.97))]
+  off the line (at the middle fraction +0.055) by over 5 errors: 9; biggest: [(61, 'off -5.98 on 0.89 foretold -0.33'), (56, 'off -12.27 on -1.67 foretold -0.68'), (151, 'off -4.39 on 0.60 foretold -0.24'), (40, 'off -5.57 on 0.45 foretold -0.31'), (125, 'off -6.69 on 0.36 foretold -0.37'), (131, 'off -4.31 on 0.39 foretold -0.24'), (109, 'off -4.99 on 0.31 foretold -0.28'), (105, 'off -3.20 on 0.34 foretold -0.18'), (128, 'off -1.82 on 0.33 foretold -0.10')]
+  a turn added to all alike: +0.037 deg a pulse, slope then +0.053 | names shuffled: [0.005 0.03 ] | rank match +0.25
+    copy 0: even +0.045 shot +0.052 middle +0.039
+    copy 1: even +0.048 shot +0.048 middle +0.053
+    zero point of X shifted by the no-pulse reading (middle size 0.016): even +0.045 shot +0.048 middle +0.055
+    by count, middle fraction of the fitted no-flip turn: [(2, 0.01), (4, 0.055), (8, 0.062), (16, 0.059)]
+  FORETELL 16 FROM 2,4,8, miss in degrees, middle and root mean square:
+    every seat in 117: even push (nothing left): 3.64, 8.7, closer than even 0 | geometry only: 3.70, 8.8, closer than even 45 | fraction x no-flip turn, even: 2.94, 8.8, closer than even 66 | same, shot: 3.09, 8.8, closer than even 66 | same, middle: 3.11, 8.7, closer than even 66 | own flips-on turn: 2.89, 9.8, closer than even 67
+    clear turners 74: even push (nothing left): 4.41, 10.4, closer than even 0 | geometry only: 4.32, 10.5, closer than even 27 | fraction x no-flip turn, even: 3.31, 10.5, closer than even 41 | same, shot: 3.55, 10.5, closer than even 41 | same, middle: 3.72, 10.4, closer than even 41 | own flips-on turn: 2.78, 10.2, closer than even 53
+  PLANTS, 300 each, this processor's own turns, signals and shot error:
+    even push, 0: even -0.000 [-0.006,+0.005] | shot +0.000 [-0.005,+0.005] | middle -0.001 [-0.010,+0.008]
+    left -0.10: even -0.100 [-0.106,-0.094] | shot -0.100 [-0.105,-0.095] | middle -0.099 [-0.108,-0.091]
+    left -0.30: even -0.300 [-0.308,-0.293] | shot -0.300 [-0.305,-0.295] | middle -0.300 [-0.309,-0.291]
+    left +0.10: even +0.100 [+0.094,+0.106] | shot +0.100 [+0.095,+0.105] | middle +0.100 [+0.090,+0.109]
+
+##### kingston: window 545, quarters 132/265/132, flip 8 (units of 4 ns). An even push would leave -0.002 | turn known without a rival (gap 9): off 116, on 116 of 117
+  turn a pulse, size, middle: flips off 3.39, on 0.42 | over 5 errors: off 110, on 59 | chi-square a neighbor (3 free), middle: off 2.5, on 2.4
+  every seat in 117: left with flips on, even -0.239 [-0.43  -0.107] | shot -0.140 [-0.147 -0.125] | middle -0.144 [-0.151 -0.137]
+  set-aside out 114: left with flips on, even -0.240 [-0.431 -0.108] | shot -0.140 [-0.147 -0.123] | middle -0.144 [-0.151 -0.137]
+    without the 1 biggest turners: even -0.283, shot -0.137
+    without the 3 biggest turners: even -0.137, shot -0.140
+    without the 5 biggest turners: even -0.135, shot -0.137
+    without the 10 biggest turners: even -0.138, shot -0.137
+  clear turners 109: other way with flips on 106 (clearly 78), same way 3 (clearly 0)
+    clearly the same way: []
+  off the line (at the middle fraction -0.144) by over 5 errors: 7; biggest: [(146, 'off 71.49 on -48.14 foretold -10.26'), (121, 'off -44.35 on 1.45 foretold 6.37'), (131, 'off -24.04 on 0.36 foretold 3.45'), (58, 'off -18.74 on 0.62 foretold 2.69'), (78, 'off -9.41 on 0.27 foretold 1.35'), (55, 'off -20.92 on 3.47 foretold 3.00'), (80, 'off -14.69 on 2.47 foretold 2.11')]
+  a turn added to all alike: -1.284 deg a pulse, slope then -0.278 | names shuffled: [-0.043  0.037] | rank match -0.92
+    copy 0: even -0.103 shot -0.140 middle -0.142
+    copy 1: even -0.251 shot -0.140 middle -0.147
+    zero point of X shifted by the no-pulse reading (middle size 0.012): even -0.194 shot -0.087 middle -0.144
+    by count, middle fraction of the fitted no-flip turn: [(2, -0.141), (4, -0.147), (8, -0.143), (16, -0.146)]
+  FORETELL 16 FROM 2,4,8, miss in degrees, middle and root mean square:
+    every seat in 117: even push (nothing left): 7.35, 27.8, closer than even 0 | geometry only: 7.29, 27.7, closer than even 106 | fraction x no-flip turn, even: 5.80, 29.4, closer than even 76 | same, shot: 2.22, 16.3, closer than even 91 | same, middle: 2.16, 15.9, closer than even 91 | own flips-on turn: 2.01, 9.5, closer than even 95
+    clear turners 106: even push (nothing left): 8.59, 29.2, closer than even 0 | geometry only: 8.44, 29.1, closer than even 101 | fraction x no-flip turn, even: 6.99, 30.9, closer than even 72 | same, shot: 2.42, 17.1, closer than even 86 | same, middle: 2.46, 16.7, closer than even 86 | own flips-on turn: 1.99, 9.8, closer than even 91
+  PLANTS, 300 each, this processor's own turns, signals and shot error:
+    even push, 0: even -0.002 [-0.259,+0.245] | shot +0.000 [-0.002,+0.002] | middle -0.000 [-0.003,+0.003]
+    left -0.10: even -0.094 [-0.291,+0.159] | shot -0.100 [-0.100,-0.097] | middle -0.100 [-0.103,-0.097]
+    left -0.30: even -0.292 [-0.438,-0.016] | shot -0.300 [-0.302,-0.297] | middle -0.300 [-0.303,-0.297]
+    left +0.10: even +0.093 [-0.159,+0.308] | shot +0.100 [+0.100,+0.103] | middle +0.100 [+0.098,+0.103]
+
+##### marrakesh: window 671, quarters 163/327/163, flip 9 (units of 4 ns). An even push would leave -0.001 | turn known without a rival (gap 9): off 116, on 116 of 117
+  turn a pulse, size, middle: flips off 2.64, on 0.22 | over 5 errors: off 97, on 25 | chi-square a neighbor (3 free), middle: off 2.4, on 2.7
+  every seat in 117: left with flips on, even +0.021 [-0.018  0.074] | shot +0.050 [0.038 0.08 ] | middle +0.067 [0.049 0.074]
+  set-aside out 110: left with flips on, even +0.020 [-0.02   0.073] | shot +0.050 [0.035 0.08 ] | middle +0.067 [0.053 0.074]
+    without the 1 biggest turners: even +0.054, shot +0.050
+    without the 3 biggest turners: even +0.074, shot +0.075
+    without the 5 biggest turners: even +0.065, shot +0.068
+    without the 10 biggest turners: even +0.071, shot +0.078
+  clear turners 96: other way with flips on 15 (clearly 1), same way 81 (clearly 37)
+    clearly the same way: [(5, np.float64(-70.72), np.float64(-1.94)), (9, np.float64(-18.48), np.float64(-1.08)), (12, np.float64(-12.79), np.float64(-1.09)), (13, np.float64(-8.07), np.float64(-0.61)), (16, np.float64(-8.4), np.float64(-1.08)), (20, np.float64(-6.15), np.float64(-0.53)), (23, np.float64(-11.68), np.float64(-1.27)), (27, np.float64(-22.91), np.float64(-0.88)), (33, np.float64(-16.14), np.float64(-1.22)), (40, np.float64(-20.62), np.float64(-1.34)), (41, np.float64(-7.86), np.float64(-0.51)), (43, np.float64(-4.71), np.float64(-0.33)), (45, np.float64(-24.92), np.float64(-1.55)), (61, np.float64(-17.1), np.float64(-1.69)), (76, np.float64(-8.83), np.float64(-0.76)), (87, np.float64(-18.07), np.float64(-1.05)), (91, np.float64(-12.85), np.float64(-0.5)), (93, np.float64(-2.98), np.float64(-0.27)), (95, np.float64(-2.25), np.float64(-0.34)), (106, np.float64(-14.13), np.float64(-1.71)), (109, np.float64(-8.98), np.float64(-0.43)), (112, np.float64(-7.57), np.float64(-0.8)), (113, np.float64(-1.92), np.float64(-3.18)), (114, np.float64(-9.42), np.float64(-1.23)), (115, np.float64(-12.43), np.float64(-1.11)), (116, np.float64(-1.88), np.float64(-0.4)), (121, np.float64(-42.65), np.float64(-3.88)), (125, np.float64(-7.55), np.float64(-0.43)), (128, np.float64(-5.76), np.float64(-0.39)), (131, np.float64(-52.53), np.float64(-2.23)), (132, np.float64(-1.36), np.float64(-0.31)), (133, np.float64(-29.13), np.float64(-2.75)), (139, np.float64(-5.1), np.float64(-0.4)), (141, np.float64(-8.65), np.float64(-0.64)), (143, np.float64(-12.69), np.float64(-0.9)), (147, np.float64(-3.8), np.float64(-0.4)), (151, np.float64(-15.17), np.float64(-0.52))]
+  off the line (at the middle fraction +0.067) by over 5 errors: 11; biggest: [(113, 'off -1.92 on -3.18 foretold -0.13'), (5, 'off -70.72 on -1.94 foretold -4.74'), (131, 'off -52.53 on -2.23 foretold -3.52'), (121, 'off -42.65 on -3.88 foretold -2.86'), (133, 'off -29.13 on -2.75 foretold -1.95'), (106, 'off -14.13 on -1.71 foretold -0.95'), (101, 'off -3.55 on 0.48 foretold -0.24'), (27, 'off -22.91 on -0.88 foretold -1.53'), (114, 'off -9.42 on -1.23 foretold -0.63'), (80, 'off -5.31 on 0.25 foretold -0.36'), (61, 'off -17.10 on -1.69 foretold -1.15')]
+  a turn added to all alike: -0.369 deg a pulse, slope then +0.010 | names shuffled: [0.002 0.023] | rank match +0.68
+    copy 0: even -0.087 shot +0.050 middle +0.064
+    copy 1: even +0.342 shot +0.052 middle +0.068
+    zero point of X shifted by the no-pulse reading (middle size 0.014): even +0.024 shot +0.050 middle +0.065
+    by count, middle fraction of the fitted no-flip turn: [(2, 0.051), (4, 0.047), (8, 0.055), (16, 0.079)]
+  FORETELL 16 FROM 2,4,8, miss in degrees, middle and root mean square:
+    every seat in 117: even push (nothing left): 4.70, 17.0, closer than even 0 | geometry only: 4.71, 17.1, closer than even 28 | fraction x no-flip turn, even: 3.04, 18.0, closer than even 84 | same, shot: 2.97, 18.2, closer than even 84 | same, middle: 2.98, 18.4, closer than even 84 | own flips-on turn: 3.20, 15.9, closer than even 79
+    clear turners 89: even push (nothing left): 6.08, 19.4, closer than even 0 | geometry only: 6.17, 19.5, closer than even 17 | fraction x no-flip turn, even: 3.26, 20.4, closer than even 68 | same, shot: 3.13, 20.7, closer than even 68 | same, middle: 3.06, 20.9, closer than even 68 | own flips-on turn: 3.38, 17.9, closer than even 67
+  PLANTS, 300 each, this processor's own turns, signals and shot error:
+    even push, 0: even -0.001 [-0.309,+0.313] | shot +0.000 [-0.002,+0.002] | middle +0.000 [-0.004,+0.004]
+    left -0.10: even -0.097 [-0.342,+0.226] | shot -0.100 [-0.103,-0.097] | middle -0.100 [-0.104,-0.096]
+    left -0.30: even -0.295 [-0.467,+0.025] | shot -0.300 [-0.302,-0.297] | middle -0.300 [-0.304,-0.295]
+    left +0.10: even +0.099 [-0.217,+0.357] | shot +0.100 [+0.098,+0.103] | middle +0.100 [+0.096,+0.104]

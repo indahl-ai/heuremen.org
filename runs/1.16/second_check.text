@@ -1,0 +1,3 @@
+SECOND CHECK, blind. 07e2cbef  HOLDS
+Script rerun: ~/work/check_f/last_ride/rerun2/07e2cbef.txt. Own error on the nearest 22: own3.py, own3_out.txt. Held one level up, 4 us: 0.882 [0.813, 0.938]; 6 us: 0.921 [0.778, 1.010] by my way of adding rounds, 0.899 by the script. Held at the first level, 4 us: 1.012 [0.980, 1.085].
+Each is against the same wait with the seven at rest, so waiting is taken out. FOLLOWS. Bootstraps after the data.

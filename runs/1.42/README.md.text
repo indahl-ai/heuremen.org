@@ -1,0 +1,21 @@
+Run files for finding 1.42: A second run on Rigetti Cepheus showed a small average loss after six pulses and none we could see after four or eight.
+
+Source: Our data, Rigetti Cepheus, 22 December 2026; direction of the loss called in advance, and it came in smaller than we called. Run files.
+
+Scripts
+- like8.py
+- cepheus22.py
+
+What they printed
+- rerun.text
+- FLOOR_8B.text
+- RESULT.text
+- cepheus22_out.text
+
+Numbers on the page that these files do not print as such: 1.046, 60, 4.4. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: F, p0_floor, tone8.
+
+The finding: https://heuremen.org/findings.html#f-dcb0a3ab
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

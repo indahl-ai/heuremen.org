@@ -1,0 +1,23 @@
+Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light at a steady rate.
+
+Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. Run files.
+
+Scripts
+- ah35.py
+- their_slope.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- their_slope_out.text
+- second_check.text
+- ah35_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+The finding: https://heuremen.org/findings.html#f-b5c60b4a
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

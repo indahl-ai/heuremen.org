@@ -1,0 +1,29 @@
+Daily runs on kingston, 31 October to 11 December 2026. Heuremen LLC. CC BY 4.0.
+
+One folder per day. In each:
+  raw_C.npz            shots from the calibration job
+  job_clock.json       measured qubits (E), neighbors (S), readout length (L_dt), job times
+  props_before_C.json  IBM's record for the processor just before the job
+
+Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
+Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
+
+The jobs came from one processor with the same 39 measured qubits as the 21 October control run.
+Some instance and usage fields were removed from job_clock.json.
+
+--------------------
+
+Daily runs on marrakesh, 31 October to 11 December 2026. Heuremen LLC. CC BY 4.0.
+
+One folder per day. In each:
+  raw_C.npz            shots from the calibration job
+  job_clock.json       measured qubits (E), neighbors (S), readout length (L_dt), job times
+  props_before_C.json  IBM's record for the processor just before the job
+
+Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
+Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
+
+The jobs came from one processor with the same 39 measured qubits as the 21 October control run.
+Some instance and usage fields were removed from job_clock.json.

@@ -1,0 +1,31 @@
+LEDGER ends of a stretch with a curve running: 178 on file = 173 used + 5 kept apart (fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing 4, the tail of a dip already counted 1)
+WHAT EACH RULE LEAVES of a curve (each night its own floor, price and memory; middle of the logs over 11 curves): its best number | the same, that number chosen on the other nights | curve by curve
+   nothing thrown at all                                0.543 | 0.543 | 0.61 0.63 0.87 0.70 0.75 0.40 0.34 0.29 0.94 0.68 0.27
+   every end alike                                      0.348 | 0.348 | 0.47 0.52 0.49 0.24 0.30 0.40 0.26 0.23 0.90 0.24 0.20
+   share for share: the stretch                         0.209 | 0.209 | 0.12 0.21 0.15 0.12 0.09 0.40 0.31 0.18 0.92 0.24 0.16
+   share for share: beats under the release beat        0.227 | 0.227 | 0.13 0.19 0.27 0.15 0.10 0.40 0.31 0.22 0.94 0.25 0.13
+   the stretch over a rest                        0     0.209 | 0.214 | 0.12 0.21 0.15 0.13 0.09 0.40 0.31 0.18 0.92 0.24 0.16
+   yes and no: the stretch                        0.4   0.199 | 0.199 | 0.11 0.25 0.15 0.12 0.10 0.40 0.32 0.14 0.94 0.21 0.12
+   yes and no: lowest beat                        5     0.215 | 0.215 | 0.14 0.25 0.15 0.12 0.08 0.40 0.32 0.18 0.94 0.21 0.23
+   yes and no: lowest over the release beat       0.65  0.214 | 0.218 | 0.14 0.25 0.15 0.12 0.08 0.40 0.32 0.17 0.94 0.21 0.23
+   yes and no: seconds it lasted                  300   0.263 | 0.285 | 0.13 0.32 0.64 0.30 0.10 0.40 0.32 0.18 0.94 0.21 0.12
+   yes and no with a lean, power .25              0.4   0.197 | 0.201 | 0.10 0.24 0.15 0.11 0.09 0.40 0.32 0.15 0.94 0.20 0.13
+   yes and no with a lean, power .5               0.4   0.198 | 0.201 | 0.10 0.24 0.15 0.11 0.09 0.40 0.32 0.15 0.94 0.20 0.15
+   curves: 2.2 micron 14 Aug 1997, 2.2 micron 15 Aug 1997, 2.2 micron 27 Jul 2002, 2.2 micron 28 Jul 2002, 2.2 micron 9 Sep 1997, 2.2 micron 10 Jul 1998, 2 cm 25 Oct 1996, 2 cm 7 Sep 1997, 2 cm 15 Sep 1997, 2 cm 14 Jun 1999, 3.6 cm 9 Sep 1997
+
+THE GATE AND THE LEAN: gate on the stretch down, power of the stretch past it across (0 = yes and no, 1 = share for share)
+   gate  0      0.25   0.5    0.75   1      1.5   
+   none  0.348  0.262  0.222  0.208  0.209  0.216 
+   0.1   0.283  0.254  0.230  0.215  0.214  0.217 
+   0.2   0.275  0.244  0.222  0.211  0.211  0.216 
+   0.3   0.237  0.223  0.214  0.208  0.207  0.215 
+   0.35  0.212  0.205  0.204  0.204  0.206  0.215 
+   0.4   0.199  0.197  0.198  0.201  0.204  0.214 
+   0.45  0.205  0.201  0.200  0.202  0.205  0.214 
+   0.5   0.213  0.208  0.206  0.206  0.208  0.216 
+   0.6   0.213  0.208  0.206  0.206  0.208  0.216 
+   0.7   0.215  0.212  0.210  0.210  0.210  0.217 
+   0.8   0.220  0.216  0.214  0.212  0.213  0.219 
+
+looked at: 165
+RECEIPT grs1915_shot_gate.py forms sha256 ca3e3a4839707638 | with the 25 scripts it pulls in 573ed3ae3f28b000 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0) | exit 0, 2026-12-23 08:03

@@ -1,0 +1,7 @@
+Checking the authors' math for finding 8.12. arXiv 1211.1600 prints radio against X-ray for GX 339-4 as a power of 0.62 +- 0.01 (90%). Same 84 rows of their table, their printed errors. Defined after the data.
+A straight line in the logs, distance to the line in both directions, extra scatter added until the misfit is 1 a degree. Then the range two ways: from rows alone, and with whole outbursts redrawn, because rows of one outburst sit on the same side of the line. Two seeds.
+84 rows, 9 outbursts: radio goes as X-ray to the 0.587, extra scatter 0.104 in the log; printed errors alone, no extra scatter: 0.620
+90% range counting every row by itself, scatter included: 0.561 to 0.614
+seed 1: 90% range, rows redrawn 0.558 to 0.618; whole outbursts redrawn 0.535 to 0.620 (95%: 0.524 to 0.626)
+seed 2: 90% range, rows redrawn 0.557 to 0.617; whole outbursts redrawn 0.538 to 0.616 (95%: 0.527 to 0.622)
+BY NAME, own slope where there are 5 rows and half a decade: 1998/99 0.58 (9) | 2002/03 0.49 (5) | 2004/05 0.52 (16) | 2006/07 0.63 (13) | 2008 0.46 (7) | 2010/11 0.57 (29)

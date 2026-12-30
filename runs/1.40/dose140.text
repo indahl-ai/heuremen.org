@@ -1,0 +1,66 @@
+## control_run everyone
+ibm_fez 117
+   loss with  1 read out: -0.0001 [-0.0060, +0.0035] CONSISTENT
+   loss with 10 read out: +0.0085 [+0.0041, +0.0124] ABOVE
+   loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
+   loss(39) - loss(1): +0.0099 [+0.0031, +0.0171] ABOVE -> extra time per step EXCLUDED
+ibm_kingston 117
+   loss with  1 read out: +0.0002 [-0.0045, +0.0070] CONSISTENT
+   loss with 10 read out: -0.0002 [-0.0039, +0.0067] CONSISTENT
+   loss with 39 read out: +0.0067 [-0.0015, +0.0144] CONSISTENT
+   loss(39) - loss(1): +0.0092 [-0.0003, +0.0239] CONSISTENT -> cannot tell
+ibm_marrakesh 117
+   loss with  1 read out: +0.0001 [-0.0075, +0.0087] CONSISTENT
+   loss with 10 read out: +0.0026 [-0.0051, +0.0062] CONSISTENT
+   loss with 39 read out: +0.0164 [+0.0089, +0.0236] ABOVE
+   loss(39) - loss(1): +0.0124 [+0.0015, +0.0236] ABOVE -> extra time per step EXCLUDED
+## control_run left out
+ibm_fez 114
+   loss with  1 read out: +0.0007 [-0.0070, +0.0035] CONSISTENT
+   loss with 10 read out: +0.0085 [+0.0040, +0.0125] ABOVE
+   loss with 39 read out: +0.0061 [+0.0010, +0.0133] ABOVE
+   loss(39) - loss(1): +0.0092 [+0.0023, +0.0178] ABOVE -> extra time per step EXCLUDED
+ibm_kingston 114
+   loss with  1 read out: -0.0012 [-0.0047, +0.0065] CONSISTENT
+   loss with 10 read out: -0.0002 [-0.0039, +0.0062] CONSISTENT
+   loss with 39 read out: +0.0063 [-0.0025, +0.0135] CONSISTENT
+   loss(39) - loss(1): +0.0077 [-0.0014, +0.0225] CONSISTENT -> cannot tell
+ibm_marrakesh 110
+   loss with  1 read out: -0.0022 [-0.0084, +0.0083] CONSISTENT
+   loss with 10 read out: +0.0034 [-0.0048, +0.0076] CONSISTENT
+   loss with 39 read out: +0.0144 [+0.0085, +0.0224] ABOVE
+   loss(39) - loss(1): +0.0111 [+0.0003, +0.0214] ABOVE -> extra time per step EXCLUDED
+## control_run four left out
+ibm_fez 117
+   loss with  1 read out: -0.0001 [-0.0060, +0.0035] CONSISTENT
+   loss with 10 read out: +0.0085 [+0.0041, +0.0124] ABOVE
+   loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
+   loss(39) - loss(1): +0.0099 [+0.0031, +0.0171] ABOVE -> extra time per step EXCLUDED
+ibm_kingston 117
+   loss with  1 read out: +0.0002 [-0.0045, +0.0070] CONSISTENT
+   loss with 10 read out: -0.0002 [-0.0039, +0.0067] CONSISTENT
+   loss with 39 read out: +0.0067 [-0.0015, +0.0144] CONSISTENT
+   loss(39) - loss(1): +0.0092 [-0.0003, +0.0239] CONSISTENT -> cannot tell
+ibm_marrakesh 115
+   loss with  1 read out: +0.0001 [-0.0075, +0.0088] CONSISTENT
+   loss with 10 read out: +0.0031 [-0.0051, +0.0068] CONSISTENT
+   loss with 39 read out: +0.0152 [+0.0081, +0.0236] ABOVE
+   loss(39) - loss(1): +0.0115 [+0.0002, +0.0214] ABOVE -> extra time per step EXCLUDED
+## dose_repeat everyone
+ibm_fez 117
+   loss with  1 read out: -0.0044 [-0.0121, +0.0003] CONSISTENT
+   loss with 10 read out: +0.0041 [+0.0001, +0.0112] ABOVE
+   loss with 39 read out: +0.0098 [+0.0019, +0.0168] ABOVE
+   loss(39) - loss(1): +0.0137 [+0.0052, +0.0221] ABOVE -> extra time per step EXCLUDED
+## dose_repeat left out
+ibm_fez 114
+   loss with  1 read out: -0.0044 [-0.0121, +0.0008] CONSISTENT
+   loss with 10 read out: +0.0033 [+0.0001, +0.0094] ABOVE
+   loss with 39 read out: +0.0105 [+0.0019, +0.0179] ABOVE
+   loss(39) - loss(1): +0.0133 [+0.0042, +0.0221] ABOVE -> extra time per step EXCLUDED
+## dose_repeat four left out
+ibm_fez 117
+   loss with  1 read out: -0.0044 [-0.0121, +0.0003] CONSISTENT
+   loss with 10 read out: +0.0041 [+0.0001, +0.0112] ABOVE
+   loss with 39 read out: +0.0098 [+0.0019, +0.0168] ABOVE
+   loss(39) - loss(1): +0.0137 [+0.0052, +0.0221] ABOVE -> extra time per step EXCLUDED

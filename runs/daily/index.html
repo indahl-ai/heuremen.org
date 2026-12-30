@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily runs on kingston and marrakesh</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Daily runs on kingston and marrakesh</h1><pre>Daily runs on kingston, 31 October to 11 December 2026. Heuremen LLC. CC BY 4.0.
+
+One folder per day. In each:
+  raw_C.npz            shots from the calibration job
+  job_clock.json       measured qubits (E), neighbors (S), readout length (L_dt), job times
+  props_before_C.json  IBM&#x27;s record for the processor just before the job
+
+Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
+Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
+
+The jobs came from one processor with the same 39 measured qubits as the 21 October control run.
+Some instance and usage fields were removed from job_clock.json.
+
+--------------------
+
+Daily runs on marrakesh, 31 October to 11 December 2026. Heuremen LLC. CC BY 4.0.
+
+One folder per day. In each:
+  raw_C.npz            shots from the calibration job
+  job_clock.json       measured qubits (E), neighbors (S), readout length (L_dt), job times
+  props_before_C.json  IBM&#x27;s record for the processor just before the job
+
+Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
+Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
+
+The jobs came from one processor with the same 39 measured qubits as the 21 October control run.
+Some instance and usage fields were removed from job_clock.json.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="heuremen_daily_kingston.zip">heuremen_daily_kingston.zip</a></li><li><a href="heuremen_daily_marrakesh.zip">heuremen_daily_marrakesh.zip</a></li></ul></body></html>

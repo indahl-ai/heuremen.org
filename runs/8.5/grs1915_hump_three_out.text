@@ -1,0 +1,72 @@
+LEDGER stretches: 10010 on file = 9990 used + 20 kept apart (no whole 32 s in it: named by its light alone, never slow 20)
+THE SILENT STRETCHES ARE THREE KINDS. Light in 1e-12 J a square meter a second, background off, one vote a day
+   SOFT 2749 stretches, 1110899 s (68 of 100 of the silent seconds), 362 days | hard share 12 of 100 | light soft 7.7, middle 9.5, hard 2.2 | after a tick 355, after another stretch 1032, nothing in 30 s before 1362
+   HARD  483 stretches,  244733 s (15 of 100 of the silent seconds), 142 days | hard share 19 of 100 | light soft 7.8, middle 8.9, hard 4.2 | after a tick 29, after another stretch 254, nothing in 30 s before 200
+   SLOW  133 stretches,  261912 s (16 of 100 of the silent seconds),  55 days | hard share 37 of 100 | light soft 3.2, middle 6.1, hard 5.5 | after a tick 0, after another stretch 1, nothing in 30 s before 132
+   UNREAD 22 stretches, 7667 s, 13 days: holes in the light left the first tracker no whole 4 s on a quarter or more of their seconds, and it counted those as seconds without a beat. On the seconds it could read, the beat stands on 60 of 100 or more in 7 of them:
+      53159 90024-02-03-00   @  307   88 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at  1.50 | hard share  9 | this reader no whole 32 s
+      53159 90024-02-03-00   @  634   53 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at  1.50 | hard share  9 | this reader no whole 32 s
+      53188 90024-02-08-00   @   69   63 s | readable  22 of 100 of its seconds, beat on 100 of 100 of those, tracked at  6.88 | hard share 18 | this reader 2.62 a second, 4.7 in 100, gain 17
+      53188 90024-02-08-00   @  206   58 s | readable  27 of 100 of its seconds, beat on  91 of 100 of those, tracked at  6.73 | hard share 19 | this reader 0.96 a second, 2.2 in 100, gain 16
+      53188 90024-02-08-00   @  595   55 s | readable  26 of 100 of its seconds, beat on  91 of 100 of those, tracked at  7.21 | hard share 18 | this reader 3.37 a second, 4.6 in 100, gain 11
+      53361 90024-02-17-00   @   32  962 s | readable   1 of 100 of its seconds, beat on   0 of 100 of those, tracked at  9.90 | hard share  7 | this reader no whole 32 s
+      53400 90024-02-19-00   @  150   61 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at 11.25 | hard share 10 | this reader no whole 32 s
+      53400 90024-02-19-00   @  217  244 s | readable  73 of 100 of its seconds, beat on  47 of 100 of those, tracked at  6.83 | hard share  9 | this reader 0.43 a second, 3.2 in 100, gain 62
+      53400 90024-02-19-00   @  874  271 s | readable  39 of 100 of its seconds, beat on  57 of 100 of those, tracked at  7.90 | hard share 11 | this reader 0.58 a second, 3.8 in 100, gain 6
+      53479 90024-02-25-00   @    0  538 s | readable   1 of 100 of its seconds, beat on   0 of 100 of those, tracked at  1.83 | hard share 26 | this reader no whole 32 s
+      53494 90024-02-26-00   @  825   57 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at  8.16 | hard share 13 | this reader no whole 32 s
+      53508 90024-02-27-00   @  138  736 s | readable   6 of 100 of its seconds, beat on  41 of 100 of those, tracked at  8.74 | hard share  6 | this reader 1.24 a second, 1.7 in 100, gain 12
+      53531 90024-02-29-00   @    0  504 s | readable  48 of 100 of its seconds, beat on  49 of 100 of those, tracked at  7.37 | hard share 10 | this reader 3.37 a second, 2.5 in 100, gain 17
+      53634 90024-02-36-00   @   73  171 s | readable  40 of 100 of its seconds, beat on  49 of 100 of those, tracked at  8.71 | hard share 10 | this reader 2.04 a second, 2.9 in 100, gain 10
+      53634 90024-02-36-00   @  595  177 s | readable  51 of 100 of its seconds, beat on  46 of 100 of those, tracked at  8.43 | hard share  9 | this reader 2.62 a second, 2.6 in 100, gain 15
+      53696 90024-02-40-00   @   24  920 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at  2.51 | hard share  5 | this reader 4.32 a second, 1.3 in 100, gain 5
+      53696 90024-02-40-00   @  948  166 s | readable   2 of 100 of its seconds, beat on   0 of 100 of those, tracked at  9.51 | hard share  4 | this reader no whole 32 s
+      53725 90024-02-41-01   @    0  916 s | readable  49 of 100 of its seconds, beat on  98 of 100 of those, tracked at  2.97 | hard share 22 | this reader 3.20 a second, 11.1 in 100, gain 1069
+      53753 90024-02-43-00   @  670  276 s | readable   0 of 100 of its seconds, beat on   0 of 100 of those, tracked at  1.50 | hard share 21 | this reader no whole 32 s
+      54229 91701-01-56-00   @    0  617 s | readable  54 of 100 of its seconds, beat on  96 of 100 of those, tracked at  2.27 | hard share 42 | this reader 2.37 a second, 17.3 in 100, gain 193
+      54229 91701-01-56-00   @  687  225 s | readable   9 of 100 of its seconds, beat on  94 of 100 of those, tracked at  2.19 | hard share 38 | this reader no whole 32 s
+      54229 91701-01-56-00   @ 2771  509 s | readable  23 of 100 of its seconds, beat on  94 of 100 of those, tracked at  2.27 | hard share 32 | this reader no whole 32 s
+   standing stretches with as many holes: 1
+
+THE SLOW ONES: 0.96 a second on the middle day (half between 0.79 and 1.12, all between 0.37 and 2.37), swinging 10.3 in 100 of all the light (half between 9.4 and 10.8); 125 of 133 last 10 minutes or more. My first tracker read 1.50 to 8.92 there, 40 of them on its floor of 1.5
+   what the same reader finds elsewhere, swing of the strongest hump from a quarter to 6 a second: SOFT 1.6 in 100, HARD 2.6, standing beats under 5.5 a second 8.1
+
+THE OLD FLOOR: stretches whose tracked beat sits on 1.5 a second, where that tracker starts, and what this reader finds there
+   silent    43 of 3387 sit there, 0 of them deep dips that fired; 40 hold a beat under 1.5 a second (middle 0.83). 101 more hold one that slow while the tracker followed something else
+   standing  79 of 6623 sit there, 9 of them deep dips that fired; 36 hold a beat under 1.5 a second (middle 1.37). 5 more hold one that slow while the tracker followed something else
+
+F534 AGAIN WITH THE KINDS APART, on its own fair count (silence_check.py): a jump with more than 80 s of view after it; of those whose light goes quiet within 30 s, how many are silent. Pooled, then one vote a day [days drawn again, not proven]
+   after a deep dip that fired: 632 jumps on 210 days, light quiet after 521: soft 352, hard 29, slow 0, the beat stands 140
+      silent 381 of 521, 73 in 100; a vote a day 66 [59, 72] | the soft ones alone 352 of 521, 68 in 100; a vote a day 59 [52, 66] | silent of ALL the jumps 381 of 632, 60 in 100; a vote a day 52 [45, 58]
+   after a stretch that never sank: 684 jumps on 171 days, light quiet after 596: soft 73, hard 11, slow 0, the beat stands 512
+      silent 84 of 596, 14 in 100; a vote a day 25 [18, 33] | the soft ones alone 73 of 596, 12 in 100; a vote a day 23 [17, 30] | silent of ALL the jumps 84 of 684, 12 in 100; a vote a day 17 [12, 22]
+   THE SAME JUMPS BY THE DAY'S OWN LINE (sunk = its lowest beat under x0.69 of the day's release beat, grs1915_split.py age), not by the fixed 5.5 a second that F522 to F534 use:
+      sunk                                                    546 jumps on 177 days: silent 391 of 433, 90 in 100; a vote a day 83 [77, 89]
+      not sunk                                                710 jumps on 168 days: silent 74 of 634, 12 in 100; a vote a day 25 [18, 32]
+         filed as deep, but not sunk by its day's beat         91 jumps on  18 days: silent 25 of 87, 29 in 100; a vote a day 44 [19, 69]
+         filed as never sank, but sunk by its day's beat       65 jumps on  31 days: silent 35 of 49, 71 in 100; a vote a day 66 [48, 83]
+      THE SLOW DAYS, releasing under 3.5 a second, apart       60 jumps on  40 days: silent 0 of 50, 0 in 100; a vote a day 0 [0, 0]
+      (the slow days are a kind of their own, second check, age_check.py: the whole day beats slowly, the jump is about as bright as elsewhere, and none of them ever turns the light over)
+   stepping over breaks of up to a minute in the view (F534 stopped at them): after a deep dip silent 386 of 534 (637 jumps), after a stretch that never sank 84 of 603 (686 jumps)
+   how long the silence after a deep dip lasts, against its lowest beat (power, a silence cut by the view counted as at least that long): day to day (chance) | inside a day (chance)
+      all of them                  384 silences on 115 days: -0.77 (0.0000) | -0.46 (0.0000)
+      the slow ones out            384 silences on 115 days: -0.77 (0.0000) | -0.46 (0.0000)
+      only the soft ones           355 silences on 108 days: -0.81 (0.0000) | -0.52 (0.0000)
+      sunk by the day's own line   358 silences on 114 days: -0.88 (0.0000) | -0.18 (0.1173)
+      not sunk by it                26 silences on   7 days: -0.58 (0.0388) | -1.70 (0.0041)
+   WHAT SHAPE, INSIDE A DAY? 2 x log likelihood gained over no rule, the same silences, days and views (the line at x0.69 is the light's own, from grs1915_split.py, not fitted here):
+      one slope on the lowest beat                    +21.9, power -0.46
+      a step at the day's line                        +23.7, power -0.38
+      a ramp over the day's line, flat under it       +41.2, power -3.81
+      the seconds of the dip before                    +2.5, power +0.07
+      the slope and the ramp together                 +45.2, power -0.21 and -3.18
+      held inside one pointing       (80 hold two or more): slope +18.9, power -0.45 | ramp +41.9, power -3.92 | seconds of the dip +4.3, power +0.11
+      held inside one unbroken view  (97 hold two or more): slope +4.7, power -0.34 | ramp +26.8, power -6.15 | seconds of the dip +3.3, power +0.14
+      the 26 that stopped short of the line sit on 7 days: 50627 (6 of 9; 100 s against 121), 50628 (2 of 13; 192 s against 153), 50639 (1 of 9; 211 s against 186), 50675 (1 of 2; 150 s against 376), 50799 (1 of 2; 76 s against 383), 51284 (11 of 22; 97 s against 153), 52171 (all 4; 91 s). With each of those days left out in turn the ramp still leads the slope by 9.8 to 21.9
+      planted, 60 worlds each on the same dips, days and views; the hole: the ramp leads by 19.3
+         one slope, power -0.46                     the ramp leads by -16.4 (-37.1 to +0.6), as far as in the hole in 0 of 100; slope read -0.46, ramp read -1.24
+         flat under the line, power -3.81 over it   the ramp leads by +34.3 (+12.4 to +50.7), as far as in the hole in 90 of 100; slope read -0.28, ramp read -3.90
+         no rule inside a day                       the ramp leads by -0.1 (-4.7 to +2.5), as far as in the hole in 0 of 100; slope read -0.01, ramp read +0.03
+
+things looked at: 64
+RECEIPT grs1915_hump.py three sha256 965cde34e3da73d4 | with the 24 scripts it pulls in 9288c074ee3af044 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0), the 8 s pieces (8835a9ebaf8be569) | exit 0, 2026-12-23 07:53

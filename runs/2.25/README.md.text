@@ -1,0 +1,22 @@
+Run files for finding 2.25: Coherence that looks lost can be read back from the neighbor.
+
+Source: Our data, IBM fez and phoenix, 22 October 2026, no pulses in the run. Run files.
+
+Scripts
+- three_home.py
+
+What they printed
+- rerun2.text
+- zz_0.text
+- zz_rerun_out.text
+- three_home_out.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: per_unit.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-1189c097
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

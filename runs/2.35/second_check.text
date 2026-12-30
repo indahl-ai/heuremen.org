@@ -1,0 +1,8 @@
+check_l, first or second check: 335b27b6
+verdict: HOLDS
+what I did: BLIND SECOND CHECK. Reran t2t1_hold.py and t2_crossjob.py, both the same as filed: 113 of 154 and 107 of 154, kingston. 22 of the 154 don't follow at all, and one misreading shared by both numbers isn't ruled out. "Changes with it" is true for most, not all.
+
+SOURCE ~/work/check_l/ride/r/t2t1_rerun.txt  7890e0b1bdc93136
+  lines 5-7: ibm_kingston: 155 qubits, 184 days, 2026-03-23 to 2026-12-02 | repeats of the last number left blank: 0 / ibm_kingston: 154 qubits | ratio steadier than its own slides: 127 | dealt pairs steadier: 18 of 154 | slope past the known tie: 113 | slope, middle 0.53, known tie alone 0.40 | wander, middle 0.235, slid 0.396 / day-to-day steps, no word: steadier 133 | past the known tie 115 | slope, middle 0.57, known tie alone 0.40
+SOURCE ~/repo/index/FINDINGS_INDEX.md  35e14c0151788bb6
+  lines 5047-5049: - WHAT IT RULES OUT: a misreading that stays inside IBM's own job as the whole story of F617. / - WHO CARRIES IT: 16 qubits by name on kingston (q122 and q25 first), 20 on fez (q12 and q3 first), 25 on marrakesh (q84 and q145 first). Luck would name about 8 a chip. Fourteen of kingston's 16 are among F617's 113, where luck would put about 12. Leaning the right way at all: 107 of 154, 100 of 154, 100 of 149. Leaning the wrong way far enough to name: 11, where luck gives about 23. / - THE SIZE: extra slope +.46 [+.18, +.90] kingston, +.26 [+.17, +.36] fez, +.91 [+.59, +1.24] marrakesh; three together +.59 [+.42, +.79]. Over 0 with any chip out and with whole days dealt.

@@ -1,0 +1,25 @@
+Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing one does not.
+
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Run files.
+
+Scripts
+- check_f_dose_coherence.py
+
+What they printed
+- rerun.text
+- dose140.text
+- held_out.text
+
+Counts with qubits left out
+- held_out.text
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-836a4776
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

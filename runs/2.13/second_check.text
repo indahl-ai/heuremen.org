@@ -1,0 +1,3 @@
+SECOND CHECK, blind. e2603dc9  FIX
+Rerun of ladder.py, analysis only: ~/work/check_f/last_ride/rerun2/e2603dc9.txt. T2(HAHN)/(2 T1) per qubit: kingston 0.382 [0.308, 0.443] n 90; marrakesh second run 0.274 [0.222, 0.315] n 89; first run 0.286 [0.219, 0.335] n 89.
+Chip medians without the flip: 102 against 142 us on kingston, 56 against 80 on marrakesh. Another fit of the same data gives 0.399 and 0.226. FOLLOWS.

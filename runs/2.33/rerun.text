@@ -1,0 +1,31 @@
+ROLES from: ibm_pittsburgh static configuration, read at fire; 39 emitters, 86 witness clocks (wired to an emitter), 31 far clocks, 176 links
+
+######## read 1: fired 12:25:58, 300 shots; middle separation/width of all bits 6.9
+
+== THE CLOCKS, how long the hand still is (1 = ticking together, 0 = smeared), middle clock:   emitter OFF     ON 20 us     ON 40 us     ON 60 us
+   witness clocks (wired to an emitter)     0.469        0.422        0.398        0.412
+   far clocks (wired to none)               0.339        0.310        0.306        0.302
+
+== THE WITNESS'S TIME: how far each clock's hand TURNED against its own reading with the emitter OFF (degrees; middle of |turn| and the spread across clocks)
+   witness clocks   ON 20:   39.9   ON 40:   65.8   ON 60:   84.2     one clock's own shot width (middle): 11.7 / 11.8 / 11.6
+   far clocks       ON 20:   20.2   ON 40:   18.7   ON 60:    9.7     one clock's own shot width (middle): 15.7 / 16.6 / 16.5
+   68 witness clocks with a readable hand (length > 0.15 with the emitter OFF). Each clock's own direction taken as +:
+      the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock):  +33.9   +28.1   +23.9 deg     quarter points: [+27 +46]  [+16 +39]  [+17 +32]
+      second / first: middle 0.78;  third / second: middle 0.65   (a stopwatch that counts ON-time evenly reads 1 and 1, less whatever of the emitter has already faded)
+      the hand's turning rate while its neighbour is ON, from the 40 us arm: middle 4.5 kHz, quarter points 3.4 5.2
+      WITNESS TIME = total turn / (its own turn per us from the first 20 us): told ON for 40 -> middle 35.6 us;  told ON for 60 -> middle 48.3 us   (ours: 40 and 60)
+
+== THE BIT'S OWN TIME: the emitter's last look, middle emitter
+   told ON for 60, neighbours CLOCKS: X-hand job 0.7942, Y-hand job 0.7824   | neighbours OFF: 0.7896   | neighbours ON: 0.7900
+   bit by bit: watched by clocks minus neighbours OFF: -0.0029 +- 0.0086;   neighbours ON minus neighbours OFF: +0.0040 +- 0.0136
+   parked after 20 (reads what had already gone): 0.0719 0.0576   parked after 40: 0.1287 0.1409   never ON: +0.0023 -0.0017
+   the bit's own count of the three stretches, using its neighbours-OFF fading as the yardstick: left after 60 = 0.7896; lost by 20 = 0.0719, by 40 = 0.1287; plain fading from the yardstick alone says 0.0757 and 0.1457 (a ruler row)
+
+== THE NEIGHBOURS THEMSELVES when they were not clocks: N held ON for 60 (B2), middle witness 0.8019, middle far 0.7948;  N left OFF (B1): +0.0007 / -0.0055
+
+== ROWS: emitters whose clocks did not turn, clocks with no hand, bits that cannot be told apart
+   witness clocks with no readable hand even with the emitter OFF: 12 of 86: [6, 31, 37, 48, 73, 81, 83, 90, 113, 121, 141, 151]
+   bits with separation/width under 3: [88, 89, 90, 91, 98, 108, 109, 110, 111, 118, 155]
+   the eight clocks that turned most (clock<-emitter: turn at 20/40/60 deg, hand length OFF->60): q105<-q117: -83/-131/+178, 0.57->0.38; q56<-q63: +169/-32/+160, 0.46->0.45; q15<-q14: -28/-3/-157, 0.29->0.14; q144<-q145: -77/-149/+152, 0.58->0.53; q8<-q7: -98/-90/-151, 0.17->0.17; q19<-q35: -51/-90/-143, 0.24->0.16; q133<-q119: -39/-104/-139, 0.24->0.25; q128<-q129: -54/-101/-137, 0.57->0.48
+read 2: NOT FIRED / NOT LANDED (a row)
+read 3: NOT FIRED / NOT LANDED (a row)

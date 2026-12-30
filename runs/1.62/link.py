@@ -1,0 +1,8 @@
+# Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+None
+import numpy as np,dark as K
+for ch,rs in {'kingston':[1191,1192,1193,1201,1202,1203],'pittsburgh':[1281,1282,1283]}.items():
+    X=[K.run(ch,r) for r in rs]; rd=set().union(*[x['rd'] for x in X]); at=lambda x,k,n,i=0:x[k][i][x['q'].index(n)]; W=[n for n in X[0]['q'] if n not in rd and min(K.dist(a).get(n,99) for a in rd)==1 and min(x['sep'][x['q'].index(n)] for x in X)>=3]; R=[]
+    for n in W:
+        d=np.array([at(x,'dark',n) for x in X]);l=np.array([at(x,'lit',n) for x in X]);o=l-d; e=max(o.std(ddof=1),np.median([np.hypot(at(x,'dark',n,1),at(x,'lit',n,1)) for x in X]))/np.sqrt(len(X)); ed=max(d.std(ddof=1),np.median([at(x,'dark',n,1) for x in X]))/np.sqrt(len(X)); R.append((n,d.mean(),ed,l.mean(),o.mean(),e,min(x['arrow'][x['q'].index(n)] for x in X)))
+    big=[r for r in R if abs(r[1])>1 and abs(r[1])>4*r[2]]; print(ch,len(W),'wired names;',len(big),'differ by over 1 deg a pulse length and 4 widths with no light:',[f'q{r[0]} dark {r[1]:+.1f} lit {r[3]:+.1f} change {r[4]:+.1f} ({r[5]:.1f}) arrow {r[6]:.2f}' for r in sorted(big,key=lambda r:-abs(r[1]))]); print('   inside 2 widths:',sum(abs(r[4])<=2*r[5] for r in big),'; the rest with a change over 4 widths:',[r[0] for r in R if r not in big and abs(r[4])>4*r[5]]); a=np.array([(r[1],r[3]) for r in big]); f=lambda I:(a[I,0]*a[I,1]).sum(-1)/(a[I,0]**2).sum(-1); print('   lit over dark',round(float(f(np.arange(len(a)))),3),[np.percentile(f(np.random.default_rng(s).integers(0,len(a),(4000,len(a)))),[2.5,97.5]).round(2).tolist() for s in(1,2)])

@@ -1,0 +1,152 @@
+
+===== kingston, one readout stated at 2.18 us, waits as built: k x 2.18 us =====
+run 1191  job db34d0s7f06c73aqtavg  statedark readouts [1, 2, 3, 4, 6, 9]  neighbors 33
+run 1192  job db34j2fr11fs7397qhf0  statedark readouts [1, 2, 3, 4, 6, 9]  neighbors 33
+run 1193  job db34ote8v0ts73c3tc10  statedark readouts [1, 2, 3, 4, 6, 9]  neighbors 33
+run 1201  job db34mpk7f06c73aqtt4g  spaced    readouts [1, 2, 4]  neighbors 33
+run 1202  job db34s947f06c73aqu8g0  spaced    readouts [1, 2, 4]  neighbors 33
+run 1203  job db351im8v0ts73c3tt70  spaced    readouts [1, 2, 4]  neighbors 33
+run 1211  job db34tss2ljfc73d5igf0  wirepaint readouts [1, 2, 4]  neighbors 33
+run 1212  job db353268v0ts73c3u08g  wirepaint readouts [1, 2, 4]  neighbors 33
+run 1213  job db3586k2ljfc73d5j3c0  wirepaint readouts [1, 2, 4]  neighbors 33
+run 1251  job db35bufr11fs7397s130  clock81   readouts [1, 2, 4]  neighbors 1
+run 1252  job db35h1vr11fs7397s7m0  clock81   readouts [1, 2, 4]  neighbors 1
+run 1253  job db35m4s2ljfc73d5jk9g  clock81   readouts [1, 2, 4]  neighbors 1
+run 1261  job db35d9k2ljfc73d5ja60  clock81b  readouts [1, 2, 4]  neighbors 35
+run 1262  job db35ifs2ljfc73d5jg4g  clock81b  readouts [1, 2, 4]  neighbors 35
+run 1263  job db35nkvr11fs7397sg00  clock81b  readouts [1, 2, 4]  neighbors 35
+run 1291  job db38li74b7jc73anem1g  carriers  readouts [1, 2, 4]  neighbors 33
+run 1292  job db3940j9kq9s73atcrag  carriers  readouts [1, 2, 4]  neighbors 33
+run 1293  job db39a8aqfgmc73d0cjsg  carriers  readouts [1, 2, 4]  neighbors 33
+neighbors: q0 q4 q7 q11 q14 q22 q25 q32 q35 q38 q42 q47 q53 q60 q63 q66 q70 q74 q82 q85 q89 q92 q97 q99 q100 q103 q117 q119 q120 q123 q135 q137 q138 q142 q145 q149 q154
+q84, q86, q144 among them: none
+wired straight to a read qubit: q22 q38 q42 q47 q66 q70 q82 q103 q117 q119 q123 q137 q138
+-- seed 7, 3000 draws over neighbors, 95%
+matched waits, stated length      37 neighbors   -0.2% [-1.6, +1.2]   lifetime waiting 197 us
+  wired to a read qubit           13 neighbors   +1.6% [-0.4, +3.8]
+  same patch as a read qubit      26 neighbors   -0.4% [-3.0, +1.5]
+  patch with no readout           37 neighbors   +0.2% [-1.5, +1.8]
+fitted line, waits to  30 us       37 neighbors   +6.0% [+1.5, +9.9]   control, plain waits against the same line  37 neighbors   +6.1% [+2.4, +9.5]
+fitted line, waits to  60 us       33 neighbors   +7.3% [+0.9, +13.0]   control, plain waits against the same line  33 neighbors   +7.7% [+2.7, +12.9]
+fitted line, waits to 240 us       33 neighbors   +8.8% [+3.5, +14.6]   control, plain waits against the same line  33 neighbors   +9.6% [+5.3, +14.8]
+-- seed 11, 3000 draws over neighbors, 95%
+matched waits, stated length      37 neighbors   -0.2% [-1.6, +1.2]   lifetime waiting 197 us
+  wired to a read qubit           13 neighbors   +1.6% [-0.3, +3.7]
+  same patch as a read qubit      26 neighbors   -0.4% [-2.9, +1.5]
+  patch with no readout           37 neighbors   +0.2% [-1.5, +1.9]
+fitted line, waits to  30 us       37 neighbors   +6.0% [+1.7, +9.9]   control, plain waits against the same line  37 neighbors   +6.1% [+2.5, +9.6]
+fitted line, waits to  60 us       33 neighbors   +7.3% [+1.1, +12.6]   control, plain waits against the same line  33 neighbors   +7.7% [+2.7, +12.7]
+fitted line, waits to 240 us       33 neighbors   +8.8% [+3.4, +14.4]   control, plain waits against the same line  33 neighbors   +9.6% [+5.0, +14.9]
+-- if one readout really lasts longer than stated (seed 7)
+2.180 us: matched  37 neighbors   -0.2% [-1.6, +1.2]   fitted to 30 us  37 neighbors   +6.0% [+1.5, +9.9]   fitted to 60 us  33 neighbors   +7.3% [+0.9, +13.0]
+2.280 us: matched  37 neighbors   -4.1% [-5.8, -2.6]   fitted to 30 us  37 neighbors   +1.8% [-2.6, +5.3]   fitted to 60 us  33 neighbors   +3.1% [-3.1, +8.5]
+-- by number of readouts, matched, seed 7: 1: +1.4% [-3.6, +6.3]; 2: +3.0% [+0.7, +5.3]; 3: +4.4% [+0.1, +8.8]; 4: -0.4% [-1.8, +1.0]; 6: -2.0% [-4.8, +0.9]; 9: -2.3% [-6.4, +1.3]
+   up to six readouts, matched:  37 neighbors   +0.4% [-0.8, +1.5] | seed 11  37 neighbors   +0.4% [-0.8, +1.5]
+-- by design, matched, seed 7: carriers -1.9% [-6.3, +2.9] n=33; clock81 +22.0% [+22.0, +22.0] n=1; clock81b +0.3% [-3.5, +3.8] n=35; spaced +0.9% [-0.7, +2.6] n=33; statedark -0.6% [-3.1, +1.8] n=33; wirepaint -1.5% [-4.2, +1.2] n=33
+
+===== pittsburgh, one readout stated at 2.18 us, waits as built: k x 2.18 us =====
+run 1031  job db32pe42ljfc73d5et60  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 36
+run 1032  job db32umk7f06c73aqr20g  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 35
+run 1033  job db333v42ljfc73d5fd7g  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 35
+run 1271  job db35q3m8v0ts73c3v070  reach     readouts [1, 2, 4]  neighbors 39
+run 1272  job db35v3m8v0ts73c3vbcg  reach     readouts [1, 2, 4]  neighbors 38
+run 1273  job db3643nr11fs7397t7og  reach     readouts [1, 2, 4]  neighbors 39
+run 1281  job db369mm8v0ts73c3vsmg  run group M   readouts [1, 2, 4]  neighbors 33
+run 1282  job db36eq42ljfc73d5l1hg  run group M   readouts [1, 2, 4]  neighbors 32
+run 1283  job db36ju39kq9s73at8ho0  run group M   readouts [1, 2, 4]  neighbors 32
+neighbors: q0 q4 q7 q11 q14 q22 q25 q32 q35 q38 q42 q47 q53 q60 q63 q66 q70 q74 q82 q85 q89 q92 q97 q99 q100 q103 q111 q117 q119 q120 q123 q129 q135 q137 q138 q142 q145 q149 q154
+q84, q86, q144 among them: none
+wired straight to a read qubit: q22 q25 q38 q42 q66 q70 q103 q119 q123 q138
+-- seed 7, 3000 draws over neighbors, 95%
+matched waits, stated length      39 neighbors   +0.7% [-1.2, +2.7]   lifetime waiting 241 us
+  wired to a read qubit           10 neighbors   +1.3% [-3.2, +6.5]
+  same patch as a read qubit      28 neighbors   -2.1% [-5.5, +0.8]
+  patch with no readout           39 neighbors   +1.3% [-0.9, +3.7]
+fitted line, waits to  30 us       39 neighbors   +2.0% [-0.3, +4.5]   control, plain waits against the same line  39 neighbors   +1.0% [-1.7, +3.9]
+fitted line, waits to  60 us       36 neighbors   +3.0% [-0.1, +6.2]   control, plain waits against the same line  36 neighbors   +1.0% [-2.3, +4.7]
+fitted line, waits to 240 us       35 neighbors   +3.6% [+0.3, +7.2]   control, plain waits against the same line  35 neighbors   +1.7% [-1.8, +5.9]
+-- seed 11, 3000 draws over neighbors, 95%
+matched waits, stated length      39 neighbors   +0.7% [-1.2, +2.6]   lifetime waiting 241 us
+  wired to a read qubit           10 neighbors   +1.3% [-3.2, +6.5]
+  same patch as a read qubit      28 neighbors   -2.1% [-5.5, +0.7]
+  patch with no readout           39 neighbors   +1.3% [-0.9, +3.7]
+fitted line, waits to  30 us       39 neighbors   +2.0% [-0.3, +4.6]   control, plain waits against the same line  39 neighbors   +1.0% [-1.7, +3.8]
+fitted line, waits to  60 us       36 neighbors   +3.0% [+0.1, +6.1]   control, plain waits against the same line  36 neighbors   +1.0% [-2.3, +4.7]
+fitted line, waits to 240 us       35 neighbors   +3.6% [+0.4, +7.3]   control, plain waits against the same line  35 neighbors   +1.7% [-1.8, +5.9]
+-- if one readout really lasts longer than stated (seed 7)
+2.180 us: matched  39 neighbors   +0.7% [-1.2, +2.7]   fitted to 30 us  39 neighbors   +2.0% [-0.3, +4.5]   fitted to 60 us  36 neighbors   +3.0% [-0.1, +6.2]
+2.280 us: matched  39 neighbors   -3.7% [-5.6, -1.8]   fitted to 30 us  39 neighbors   -2.3% [-4.5, -0.1]   fitted to 60 us  36 neighbors   -1.2% [-4.1, +1.8]
+-- by number of readouts, matched, seed 7: 1: +4.0% [-4.0, +12.7]; 2: -1.7% [-6.5, +2.7]; 3: -3.0% [-11.6, +5.5]; 4: +0.0% [-2.5, +2.6]; 6: +1.0% [-3.9, +6.2]; 9: +3.7% [-0.6, +7.5]
+   up to six readouts, matched:  39 neighbors   -0.1% [-2.4, +2.1] | seed 11  39 neighbors   -0.1% [-2.4, +2.2]
+-- by design, matched, seed 7: floor +1.9% [-1.0, +4.8] n=36; run group M -0.9% [-3.8, +1.9] n=33; reach +0.3% [-4.3, +5.0] n=39
+
+===== aachen, one readout stated at 2.18 us, waits as built: k x 2.18 us =====
+run 1091  job db33aa6118nc7390njhg  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 33
+run 1092  job db33fktv86ts73dhri2g  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 33
+neighbors: q7 q11 q14 q25 q32 q38 q42 q47 q53 q60 q63 q66 q70 q74 q82 q85 q89 q92 q97 q99 q100 q103 q111 q117 q119 q120 q123 q129 q135 q138 q142 q149 q154
+q84, q86, q144 among them: none
+wired straight to a read qubit: q25
+-- seed 7, 3000 draws over neighbors, 95%
+matched waits, stated length      33 neighbors   +1.0% [-2.0, +4.0]   lifetime waiting 197 us
+  wired to a read qubit            1 neighbors  +14.9% [+14.9, +14.9]
+  same patch as a read qubit       2 neighbors   +7.9% [+0.7, +14.6]
+  patch with no readout           31 neighbors   +0.5% [-2.6, +3.7]
+fitted line, waits to  30 us       33 neighbors   +3.7% [+0.9, +6.7]   control, plain waits against the same line  33 neighbors   +3.0% [+0.4, +5.5]
+fitted line, waits to  60 us       33 neighbors   +6.2% [+3.4, +9.5]   control, plain waits against the same line  33 neighbors   +5.5% [+2.8, +8.6]
+fitted line, waits to 240 us       33 neighbors   +8.7% [+5.2, +13.2]   control, plain waits against the same line  33 neighbors   +7.9% [+4.5, +12.3]
+-- seed 11, 3000 draws over neighbors, 95%
+matched waits, stated length      33 neighbors   +1.0% [-2.2, +3.9]   lifetime waiting 197 us
+  wired to a read qubit            1 neighbors  +14.9% [+14.9, +14.9]
+  same patch as a read qubit       2 neighbors   +7.9% [+0.7, +14.6]
+  patch with no readout           31 neighbors   +0.5% [-2.6, +3.6]
+fitted line, waits to  30 us       33 neighbors   +3.7% [+0.9, +6.6]   control, plain waits against the same line  33 neighbors   +3.0% [+0.4, +5.5]
+fitted line, waits to  60 us       33 neighbors   +6.2% [+3.3, +9.5]   control, plain waits against the same line  33 neighbors   +5.5% [+2.8, +8.4]
+fitted line, waits to 240 us       33 neighbors   +8.7% [+5.1, +13.1]   control, plain waits against the same line  33 neighbors   +7.9% [+4.6, +12.3]
+-- if one readout really lasts longer than stated (seed 7)
+2.180 us: matched  33 neighbors   +1.0% [-2.0, +4.0]   fitted to 30 us  33 neighbors   +3.7% [+0.9, +6.7]   fitted to 60 us  33 neighbors   +6.2% [+3.4, +9.5]
+2.280 us: matched  33 neighbors   -3.5% [-6.4, -0.6]   fitted to 30 us  33 neighbors   -1.1% [-3.8, +1.7]   fitted to 60 us  33 neighbors   +1.5% [-1.1, +4.4]
+-- by number of readouts, matched, seed 7: 1: +12.6% [-5.5, +30.5]; 2: +2.0% [-9.4, +13.9]; 3: -6.7% [-15.3, +1.6]; 4: +5.9% [-1.1, +13.3]; 6: -1.4% [-7.9, +4.8]; 9: +1.8% [-3.2, +6.8]
+   up to six readouts, matched:  33 neighbors   +0.4% [-3.7, +4.2] | seed 11  33 neighbors   +0.4% [-3.6, +4.1]
+-- by design, matched, seed 7: floor +1.0% [-2.0, +4.0] n=33
+
+===== fez, one readout stated at 1.66 us, waits as built: k x 1.66 us =====
+run 1081  job db33a9k7f06c73aqrfkg  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 35
+run 1082  job db33fj47f06c73aqrm4g  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 36
+run 1083  job db33krs2ljfc73d5g20g  floor     readouts [1, 2, 3, 4, 6, 9]  neighbors 36
+neighbors: q7 q11 q14 q25 q32 q35 q38 q42 q47 q53 q60 q63 q66 q70 q74 q82 q85 q89 q92 q97 q99 q100 q103 q111 q117 q119 q120 q123 q129 q135 q137 q138 q142 q145 q149 q154
+q84, q86, q144 among them: none
+wired straight to a read qubit: q25
+-- seed 7, 3000 draws over neighbors, 95%
+matched waits, stated length      36 neighbors   -0.6% [-2.8, +1.8]   lifetime waiting 113 us
+  wired to a read qubit            1 neighbors  +10.5% [+10.5, +10.5]
+  same patch as a read qubit       2 neighbors   -0.9% [-14.1, +9.8]
+  patch with no readout           34 neighbors   -0.5% [-2.6, +1.7]
+fitted line, waits to  30 us       36 neighbors   +6.0% [+2.0, +10.5]   control, plain waits against the same line  36 neighbors   +6.6% [+3.0, +10.8]
+fitted line, waits to  60 us       36 neighbors   +8.6% [+4.4, +13.7]   control, plain waits against the same line  36 neighbors   +9.2% [+5.2, +14.0]
+fitted line, waits to 240 us       33 neighbors  +11.0% [+6.2, +17.0]   control, plain waits against the same line  33 neighbors  +11.8% [+7.0, +17.5]
+-- seed 11, 3000 draws over neighbors, 95%
+matched waits, stated length      36 neighbors   -0.6% [-2.8, +1.9]   lifetime waiting 113 us
+  wired to a read qubit            1 neighbors  +10.5% [+10.5, +10.5]
+  same patch as a read qubit       2 neighbors   -0.9% [-14.1, +9.8]
+  patch with no readout           34 neighbors   -0.5% [-2.7, +1.7]
+fitted line, waits to  30 us       36 neighbors   +6.0% [+2.1, +10.6]   control, plain waits against the same line  36 neighbors   +6.6% [+2.9, +10.8]
+fitted line, waits to  60 us       36 neighbors   +8.6% [+4.3, +13.7]   control, plain waits against the same line  36 neighbors   +9.2% [+5.1, +13.9]
+fitted line, waits to 240 us       33 neighbors  +11.0% [+6.1, +16.8]   control, plain waits against the same line  33 neighbors  +11.8% [+7.2, +17.6]
+-- if one readout really lasts longer than stated (seed 7)
+1.660 us: matched  36 neighbors   -0.6% [-2.8, +1.8]   fitted to 30 us  36 neighbors   +6.0% [+2.0, +10.5]   fitted to 60 us  36 neighbors   +8.6% [+4.4, +13.7]
+1.736 us: matched  36 neighbors   -4.9% [-7.2, -2.7]   fitted to 30 us  36 neighbors   +1.2% [-2.8, +5.4]   fitted to 60 us  36 neighbors   +3.9% [-0.1, +8.7]
+-- by number of readouts, matched, seed 7: 1: +18.0% [+3.2, +33.3]; 2: -5.9% [-12.7, +1.1]; 3: +1.8% [-4.1, +7.9]; 4: -1.0% [-6.6, +4.5]; 6: -1.3% [-5.2, +2.2]; 9: -0.6% [-4.1, +3.2]
+   up to six readouts, matched:  36 neighbors   -0.5% [-3.5, +2.3] | seed 11  36 neighbors   -0.5% [-3.4, +2.4]
+-- by design, matched, seed 7: floor -0.6% [-2.8, +1.8] n=36
+
+===== all four chips together =====
+seed 7  all                      matched 145 neighbors   +0.1% [-1.0, +1.1]
+seed 7  wired to a read qubit    matched  25 neighbors   +1.8% [-0.0, +3.8]
+seed 7  same patch               matched  58 neighbors   -0.6% [-2.7, +1.2]
+seed 7  patch with no readout    matched 141 neighbors   +0.5% [-0.6, +1.6]
+seed 7  two links away           matched  36 neighbors   -1.5% [-5.9, +1.4]
+seed 11  all                      matched 145 neighbors   +0.1% [-1.1, +1.1]
+seed 11  wired to a read qubit    matched  25 neighbors   +1.8% [+0.0, +3.7]
+seed 11  same patch               matched  58 neighbors   -0.6% [-2.6, +1.2]
+seed 11  patch with no readout    matched 141 neighbors   +0.5% [-0.7, +1.6]
+seed 11  two links away           matched  36 neighbors   -1.5% [-5.5, +1.3]

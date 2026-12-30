@@ -1,0 +1,49 @@
+SECOND RULER for the two-for-one turn, no filters and no steps: cut each light into pieces, take each piece's waves, and add light(f1) x light(f2) x conj(X-ray(f1+f2)) for every pair f1, f2 from .04 to .12 a second. Null: light from one piece with X-rays from another piece of the same stretch at least 2 pieces away. Gaps bridged by a line; pieces under 60 in 100 good X-rays are counted out by name. Infrared by quarter hour blocks too: does its angle drift?
+
+pieces 64 s
+   infrared           0.171 at   -13  chance 0.0002  pieces 225, left out 21
+   faint star (check) 0.028 at  +177  chance 0.6608  pieces 225, left out 21
+   V1                 0.181 at  -143  chance 0.0007  pieces 102, left out 0
+   V2                 0.052 at  +177  chance 0.5114  pieces 102, left out 0
+   U1                 0.072 at   -96  chance 0.7411  pieces 21, left out 0
+   U1b                0.040 at  -156  chance 0.7643  pieces 69, left out 0
+   U4                 0.041 at  -146  chance 0.6441  pieces 92, left out 0
+   U5                 0.130 at  -157  chance 0.0427  pieces 88, left out 4
+   SIX TOGETHER, seed 1: 0.088 at -151, chance 0.00035
+   SIX TOGETHER, seed 2: 0.088 at -151, chance 0.00010
+   TURN from infrared to the six: 222 degrees [200, 246] (pieces redrawn, 4,000)
+
+pieces 128 s
+   infrared           0.111 at   -19  chance 0.0002  pieces 112, left out 10
+   faint star (check) 0.022 at  +168  chance 0.6756  pieces 112, left out 10
+   V1                 0.105 at  -154  chance 0.0215  pieces 50, left out 0
+   V2                 0.041 at  +175  chance 0.5561  pieces 50, left out 0
+   U1                 0.061 at  +150  chance 0.7246  pieces 10, left out 0
+   U1b                0.011 at  -141  chance 0.9703  pieces 34, left out 0
+   U4                 0.029 at  -147  chance 0.7186  pieces 45, left out 0
+   U5                 0.068 at  -132  chance 0.2019  pieces 45, left out 0
+   SIX TOGETHER, seed 1: 0.050 at -155, chance 0.01155
+   SIX TOGETHER, seed 2: 0.050 at -155, chance 0.00945
+   TURN from infrared to the six: 224 degrees [195, 257] (pieces redrawn, 4,000)
+
+pieces 200 s
+   infrared           0.075 at    -7  chance 0.0007  pieces 73, left out 5
+   faint star (check) 0.010 at  +148  chance 0.8665  pieces 73, left out 5
+   V1                 0.079 at  -137  chance 0.0205  pieces 32, left out 0
+   V2                 0.043 at  -173  chance 0.2967  pieces 32, left out 0
+   U1                 0.060 at  -112  chance 0.9068  pieces 6, left out 0
+   U1b                0.023 at  -147  chance 0.8655  pieces 21, left out 0
+   U4                 0.004 at   +48  chance 0.9935  pieces 28, left out 0
+   U5                 0.055 at  -147  chance 0.1667  pieces 28, left out 0
+   SIX TOGETHER, seed 1: 0.041 at -147, chance 0.01045
+   SIX TOGETHER, seed 2: 0.041 at -147, chance 0.01065
+   TURN from infrared to the six: 220 degrees [191, 254] (pieces redrawn, 4,000)
+
+INFRARED BY THE CLOCK, first ruler
+   06:25  777 s  0.123 at +5
+   06:47  790 s  0.256 at -24
+   07:09  628 s  0.340 at -2
+   07:31  674 s  0.173 at -52
+   07:53  816 s  0.194 at -8
+   08:15  812 s  0.294 at -10
+   the six start at [('V1', '03:12'), ('V2', '04:13'), ('U1', '06:13'), ('U1b', '06:25'), ('U4', '08:59'), ('U5', '09:54')]

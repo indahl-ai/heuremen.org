@@ -1,0 +1,37 @@
+1. EIGHTY-ONE PULSES, own fit (late.py)
+   fez all in neighbors 117 readable 35 land 32 stop-at-9 13
+   fez held out neighbors 114 readable 34 land 31 stop-at-9 12
+     5.15, held out, arrows over 2 errors: kept 1.00 [0.92, 1.07] n=58
+     5.15, held out, arrows over 3 errors: kept 1.00 [0.91, 1.08] n=43
+     5.15, held out, faint ones too: 1.03 [0.98, 1.11] n=114
+   kingston all in neighbors 117 readable 50 land 45 stop-at-9 9
+   kingston held out neighbors 114 readable 49 land 44 stop-at-9 9
+     5.15, held out, arrows over 2 errors: kept 0.90 [0.84, 0.97] n=69
+     5.15, held out, arrows over 3 errors: kept 0.90 [0.86, 0.98] n=63
+     5.15, held out, faint ones too: 0.87 [0.80, 0.96] n=114
+   marrakesh all in neighbors 117 readable 20 land 17 stop-at-9 10
+   marrakesh held out neighbors 110 readable 18 land 15 stop-at-9 9
+     5.15, held out, arrows over 2 errors: kept 0.96 [0.88, 1.01] n=42
+     5.15, held out, arrows over 3 errors: kept 0.98 [0.93, 1.07] n=24
+     5.15, held out, faint ones too: 0.86 [0.76, 0.95] n=110
+   TOTAL all in [105  94  32] held out [101  90  30]
+2. ONLY q0 PULSED, six or more links out; 3. LOSS BY HOW MANY ARE PULSED; 4. PAIRS
+   control_run fez | 6+ links: all in 0 of 111, held out 0 of 108 | named ones held? []
+      39 pulsed: all in +0.0061 [+0.0019, +0.0131] n=117 | held out +0.0061 [+0.0018, +0.0135] n=114
+      10 pulsed: all in +0.0085 [+0.0041, +0.0125] n=117 | held out +0.0085 [+0.0038, +0.0125] n=114
+       1 pulsed: all in -0.0001 [-0.0058, +0.0035] n=117 | held out +0.0007 [-0.0070, +0.0035] n=114
+   dose_repeat fez | 6+ links: all in 0 of 111, held out 0 of 108 | named ones held? []
+      39 pulsed: all in +0.0098 [+0.0019, +0.0176] n=117 | held out +0.0105 [+0.0029, +0.0176] n=114
+      10 pulsed: all in +0.0041 [+0.0001, +0.0112] n=117 | held out +0.0033 [+0.0001, +0.0100] n=114
+       1 pulsed: all in -0.0044 [-0.0121, +0.0003] n=117 | held out -0.0044 [-0.0121, +0.0008] n=114
+   control_run kingston | 6+ links: all in 3 of 111, held out 3 of 108 | named ones held? []
+      39 pulsed: all in +0.0067 [-0.0015, +0.0137] n=117 | held out +0.0063 [-0.0022, +0.0132] n=114
+      10 pulsed: all in -0.0002 [-0.0039, +0.0067] n=117 | held out -0.0002 [-0.0039, +0.0067] n=114
+       1 pulsed: all in +0.0002 [-0.0044, +0.0070] n=117 | held out -0.0012 [-0.0045, +0.0065] n=114
+   control_run marrakesh | 6+ links: all in 2 of 111, held out 2 of 104 | named ones held? []
+      39 pulsed: all in +0.0164 [+0.0089, +0.0236] n=117 | held out +0.0144 [+0.0085, +0.0227] n=110
+      10 pulsed: all in +0.0026 [-0.0051, +0.0068] n=117 | held out +0.0034 [-0.0051, +0.0087] n=110
+       1 pulsed: all in +0.0001 [-0.0071, +0.0087] n=117 | held out -0.0022 [-0.0086, +0.0083] n=110
+   pairs kingston | all in 45, others at most 7.0 | held out 43, others at most 7.0 | a named pair holds a held seat: False
+   pairs marrakesh | all in 44, others at most 7.5 | held out 40, others at most 7.5 | a named pair holds a held seat: False
+   pairs fez | all in 45, others at most 2.6 | held out 44, others at most 2.6 | a named pair holds a held seat: False

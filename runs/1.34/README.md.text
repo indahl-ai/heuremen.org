@@ -1,0 +1,32 @@
+Run files for finding 1.34: One measurement of a pair predicts its whole signal later.
+
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Audit: Earl R. Decker, Bright Sand Canada Inc., doi:10.5281/zenodo.25799848. Run files.
+
+Scripts
+- bell.py
+- recount.py
+
+What they printed
+- rerun.text
+- rerun2.text
+- house_0.text
+- recount_out.text
+- 1.34_out.text
+- house_1.text
+- bell_out.text
+
+Numbers on the page that these files do not print as such: 12, 94. Some are sums, rounded sizes or settings.
+
+Counts with qubits left out
+- house_1.text
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: mp.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-8a62de0b
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

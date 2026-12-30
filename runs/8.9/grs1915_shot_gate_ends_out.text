@@ -1,0 +1,56 @@
+LEDGER ends of a stretch with a curve running: 178 on file = 173 used + 5 kept apart (fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing 4, the tail of a dip already counted 1)
+    kept apart, fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing: infrared_50674 view 442 @1187 reads stretch 0.88, 2 points after it
+    kept apart, fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing: infrared_52483 view 1833 @2053 reads stretch 0.01, 2 points after it
+    kept apart, fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing: radio15_50698 view 477 @923 reads stretch 0.19, 2 points after it
+    kept apart, fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing: radio15_50706 view 498 @2673 reads stretch 0.17, 0 points after it
+    kept apart, the tail of a dip already counted: infrared_51004 view 824 @134, the tail reads stretch 0.05 over its last 134 s
+
+EACH NIGHT: what a deep dip gets there, by a yes and no at .40 with a lean past it (power .25): memory, share left
+   2.2 micron 14 Aug 1997  full shot  107.7 mJy | fills 240 s, empties 300 s, 240 s late | leaves 0.10 | 13 ends, 6 past .40
+   2.2 micron 15 Aug 1997  full shot   59.2 mJy | fills 400 s, empties 450 s, 120 s late | leaves 0.24 | 11 ends, 2 past .40
+   2.2 micron 27 Jul 2002  full shot   32.9 mJy | fills 240 s, empties 700 s | leaves 0.15 | 32 ends, 5 past .40
+   2.2 micron 28 Jul 2002  full shot   33.4 mJy | fills 400 s, empties 200 s | leaves 0.11 | 24 ends, 8 past .40
+   2.2 micron 9 Sep 1997   full shot   16.9 mJy | fills 240 s, empties 700 s | leaves 0.09 | 7 ends, 2 past .40
+   2.2 micron 10 Jul 1998  full shot    0.0 mJy | fills 400 s, empties 1000 s | leaves 0.40 | 6 ends, 4 past .40
+   2 cm 25 Oct 1996        full shot   20.5 mJy | fills 400 s, empties 1000 s, 120 s late | leaves 0.32 | 12 ends, 2 past .40
+   2 cm 7 Sep 1997         full shot   24.2 mJy | fills 120 s, empties 1000 s, 600 s late | leaves 0.15 | 37 ends, 5 past .40
+   2 cm 15 Sep 1997        full shot    1.7 mJy | fills 120 s, empties 200 s, 120 s late | leaves 0.94 | 8 ends, 3 past .40
+   2 cm 14 Jun 1999        full shot   98.7 mJy | fills 400 s, empties 1000 s, 600 s late | leaves 0.20 | 15 ends, 4 past .40
+   3.6 cm 9 Sep 1997       full shot   24.9 mJy | fills 400 s, empties 1000 s, 600 s late | leaves 0.13 | 12 ends, 4 past .40
+
+THE ONES IN BETWEEN, stretch .30 to .75, each by itself: its own shot, one scatter, the night's full shot, how much of its answer no other end shares | the same with the memory and prices of share for share, which has no gate in it
+   2.2 micron 14 Aug 1997  view  441 @1838  stretch 0.42, lowest 7.8 a second = x1.09 of the release beat,  363 s         | +68.7 +- 17.1 of 107.7 mJy = +0.64 (0.85 its own) | +58.4 +- 19.2 of  95.1 mJy = +0.61 (0.83 its own)
+   2.2 micron 15 Aug 1997  view  447 @ 388  stretch 0.40, lowest 8.0 a second = x1.11 of the release beat,  195 s         |  +0.9 +- 13.4 of  59.2 mJy = +0.02 (0.42 its own) |  +9.6 +- 11.8 of  57.9 mJy = +0.17 (0.41 its own)
+   2.2 micron 27 Jul 2002  view 1829 @1072  stretch 0.32, lowest 5.6 a second = x0.66 of the release beat,  482 s         |  -4.2 +-  3.8 of  32.9 mJy = -0.13 (0.77 its own) |  -1.6 +-  3.4 of  33.7 mJy = -0.05 (0.81 its own)
+   2.2 micron 27 Jul 2002  view 1830 @1057  stretch 0.31, lowest 5.7 a second = x0.66 of the release beat, 1057 s or more |  +7.0 +-  3.5 of  32.9 mJy = +0.21 (0.61 its own) | +11.0 +-  3.6 of  33.7 mJy = +0.33 (0.67 its own)
+   2.2 micron 28 Jul 2002  view 1834 @ 186  stretch 0.74, lowest 4.5 a second = x0.62 of the release beat,  187 s or more | +28.9 +-  4.7 of  33.4 mJy = +0.87 (0.14 its own) | +31.2 +-  4.5 of  34.4 mJy = +0.90 (0.16 its own)
+   2.2 micron 9 Sep 1997   view  480 @2699  stretch 0.45, lowest 6.5 a second = x0.69 of the release beat,  326 s         | +12.8 +-  3.7 of  16.9 mJy = +0.76 (0.30 its own) |  +3.6 +-  3.8 of  15.6 mJy = +0.23 (0.42 its own)
+   2.2 micron 10 Jul 1998  view  823 @ 447  stretch 0.66, lowest 5.6 a second = x0.61 of the release beat,  447 s or more |  -0.7 +-  1.1 mJy, on a night that pays a deep one nothing (0.25 its own) |  -0.1 +-  1.2 mJy, on a night that pays a deep one nothing (0.20 its own)
+   2 cm 7 Sep 1997         view  471 @1059  stretch 0.40, lowest 6.5 a second = x0.65 of the release beat,  326 s         | +15.2 +-  3.0 of  24.2 mJy = +0.63 (0.57 its own) | +17.8 +-  5.5 of  18.5 mJy = +0.96 (0.29 its own)
+   2 cm 7 Sep 1997         view  471 @1394  stretch 0.31, lowest 8.7 a second = x0.87 of the release beat,   60 s         |  -8.8 +-  3.8 of  24.2 mJy = -0.37 (0.73 its own) |  +4.0 +-  6.8 of  18.5 mJy = +0.21 (0.62 its own)
+   2 cm 7 Sep 1997         view  473 @1762  stretch 0.39, lowest 7.8 a second = x0.78 of the release beat,  320 s         | the curve ends first | the curve ends first
+   2 cm 7 Sep 1997         view  473 @1896  stretch 0.32, lowest 8.0 a second = x0.79 of the release beat,  126 s         | the curve ends first | the curve ends first
+   2 cm 7 Sep 1997         view  475 @  89  stretch 0.66, lowest 5.8 a second = x0.57 of the release beat,   90 s or more | +25.1 +-  2.5 of  24.2 mJy = +1.04 (0.53 its own) | +21.5 +-  5.1 of  18.5 mJy = +1.16 (0.25 its own)
+   2 cm 7 Sep 1997         view  475 @ 606  stretch 0.36, lowest 8.5 a second = x0.85 of the release beat,  113 s         |  +0.5 +-  2.3 of  24.2 mJy = +0.02 (0.80 its own) |  +1.3 +-  4.4 of  18.5 mJy = +0.07 (0.67 its own)
+   2 cm 7 Sep 1997         view  475 @ 966  stretch 0.36, lowest 7.0 a second = x0.70 of the release beat,  275 s         |  -1.8 +-  2.6 of  24.2 mJy = -0.08 (0.86 its own) |  -4.9 +-  4.1 of  18.5 mJy = -0.27 (0.76 its own)
+   2 cm 7 Sep 1997         view  476 @1447  stretch 0.37, lowest 7.4 a second = x0.74 of the release beat,   88 s         | the curve ends first |  +1.4 +- 10.6 of  18.5 mJy = +0.07 (0.91 its own)
+   2 cm 15 Sep 1997        view  498 @ 381  stretch 0.48, lowest 6.2 a second = x0.65 of the release beat,  381 s or more |  +3.9 +-  2.2 of   1.7 mJy = +2.34 (0.61 its own) |  +5.9 +-  1.7 of   3.2 mJy = +1.87 (0.60 its own)
+   2 cm 15 Sep 1997        view  498 @1661  stretch 0.50, lowest 4.5 a second = x0.47 of the release beat, 1021 s         |  +0.3 +-  2.2 of   1.7 mJy = +0.20 (0.54 its own) |  +1.0 +-  2.0 of   3.2 mJy = +0.31 (0.41 its own)
+   2 cm 15 Sep 1997        view  498 @2497  stretch 0.56, lowest 4.8 a second = x0.50 of the release beat,  664 s         |  -1.6 +-  8.9 of   1.7 mJy = -0.95 (0.93 its own) |  +1.4 +-  3.6 of   3.2 mJy = +0.43 (0.78 its own)
+   3.6 cm 9 Sep 1997       view  479 @1909  stretch 0.48, lowest 7.2 a second = x0.77 of the release beat,  481 s         | +28.8 +-  7.1 of  24.9 mJy = +1.16 (0.42 its own) | +28.9 +-  6.6 of  22.9 mJy = +1.26 (0.42 its own)
+   3.6 cm 9 Sep 1997       view  480 @2699  stretch 0.45, lowest 6.5 a second = x0.69 of the release beat,  326 s         | -40.8 +- 41.1 of  24.9 mJy = -1.64 (0.85 its own) | -79.0 +- 45.7 of  22.9 mJy = -3.45 (0.77 its own)
+
+BY THE STRETCH, the middle of the ends' own shots over the night's full shot (half of them between), every end that has an answer in view, on the nights that pay 5 mJy or more | the same with share for share's memory and prices | the two nights that pay less, in mJy
+   0.00 to 0.03   -0.02 (-0.11 to +0.18) of 27 | +0.08 (-0.04 to +0.21) of 29 | none
+   0.03 to 0.08   +0.01 (-0.15 to +0.22) of 26 | +0.08 (-0.01 to +0.24) of 28 | +5.1, -4.0
+   0.08 to 0.15   -0.06 (-0.25 to +0.18) of 12 | -0.00 (-0.18 to +0.38) of 13 | +4.2, +4.2
+   0.15 to 0.30   -0.13 (-0.29 to -0.07) of 17 | -0.15 (-0.39 to +0.03) of 18 | none
+   0.30 to 0.40   -0.03 (-0.11 to +0.02) of  6 | +0.07 (+0.01 to +0.19) of  7 | none
+   0.40 to 0.50   +0.64 (+0.63 to +0.76) of  5 | +0.61 (+0.23 to +0.96) of  5 | +3.9
+   0.50 to 0.75   +1.04 (+1.04 to +1.04) of  1 | +1.16 (+1.16 to +1.16) of  1 | -0.7, +0.3, -1.6
+   0.75 to 1.10   +0.87 (+0.86 to +0.88) of  2 | +0.81 (+0.81 to +0.82) of  2 | none
+   1.10 to 1.60   +1.01 (+0.96 to +1.08) of  9 | +1.02 (+0.96 to +1.06) of 11 | -13.4
+   1.60 to 9.00   +1.03 (+0.81 to +1.15) of 10 | +1.18 (+0.86 to +1.44) of 10 | none
+
+looked at: 385
+RECEIPT grs1915_shot_gate.py ends sha256 ca3e3a4839707638 | with the 25 scripts it pulls in 573ed3ae3f28b000 | inputs 28+66+10 pointings, 172+476+57 stretches, 54 throws, 12 curves (a8771ca5d8f2f603), the whole record (03a9708b5ebd08a0), the 16 s spectra (9ff2c7545b1bdfb0) | exit 0, 2026-12-23 08:03

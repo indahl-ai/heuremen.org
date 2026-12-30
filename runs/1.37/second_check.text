@@ -1,0 +1,5 @@
+SECOND CHECK, blind. a18aa567  HOLDS
+Rerun: ~/work/check_f/last_ride/rerun2/a18aa567.txt; the light rows match bell_out.txt, only the shuffled wave rows differ. By distance: own2.py and own5.py, with printouts.
+Pairs within 3 spacings of q0, q0 alone / all 39: fez 1.1 / 14.8, kingston 17.4 / 34.7, marrakesh 15.6 / 34.0 degrees, medians of 10 to 12 pair readings from three pairs over four jobs. Past 5 spacings, alone: 1.0, 0.7, 1.3.
+Single far readings go as high as 20.8.
+Without this, the page compares 39 pulsed qubits with one, so number and nearness change together. With it, "near them" FOLLOWS on kingston and marrakesh.

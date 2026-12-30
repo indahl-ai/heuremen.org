@@ -1,0 +1,75 @@
+DEFINED AFTER THE ANSWER, 30 Dec 2026. How much slow flicker each light had: 2010 against 2004, grid own, time-series clock.
+Swing = root mean square inside the band as a share of the star's own light (sky off), counting noise taken off. Counting noise = same reader on Poisson copies of a flat star, 20 draws. X-rays the same way at twice the band, no sky taken off. (fill() already divides by the mean, so only the sky correction is applied here. The first copy divided twice and its numbers were wrong.)
+CHECK: a 7.1 in 100 swing laid on a 2004-like star, 40 tries, comes back as 7.44 in 100
+
+h2010_own_series
+  V1    light +11.5 in 100 (squared 0.01332, noise error 0.00157) | X-rays +17.9 in 100
+  V2    light  +8.7 in 100 (squared 0.00764, noise error 0.00154) | X-rays +17.2 in 100
+  U1    light  -1.2 in 100 (squared -0.00015, noise error 0.00517) | X-rays +17.0 in 100
+  U1b   light  +4.6 in 100 (squared 0.00212, noise error 0.00266) | X-rays +16.6 in 100
+  U4    light  +4.6 in 100 (squared 0.00215, noise error 0.00181) | X-rays +16.5 in 100
+  U5    light  +3.6 in 100 (squared 0.00131, noise error 0.00110) | X-rays +17.9 in 100
+  JOINED light: swing +7.36 in 100 | squared 0.005417, noise error 0.000768
+  JOINED X-rays: swing +17.26 in 100 | squared 0.029797, noise error 0.000007
+
+n1_own_series
+  S006  light  +8.8 in 100 (squared 0.00770, noise error 0.00245) | X-rays +17.3 in 100
+  S007  light  +5.6 in 100 (squared 0.00310, noise error 0.00176) | X-rays +17.8 in 100
+  S008  light  +4.0 in 100 (squared 0.00164, noise error 0.00205) | X-rays +17.5 in 100
+  S009  light  -4.3 in 100 (squared -0.00189, noise error 0.00218) | X-rays +19.0 in 100
+  S010  light  +4.5 in 100 (squared 0.00203, noise error 0.00208) | X-rays +17.4 in 100
+  S011  light  +3.6 in 100 (squared 0.00132, noise error 0.00284) | X-rays +16.5 in 100
+  S401  light  +5.5 in 100 (squared 0.00301, noise error 0.00228) | X-rays +17.9 in 100
+  S402  light  +7.1 in 100 (squared 0.00510, noise error 0.00208) | X-rays +17.6 in 100
+  S403  light  -1.8 in 100 (squared -0.00032, noise error 0.00233) | X-rays +18.7 in 100
+  S404  light  +7.9 in 100 (squared 0.00624, noise error 0.00174) | X-rays +18.5 in 100
+  S405  light  +6.2 in 100 (squared 0.00386, noise error 0.00198) | X-rays +17.7 in 100
+  S408  light  +4.3 in 100 (squared 0.00184, noise error 0.00127) | X-rays +18.6 in 100
+  S409  light  +5.4 in 100 (squared 0.00291, noise error 0.00244) | X-rays +19.2 in 100
+  S410  light  -2.3 in 100 (squared -0.00052, noise error 0.00199) | X-rays +19.2 in 100
+  S411  light  +1.9 in 100 (squared 0.00037, noise error 0.00162) | X-rays +18.3 in 100
+  S412  light  +8.4 in 100 (squared 0.00714, noise error 0.00205) | X-rays +18.6 in 100
+  S413  light  +4.7 in 100 (squared 0.00221, noise error 0.00213) | X-rays +19.7 in 100
+  S414  light  +7.0 in 100 (squared 0.00495, noise error 0.00198) | X-rays +18.8 in 100
+  S415  light  +8.0 in 100 (squared 0.00632, noise error 0.00231) | X-rays +19.0 in 100
+  S416  light  +5.4 in 100 (squared 0.00291, noise error 0.00180) | X-rays +17.8 in 100
+  S417  light  +6.5 in 100 (squared 0.00422, noise error 0.00143) | X-rays +19.1 in 100
+  S418  light  +2.6 in 100 (squared 0.00070, noise error 0.00218) | X-rays +18.0 in 100
+  S419  light  +5.4 in 100 (squared 0.00290, noise error 0.00183) | X-rays +17.1 in 100
+  S420  light  -3.6 in 100 (squared -0.00130, noise error 0.00218) | X-rays +16.0 in 100
+  S421  light  -4.8 in 100 (squared -0.00229, noise error 0.00314) | X-rays +15.9 in 100
+  S422  light  -6.1 in 100 (squared -0.00366, noise error 0.00305) | X-rays +15.7 in 100
+  S423  light  +2.3 in 100 (squared 0.00054, noise error 0.00274) | X-rays +14.7 in 100
+  S424  light  +2.7 in 100 (squared 0.00072, noise error 0.00234) | X-rays +18.6 in 100
+  JOINED light: swing +5.01 in 100 | squared 0.002511, noise error 0.000401
+  JOINED X-rays: swing +18.19 in 100 | squared 0.033072, noise error 0.000010
+
+n2_own_series
+  S007  light  +6.1 in 100 (squared 0.00374, noise error 0.00220) | X-rays +17.1 in 100
+  S008  light  +7.7 in 100 (squared 0.00587, noise error 0.00223) | X-rays +17.3 in 100
+  S009  light  +2.9 in 100 (squared 0.00086, noise error 0.00230) | X-rays +17.6 in 100
+  S010  light +10.6 in 100 (squared 0.01117, noise error 0.00225) | X-rays +17.0 in 100
+  S011  light  +8.0 in 100 (squared 0.00634, noise error 0.00395) | X-rays +14.9 in 100
+  S401  light  +4.4 in 100 (squared 0.00190, noise error 0.00256) | X-rays +19.1 in 100
+  S402  light  +6.5 in 100 (squared 0.00425, noise error 0.00229) | X-rays +17.6 in 100
+  S403  light  +4.0 in 100 (squared 0.00160, noise error 0.00218) | X-rays +18.5 in 100
+  S404  light  +8.3 in 100 (squared 0.00693, noise error 0.00288) | X-rays +17.7 in 100
+  S405  light  +5.4 in 100 (squared 0.00290, noise error 0.00338) | X-rays +19.4 in 100
+  S408  light  +9.0 in 100 (squared 0.00806, noise error 0.00256) | X-rays +19.0 in 100
+  S409  light  +6.5 in 100 (squared 0.00418, noise error 0.00236) | X-rays +17.9 in 100
+  S411  light  +3.1 in 100 (squared 0.00097, noise error 0.00240) | X-rays +17.6 in 100
+  S412  light  +8.4 in 100 (squared 0.00713, noise error 0.00208) | X-rays +17.9 in 100
+  S413  light +10.4 in 100 (squared 0.01088, noise error 0.00262) | X-rays +18.4 in 100
+  S414  light  +8.0 in 100 (squared 0.00636, noise error 0.00272) | X-rays +18.3 in 100
+  S415  light  +7.8 in 100 (squared 0.00603, noise error 0.00302) | X-rays +18.9 in 100
+  S416  light  +6.8 in 100 (squared 0.00460, noise error 0.00267) | X-rays +17.8 in 100
+  S417  light  +4.4 in 100 (squared 0.00190, noise error 0.00249) | X-rays +17.5 in 100
+  S418  light  +4.7 in 100 (squared 0.00225, noise error 0.00364) | X-rays +16.8 in 100
+  S419  light  +8.4 in 100 (squared 0.00701, noise error 0.00327) | X-rays +18.1 in 100
+  S420  light  -5.9 in 100 (squared -0.00350, noise error 0.00220) | X-rays +17.3 in 100
+  S421  light  +5.4 in 100 (squared 0.00290, noise error 0.00437) | X-rays +10.5 in 100
+  S422  light  +7.4 in 100 (squared 0.00541, noise error 0.00442) | X-rays +15.5 in 100
+  S423  light +13.1 in 100 (squared 0.01709, noise error 0.00314) | X-rays +16.9 in 100
+  S424  light  +7.9 in 100 (squared 0.00628, noise error 0.00370) | X-rays +16.0 in 100
+  JOINED light: swing +6.95 in 100 | squared 0.004834, noise error 0.000544
+  JOINED X-rays: swing +17.84 in 100 | squared 0.031840, noise error 0.000010

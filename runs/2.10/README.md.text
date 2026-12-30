@@ -1,0 +1,35 @@
+Run files for finding 2.10: Far from the light, a pulse costs little more than its time.
+
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Run files.
+
+Scripts
+- reach_coherence.py
+- reach_held_out.py
+- reach8.py
+
+What they printed
+- rerun.text
+- reach_held_out_out.text
+- share_far_everyone.text
+- reach8_out.text
+- reach_coherence_out.text
+
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 100, 99. Some are sums, rounded sizes or settings.
+
+Counts with qubits left out
+- reach_held_out_out.text
+- reach_held_out.py
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-0bef1234
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

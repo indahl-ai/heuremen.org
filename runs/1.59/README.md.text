@@ -1,0 +1,21 @@
+Run files for finding 1.59: Readouts nearby did not change a neighbor's lifetime that we could see.
+
+Source: Our data, IBM fez, kingston, pittsburgh and aachen, 7 and 11 October 2026. Run files.
+
+Scripts
+- dark.py
+
+What they printed
+- dark_out.text
+- out_all.text
+- out_fez128.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: fall.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-b69c94a0
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,7 @@
+fez set-aside out 114 over 10: 3 past 3 errors 3 over 9 3 over 11 2 | all, minus 0.94 | past 3 errors, minus 66 plus 1 [(64, 1.3, 0.4, 1.0)] | two pulses alone past 3 errors, minus 30 plus []
+fez every seat in 117 over 10: 3 past 3 errors 3 over 9 3 over 11 2 | all, minus 0.94 | past 3 errors, minus 67 plus 1 [(64, 1.3, 0.4, 1.0)] | two pulses alone past 3 errors, minus 31 plus []
+kingston set-aside out 114 over 10: 25 past 3 errors 25 over 9 27 over 11 24 | all, minus 0.96 | past 3 errors, minus 89 plus 0 [] | two pulses alone past 3 errors, minus 57 plus []
+kingston every seat in 117 over 10: 25 past 3 errors 25 over 9 27 over 11 24 | all, minus 0.97 | past 3 errors, minus 92 plus 0 [] | two pulses alone past 3 errors, minus 57 plus []
+   q91 fit -23.4 (0.4), readings at 2, 4, 8 pulses [-45.3, -96.0, 173.6], waits keep [0.88, 0.81, 0.67]
+marrakesh set-aside out 110 over 10: 19 past 3 errors 19 over 9 21 over 11 18 | all, minus 0.92 | past 3 errors, minus 73 plus 0 [] | two pulses alone past 3 errors, minus 43 plus []
+marrakesh every seat in 117 over 10: 21 past 3 errors 21 over 9 23 over 11 19 | all, minus 0.92 | past 3 errors, minus 79 plus 0 [] | two pulses alone past 3 errors, minus 46 plus []

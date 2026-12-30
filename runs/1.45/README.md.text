@@ -1,0 +1,16 @@
+Run files for finding 1.45: Readout pulses damage nearby two-qubit gates, and a barrier prevents it.
+
+Source: Our data, Rigetti Cepheus, December 2026. Run files.
+
+Scripts
+- bar21.py
+
+What they printed
+- rerun2.text
+- 4.29_bar.text
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: boto3, kick_lib.
+
+The finding: https://heuremen.org/findings.html#f-29c05158
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

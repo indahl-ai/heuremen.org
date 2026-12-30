@@ -1,0 +1,18 @@
+Run files for finding 1.51: Pulsed qubits lose more energy than waiting takes, with either pulse length.
+
+Source: Our readout paper. Run files.
+
+Scripts
+- 1.51_both.py
+
+What they printed
+- lenE_0.text
+- 1.51_both_out.text
+
+Numbers on the page that these files do not print as such: 0.063, 0.035. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts read raw files from our own folders, so most will not run from this folder alone. They also call helper scripts that are not posted here: analyze_len.
+
+The finding: https://heuremen.org/findings.html#f-fc967b45
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
