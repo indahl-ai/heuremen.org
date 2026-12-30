@@ -19,6 +19,7 @@ Helper scripts these call
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.36 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 Run from the posted files alone, peg_crawl.py prints only part of our printout. It also reads calibration records that IBM gives out itself.
 
 Raw files not posted

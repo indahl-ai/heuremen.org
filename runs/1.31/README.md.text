@@ -12,7 +12,7 @@ Calculated
 - The numbers: "S7 share given back MC" is the old table (fez 0.82, kingston 0.90, with every qubit in; without q84, q86 and q144 fez is 0.83 and kingston 0.90) and "MF" the fresh one (fez 0.90, kingston 0.93, marrakesh 0.86)
 
 Run it
-Python 3 with numpy. Go into this folder first.
+Python 3 with numpy. These commands are for a copy of this folder, with its files side by side. get.py, at the end, sets things up another way and prints its own commands.
 
 (cd code && python3 analyze_keystone.py --real ibm_fez --k1)
 (cd code && python3 analyze_keystone.py --real ibm_kingston --k1)
@@ -25,6 +25,7 @@ Added 30 December 2026
 - analyze.py
 - analyze_keystone.py
 - checks.text
+- commands.text
 - keystone.py
 - layout.text
 - numbers.text

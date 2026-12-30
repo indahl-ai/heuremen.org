@@ -18,7 +18,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.62 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone.
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

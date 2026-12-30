@@ -22,6 +22,7 @@ We once held some qubits back for later tests. These printouts leave them out or
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.25 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 Run from the posted files alone, turns.py all stops early. It also reads raw files too large to post. Run from the posted files alone, turns.py held stops early. It also reads raw files too large to post.
 
 Raw files not posted

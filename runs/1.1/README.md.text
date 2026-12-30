@@ -1,6 +1,6 @@
 Run files for finding 1.1: A readout pulse shifts the phase of qubits that were not read
 
-Finding 1.1: the median shift per pulse is 1.62 degrees on fez, 2.88 on kingston, 2.30 on marrakesh and 1.82 on pittsburgh, leaving out the qubits we set aside.
+Finding 1.1: the median shift per pulse is 1.62 degrees on fez, 2.86 on kingston, 2.39 on marrakesh and 1.79 on pittsburgh, with every unread qubit counted.
 
 Raw data
 All of it is already posted on this site:
@@ -10,12 +10,14 @@ All of it is already posted on this site:
 Calculated
 - kick_1_1.py: recomputes the four medians from those raw files, with every qubit and without the held qubits. It uses the same arithmetic as each run's own analysis (analyze.py in the control run, kick_analysis.py in the readout-vs-idle run). Written on 27 December 2026.
 - out.text: what it printed.
-With every qubit the medians are 1.62, 2.86, 2.39 and 1.79, as in our papers. Leaving out the held qubits gives the page's 1.62, 2.88, 2.30 and 1.82. On pittsburgh the held qubits are taken to be q84, q86 and q144, the same three as on fez and kingston.
+With every qubit the medians are 1.62, 2.86, 2.39 and 1.79, as on the page and in our papers. Leaving out the qubits we once set aside gives 1.62, 2.88, 2.30 and 1.82. On pittsburgh the held qubits are taken to be q84, q86 and q144, the same three as on fez and kingston.
 
 Run it
-Python 3 with numpy, inside a copy of this site's repository.
+Python 3 with numpy.
 
-python3 kick_1_1.py
+python3 get.py 1.1 SOME_EMPTY_FOLDER
+
+get.py is at https://heuremen.org/runs/get.py. It brings the script and the raw files, and prints the command to run.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

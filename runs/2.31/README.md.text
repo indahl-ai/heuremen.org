@@ -29,6 +29,7 @@ We once held some qubits back for later tests. These printouts leave them out or
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.31 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 Run from the posted files alone, ibm_tug.py stops early. It also reads our October runs, 14 GB and too large to post, calibration records that IBM gives out itself and working files of ours that are not posted.
 
 Raw files not posted

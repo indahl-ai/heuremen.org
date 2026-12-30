@@ -23,6 +23,7 @@ Helper scripts these call
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.35 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 Run from the posted files alone, t2t1_hold.py real stops early. It also reads our map of the processors, a database of 7.8 GB.
 
 Raw data

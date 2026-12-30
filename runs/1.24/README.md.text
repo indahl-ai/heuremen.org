@@ -11,7 +11,7 @@ Calculated
 - turns_held.text: what "python3 turns.py held" printed, our first count of 296 of 338, before we added 13 neighbors we had held for other tests
 
 Run it
-Python 3 with numpy. Go into this folder first.
+Python 3 with numpy. These commands are for a copy of this folder, with its files side by side. get.py, at the end, sets things up another way and prints its own commands.
 
 python3 turns.py all
 python3 turns.py held
@@ -30,6 +30,7 @@ Added 30 December 2026
 - b13.py
 - b13_out.text
 - checks.text
+- commands.text
 - layout.text
 - numbers.text
 - second_check.text

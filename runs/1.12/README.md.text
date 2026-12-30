@@ -22,6 +22,7 @@ Helper scripts these call
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.12 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 We ran analyze_excitation.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 The finding: https://heuremen.org/findings.html#f-335cbd41

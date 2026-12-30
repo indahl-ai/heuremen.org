@@ -16,6 +16,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.17 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
 Run from the posted files alone, s66.py open OPEN stops early. It also reads notes of ours that are not posted.
 
 Raw files not posted
