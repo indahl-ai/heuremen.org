@@ -1,12 +1,14 @@
 Run files for finding 2.44: In one family of atoms, a faster main color goes with a shorter wait.
 
-Source: NIST Atomic Spectra Database; our comparison. Run files.
+Source: NIST Atomic Spectra Database; our comparison. Faint line: measured rows of table V in arXiv:physics/0102070, turned into waits by us. Run files.
 
 Scripts
 - worked_out.py
+- faint_line_waits.py
 
 What they printed
 - worked_out_out.text
+- faint_line_waits_out.text
 - second_check.text
 - second_check_2.text
 
