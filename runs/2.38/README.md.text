@@ -19,7 +19,7 @@ Where the numbers come from
 Helper scripts these call
 - ah36_juno_size.py
 - ah36_neutrino_beat.py
-- __init__.py
+- init__.py
 - config.py
 - inputs.py
 - model.py
