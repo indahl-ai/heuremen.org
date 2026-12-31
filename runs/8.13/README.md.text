@@ -4,8 +4,10 @@ Source: Our analysis of public RHESSI and RXTE data. Each craft had reported the
 
 Scripts
 - rh_ring.py
+- ring813.py
 
 What they printed
+- ring813_out.text
 - 7.15_both.text
 - second_check.text
 

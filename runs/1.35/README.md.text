@@ -23,11 +23,19 @@ Added 30 December 2026
 - build.py
 - checks.text
 - commands.text
+- joint_fit.py
+- joint_fit_out.text
 - layout.text
 - numbers.text
+- pair_sum.py
+- pair_sum_out.text
 - rerun2.text
 - score_2.py
+- second_reader.py
 - where.text
 score_2.py is our own copy of score.py, set up for get.py. The two are not identical.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.35 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.35 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
-We ran score.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran score.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran pair_sum.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Added 30 December 2026: every pair counted
+pair_sum.py is a second reading with its own single-qubit shifts. pair_sum_out.text is what it printed. Its count of pairs that read well uses its own rule, so it differs a little from the first scoring.

@@ -45,6 +45,10 @@ for l in (there('runs/%s/archive.text'%n) or '').splitlines()[1:]:   # raw files
     place,doi,pack,inside,h=l.split('\t'); p=os.path.normpath(os.path.join(out,place[2:]))
     if not p.startswith(out+os.sep): sys.exit('bad place: '+place)
     a=os.path.normpath(os.path.join(ARC,inside)) if ARC else None
+    if a and a.startswith(ARC+os.sep) and not os.path.isfile(a) and os.path.isdir(os.path.dirname(a)):   # one name differs from the one in the pack: find it by its fingerprint
+        for f in sorted(os.listdir(os.path.dirname(a))):
+            f=os.path.join(os.path.dirname(a),f)
+            if os.path.isfile(f) and f.endswith(os.path.splitext(a)[1]) and hashlib.sha256(open(f,'rb').read()).hexdigest()==h: a=f; break
     if a and a.startswith(ARC+os.sep) and os.path.isfile(a):
         d=hashlib.sha256()
         with open(a,'rb') as f:
@@ -63,7 +67,9 @@ for c in C:
 if C: open(os.path.join(out,'checks.text'),'wb').write(get('runs/%s/checks.text'%n))
 open(os.path.join(out,'run.py'),'wb').write(get('runs/run.py'))
 print('Files are in',out)
-def show(p,a=''): print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
+def show(p,a=''):
+    a=' '.join('"%s"'%(out+w[1:]) if w.startswith('~/') else w for w in a.split())   # a shell would read ~ as your own home folder
+    print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
 main=[(os.path.normpath(os.path.join(out,c[0][2:])),c[1]) for c in (l.split('\t') for l in (there('runs/%s/commands.text'%n) or '').splitlines()[1:])]; main=[m for m in main if m[0] in first]
 REAL={'numpy':'numpy','scipy':'scipy','astropy':'astropy','matplotlib':'matplotlib','pandas':'pandas','numba':'numba','h5py':'h5py','qiskit':'qiskit','qiskit_ibm_runtime':'qiskit-ibm-runtime','qiskit_aer':'qiskit-aer','braket':'amazon-braket-sdk','boto3':'boto3','botocore':'botocore','iqm':'iqm-client','pypdf':'pypdf','pymupdf':'pymupdf','fitz':'pymupdf','yaml':'PyYAML','requests':'requests'}
 own={os.path.basename(p)[:-3] for p in first}

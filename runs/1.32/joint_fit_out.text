@@ -1,0 +1,32 @@
+
+Each error with 2 degrees added in quadrature, turns tried in steps of 0.02 degrees
+  fez: 68 of 117 clear, past three errors, 67 of them the same way. Not clear: 49, of which 41 lean the same way
+     right at the line of three errors: q45 at 2.970, q121 at 3.025
+     past half a circle by eight pulses: none
+  kingston: 92 of 117 clear, past three errors, 92 of them the same way. Not clear: 25, of which 21 lean the same way
+     past half a circle by eight pulses: q5 -30.6, q87 -89.2, q91 -23.4, q105 -32.1, q125 -28.6, q131 -24.0, q133 -32.2, q146 -51.9, q147 -24.8
+  marrakesh: 79 of 117 clear, past three errors, 79 of them the same way. Not clear: 38, of which 27 lean the same way
+     past half a circle by eight pulses: q5 -67.9, q45 -27.1, q121 -42.8, q131 -52.5, q133 -29.9
+  all three: 238 of the 239 clear turns go the same way. Other way: fez q64, 1.32 degrees a pulse, error 0.40
+
+Each error with 2 degrees added in quadrature, turns tried in steps of 0.01 degrees
+  fez: 67 of 117 clear, past three errors, 66 of them the same way. Not clear: 50, of which 42 lean the same way
+     right at the line of three errors: q121 at 2.996
+     past half a circle by eight pulses: none
+  kingston: 92 of 117 clear, past three errors, 92 of them the same way. Not clear: 25, of which 21 lean the same way
+     past half a circle by eight pulses: q5 -30.6, q87 -89.2, q91 -23.4, q105 -32.1, q125 -28.6, q131 -24.0, q133 -32.2, q146 -51.9, q147 -24.8
+  marrakesh: 79 of 117 clear, past three errors, 79 of them the same way. Not clear: 38, of which 29 lean the same way
+     past half a circle by eight pulses: q5 -67.9, q45 -27.1, q121 -42.8, q131 -52.5, q133 -29.9
+  all three: 237 of the 238 clear turns go the same way. Other way: fez q64, 1.32 degrees a pulse, error 0.40
+
+The counting error alone, turns tried in steps of 0.01 degrees
+  fez: 75 of 117 clear, past three errors, 74 of them the same way. Not clear: 42, of which 35 lean the same way
+     right at the line of three errors: q31 at 2.994
+     past half a circle by eight pulses: none
+  kingston: 101 of 117 clear, past three errors, 101 of them the same way. Not clear: 16, of which 12 lean the same way
+     right at the line of three errors: q8 at 3.014
+     past half a circle by eight pulses: q5 -30.6, q87 -89.2, q91 -23.4, q105 -32.1, q125 -28.8, q131 -24.1, q133 -32.2, q146 -51.9, q147 -24.8
+  marrakesh: 84 of 117 clear, past three errors, 84 of them the same way. Not clear: 33, of which 23 lean the same way
+     right at the line of three errors: q31 at 3.006
+     past half a circle by eight pulses: q5 -67.8, q45 -27.1, q121 -42.8, q131 -52.5, q133 -29.9
+  all three: 259 of the 260 clear turns go the same way. Other way: fez q64, 1.35 degrees a pulse, error 0.33

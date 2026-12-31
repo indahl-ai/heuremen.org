@@ -1,0 +1,27 @@
+260 AMI points, 260 printed epochs
+RISE: 57 radio days, MJD 58191.3 to 58302.0; best lag +2.0 d (X-ray not smoothed +2.0); scatter 0.043, at no lag 0.063
+RISE late: 45 radio days, MJD 58204.4 to 58302.0; best lag -1.5 d (X-ray not smoothed -1.0); scatter 0.037, at no lag 0.038
+RETURN: 23 radio days, MJD 58385.7 to 58407.9; best lag +6.5 d (X-ray not smoothed +6.5); scatter 0.102, at no lag 0.364
+RETURN late: 20 radio days, MJD 58390.6 to 58407.9; best lag +7.0 d (X-ray not smoothed +7.0); scatter 0.078, at no lag 0.190
+seed 1 RISE: -8.0 to +19.5
+seed 1 RISE late: -12.0 to +19.0
+seed 1 RETURN: +6.0 to +7.5
+seed 1 RETURN late: +1.5 to +7.5
+seed 1 RETURN minus RISE: middle +4.5, -13.0 to +14.5, share at or under zero 0.362
+seed 1 RETURN minus RISE late: middle +8.0, -12.5 to +18.5, share at or under zero 0.133
+seed 1 RETURN late minus RISE late: middle +8.0, -13.0 to +18.5, share at or under zero 0.150
+seed 2 RISE: -2.5 to +19.0
+seed 2 RISE late: -12.0 to +19.5
+seed 2 RETURN: +6.0 to +7.5
+seed 2 RETURN late: -7.0 to +7.5
+seed 2 RETURN minus RISE: middle +4.5, -12.5 to +10.0, share at or under zero 0.385
+seed 2 RETURN minus RISE late: middle +8.0, -12.5 to +18.5, share at or under zero 0.142
+seed 2 RETURN late minus RISE late: middle +8.0, -12.5 to +18.5, share at or under zero 0.163
+
+PLANTS: made-up radio on the real days, from the fitted line at a known lag, with the leftover scatter carried from day to day (memory of 2, 8 or 30 days). 400 each, seeds 3 and 4.
+memory 2 d, seed 3: planted at the best lags, RISE reads +0.5 to +3.5, RETURN +5.5 to +7.5, the gap +3.0 to +6.0 | one shared lag of 3 days planted: a gap as big as 4.5 in 0 of 400
+memory 2 d, seed 4: planted at the best lags, RISE reads +0.5 to +3.5, RETURN +5.5 to +7.0, the gap +2.5 to +6.0 | one shared lag of 3 days planted: a gap as big as 4.5 in 0 of 400
+memory 8 d, seed 3: planted at the best lags, RISE reads +0.5 to +4.0, RETURN +5.5 to +7.5, the gap +2.0 to +6.5 | one shared lag of 3 days planted: a gap as big as 4.5 in 0 of 400
+memory 8 d, seed 4: planted at the best lags, RISE reads +0.0 to +4.5, RETURN +5.5 to +7.5, the gap +2.0 to +6.5 | one shared lag of 3 days planted: a gap as big as 4.5 in 0 of 400
+memory 30 d, seed 3: planted at the best lags, RISE reads +0.0 to +5.0, RETURN +6.0 to +7.0, the gap +2.0 to +6.5 | one shared lag of 3 days planted: a gap as big as 4.5 in 1 of 400
+memory 30 d, seed 4: planted at the best lags, RISE reads +0.0 to +5.0, RETURN +6.0 to +7.0, the gap +1.5 to +6.5 | one shared lag of 3 days planted: a gap as big as 4.5 in 0 of 400

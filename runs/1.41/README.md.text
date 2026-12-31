@@ -2,12 +2,31 @@ Run files for finding 1.41: The coherence loss remains when every pulsed neighbo
 
 Source: Our readout paper. Run files.
 
+Scripts
+- by_name_loss.py
+- second_reader.py
+
 What they printed
+- by_name_loss_out.text
 - iq_0.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.41 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/control_run: iqraw_ibm_fez.npz, iqraw_ibm_kingston.npz, iqraw_ibm_marrakesh.npz
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.41 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+
+Added 30 December 2026: name by name
+by_name_loss.py reads every stored reading point again and keeps only the runs where each pulsed neighbor read 0 at every pulse. by_name_loss_out.text is what it printed. Its typical loss on marrakesh is 0.016 with the clean runs, against 0.021 in iq_0.text, because it draws the line between 0 and 1 its own way.
 
 The finding: https://heuremen.org/findings.html#f-c5f83b9b
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

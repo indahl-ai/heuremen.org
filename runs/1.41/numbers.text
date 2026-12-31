@@ -1,3 +1,4 @@
 words on the page	where they come from	words in the printout, or the sum
 wait, by 0.006 on kingston and	iq_0.txt	N=2 R2 all-shot loss     copy 1  +0.0064 [+0.0001, +0.0111] n=86 -> ABOVE
 about 97% of them	iq_0.txt	N=8 R4 shots kept by the selection (median over spectators, pooled): 97.0%
+marrakesh q136 lost 0.68	by_name_loss_out.txt	clean shots: the middle one lost 0.016 (0.010 to 0.025). Lost more than three errors: 14 of 86. Gained: 0. Most: q136 0.68

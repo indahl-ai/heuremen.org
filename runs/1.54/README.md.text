@@ -4,10 +4,12 @@ Source: Our data, Rigetti Cepheus. Run files.
 
 Scripts
 - trif_length.py
+- held_turns.py
 
 What they printed
 - rerun2.text
 - second_check.text
+- held_turns_out.text
 - trif_out.text
 - trif_length_out.text
 
@@ -23,11 +25,19 @@ Helper scripts these call
 - rigetti_triangle_c.py
 - rigetti_triangles.py
 
+Counts with qubits left out
+- held_turns_out.text
+- held_turns.py
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.54 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran trif_length.py open from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran trif_length.py open from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran held_turns.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Added 30 December 2026: a plain slope
+held_turns.py takes only the first 2 microseconds and fits one straight turn for each neighbor, without counting the held qubit’s own drops. It gives 0.6 to 76.1 degrees a microsecond on the same 20 neighbors. held_turns_out.text is what it printed.
 
 The finding: https://heuremen.org/findings.html#f-7a51da88
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

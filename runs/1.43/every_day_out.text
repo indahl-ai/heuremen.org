@@ -1,0 +1,10 @@
+marrakesh: 24 days, day_20261102_0213_ibm_marrakesh to day_20261202_1244_ibm_marrakesh. The middle neighbor kept 1.00 of what the wait left
+  q96: middle day 0.096, lowest 0.00, highest 0.31, kept less than the wait on 24 of 24 days. Odd days 0.10, even days 0.10
+  q136: middle day 0.375, lowest 0.30, highest 0.58, kept less than the wait on 24 of 24 days. Odd days 0.37, even days 0.40
+  q88: middle day 0.494, lowest 0.43, highest 0.78, kept less than the wait on 24 of 24 days. Odd days 0.48, even days 0.50
+  q113: middle day 0.245, lowest 0.01, highest 1.75, kept less than the wait on 23 of 24 days. Odd days 0.27, even days 0.16
+  kept less than the wait on every day: 9 of 117. q96 0.10, q136 0.37, q88 0.49, q104 0.82, q131 0.86, q133 0.93, q153 0.95, q139 0.96, q155 0.96
+  kept more than the wait on every day: 0. none
+kingston: 24 days, day_20261102_0212_ibm_kingston to day_20261202_1256_ibm_kingston. The middle neighbor kept 1.00 of what the wait left
+  kept less than the wait on every day: 14 of 117. q81 0.52, q88 0.74, q86 0.75, q93 0.87, q96 0.87, q98 0.88, q150 0.90, q116 0.91, q124 0.93, q112 0.93, q136 0.93, q104 0.95, q67 0.95, q31 0.96
+  kept more than the wait on every day: 0. none

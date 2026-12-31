@@ -1,0 +1,19 @@
+where the scripts look for it	where it is
+~/repo/papers/findings/section1_second_read/pair_sum.py	pair_sum.py
+~/repo/papers/findings/section1_second_read/joint_fit.py	joint_fit.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/entangle_run/job_ibm_marrakesh.json	experiments/2026-10-21-entanglement-marrakesh/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/entangle_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-entanglement-marrakesh/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/headline_run/job_ibm_fez.json	experiments/2026-10-21-superposition-entanglement/job_ibm_fez.json
+~/repo/arxiv_one_readout/headline_run/job_ibm_kingston.json	experiments/2026-10-21-superposition-entanglement/job_ibm_kingston.json
+~/repo/arxiv_one_readout/headline_run/job_ibm_marrakesh.json	experiments/2026-10-21-superposition-entanglement/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/headline_run/raw_ibm_fez.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/headline_run/raw_ibm_kingston.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/headline_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-superposition-entanglement/raw_ibm_marrakesh.npz

@@ -1,0 +1,12 @@
+fez, length_run, longer pulse: the middle one lost 0.038 more (0.032 to 0.052). More than the wait on 34 of 39, by over three errors on 29. Most: q123 0.27, q7 0.19, q32 0.12, q99 0.12
+fez, length_run, shorter pulse: the middle one lost 0.031 more (0.024 to 0.038). More than the wait on 33 of 39, by over three errors on 28. Most: q123 0.24, q7 0.18, q32 0.11, q99 0.10
+fez, length_repeat/r2/fez, longer pulse: the middle one lost 0.060 more (0.041 to 0.079). More than the wait on 37 of 39, by over three errors on 34. Most: q85 0.37, q120 0.24, q7 0.20, q97 0.15
+fez, length_repeat/r2/fez, shorter pulse: the middle one lost 0.044 more (0.034 to 0.051). More than the wait on 36 of 39, by over three errors on 34. Most: q85 0.27, q7 0.19, q120 0.16, q117 0.12
+marrakesh, length_run, longer pulse: the middle one lost 0.051 more (0.031 to 0.076). More than the wait on 34 of 39, by over three errors on 32. Most: q103 0.36, q38 0.20, q32 0.18, q22 0.16
+marrakesh, length_run, shorter pulse: the middle one lost 0.038 more (0.020 to 0.047). More than the wait on 35 of 39, by over three errors on 30. Most: q70 0.21, q103 0.18, q32 0.10, q22 0.10
+kingston, length_run, longer pulse: the middle one lost 0.046 more (0.036 to 0.063). More than the wait on 36 of 39, by over three errors on 35. Most: q99 0.21, q85 0.19, q70 0.12, q92 0.12
+kingston, length_run, shorter pulse: the middle one lost 0.027 more (0.019 to 0.041). More than the wait on 36 of 39, by over three errors on 33. Most: q99 0.40, q32 0.33, q119 0.11, q92 0.09
+kingston, length_repeat, longer pulse: the middle one lost 0.062 more (0.049 to 0.075). More than the wait on 37 of 39, by over three errors on 34. Most: q92 0.26, q85 0.19, q99 0.19, q82 0.18
+kingston, length_repeat, shorter pulse: the middle one lost 0.034 more (0.022 to 0.050). More than the wait on 33 of 39, by over three errors on 25. Most: q99 0.39, q149 0.18, q129 0.11, q82 0.09
+kingston, length_repeat/r2/kingston, longer pulse: the middle one lost 0.046 more (0.038 to 0.058). More than the wait on 37 of 39, by over three errors on 33. Most: q85 0.42, q99 0.21, q92 0.20, q119 0.14
+kingston, length_repeat/r2/kingston, shorter pulse: the middle one lost 0.033 more (0.024 to 0.042). More than the wait on 37 of 39, by over three errors on 30. Most: q99 0.44, q14 0.23, q85 0.17, q92 0.17

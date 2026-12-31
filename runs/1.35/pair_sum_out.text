@@ -1,0 +1,24 @@
+first run, fez, 8 pulses
+   all 48 pairs: miss 2.8 (1.8 to 4.3), no turn 36.6
+   45 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 2.5 (1.7 to 3.7), no turn 34.8, one partner swapped 10.6, another pair's whole call 22.3
+first run, fez, 16 pulses
+   all 48 pairs: miss 8.8 (4.8 to 11.5), no turn 71.0
+   32 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 6.9 (4.0 to 9.4), no turn 71.5, one partner swapped 23.3, another pair's whole call 47.7
+first run, kingston, 8 pulses
+   all 48 pairs: miss 2.8 (1.7 to 3.9), no turn 85.9
+   43 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 2.2 (1.6 to 3.1), no turn 82.6, one partner swapped 42.2, another pair's whole call 64.8
+first run, kingston, 16 pulses
+   all 48 pairs: miss 6.8 (4.7 to 10.3), no turn 110.1
+   37 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 5.6 (2.8 to 6.8), no turn 110.3, one partner swapped 54.5, another pair's whole call 78.7
+first run, marrakesh, 8 pulses
+   all 48 pairs: miss 8.3 (4.5 to 14.2), no turn 62.7
+   38 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 6.8 (4.4 to 12.7), no turn 59.5, one partner swapped 41.0, another pair's whole call 54.2
+first run, marrakesh, 16 pulses
+   all 48 pairs: miss 24.3 (15.9 to 39.6), no turn 84.6
+   22 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 14.9 (8.7 to 30.5), no turn 92.3, one partner swapped 71.9, another pair's whole call 88.1
+second run, marrakesh, 8 pulses
+   all 48 pairs: miss 11.0 (6.8 to 17.1), no turn 63.8
+   32 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 6.5 (4.4 to 11.9), no turn 63.8, one partner swapped 38.4, another pair's whole call 54.2
+second run, marrakesh, 16 pulses
+   all 48 pairs: miss 28.1 (16.7 to 39.3), no turn 79.8
+   21 pairs with more than 0.15 of full signal left and both qubits read well alone: miss 16.8 (12.3 to 26.9), no turn 92.5, one partner swapped 76.5, another pair's whole call 91.6

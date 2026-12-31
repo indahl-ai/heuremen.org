@@ -1,0 +1,4 @@
+where the scripts look for it	DOI	pack to download	file inside it	sha256
+~/repo/arxiv_one_readout/control_run/iqraw_ibm_fez.npz	10.5281/zenodo.25304674	raw_runs_more.tar.gz	arxiv_one_readout/control_run/iqraw_ibm_fez.npz	925029f4ceda0a0574c8fa63a12aa2fc28235fa33b9a8edc77fa5e0ec63dbe6e
+~/repo/arxiv_one_readout/control_run/iqraw_ibm_kingston.npz	10.5281/zenodo.25304674	raw_runs_more.tar.gz	arxiv_one_readout/control_run/iqraw_ibm_kingston.npz	d4d6cc5e2bf9f3ae7cb89402b8a06cb21f041f88bdaaa13089d0eb7704c628fa
+~/repo/arxiv_one_readout/control_run/iqraw_ibm_marrakesh.npz	10.5281/zenodo.25304674	raw_runs_more.tar.gz	arxiv_one_readout/control_run/iqraw_ibm_marrakesh.npz	74ae43400bb63e449870f604f965a4304668a050a795066afde5df429e63c46f

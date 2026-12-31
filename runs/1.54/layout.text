@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/trif_length.py	trif_length.py
+~/repo/papers/findings/section1_second_read/held_turns.py	held_turns.py
 ~/repo/DISCO/holes/trif_lights.py	trif_lights.py
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/readrigetti_time.py	readrigetti_time.py
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_gamble.py	rigetti_gamble.py

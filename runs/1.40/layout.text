@@ -1,8 +1,16 @@
 where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/control_run/check_f_dose_coherence.py	check_f_dose_coherence.py
+~/repo/papers/findings/section1_second_read/by_name_loss.py	by_name_loss.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
 ~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
 ~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
 ~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_fez.json	experiments/2026-10-21-iq-run/iqjob_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_kingston.json	experiments/2026-10-21-iq-run/iqjob_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/iqjob_ibm_marrakesh.json	experiments/2026-10-21-iq-run/iqjob_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dose_repeat/job_ibm_fez.json	experiments/2026-10-22-dose-repeat/job_ibm_fez.json
+~/repo/arxiv_one_readout/dose_repeat/raw_ibm_fez.npz	experiments/2026-10-22-dose-repeat/raw_ibm_fez.npz

@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/q77_walk.py	q77_walk.py
+~/repo/papers/findings/section1_second_read/q77_line.py	q77_line.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/repo/DISCO/holes/above_lights.py	above_lights.py
 ~/repo/DISCO/holes/above_neighbor.py	above_neighbor.py

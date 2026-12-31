@@ -1,0 +1,24 @@
+Twice the turn at two pulses against the turn at four. The turn at four is read on the side nearest the call.
+  fez, 21 October, copy 0: every pair, 48, 0.825 | 47 pairs with more than 0.1 of full signal left after four pulses, 0.984 | farthest off, degrees: q72-q73 168 signal 0.01, q130-q131 6 signal 0.74, q150-q151 6 signal 0.28
+  fez, 21 October, copy 1: every pair, 48, 0.957 | 47 pairs with more than 0.1 of full signal left after four pulses, 0.977 | farthest off, degrees: q72-q73 26 signal 0.02, q136-q143 7 signal 0.27, q5-q6 7 signal 0.58
+  fez, 22 October, copy 0: every pair, 48, 0.600 | 47 pairs with more than 0.1 of full signal left after four pulses, 0.979 | farthest off, degrees: q72-q73 101 signal 0.01, q3-q16 7 signal 0.42, q146-q147 7 signal 0.17
+  fez, 22 October, copy 1: every pair, 48, 0.635 | 47 pairs with more than 0.1 of full signal left after four pulses, 0.977 | farthest off, degrees: q72-q73 118 signal 0.02, q108-q109 7 signal 0.33, q83-q84 7 signal 0.60
+  kingston, 21 October, copy 0: every pair, 48, 0.936 | 45 pairs with more than 0.1 of full signal left after four pulses, 0.999 | farthest off, degrees: q116-q121 168 signal 0.02, q146-q147 50 signal 0.01, q112-q113 29 signal 0.07
+  kingston, 21 October, copy 1: every pair, 48, 0.960 | 45 pairs with more than 0.1 of full signal left after four pulses, 0.999 | farthest off, degrees: q146-q147 159 signal 0.01, q116-q121 98 signal 0.02, q130-q131 7 signal 0.52
+  kingston, 22 October, copy 0: every pair, 48, 0.939 | 45 pairs with more than 0.1 of full signal left after four pulses, 0.999 | farthest off, degrees: q146-q147 139 signal 0.01, q116-q121 97 signal 0.02, q112-q113 13 signal 0.05
+  kingston, 22 October, copy 1: every pair, 48, 0.932 | 45 pairs with more than 0.1 of full signal left after four pulses, 0.999 | farthest off, degrees: q116-q121 148 signal 0.02, q146-q147 143 signal 0.01, q112-q113 19 signal 0.05
+  marrakesh, 21 October, copy 0: every pair, 48, 0.939 | 43 pairs with more than 0.1 of full signal left after four pulses, 0.995 | farthest off, degrees: q130-q131 127 signal 0.01, q112-q113 93 signal 0.03, q76-q81 16 signal 0.08
+  marrakesh, 21 October, copy 1: every pair, 48, 0.930 | 44 pairs with more than 0.1 of full signal left after four pulses, 0.992 | farthest off, degrees: q130-q131 136 signal 0.01, q112-q113 44 signal 0.02, q76-q81 34 signal 0.05
+  marrakesh, 22 October, copy 0: every pair, 48, 0.971 | 44 pairs with more than 0.1 of full signal left after four pulses, 0.996 | farthest off, degrees: q112-q113 149 signal 0.02, q130-q131 54 signal 0.01, q76-q81 45 signal 0.04
+  marrakesh, 22 October, copy 1: every pair, 48, 0.832 | 45 pairs with more than 0.1 of full signal left after four pulses, 0.997 | farthest off, degrees: q130-q131 164 signal 0.01, q112-q113 155 signal 0.02, q76-q81 13 signal 0.03
+  over the 12 runs: every pair 0.60 to 0.97 | with more than 0.1 left, 0.98 to 1.00 on 43 to 47 of 48
+
+The typical miss after four pulses, called from two, all 48 pairs in each of four runs
+  fez: as a share of the signal left after an equal wait, 0.051, and 0.314 if the pulse did nothing | as a share of full signal, 0.031 and 0.168
+  kingston: as a share of the signal left after an equal wait, 0.045, and 0.778 if the pulse did nothing | as a share of full signal, 0.031 and 0.433
+  marrakesh: as a share of the signal left after an equal wait, 0.066, and 0.665 if the pulse did nothing | as a share of full signal, 0.030 and 0.283
+
+Loss rates from 21 October, used on the single qubits of 22 October at 2, 4, 8 and 16 pulses, every qubit in
+  typical size of the miss, share of full signal: no loss 0.079 | the loss rate, held at zero or above 0.036 | gains allowed 0.132
+  what the loss rate gains, qubits redrawn: 0.042, 95 in 100 between 0.022 and 0.061, on 351 qubits
+  who carries the miss when gains are allowed: kingston q125 91%, marrakesh q9 1%, marrakesh q113 1%, marrakesh q96 1%

@@ -1,0 +1,23 @@
+1.40: signal lost past an equal wait after eight pulses, every unread qubit in
+  fez, 21 October, 1 pulsed: the middle one lost -0.000 (-0.006 to 0.004). Lost more than three errors: 0 of 117. Gained: 0. Most: none
+  fez, 21 October, 10 pulsed: the middle one lost 0.008 (0.004 to 0.012). Lost more than three errors: 1 of 117. Gained: 0. Most: q153 0.11
+  fez, 21 October, 39 pulsed: the middle one lost 0.006 (0.002 to 0.013). Lost more than three errors: 8 of 117. Gained: 0. Most: q3 0.41, q86 0.31, q141 0.27, q64 0.26, q88 0.16, q124 0.12
+  kingston, 21 October, 1 pulsed: the middle one lost 0.000 (-0.004 to 0.007). Lost more than three errors: 0 of 117. Gained: 0. Most: none
+  kingston, 21 October, 10 pulsed: the middle one lost -0.000 (-0.003 to 0.007). Lost more than three errors: 3 of 117. Gained: 0. Most: q93 0.18, q107 0.11, q104 0.10
+  kingston, 21 October, 39 pulsed: the middle one lost 0.007 (-0.001 to 0.014). Lost more than three errors: 12 of 117. Gained: 2. Most: q81 0.44, q150 0.19, q93 0.17, q127 0.16, q96 0.15, q130 0.13
+  marrakesh, 21 October, 1 pulsed: the middle one lost 0.000 (-0.007 to 0.009). Lost more than three errors: 0 of 117. Gained: 0. Most: none
+  marrakesh, 21 October, 10 pulsed: the middle one lost 0.003 (-0.006 to 0.006). Lost more than three errors: 3 of 117. Gained: 0. Most: q104 0.39, q133 0.16, q153 0.12
+  marrakesh, 21 October, 39 pulsed: the middle one lost 0.016 (0.009 to 0.024). Lost more than three errors: 14 of 117. Gained: 0. Most: q9 0.56, q88 0.54, q104 0.35, q136 0.30, q131 0.25, q113 0.22
+  fez, repeat, 1 pulsed: the middle one lost -0.004 (-0.012 to 0.001). Lost more than three errors: 0 of 117. Gained: 0. Most: none
+  fez, repeat, 10 pulsed: the middle one lost 0.004 (0.000 to 0.010). Lost more than three errors: 0 of 117. Gained: 0. Most: none
+  fez, repeat, 39 pulsed: the middle one lost 0.010 (0.002 to 0.017). Lost more than three errors: 7 of 117. Gained: 0. Most: q3 0.51, q141 0.31, q86 0.30, q64 0.29, q153 0.16, q88 0.12
+1.41: neighbors wired to a pulsed qubit, after eight pulses
+  fez: clean shots are 97.1% of the shots at the middle neighbor
+     every shot: the middle one lost 0.005 (-0.001 to 0.013). Lost more than three errors: 9 of 86. Gained: 0. Most: q3 0.37, q64 0.30, q86 0.29, q141 0.21, q88 0.18, q124 0.14
+     clean shots: the middle one lost 0.003 (-0.000 to 0.012). Lost more than three errors: 10 of 86. Gained: 0. Most: q3 0.37, q64 0.31, q86 0.29, q141 0.21, q88 0.18, q124 0.14
+  kingston: clean shots are 97.3% of the shots at the middle neighbor
+     every shot: the middle one lost 0.009 (0.003 to 0.019). Lost more than three errors: 12 of 86. Gained: 1. Most: q81 0.57, q93 0.25, q96 0.20, q150 0.16, q86 0.14, q98 0.12
+     clean shots: the middle one lost 0.006 (-0.001 to 0.014). Lost more than three errors: 12 of 86. Gained: 2. Most: q81 0.57, q93 0.26, q96 0.20, q150 0.16, q86 0.14, q104 0.12
+  marrakesh: clean shots are 98.7% of the shots at the middle neighbor
+     every shot: the middle one lost 0.021 (0.013 to 0.031). Lost more than three errors: 17 of 86. Gained: 0. Most: q136 0.68, q88 0.54, q104 0.34, q96 0.32, q101 0.30, q133 0.29
+     clean shots: the middle one lost 0.016 (0.010 to 0.025). Lost more than three errors: 14 of 86. Gained: 0. Most: q136 0.68, q88 0.54, q104 0.33, q96 0.32, q113 0.26, q131 0.24

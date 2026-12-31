@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah33_time.py	ah33_time.py
 ~/repo/DISCO/holes/ah37_gxwait2.py	ah37_gxwait2.py
+~/repo/papers/findings/section8_second_read/maxi83.py	maxi83.py
 ~/repo/DISCO/holes/ah33_time_diff.py	ah33_time_diff.py
 ~/repo/DISCO/holes/h2/coverage.py	coverage.py
 ~/repo/DISCO/holes/ah33.py	ah33.py

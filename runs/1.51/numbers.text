@@ -3,5 +3,5 @@ it was 0.051 and 0.038, and	lenE_0.txt	R4 measured qubit, P(1) idle minus readou
 of the 39 qubits lost more	lenE_0.txt	qubit, P(1) idle minus readout, N=8 L1: +0.0511 [+0.0310, +0.0757] n=39 (idle 0.847, readout 0.768) -> ABOVE
 0.038, and 34 and 35 of	1.51_both_out.txt	q119 37 0.0534 | q111 -0.0540 q119 -0.0414 | lost more than the wait 34 of 39
 34 and 35 of the 39	1.51_both_out.txt	q119 37 0.0388 | q111 -0.0168 q119 -0.0092 | lost more than the wait 35 of 39
-Kingston gave 0.063 and 0.035	results_kingston_repeat.text	N=8 L1: +0.0625 [+0.0495, +0.0745]
-Kingston gave 0.063 and 0.035	results_kingston_repeat.text	N=8 L2: +0.0345 [+0.0225, +0.0500]
+0.046 to 0.063 with the longer pulse	results_kingston_repeat.text	N=8 L1: +0.0625 [+0.0495, +0.0745]
+0.027 to 0.035 with the shorter	results_kingston_repeat.text	N=8 L2: +0.0345 [+0.0225, +0.0500]

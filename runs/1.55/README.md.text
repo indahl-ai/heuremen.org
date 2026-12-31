@@ -4,10 +4,12 @@ Source: Our data, IBM kingston, October 2026. Run files.
 
 Scripts
 - q77_walk.py
+- q77_line.py
 
 What they printed
 - rerun2.text
 - 4.35_q77_again.text
+- q77_line_out.text
 - 4.35_q77_walk.text
 - second_check.text
 - q77_walk_out.text
@@ -33,7 +35,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.55 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran q77_walk.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran q77_walk.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran q77_line.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -45,6 +47,9 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Added 30 December 2026: the raw points sorted afresh
+q77_line.py finds the three groups of q85 reading points on its own and tests four lines. q77_line_out.text is what it printed.
 
 The finding: https://heuremen.org/findings.html#f-6c01fa87
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

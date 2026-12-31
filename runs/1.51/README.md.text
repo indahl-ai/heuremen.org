@@ -3,12 +3,15 @@ Run files for finding 1.51: Pulsed qubits lose more energy than waiting takes, w
 Source: Our readout paper. Run files.
 
 Scripts
+- both_lengths.py
+- second_reader.py
 - 1.51_both.py
 
 What they printed
 - results_kingston_repeat.text
 - 1.51_both_out.text
 - lenE_0.text
+- both_lengths_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -18,13 +21,16 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.51 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
 - Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/length_run: raw_ibm_marrakesh.npz
 archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
   python3 get.py 1.51 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+
+Added 30 December 2026: all six runs
+both_lengths.py gives every run we made, three on kingston, two on fez and one on marrakesh. both_lengths_out.text is what it printed.
 
 The finding: https://heuremen.org/findings.html#f-fc967b45
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

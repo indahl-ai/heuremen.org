@@ -4,4 +4,5 @@ once cost 0.009 one day and	dose140.txt	loss with 10 read out: +0.0085 [+0.0041,
 day and 0.004 the next, and	dose140.txt	loss with 10 read out: +0.0041 [+0.0001, +0.0112] ABOVE
 0.006 and 0.010, so we	dose140.txt	loss with 39 read out: +0.0098 [+0.0019, +0.0168] ABOVE
 typical qubit 0.006 on fez and	dose140.txt	loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
-resolve. Pulsing 39 at once cost	dose140.txt	loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
+three errors. Pulsing 39 at once cost	dose140.txt	loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
+q9 on marrakesh at 0.56	by_name_loss_out.txt	Lost more than three errors: 14 of 117. Gained: 0. Most: q9 0.56

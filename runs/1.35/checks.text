@@ -2,7 +2,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/paper/score.py	7b4ca4092297fe50dbc3f8df3e7f7411c5dcee2e966ecf9983739ef49415f5e2	
 ~/repo/papers/findings/rerun2/1.35.txt	a4234d3df21b6adf6e64cff614119125012f73825c0d7fe0e016493c7193cdb1	
 ~/work/second check/butwhat/b5_out.txt	3a52d52b72ee691e601a99545470815b3efe10daaca9108944677090ec28d5c7	
+~/repo/papers/findings/section1_second_read/pair_sum_out.txt	2b7aa3121488bd2386d330ac46e4a249336296e661451c406e609faefc369361	
+~/repo/papers/findings/section1_second_read/pair_sum.py	125e2b699a8f247df836bda01234379dac2169e707505489309e435a18c5b616	
+~/repo/papers/findings/section1_second_read/joint_fit.py	6072ad2744505e6200c9a82c403f63e2756c6a2fce9912c9d1803a0843fac27b	
+~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/work/second check/butwhat/b5.py	70b6db952d4e002b3651bf577e4ca25bb0fe5e6f9fc79dcacf4481e51c566eb2	
+~/repo/papers/findings/section1_second_read/joint_fit_out.txt	757656a32bba859a21bf59103f4d395be48ac3b9e9a33ca9f42f51a5c1b966be	
 ~/repo/checks/reads_seat/bell_witness/build.py	0806b07c089e6526305b85cee826cfa8be006032d669ea2b2a3f7f0dc9c96789	
 ~/repo/arxiv_one_readout/control_run/iqjob_ibm_fez.json	bf99ffbb5f0b78b5041513f8bdbb9b6939685c87411034a928819875b15de1f3	
 ~/repo/arxiv_one_readout/control_run/iqjob_ibm_kingston.json	a03120183098e963638f8e65a9f75e81a56e04bfbdc8358b8c3b819861caa5bc	
@@ -14,3 +19,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/checks/reads_seat/bell_witness/bell_rows.json	713a74e699f93ac49f44f80b2e3d0ac3b913f689837b4f82b4e7774d4c32e103	
 ~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_kingston.json	1f2bfb507a31fbf8ece6f3ac9cc4ebf5be389ade6a24f369f3dc063c61d1693b	
 ~/repo/the_show/runs/2026-10-31-keystone/job_keystone_ibm_marrakesh.json	ad5c74f5382e5cd5ed022dafa2dcaebca7e48caaacb3028cf657163e6dab821b	
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	bafd555820e44993b67ff6c52d7e82bb523bacb15bd8a393e79c4e694623612d	

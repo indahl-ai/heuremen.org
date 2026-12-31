@@ -4,9 +4,12 @@ Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Run f
 
 Scripts
 - check_f_dose_coherence.py
+- by_name_loss.py
+- second_reader.py
 
 What they printed
 - rerun.text
+- by_name_loss_out.text
 - dose140.text
 - held_out.text
 
@@ -22,11 +25,20 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.40 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran check_f_dose_coherence.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran check_f_dose_coherence.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran by_name_loss.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/control_run: iqraw_ibm_fez.npz, iqraw_ibm_kingston.npz, iqraw_ibm_marrakesh.npz
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.40 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Added 30 December 2026: name by name
+by_name_loss.py works out what each of the 117 unread qubits lost past an equal wait, with 1, 10 and 39 pulsed. by_name_loss_out.text is what it printed. It covers finding 1.41 too.
 
 The finding: https://heuremen.org/findings.html#f-836a4776
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -4,6 +4,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/ah33_time_out.txt	68e9be791358f4b7ebec3f348b022d5c7d552d52c202d95151ac802ccc50ffca	
 ~/repo/DISCO/holes/ah37_gxwait2_out.txt	266bd319c8dc6338d314a5e01bce31558e214292885e43e5fa8612fd177404ab	
 ~/repo/DISCO/holes/ah37_gxwait2.py	2c0d12a8f2f5ad1ecafc465bb76ac4d38cd3c893c2270ed5a46b92bd60f71055	
+~/repo/papers/findings/section8_second_read/maxi83.py	78f9efd01287e3e150a32c8e5836691acec633242486c61dd3aa826b6c8a36dd	
+~/repo/papers/findings/section8_second_read/maxi83_out.txt	2307318734a8ebca3576f46a40a2315843b4370154ba2233c5f246630d2b65c0	
 ~/repo/DISCO/holes/ah33_time_diff_out.txt	390abac2c371a80acaec3390f0fdb1e7bb7f379f4c0e021622f8eca4bc49001a	
 ~/repo/DISCO/holes/ah33_time_diff.py	a6433b159fa4ae91199d810c2162d1f435f90bf82599e4c9d79890f2c5243d46	
 ~/repo/DISCO/holes/h2/coverage.py	fe891ef424430a874e1850dbef0055f0582779d079c0d621c9fef5288feac09d	

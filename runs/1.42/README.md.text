@@ -5,13 +5,15 @@ Source: Our data, Rigetti Cepheus, 22 December 2026; direction of the loss calle
 Scripts
 - like8.py
 - b42.py
+- december_cepheus.py
 - cepheus22.py
 
 What they printed
 - rerun.text
-- lean18_moves_out.text
+- december_cepheus_out.text
 - FLOOR_8B.text
 - b42_out.text
+- lean18_moves_out.text
 - RESULT.text
 - cepheus22_out.text
 
@@ -27,7 +29,10 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.42 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran like8.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran like8.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran december_cepheus.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Added 30 December 2026: each neighbor against itself
+december_cepheus.py gives all three ways to say it at 4, 6 and 8 pulses: the neighbors taken together, each neighbor against its own signal with the pulse off, and the middle signal on over the middle signal off. The last one is the 1.046 this page used to give. It compares two different neighbors. december_cepheus_out.text is what it printed.
 
 The finding: https://heuremen.org/findings.html#f-dcb0a3ab
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

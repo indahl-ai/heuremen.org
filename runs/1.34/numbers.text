@@ -1,5 +1,5 @@
 words on the page	where they come from	words in the printout, or the sum
-miss was 0.049 of full signal	house_0.txt	fez       same day, 2 -> 4 pulses:  one law 0.049 [0.043, 0.056] | light does nothing 0.308 [0
+equal wait, was 0.049 on fez	house_0.txt	fez       same day, 2 -> 4 pulses:  one law 0.049 [0.043, 0.056] | light does nothing 0.308 [0
 on fez, 0.043 on kingston and	house_0.txt	kingston  same day, 2 -> 4 pulses:  one law 0.043 [0.037, 0.046] | light does nothing 0.781 [0
 kingston and 0.064 on marrakesh. If	house_0.txt	marrakesh same day, 2 -> 4 pulses:  one law 0.064 [0.054, 0.072] | light does nothing 0.669 [0
 would be 0.308, 0.781 and	house_0.txt	ay, 2 -> 4 pulses:  one law 0.049 [0.043, 0.056] | light does nothing 0.308 [0.272, 0.334] | does not compound 0.151 [0.
@@ -11,3 +11,5 @@ miss from 0.079 of full signal	1.34_out.txt	1.34 0.07869513962119896 0.036178239
 signal to 0.036, with a	1.34_out.txt	1.34 0.07869513962119896 0.036178239315920284 0.13223773099989278
 make up 94% of the larger miss		sum: 67+27==94
 misses of 0.289 against 0.422	loo34_out.txt	no loss 0.2886, called 0.4216
+in all 12 runs, on the 41 to 44	pair_signal_out.txt	over the 12 runs: every pair 0.60 to 0.97
+makes up 91% of that miss	pair_signal_out.txt	who carries the miss when gains are allowed: kingston q125 91%

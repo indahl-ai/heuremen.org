@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 8.16</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-29551849">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 8.16</h1><pre>Run files for finding 8.16: In some flares of our galaxy&#x27;s black hole, the infrared peaked first and the field&#x27;s direction turned second.
+
+Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165.
+
+Scripts
+- plant816.py
+
+What they printed
+- plant816_out.text
+
+Numbers on the page that these files do not print as such: 80, 40, 5, 25, 45, 75, 53,, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.16 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+Added 30 December 2026: what a sliding window can tell about the order
+plant816.py makes up flares shaped like the one of 31 May 2006, starts the turn at a time we choose, adds noise and slides a 40 minute window along. plant816_out.text is what it printed. It is simpler than the published test, which also gives the brighter parts more weight. The times for the real flares were read off the published plots by eye, so there is no script for them.
+
+The finding: https://heuremen.org/findings.html#f-29551849
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="plant816.py">plant816.py</a></li><li><a href="plant816_out.text">plant816_out.text</a></li></ul></body></html>

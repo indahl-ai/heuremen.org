@@ -1,21 +1,24 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.47</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-2a14e5d8">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 1.47</h1><pre>Run files for finding 1.47: The energy equation holds through 32 pulses on kingston.
+<h1>Run files for finding 1.47</h1><pre>Run files for finding 1.47: The energy equation holds through 32 pulses on kingston and fez.
 
-Source: Our data, IBM kingston, October 2026, three runs. Run files.
+Source: Our data, IBM kingston and fez, October 2026, three runs on each. Run files.
 
 Scripts
 - energy_equation.py
+- long_trains.py
 
 What they printed
 - rerun.text
 - rerun2.text
+- long_trains_out.text
 - second_check.text
 - f448_out.text
 - energy_equation_out.text
 
 Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
 Helper scripts these call
@@ -26,7 +29,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.47 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran energy_equation.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran energy_equation.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran long_trains.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -44,6 +47,9 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+Added 30 December 2026: fez, and the trains of 129
+The fez row in energy_equation_out.text allows a pulse to lift a dropped qubit back up at the rate it fitted. long_trains.py is a second reading that does not. On fez it comes out low past 32 pulses where the first comes out high. long_trains_out.text is what it printed.
+
 The finding: https://heuremen.org/findings.html#f-2a14e5d8
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="energy_equation.py">energy_equation.py</a></li><li><a href="energy_equation_out.text">energy_equation_out.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="f448_out.text">f448_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="energy_equation.py">energy_equation.py</a></li><li><a href="energy_equation_out.text">energy_equation_out.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="f448_out.text">f448_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="long_trains.py">long_trains.py</a></li><li><a href="long_trains_out.text">long_trains_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
