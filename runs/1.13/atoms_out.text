@@ -1,0 +1,22 @@
+Berkeley 2026, arXiv:2606.24869, page 3:
+   "phase shift of ∆ϕ = 0.03(5) rad"
+   "the total time the cavity is filled with probe photons"
+   "To accentuate this effect, we operate purposely at weak shielding"
+   "the average phase shift on the data qubit is proportional to the total time"
+   "0.020(2) rad/µs"
+   "Ramsey phase shift slope is reduced to 0.002(2) rad/µs"
+   "increased from F = 96(2)% to F = 99(2)%"
+   0.020 (0.002) radians a microsecond is 1.1 degrees (0.1)
+   0.002 (0.002) radians a microsecond is 0.1 degrees (0.1)
+   0.03 (0.05) radians, at the strongest shield, is 2 degrees (3)
+Atom Computing, arXiv:2305.19119, page 4:
+   "phase shift of Φ =1.59(2) radians in the Ramsey fringe"
+Atom Computing, arXiv:2305.19119, page 5:
+   "The hiding light alone contributes negligible phase shift"
+   1.59 (0.02) radians is 91 degrees (1)
+Berkeley 2022, arXiv:2205.14138, page 4:
+   "within about 20 µm of the cavity center"
+   "larger distance of roughly 35 µm from the cavity center"
+Zurich, arXiv:2112.03708, page 15:
+   "we sweep the amplitude of the readout pulse"
+   "the phase deviation to a quadratic model"

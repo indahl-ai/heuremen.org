@@ -1,16 +1,18 @@
 Run files for finding 1.17: The shift only appears when pulsed qubits are nearby.
 
-Source: Our data, IBM fez, kingston and marrakesh, October 2026. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, October 2026. Atoms: arXiv:2205.14138, page 4 and figure 4. Run files.
 
 Scripts
 - beam.py
 - share_left.py
 - second_reader.py
+- atoms.py
 - b10.py
 
 What they printed
 - rerun.text
 - share_left_out.text
+- atoms_out.text
 - b10_out.text
 - beam_out.text
 

@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/work/check_m/last_ride/h03/turns.py	turns.py
 ~/work/first_day_error_20261231/post/floor_back.py	floor_back.py
+~/repo/papers/findings/recount_1.25/atoms.py	atoms.py
 ~/work/check_m/last_ride/h03/data/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/work/check_m/last_ride/h03/data/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/work/check_m/last_ride/h03/data/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json

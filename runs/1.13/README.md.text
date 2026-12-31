@@ -1,14 +1,16 @@
 Run files for finding 1.13: A stronger pulse gives a larger shift.
 
-Source: Our data, Rigetti Cepheus, 4 October 2026, one run. Run files.
+Source: Our data, Rigetti Cepheus, 4 October 2026, one run. Zurich: arXiv:2112.03708, page 15. Run files.
 
 Scripts
 - dose2.py
+- atoms.py
 
 What they printed
 - rerun.text
 - TIME_EVERY.text
 - my_placebo.text
+- atoms_out.text
 - dose2_out.text
 
 Where the numbers come from

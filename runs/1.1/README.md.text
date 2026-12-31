@@ -23,6 +23,8 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- atoms.py
+- atoms_out.text
 - checks.text
 - ibm_2022.py
 - ibm_2022_out.text

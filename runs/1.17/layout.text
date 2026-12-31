@@ -2,6 +2,7 @@ where the scripts look for it	where it is
 ~/repo/checks/reads_seat/bell_witness/beam.py	beam.py
 ~/repo/papers/findings/section1_second_read/share_left.py	share_left.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/papers/findings/recount_1.25/atoms.py	atoms.py
 ~/work/second check/butwhat/b10.py	b10.py
 ~/repo/checks/reads_seat/bell_witness/roof.py	roof.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
