@@ -1,0 +1,10 @@
+seventeen_days.py  ranked  4 times,  4 different sets,  4 not seen in a script above
+nineteen_days.py   ranked 26 times, 21 different sets, 20 not seen in a script above
+cuts.py            ranked 13 times, 13 different sets,  9 not seen in a script above
+swap.py            ranked 10 times, 10 different sets,  1 not seen in a script above
+nine.py            ranked 19 times, 18 different sets, 16 not seen in a script above
+watched_days.py    ranked 28 times, 27 different sets, 21 not seen in a script above
+different sets in all: 71, each ranked for slowdown and for length
+  of them 25 only from leaving one day out of the nine, 46 others
+  all sets: slowdown ahead of length in 63, length ahead in 7, tied to .005 in 1 | slowdown runs -0.87 to 0.99, length -0.45 to 0.84
+  without the leave-one-out ones: slowdown ahead of length in 38, length ahead in 7, tied to .005 in 1 | slowdown runs -0.87 to 0.99, length -0.45 to 0.84

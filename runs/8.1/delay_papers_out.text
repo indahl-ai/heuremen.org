@@ -1,0 +1,24 @@
+arXiv:2309.00200 page 5: "finding a radio lag of 8.06+0.88 −0.56 days"
+arXiv:2309.00200 page 4: "soft-to-hard state transition and decaying hard state periods (MJD 58380–58412)"
+arXiv:2309.00200 page 18: "The radio emission at 15.5 GHz measured by AMI-LA"
+arXiv:2406.15994 page 8: "taking the radio lag of ∼8 days into account. It turns out that the slope is β = 0.80, with Spearman rank correlation coefficients of ∼0.98"
+arXiv:2406.15994 page 5: "centroid delay of ∆τ c rx = −1.02+0.76 −0.87 days"
+arXiv:2406.15994 page 5: "there is most likely no daily delay between the X-ray Comptonization and the radio emission, i.e., nearly simultaneous"
+arXiv:2406.15994 page 5: "relatively sparse sampling of the radio measurements"
+arXiv:2605.19473 page 3: "centroid delay is ∆τ c rx = 7.43+1.51 −1.52 days"
+arXiv:2507.00578 page 5: "25.32+1.65 −1.06"
+arXiv:2507.00578 page 5: "20.20+3.46 −1.75"
+arXiv:2507.00578 page 5: "17.86+1.44 −2.69"
+arXiv:2507.00578 page 1: "highlighting the critical role of viscous heating in the accretion disk in generating OIR luminosity"
+arXiv:2507.00578 page 4: "exhibited two flares roughly 80 days apart, yet only a single OIR flare was detected"
+arXiv:2507.00578 page 9: "illustrative example is shown in Figure 7c for MJD 55608"
+arXiv:2507.00578 page 9: "the disk could account for 92% of the flux in the H band (with 8% from the jet)"
+arXiv:2507.00578 page 9: "we cannot constrain the contributions from the jet"
+as ranges, the middle less and plus the printed errors:
+  MAXI J1820+070 radio: 8.06 days, 7.50 to 8.94; to one place 8.1, 7.5 to 8.9
+  GX 339-4 2011 radio: 7.43 days, 5.91 to 8.94; to one place 7.4, 5.9 to 8.9
+  MAXI J1348-630 radio: -1.02 days, -1.89 to -0.26; to one place -1.0, -1.9 to -0.3
+  GX 339-4 2003 near-infrared: 25.32 days, 24.26 to 26.97; to one place 25.3, 24.3 to 27.0
+  GX 339-4 2005 near-infrared: 20.20 days, 18.45 to 23.66; to one place 20.2, 18.5 to 23.7
+  GX 339-4 2011 near-infrared: 17.86 days, 15.17 to 19.30; to one place 17.9, 15.2 to 19.3
+MJD 55608 is day 14 after our 2011 return starts (MJD 55594); that gap is 18.5 days long

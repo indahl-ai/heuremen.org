@@ -1,0 +1,48 @@
+rule, arXiv:1005.3304 page 5: "radio coverage during the following hour"
+  50751 printed 767 s, pointing from 50751.687: ours 760 s at 50751.6891, lowest 2.97, -7 s
+  50751 printed >515 s, pointing from 50751.687: ours 529 s at 50751.7043, lowest 2.54, +14 s
+  50751 printed 766 s, pointing from 50751.754: ours 760 s at 50751.7600, lowest 2.67, -6 s
+  51352 printed >1430 s, pointing from 51352.957: ours 1468 s at 51352.9618, lowest 3.28, +38 s
+  51352 printed 1411 s, pointing from 51352.957: ours 1407 s at 51352.9815, lowest 3.36, -4 s
+  51352 printed >1400 s, pointing from 51353.025: ours 1412 s at 51353.0300, lowest 3.28, +12 s
+  51476 printed 756 s, pointing from 51476.639: ours 848 s at 51476.6466, lowest 3.42, +92 s
+  51476 printed >400 s, pointing from 51476.639: ours 409 s at 51476.6390, lowest 4.04, +9 s
+day 50371 | swing   0 | as filed: lowest 6.27, longest  152 s | listed: same | radio on: by hours
+day 50381 | swing  60 | as filed: lowest 2.88, longest 1958 s | listed: same | radio on: by hours
+day 50401 | swing  25 | as filed: lowest 4.05, longest 1415 s | listed: same | radio on: by hours
+day 50576 | swing  20 | as filed: lowest 2.81, longest 1944 s | listed: same | radio on: not known
+day 50596 | swing  40 | as filed: lowest 2.76, longest 1368 s | listed: same | radio on: not known
+day 50698 | swing  70 | as filed: lowest 2.91, longest  579 s | listed: same | radio on: by hours
+day 50706 | swing  25 | as filed: lowest 4.11, longest 1021 s | listed: lowest 4.52, longest 1021 s | radio on: by hours
+day 50707 | swing  10 | as filed: lowest 4.59, longest  647 s | listed: same | radio on: not known
+day 50751 | swing  90 | as filed: lowest 2.54, longest  762 s | listed: lowest 2.54, longest 760 s | radio on: by the rule
+day 51027 | swing   0 | as filed: lowest 6.85, longest   70 s | listed: same | radio on: not known
+day 51306 | swing   0 | as filed: lowest 9.97, longest   65 s | listed: same | radio on: not known
+day 51342 | swing 100 | as filed: lowest 2.24, longest  996 s | listed: same | radio on: by hours
+day 51352 | swing  70 | as filed: lowest 2.90, longest 1468 s | listed: lowest 3.28, longest 1468 s | radio on: by the rule
+day 51379 | swing  70 | as filed: lowest 3.16, longest 1343 s | listed: same | radio on: not known
+day 51388 | swing   0 | as filed: lowest 5.95, longest  145 s | listed: same | radio on: not known
+day 51394 | swing   0 | as filed: lowest 4.28, longest   89 s | listed: same | radio on: not known
+day 51399 | swing   0 | as filed: lowest 4.33, longest   87 s | listed: same | radio on: not known
+day 51476 | swing  60 | as filed: lowest 2.84, longest  870 s | listed: lowest 3.42, longest 848 s | radio on: by the rule
+day 51484 | swing  25 | as filed: lowest 3.77, longest  647 s | listed: same | radio on: not known
+as filed, six days by hours                     6 days | slowdown  0.93, shuffled as strong 0.0171 and 0.0169 | length  0.12, shuffled as strong 0.8408 and 0.8406
+as filed, nine days                             9 days | slowdown  0.85, shuffled as strong 0.0052 and 0.0053 | length  0.02, shuffled as strong 0.9745 and 0.9732
+as filed, the other ten                        10 days | slowdown  0.80, shuffled as strong 0.0097 and 0.0101 | length  0.84, shuffled as strong 0.0050 and 0.0045
+as filed, all                                  19 days | slowdown  0.84, shuffled as strong 0.0001 and 0.0000 | length  0.63, shuffled as strong 0.0049 and 0.0047
+as filed, 13 new days                          13 days | slowdown  0.83, shuffled as strong 0.0009 and 0.0006 | length  0.82, shuffled as strong 0.0014 and 0.0010
+listed dips, six days by hours                  6 days | slowdown  0.93, shuffled as strong 0.0171 and 0.0169 | length  0.12, shuffled as strong 0.8408 and 0.8406
+listed dips, nine days                          9 days | slowdown  0.92, shuffled as strong 0.0011 and 0.0011 | length  0.02, shuffled as strong 0.9745 and 0.9732
+listed dips, the other ten                     10 days | slowdown  0.80, shuffled as strong 0.0097 and 0.0101 | length  0.84, shuffled as strong 0.0050 and 0.0045
+listed dips, all                               19 days | slowdown  0.83, shuffled as strong 0.0001 and 0.0000 | length  0.63, shuffled as strong 0.0049 and 0.0047
+listed dips, 13 new days                       13 days | slowdown  0.76, shuffled as strong 0.0046 and 0.0041 | length  0.82, shuffled as strong 0.0014 and 0.0010
+one day left out of the nine: as filed, then listed (slowdown, length)
+  without 50371 |  0.79 -0.41 |  0.88 -0.41
+  without 50381 |  0.92  0.08 |  0.99  0.08
+  without 50401 |  0.80  0.08 |  0.89  0.08
+  without 50698 |  0.92  0.10 |  0.95  0.10
+  without 50706 |  0.80  0.08 |  0.89  0.08
+  without 51342 |  0.79  0.07 |  0.88  0.07
+  without 50751 |  0.79  0.16 |  0.88  0.16
+  without 51352 |  0.92 -0.04 |  0.95 -0.04
+  without 51476 |  0.92  0.02 |  0.92  0.02

@@ -12,6 +12,14 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.1/radio_back_out.txt	213c8762fe6c6ce067f6fac4ecd05cec013c024d24b2a3135bc67ae961be0cfe	
 ~/repo/papers/findings/recount_8.1/delay.py	58c1471aed2942c8b254901eed0811baa5fe9b6b54502875e7d6a0b42d4c6ffd	
 ~/repo/papers/findings/recount_8.1/delay_out.txt	5280d13f1636c0f581e56cfce14a546805a692cae51bbbfce70911f80abfb742	
+~/repo/papers/findings/recount_8.1/delay_papers.py	559db33dc4945fcdaa5267c32a001259653bbb37cf6c62f0fd6691f9b9364078	
+~/repo/papers/findings/recount_8.1/delay_papers_out.txt	dda06c86eac8d0d61223ddf2881e31b35d494f2a7b1bad7f384e8fb72fc1347d	
+~/repo/papers/findings/recount_8.1/late_only.py	58b3e4bc4a8b9de53b9d061a502c854139ce7bf2a75b224f960cfb414dfc1b42	
+~/repo/papers/findings/recount_8.1/late_only_out.txt	36352354fee4b3c2b05828c8c87b70a58b426327126be6ea94971fea4b067821	
+~/repo/papers/findings/recount_8.1/delay_nir.py	5ba863fbdf8dd67b0fa52b9c06aaddb5963e5f5c03c76cd69448459306bf5543	
+~/repo/papers/findings/recount_8.1/worlds_nir_out.txt	ad3cf8fa360675fb4b4f99cd7f926ff2bf7af97ba4961379fdd30418d088b67c	
+~/repo/papers/findings/recount_8.1/shape_nir.py	06c2537b3662e60b69f62fa4eaf78758d4fb6d6b6f60c0240c083a3f7f8305b8	
+~/repo/papers/findings/recount_8.1/shape_nir_out.txt	40db96219acab814239b42fdfe8a094dc39f151c9ebfe021dd377d810b31ad91	
 ~/repo/DISCO/holes/ah55_joules_out.txt	58df6cccb34bb3867e2d2b9ca3b42d66d6fa100904201015792b8b1dbc91cc74	
 ~/repo/DISCO/holes/ah55_dark.py	cedf3f2f5a8227366ef7b8bcc050a4ea200bc8610397ff6da5f12fde38e32fe3	
 ~/repo/DISCO/holes/ah46_ledger_rest.py	13043498fc7668302fd926f08771ea6ce9a7a1ddcc7ecec391c66fcafa75fd2f	

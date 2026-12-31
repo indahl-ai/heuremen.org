@@ -1,6 +1,6 @@
 Run files for finding 8.1: After an outburst, near-infrared and radio light stays missing, then comes back.
 
-Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. Run files.
+Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. Radio waits: arXiv:2309.00200, page 5; arXiv:2605.19473, page 3; arXiv:2406.15994, page 5. Near-infrared waits: arXiv:2507.00578, pages 1, 4, 5 and 9. Run files.
 
 Scripts
 - ah55_joules.py
@@ -8,6 +8,10 @@ Scripts
 - one_band.py
 - radio_back.py
 - delay.py
+- delay_papers.py
+- late_only.py
+- delay_nir.py
+- shape_nir.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -20,6 +24,10 @@ What they printed
 - one_band_out.text
 - radio_back_out.text
 - delay_out.text
+- delay_papers_out.text
+- late_only_out.text
+- worlds_nir_out.text
+- shape_nir_out.text
 - ah55_joules_out.text
 
 Where the numbers come from

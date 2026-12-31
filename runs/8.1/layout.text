@@ -4,6 +4,10 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.1/one_band.py	one_band.py
 ~/repo/papers/findings/recount_8.1/radio_back.py	radio_back.py
 ~/repo/papers/findings/recount_8.1/delay.py	delay.py
+~/repo/papers/findings/recount_8.1/delay_papers.py	delay_papers.py
+~/repo/papers/findings/recount_8.1/late_only.py	late_only.py
+~/repo/papers/findings/recount_8.1/delay_nir.py	delay_nir.py
+~/repo/papers/findings/recount_8.1/shape_nir.py	shape_nir.py
 ~/repo/DISCO/holes/ah55_dark.py	ah55_dark.py
 ~/repo/DISCO/holes/ah46_ledger_rest.py	ah46_ledger_rest.py
 ~/repo/DISCO/holes/ah33.py	ah33.py

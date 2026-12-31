@@ -1,0 +1,160 @@
+
+2003, light back on day 34.6, line scatter 0.094 in the log
+  every night, from day 35: 12 nights to day 71 | same-night scatter 0.074, level x1.05 | best wait with a free level 33 d, scatter 0.030
+    wait 25.3 d: level x0.39, scatter 0.064 | REAL -0.06
+       same night, memory 0 d: +0.02 (-0.07 to +0.11), as far toward same night 0.968
+       same night, memory 5 d: +0.03 (-0.09 to +0.13), as far toward same night 0.943
+       same night, memory 15 d: +0.04 (-0.11 to +0.20), as far toward same night 0.924
+       late and dimmer, memory 0 d: -0.02 (-0.10 to +0.07), as far toward same night 0.844
+       late and dimmer, memory 5 d: -0.03 (-0.13 to +0.08), as far toward same night 0.742
+       late and dimmer, memory 15 d: -0.04 (-0.17 to +0.08), as far toward same night 0.619
+    wait 34.6 d: level x0.29, scatter 0.034 | REAL -0.34
+       same night, memory 0 d: +0.16 (-0.03 to +0.33), as far toward same night 1.000
+       same night, memory 5 d: +0.20 (-0.13 to +0.40), as far toward same night 0.999
+       same night, memory 15 d: +0.27 (-0.17 to +0.51), as far toward same night 0.999
+       late and dimmer, memory 0 d: -0.16 (-0.32 to +0.04), as far toward same night 0.986
+       late and dimmer, memory 5 d: -0.20 (-0.40 to +0.16), as far toward same night 0.925
+       late and dimmer, memory 15 d: -0.27 (-0.52 to +0.15), as far toward same night 0.688
+  every night, from day 40: 11 nights to day 71 | same-night scatter 0.044, level x1.09 | best wait with a free level 34 d, scatter 0.031
+    wait 25.3 d: level x0.40, scatter 0.054 | REAL +0.09
+       same night, memory 0 d: +0.01 (-0.06 to +0.07), as far toward same night 0.011
+       same night, memory 5 d: +0.02 (-0.08 to +0.09), as far toward same night 0.029
+       same night, memory 15 d: +0.03 (-0.10 to +0.13), as far toward same night 0.117
+       late and dimmer, memory 0 d: -0.01 (-0.06 to +0.05), as far toward same night 0.004
+       late and dimmer, memory 5 d: -0.01 (-0.09 to +0.07), as far toward same night 0.011
+       late and dimmer, memory 15 d: -0.03 (-0.14 to +0.10), as far toward same night 0.040
+    wait 34.6 d: level x0.29, scatter 0.031 | REAL -0.15
+       same night, memory 0 d: +0.07 (-0.09 to +0.20), as far toward same night 0.996
+       same night, memory 5 d: +0.10 (-0.17 to +0.28), as far toward same night 0.948
+       same night, memory 15 d: +0.14 (-0.25 to +0.33), as far toward same night 0.908
+       late and dimmer, memory 0 d: -0.07 (-0.20 to +0.10), as far toward same night 0.892
+       late and dimmer, memory 5 d: -0.10 (-0.26 to +0.19), as far toward same night 0.705
+       late and dimmer, memory 15 d: -0.14 (-0.35 to +0.25), as far toward same night 0.519
+
+2005, light back on day 24.0, line scatter 0.094 in the log
+  every night, from day 24: 29 nights to day 67 | same-night scatter 0.083, level x1.33 | best wait with a free level 26 d, scatter 0.033
+    wait 20.2 d: level x0.57, scatter 0.066 | REAL -0.10
+       same night, memory 0 d: +0.04 (-0.03 to +0.09), as far toward same night 1.000
+       same night, memory 5 d: +0.04 (-0.07 to +0.14), as far toward same night 0.993
+       same night, memory 15 d: +0.07 (-0.08 to +0.21), as far toward same night 0.987
+       late and dimmer, memory 0 d: -0.04 (-0.09 to +0.03), as far toward same night 0.982
+       late and dimmer, memory 5 d: -0.05 (-0.14 to +0.07), as far toward same night 0.833
+       late and dimmer, memory 15 d: -0.07 (-0.22 to +0.07), as far toward same night 0.656
+    wait 24.0 d: level x0.51, scatter 0.040 | REAL -0.32
+       same night, memory 0 d: +0.10 (+0.00 to +0.18), as far toward same night 1.000
+       same night, memory 5 d: +0.12 (-0.09 to +0.25), as far toward same night 1.000
+       same night, memory 15 d: +0.17 (-0.10 to +0.35), as far toward same night 1.000
+       late and dimmer, memory 0 d: -0.09 (-0.18 to +0.00), as far toward same night 1.000
+       late and dimmer, memory 5 d: -0.11 (-0.25 to +0.09), as far toward same night 0.999
+       late and dimmer, memory 15 d: -0.17 (-0.36 to +0.08), as far toward same night 0.937
+  every night, from day 29: 26 nights to day 67 | same-night scatter 0.049, level x1.40 | best wait with a free level 27 d, scatter 0.031
+    wait 20.2 d: level x0.59, scatter 0.056 | REAL +0.06
+       same night, memory 0 d: +0.02 (-0.03 to +0.07), as far toward same night 0.054
+       same night, memory 5 d: +0.03 (-0.07 to +0.10), as far toward same night 0.298
+       same night, memory 15 d: +0.04 (-0.09 to +0.15), as far toward same night 0.397
+       late and dimmer, memory 0 d: -0.02 (-0.06 to +0.03), as far toward same night 0.001
+       late and dimmer, memory 5 d: -0.03 (-0.10 to +0.08), as far toward same night 0.066
+       late and dimmer, memory 15 d: -0.05 (-0.14 to +0.09), as far toward same night 0.101
+    wait 24.0 d: level x0.51, scatter 0.041 | REAL -0.08
+       same night, memory 0 d: +0.02 (-0.03 to +0.07), as far toward same night 1.000
+       same night, memory 5 d: +0.04 (-0.09 to +0.13), as far toward same night 0.960
+       same night, memory 15 d: +0.05 (-0.10 to +0.19), as far toward same night 0.946
+       late and dimmer, memory 0 d: -0.03 (-0.08 to +0.03), as far toward same night 0.975
+       late and dimmer, memory 5 d: -0.04 (-0.12 to +0.09), as far toward same night 0.784
+       late and dimmer, memory 15 d: -0.05 (-0.19 to +0.11), as far toward same night 0.633
+
+2007, light back on day 28.6, line scatter 0.080 in the log
+  every night, from day 29: 15 nights to day 54 | same-night scatter 0.046, level x0.87 | best wait with a free level 0 d, scatter 0.046
+    wait 20.0 d (none printed): level x0.63, scatter 0.161 | REAL +0.54
+       same night, memory 0 d: +0.28 (+0.11 to +0.43), as far toward same night 0.000
+       same night, memory 5 d: +0.36 (-0.05 to +0.58), as far toward same night 0.060
+       same night, memory 15 d: +0.48 (-0.03 to +0.70), as far toward same night 0.314
+       late and dimmer, memory 0 d: -0.28 (-0.44 to -0.12), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.36 (-0.59 to +0.04), as far toward same night 0.000
+       late and dimmer, memory 15 d: -0.47 (-0.73 to +0.06), as far toward same night 0.000
+    wait 28.6 d (none printed): level x0.49, scatter 0.112 | REAL +0.38
+       same night, memory 0 d: +0.20 (+0.03 to +0.36), as far toward same night 0.009
+       same night, memory 5 d: +0.27 (-0.10 to +0.48), as far toward same night 0.150
+       same night, memory 15 d: +0.37 (-0.07 to +0.62), as far toward same night 0.450
+       late and dimmer, memory 0 d: -0.21 (-0.36 to -0.03), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.28 (-0.48 to +0.12), as far toward same night 0.000
+       late and dimmer, memory 15 d: -0.37 (-0.61 to +0.09), as far toward same night 0.000
+  every night, from day 34: 12 nights to day 54 | same-night scatter 0.012, level x0.91 | best wait with a free level 0 d, scatter 0.012
+    wait 20.0 d (none printed): level x0.74, scatter 0.091 | REAL +0.87
+       same night, memory 0 d: +0.19 (-0.00 to +0.36), as far toward same night 0.000
+       same night, memory 5 d: +0.28 (-0.23 to +0.51), as far toward same night 0.000
+       same night, memory 15 d: +0.40 (-0.14 to +0.66), as far toward same night 0.002
+       late and dimmer, memory 0 d: -0.21 (-0.37 to +0.01), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.30 (-0.52 to +0.22), as far toward same night 0.000
+       late and dimmer, memory 15 d: -0.41 (-0.66 to +0.22), as far toward same night 0.000
+    wait 28.6 d (none printed): level x0.53, scatter 0.102 | REAL +0.92
+       same night, memory 0 d: +0.22 (+0.05 to +0.40), as far toward same night 0.000
+       same night, memory 5 d: +0.34 (-0.15 to +0.58), as far toward same night 0.000
+       same night, memory 15 d: +0.45 (-0.12 to +0.73), as far toward same night 0.000
+       late and dimmer, memory 0 d: -0.23 (-0.42 to -0.03), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.33 (-0.57 to +0.16), as far toward same night 0.000
+       late and dimmer, memory 15 d: -0.45 (-0.73 to +0.12), as far toward same night 0.000
+
+2011, light back on day 18.5, line scatter 0.094 in the log
+  one night far off: day 43.3, 0.26 mJy, x0.06 of the same-night line, neighbors 5.19, 4.96 mJy
+  one night far off: day 59.3, 0.37 mJy, x0.17 of the same-night line, neighbors 2.10, 2.48 mJy
+  every night, from day 18: 58 nights to day 62 | same-night scatter 0.203, level x0.96 | best wait with a free level 23 d, scatter 0.193
+    wait 17.9 d: level x0.42, scatter 0.201 | REAL -0.00
+       same night, memory 0 d: +0.05 (-0.01 to +0.09), as far toward same night 0.974
+       same night, memory 5 d: +0.07 (-0.11 to +0.17), as far toward same night 0.770
+       same night, memory 15 d: +0.10 (-0.14 to +0.24), as far toward same night 0.781
+       late and dimmer, memory 0 d: -0.05 (-0.10 to +0.00), as far toward same night 0.036
+       late and dimmer, memory 5 d: -0.07 (-0.17 to +0.10), as far toward same night 0.231
+       late and dimmer, memory 15 d: -0.10 (-0.25 to +0.14), as far toward same night 0.232
+    wait 18.5 d: level x0.41, scatter 0.200 | REAL -0.01
+       same night, memory 0 d: +0.05 (+0.00 to +0.10), as far toward same night 0.989
+       same night, memory 5 d: +0.06 (-0.11 to +0.17), as far toward same night 0.789
+       same night, memory 15 d: +0.10 (-0.11 to +0.24), as far toward same night 0.820
+       late and dimmer, memory 0 d: -0.05 (-0.10 to +0.01), as far toward same night 0.062
+       late and dimmer, memory 5 d: -0.06 (-0.17 to +0.11), as far toward same night 0.254
+       late and dimmer, memory 15 d: -0.11 (-0.25 to +0.12), as far toward same night 0.188
+  every night, from day 24: 46 nights to day 62 | same-night scatter 0.222, level x1.01 | best wait with a free level 22 d, scatter 0.217
+    wait 17.9 d: level x0.44, scatter 0.222 | REAL -0.00
+       same night, memory 0 d: +0.06 (-0.00 to +0.11), as far toward same night 0.968
+       same night, memory 5 d: +0.08 (-0.15 to +0.19), as far toward same night 0.737
+       same night, memory 15 d: +0.13 (-0.20 to +0.27), as far toward same night 0.755
+       late and dimmer, memory 0 d: -0.06 (-0.11 to +0.01), as far toward same night 0.035
+       late and dimmer, memory 5 d: -0.08 (-0.20 to +0.13), as far toward same night 0.250
+       late and dimmer, memory 15 d: -0.12 (-0.27 to +0.19), as far toward same night 0.240
+    wait 18.5 d: level x0.43, scatter 0.221 | REAL -0.00
+       same night, memory 0 d: +0.05 (-0.01 to +0.11), as far toward same night 0.955
+       same night, memory 5 d: +0.08 (-0.14 to +0.19), as far toward same night 0.761
+       same night, memory 15 d: +0.12 (-0.19 to +0.28), as far toward same night 0.735
+       late and dimmer, memory 0 d: -0.06 (-0.11 to +0.01), as far toward same night 0.054
+       late and dimmer, memory 5 d: -0.08 (-0.19 to +0.15), as far toward same night 0.262
+       late and dimmer, memory 15 d: -0.12 (-0.27 to +0.19), as far toward same night 0.239
+  WITHOUT the far nights, from day 18: 56 nights to day 62 | same-night scatter 0.077, level x1.04 | best wait with a free level 26 d, scatter 0.035
+    wait 17.9 d: level x0.45, scatter 0.090 | REAL +0.07
+       same night, memory 0 d: +0.05 (-0.01 to +0.09), as far toward same night 0.205
+       same night, memory 5 d: +0.07 (-0.11 to +0.18), as far toward same night 0.496
+       same night, memory 15 d: +0.10 (-0.14 to +0.25), as far toward same night 0.615
+       late and dimmer, memory 0 d: -0.05 (-0.10 to +0.01), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.07 (-0.18 to +0.12), as far toward same night 0.080
+       late and dimmer, memory 15 d: -0.10 (-0.25 to +0.13), as far toward same night 0.100
+    wait 18.5 d: level x0.44, scatter 0.085 | REAL +0.04
+       same night, memory 0 d: +0.05 (-0.00 to +0.09), as far toward same night 0.555
+       same night, memory 5 d: +0.06 (-0.11 to +0.18), as far toward same night 0.596
+       same night, memory 15 d: +0.10 (-0.13 to +0.25), as far toward same night 0.688
+       late and dimmer, memory 0 d: -0.05 (-0.10 to +0.00), as far toward same night 0.001
+       late and dimmer, memory 5 d: -0.07 (-0.18 to +0.11), as far toward same night 0.113
+       late and dimmer, memory 15 d: -0.11 (-0.24 to +0.12), as far toward same night 0.109
+  WITHOUT the far nights, from day 24: 44 nights to day 62 | same-night scatter 0.044, level x1.12 | best wait with a free level 28 d, scatter 0.035
+    wait 17.9 d: level x0.48, scatter 0.078 | REAL +0.25
+       same night, memory 0 d: +0.05 (-0.01 to +0.11), as far toward same night 0.000
+       same night, memory 5 d: +0.08 (-0.15 to +0.20), as far toward same night 0.002
+       same night, memory 15 d: +0.12 (-0.19 to +0.27), as far toward same night 0.061
+       late and dimmer, memory 0 d: -0.06 (-0.11 to +0.01), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.09 (-0.20 to +0.15), as far toward same night 0.000
+       late and dimmer, memory 15 d: -0.12 (-0.27 to +0.19), as far toward same night 0.004
+    wait 18.5 d: level x0.47, scatter 0.076 | REAL +0.23
+       same night, memory 0 d: +0.05 (-0.01 to +0.11), as far toward same night 0.000
+       same night, memory 5 d: +0.08 (-0.15 to +0.19), as far toward same night 0.002
+       same night, memory 15 d: +0.11 (-0.17 to +0.26), as far toward same night 0.070
+       late and dimmer, memory 0 d: -0.06 (-0.11 to +0.01), as far toward same night 0.000
+       late and dimmer, memory 5 d: -0.08 (-0.19 to +0.15), as far toward same night 0.001
+       late and dimmer, memory 15 d: -0.12 (-0.26 to +0.17), as far toward same night 0.001

@@ -7,6 +7,7 @@ Scripts
 - dip_length.py
 - nineteen_days.py
 - radio_hours.py
+- watched_days.py
 - second_check.py
 - grs1915_more.py
 
@@ -17,6 +18,8 @@ What they printed
 - dip_length_out.text
 - nineteen_days_out.text
 - radio_hours_out.text
+- watched_days_out.text
+- count_cuts_out.text
 - second_check.text
 - grs1915_dips_out.text
 
