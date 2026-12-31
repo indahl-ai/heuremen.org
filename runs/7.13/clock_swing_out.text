@@ -1,0 +1,35 @@
+published clock 1, periods 25000 to 63000, locked: 1.4248 to 1.4272 s, swing 2.35 ms, middle nine tenths 1.620 ms (about 1620 millionths of a second), 15842 points
+published clock 1, periods 112000 to 200000, locked: 1.4261 to 1.4273 s, swing 1.23 ms, middle nine tenths 0.783 ms (about 780 millionths of a second), 36406 points
+published clock 1, periods 218000 to 247000, locked: 1.4262 to 1.4274 s, swing 1.17 ms, middle nine tenths 0.760 ms (about 760 millionths of a second), 11554 points
+published clock 1, periods 75000 to 95000, drifting apart: 1.4273 to 1.4274 s, swing 0.10 ms, middle nine tenths 0.061 ms (about 60 millionths of a second), 8186 points
+published clock 1, periods 252000 to 262000, just after the other clock stopped: 1.4273 to 1.4275 s, swing 0.22 ms, middle nine tenths 0.039 ms (about 40 millionths of a second), 4120 points
+published clock 1, periods 262000 to 390000, other clock stopped: 1.4273 to 1.4274 s, swing 0.05 ms, middle nine tenths 0.044 ms (about 40 millionths of a second), 493 points
+published clock 2, periods 25000 to 63000, locked: 1.4248 to 1.4272 s, swing 2.44 ms, middle nine tenths 1.681 ms (about 1680 millionths of a second), 15650 points
+published clock 2, periods 112000 to 200000, locked: 1.4260 to 1.4274 s, swing 1.34 ms, middle nine tenths 0.838 ms (about 840 millionths of a second), 35242 points
+published clock 2, periods 218000 to 247000, locked: 1.4261 to 1.4275 s, swing 1.33 ms, middle nine tenths 0.816 ms (about 820 millionths of a second), 11588 points
+published clock 2, periods 75000 to 95000, drifting apart: 1.4273 to 1.4274 s, swing 0.13 ms, middle nine tenths 0.078 ms (about 80 millionths of a second), 7610 points
+preprint clock 1, periods 25000 to 63000, locked: 1.4237 to 1.4274 s, swing 3.73 ms, middle nine tenths 2.438 ms (about 2440 millionths of a second), 3314 points
+preprint clock 1, periods 112000 to 200000, locked: 1.4255 to 1.4274 s, swing 1.97 ms, middle nine tenths 1.232 ms (about 1230 millionths of a second), 8954 points
+preprint clock 1, periods 218000 to 247000, locked: 1.4255 to 1.4274 s, swing 1.93 ms, middle nine tenths 0.890 ms (about 890 millionths of a second), 3160 points
+preprint clock 1, periods 75000 to 95000, drifting apart: 1.4273 to 1.4275 s, swing 0.17 ms, middle nine tenths 0.108 ms (about 110 millionths of a second), 2334 points
+preprint clock 1, periods 252000 to 262000, just after the other clock stopped: 1.4272 to 1.4275 s, swing 0.32 ms, middle nine tenths 0.092 ms (about 90 millionths of a second), 1176 points
+preprint clock 1, periods 262000 to 390000, other clock stopped: 1.4270 to 1.4274 s, swing 0.42 ms, middle nine tenths 0.100 ms (about 100 millionths of a second), 11261 points
+preprint black line (clock 2, drawn on past the stop), periods 25000 to 63000, locked: 1.4235 to 1.4276 s, swing 4.04 ms, middle nine tenths 2.654 ms (about 2650 millionths of a second), 3000 points
+preprint black line (clock 2, drawn on past the stop), periods 112000 to 200000, locked: 1.4252 to 1.4276 s, swing 2.32 ms, middle nine tenths 1.406 ms (about 1410 millionths of a second), 8206 points
+preprint black line (clock 2, drawn on past the stop), periods 218000 to 247000, locked: 1.4254 to 1.4275 s, swing 2.17 ms, middle nine tenths 1.057 ms (about 1060 millionths of a second), 2874 points
+preprint black line (clock 2, drawn on past the stop), periods 75000 to 95000, drifting apart: 1.4272 to 1.4275 s, swing 0.22 ms, middle nine tenths 0.141 ms (about 140 millionths of a second), 2348 points
+preprint black line (clock 2, drawn on past the stop), periods 252000 to 262000, just after the other clock stopped: 1.4270 to 1.4277 s, swing 0.62 ms, middle nine tenths 0.116 ms (about 120 millionths of a second), 1478 points
+preprint black line (clock 2, drawn on past the stop), periods 262000 to 390000, other clock stopped: 1.4270 to 1.4275 s, swing 0.46 ms, middle nine tenths 0.125 ms (about 120 millionths of a second), 13759 points
+doi 10.1038/srep11548 page 10: "absence of coupling for other materials tried (MDF and fiberglass)"
+doi 10.1038/srep11548 page 10: "After running for around 250000 periods, clock 2 is stopped"
+doi 10.1038/srep11548 page 11: "within an interval of about 1 ms"
+doi 10.1038/srep11548 page 11: "vary in an interval in excess of 10 ms"
+doi 10.1038/srep11548 page 11: "At instant t = 148000 T approximately clock #2 is stopped"
+doi 10.1038/srep11548 page 11: "period of the remaining working clock becomes stable within about 10 s,"
+doi 10.1038/srep11548 page 11: "clocks strongly disturb one another"
+arXiv:1410.7926 page 5: "within an interval of about 1 ms"
+arXiv:1410.7926 page 5: "After running for around 250000 periods, clock #2 is stopped"
+arXiv:1410.7926 page 5: "vary in an interval in excess of 10 ms"
+arXiv:1410.7926 page 5: "At instant t = 148000T approximately clock #2 is stopped"
+arXiv:1410.7926 page 5: "period of the remaining working clock becomes stable within about 10 µs,"
+arXiv:1410.7926 page 5: "clocks strongly disturb one another"
