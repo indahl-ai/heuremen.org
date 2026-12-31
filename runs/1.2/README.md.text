@@ -1,6 +1,6 @@
 Run files for finding 1.2: The shift goes the same direction on every processor we compared.
 
-Source: Our data, IBM, 21 October 2026. Run files.
+Source: Our data, IBM, 21 October 2026. Aaron Dennis suggested the phase wrapping, caught an error in our patch count, and flagged q125 and q9. Run files.
 
 Scripts
 - bell.py
