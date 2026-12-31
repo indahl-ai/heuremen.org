@@ -41,6 +41,13 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran recount_1_59.py and recount.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own runs. One line of recount_1_59.py lists its groups in a different order. Without the archive files it stops early.
 
+What to type after a script's name
+- recount_1_59_fez128.py DATA
+- names159.py DATA
+- count96.py FOLDER
+- sydney_reads.py 2504.07258.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
 - Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 20 files

@@ -32,6 +32,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 Every reading first_leg_hoard.py printed is the same as in our own run. Its first line counts three runs that we have on disk and leave out, and those three are not in the archive.
 
+What to type after a script's name
+- two_labs.py 2512.12648.pdf 2207.04836.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
 - Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 42 files

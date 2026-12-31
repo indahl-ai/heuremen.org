@@ -1,6 +1,9 @@
 where the scripts look for it	where it is
 ~/work/second check/climbs/shape1118.py	shape1118.py
 ~/repo/papers/findings/recount_8.8/outside_beats.py	outside_beats.py
+~/repo/papers/findings/recount_8.8/late_beat.py	late_beat.py
+~/repo/papers/findings/recount_8.8/late_beat_points.txt	late_beat_points.text
+~/repo/papers/findings/recount_8.8/faint_beat.py	faint_beat.py
 ~/repo/DISCO/holes/ah35_pitch.py	ah35_pitch.py
 ~/repo/DISCO/holes/h2/coverage.py	coverage.py
 ~/work/second check/climbs/climbs.py	climbs.py

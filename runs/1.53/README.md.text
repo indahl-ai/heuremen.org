@@ -31,5 +31,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran pair.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script's name
+- delft_pairs.py 2012.03895.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-c92f4e66
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

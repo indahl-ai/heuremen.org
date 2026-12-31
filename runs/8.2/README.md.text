@@ -30,9 +30,12 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, ah46_drift.py stops early. It also reads public data from others, linked in the finding.
 
+What to type after a script's name
+- outside_beats.py astro-ph_0405398.pdf astro-ph_0105395.pdf astro-ph_0105115.pdf      (needs pymupdf)
+
 Raw files not posted
 - ~/repo/DISCO/holes/raw/ah37/1912.07625: 1912.07625.src. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah37: half.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah37: half.tsv. A table of ours, made from the public data in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-ac565518
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

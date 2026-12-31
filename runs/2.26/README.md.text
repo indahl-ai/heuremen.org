@@ -23,6 +23,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 2.26 SOME_EMPTY_FOLDER
 We ran analyze_threebox.py for both processors from the posted files alone on 30 December 2026 (raw_ibm_fez.npz model_ibm_fez.json, then raw_ibm_marrakesh.npz model_ibm_marrakesh.json). Both printouts are identical to ours.
 
+What to type after a script's name
+- toronto.py quant-ph_0310091.pdf      (needs pymupdf)
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/

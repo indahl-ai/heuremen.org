@@ -42,6 +42,11 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran trif_length.py open from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran held_turns.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script's name
+- light_costs.py 2607.12118.pdf 2305.10508.pdf 2603.13857.pdf 2003.03307.pdf
+- outside_labs.py 2309.07060.pdf 2211.04728.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Added 30 December 2026: a plain slope
 held_turns.py takes only the first 2 microseconds and fits one straight turn for each neighbor, without counting the held qubit’s own drops. It gives 0.6 to 76.1 degrees a microsecond on the same 20 neighbors. held_turns_out.text is what it printed.
 

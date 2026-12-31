@@ -36,15 +36,19 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, ah33_time.py and ah37_gxwait2.py read stop early. They also read notes of ours that are not posted and public data from others, linked in the finding.
 
+What to type after a script&#x27;s name
+- outside_lags.py 2309.00200.pdf 2605.19473.pdf 1812.09907.pdf 2507.23126.pdf 1809.10480.pdf
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files not posted
 - ~/repo/DISCO/holes: 8 files. A plan or note of ours that the script checks before it starts.
 - ~/repo/DISCO/holes/raw/ah33_time/2507.11303/src: J1820_full_outburst.tex. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah37: gx_worlds2.npz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah37/more: beat.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah37: gx_worlds2.npz. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah37/more: beat.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 
 maxi83.py reads MAXI J1820+070 a second way, worked out on 30 December 2026, after we had seen the data. It gives 2.0 days on the way up and 6.5 on the way back, a gap of 4.5 days. Planted delays put that gap between about 2.0 and 6.5. Redrawing the days instead gives a range on the gap that includes zero, because the delay on the way up rests on the first two weeks. It reads the same public radio and X-ray files as ah33_time.py, so it stops early for a stranger too.
 

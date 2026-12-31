@@ -34,8 +34,15 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, grs1915_dips.py read stops early. It also reads public data from others, linked in the finding.
 
+What to type after a script's name
+- dip_length.py 0712.0456.pdf      (needs pymupdf)
+- nineteen_days.py grs1915_days_out.txt      (needs numpy, scipy)
+- radio_hours.py 9708171.pdf 0112044.pdf     (needs pymupdf)
+- watched_days.py grs1915_days_out.txt grs1915_fired.tsv 1005.3304.pdf      (needs numpy, scipy, pypdf or pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files. A table of ours, made from the public data in the finding's source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/10408-01-44-00: x10408014400.xfl.gz. Public data from others, named in the finding's source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-45-00: x20402014500.xfl.gz. Public data from others, named in the finding's source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-01: x20402015201.xfl.gz. Public data from others, named in the finding's source line.

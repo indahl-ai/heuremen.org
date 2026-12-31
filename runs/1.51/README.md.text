@@ -29,6 +29,11 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script's name
+- riken_train.py 2608.25484.pdf      (needs pymupdf, numpy, scipy)
+- sydney_reads.py 2504.07258.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
 - Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/length_run: raw_ibm_marrakesh.npz

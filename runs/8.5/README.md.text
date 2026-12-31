@@ -59,10 +59,18 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, grs1915_hump.py pitch stops early. It also reads public data from others, linked in the finding.
 
+What to type after a script's name
+- fade.py 2501.03804.pdf 2510.10017.pdf      (needs pymupdf)
+- soft_deal.py FOLDER, where FOLDER holds grs1915_hump.py, its tables and the public light curves.
+- soft_papers.py astro-ph_0103062.pdf astro-ph_9904087.pdf grs1915_hump.tsv      (needs pymupdf)
+- astrosat_lines.py 2408.02875.pdf      (needs pymupdf)
+- hxmt_faint_beats.py 2510.10017.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/pieces: index.npz, power.npy, slow.npz, tie.npy. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/pieces: index.npz, power.npy, slow.npz, tie.npy. A table of ours, made from the public data in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. A table of ours, made from the public data in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-f3c9a3be
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

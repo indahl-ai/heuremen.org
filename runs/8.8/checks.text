@@ -3,6 +3,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/8.8.txt	380c514dcf24a1159a820d78b22e0f3f7e1babaada7a30892984060106253b06	
 ~/repo/papers/findings/recount_8.8/outside_beats.py	d506e95c46e543e3d8d2456d653919619d6141164951742f5fe3491be2788783	
 ~/repo/papers/findings/recount_8.8/outside_beats_out.txt	91caf47dc28ee847881688845bc35b80c358527bf320b81428787c6515106240	
+~/repo/papers/findings/recount_8.8/late_beat.py	3c2262248db640f62a0e855009e3c76fe2bcba2db44c293676588d4d39be95fa	
+~/repo/papers/findings/recount_8.8/late_beat_points.txt	9fa30be5b285e9e49b4e86822dca2c144a53842b119e38db84ba558dd73724b5	
+~/repo/papers/findings/recount_8.8/late_beat_out.txt	f350e12a60b0203eedec78e39e8741c828c0948ee7e8da6f710ce2b26dfac51e	
+~/repo/papers/findings/recount_8.8/faint_beat.py	7145407e66d57eb63bd95f169198a04c895bd028ec0966ce19fdb9c5d966d69e	
+~/repo/papers/findings/recount_8.8/faint_beat_out.txt	9fb770e87d3ca232737485942c128902d3eeadef47c6a0196201f22404bdd668	
 ~/work/second check/climbs/shape1118_out.txt	380c514dcf24a1159a820d78b22e0f3f7e1babaada7a30892984060106253b06	
 ~/repo/DISCO/holes/ah35_pitch.py	d7fc976d6bf3f0f6c06008a228f1bd3a9cc1517af51c96ef69d3f35aba5ce90e	
 ~/repo/DISCO/holes/h2/coverage.py	fe891ef424430a874e1850dbef0055f0582779d079c0d621c9fef5288feac09d	

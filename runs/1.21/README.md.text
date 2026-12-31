@@ -38,6 +38,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran raw_seats.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran far_by_wire.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script's name
+- readout_reach.py 1311.5530.pdf 2410.16706.pdf 1411.7403.pdf 2412.14853.pdf      (needs pymupdf, numpy, scipy)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/

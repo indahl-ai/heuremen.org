@@ -1,0 +1,124 @@
+XTE J1118+480 in 2000: how long did its beat keep speeding up?
+Reads late_beat_points.txt, in this folder, and nothing else.
+Usage: python3 late_beat.py   (needs numpy and scipy)
+
+RULER ONE fits the wide flicker with two smooth humps and adds a narrow peak at one beat. The peak's size may come out positive or negative.
+RULER TWO fits nothing. It takes the power from 0.165 to 0.205 cycles a second and divides it by a straight line, on log scales, through the power on either side. 1 means no beat.
+Both rulers were chosen after the data were seen. Errors are one standard error.
+
+1. THE 35 VISITS. The lowest and highest beat are steps on a grid, so a fitted beat can sit just outside them.
+  50137-01-01-00    29 March  day -25.9  light 40.53  beat 0.0671, from 0.040 to 0.250, better by   2.7  (not seen well)
+  50137-01-02-00    31 March  day -24.2  light 42.65  beat 0.0627, from 0.061 to 0.066, better by   8.0  (not seen well)
+  50137-01-03-00    2 April   day -22.5  light 45.19  beat 0.0633, from 0.061 to 0.069, better by  13.9
+  50137-01-04-00    3 April   day -21.5  light 44.47  beat 0.0645, from 0.061 to 0.069, better by   7.5  (not seen well)
+  50137-01-05-00    4 April   day -20.0  light 46.71  beat 0.0705, from 0.066 to 0.075, better by   5.5  (not seen well)
+  50133-01-01-00    8 April   day -16.3  light 49.22  beat 0.0762, from 0.075 to 0.078, better by  10.8  (not seen well)
+  50407-01-01-00    13 April  day -11.4  light 49.64  beat 0.0766, from 0.078 to 0.078, better by  56.1
+  50407-01-01-01    13 April  day -11.2  light 48.78  beat 0.0772, from 0.075 to 0.078, better by  13.0
+  50137-01-06-00    15 April  day  -9.8  light 50.43  beat 0.0824, from 0.081 to 0.085, better by  18.1
+  50407-01-02-00    15 April  day  -9.5  light 49.56  beat 0.0816, from 0.078 to 0.085, better by  12.3
+  50407-01-02-01    17 April  day  -7.6  light 50.87  beat 0.0880, from 0.085 to 0.088, better by  23.0
+  50133-01-02-00    18 April  day  -6.3  light 52.26  beat 0.0895, from 0.088 to 0.088, better by  16.2
+  50133-01-02-01    18 April  day  -6.2  light 52.46  beat 0.0857, from 0.085 to 0.088, better by  29.8
+  50407-01-02-02    18 April  day  -6.0  light 52.94  beat 0.0898, from 0.078 to 0.104, better by   9.8  (not seen well)
+  50407-01-02-03    18 April  day  -5.9  light 53.25  beat 0.0877, from 0.088 to 0.088, better by  20.4
+  50407-01-03-00    21 April  day  -3.7  light 51.12  beat 0.0865, from 0.081 to 0.088, better by   7.7  (not seen well)
+  50407-01-03-01    24 April  day  +0.0  light 57.08  beat 0.0971, from 0.096 to 0.100, better by  16.7
+  50407-01-03-02    27 April  day  +2.2  light 53.54  beat 0.1166, from 0.092 to 0.240, better by   5.4  (not seen well)
+  50133-01-03-00    29 April  day  +4.3  light 53.33  beat 0.0988, from 0.100 to 0.100, better by  48.2
+  50407-01-04-02    1 May     day  +6.6  light 53.92  beat 0.1005, from 0.096 to 0.104, better by  20.6
+  50407-01-04-01    4 May     day  +9.4  light 50.87  beat 0.0930, from 0.081 to 0.113, better by  22.3
+  50407-01-05-01    6 May     day +12.1  light 54.52  beat 0.1593, from 0.040 to 0.250, better by   3.7  (not seen well)
+  50407-01-05-02    8 May     day +13.6  light 51.09  beat 0.1203, from 0.040 to 0.250, better by   3.3  (not seen well)
+  50407-01-05-03    10 May    day +15.7  light 47.24  beat 0.1189, from 0.113 to 0.123, better by  12.5
+  50407-01-05-04    11 May    day +16.8  light 47.00  beat 0.1148, from 0.109 to 0.123, better by  15.6
+  50407-01-05-05G   11 May    day +16.9  light 48.17  beat 0.1124, from 0.109 to 0.113, better by  21.5
+  50407-01-05-00    11 May    day +17.0  light 47.55  beat 0.1147, from 0.113 to 0.113, better by  77.6
+  50407-01-06-00    15 May    day +20.5  light 46.33  beat 0.1070, from 0.042 to 0.113, better by   9.1  (not seen well)
+  50407-01-07-00    19 May    day +24.6  light 43.09  beat 0.1113, from 0.100 to 0.128, better by  10.7  (not seen well)
+  50407-01-07-01    23 May    day +28.2  light 42.28  beat 0.1199, from 0.118 to 0.123, better by  13.8
+  50407-01-08-00    27 May    day +32.5  light 42.89  beat 0.1212, from 0.104 to 0.134, better by  15.9
+  50133-01-04-00    28 May    day +33.9  light 41.19  beat 0.1292, from 0.128 to 0.134, better by  28.4
+  50407-01-10-00    11 June   day +47.2  light 41.39  beat 0.1650, from 0.165 to 0.165, better by  22.2
+  50407-01-10-01    15 June   day +52.0  light 40.57  beat 0.1800, from 0.165 to 0.195, better by  12.7
+  50407-01-11-00    20 June   day +56.6  light 41.31  beat 0.0530, from 0.040 to 0.250, better by   3.3  (not seen well)
+  35 visits, 29 March to 20 June 2000. Light from 40.53 to 57.08, a factor of 1.41.
+  Seen well in 22. The first of those: 2 April, 0.0633. The last: 15 June, 0.180.
+  From 31 March (beat 0.063, day -24.2) to 15 June (beat 0.180, day +52.0) is 10.9 weeks.
+  Inside those dates, left out of the 35:
+    50407-01-04-00C, 30 April, light none, beat none, better by none: left out, no light and no usable light curve
+    50407-01-09-00, 4 June, light 39.36, beat 0.1337, better by 3.8: left out, light under the floor of the climb
+
+2. IS THERE A BEAT AT 0.19? Ruler one: size in thousandths of the light squared. Ruler two: 1 means none.
+  50407-01-10-01  15 June  light 40.57  ruler one  10.3 (3.0)  ruler two 1.59 (0.28)   <- known answer, the beat is there
+  50407-01-11-00  20 June  light 41.31  ruler one   0.4 (2.1)  ruler two 1.08 (0.16)
+  50133-01-05-01  24 June  light 40.34  ruler one  -3.9 (2.0)  ruler two 1.01 (0.14)
+  50133-01-05-00  25 June  light 40.06  ruler one  -0.1 (1.4)  ruler two 1.04 (0.09)
+  50407-01-12-00  28 June  light 40.18  ruler one  -1.0 (2.5)  ruler two 1.11 (0.19)
+  50407-01-13-00  4 July   light 35.33  ruler one  -1.5 (1.6)  ruler two 1.04 (0.13)
+  50407-01-13-01  5 July   light 33.93  ruler one  -3.2 (2.0)  ruler two 0.89 (0.13)
+  50407-01-13-02  6 July   light 33.50  ruler one  -0.4 (1.9)  ruler two 1.12 (0.17)
+  50407-01-14-00  7 July   light 33.54  ruler one   2.6 (2.2)  ruler two 1.18 (0.18)
+  50133-01-06-00  8 July   light 32.66  ruler one  -2.4 (2.1)  ruler two 0.89 (0.14)
+  50133-01-04-01  8 July   light 32.33  ruler one   0.6 (2.4)  ruler two 1.23 (0.18)
+  50407-01-14-01  13 July  light 28.94  ruler one  -0.9 (2.4)  ruler two 1.14 (0.19)
+  The 11 later visits, 20 June to 13 July, together: ruler one -0.9 (0.6), ruler two 1.06 (0.04). One by one, ruler two runs from 0.89 to 1.23.
+  Together, ruler one weighs each visit by its error, and ruler two adds up all their readings.
+  The best beat 8.8's own search finds in each later visit. None is seen well (12 or more):
+    20 June  0.0530, better by 3.3
+    24 June  0.0885, better by 1.9
+    25 June  0.1564, better by 0.0
+    28 June  0.0649, better by 5.8
+    4 July   0.0944, better by 8.4
+    5 July   0.0866, better by 2.9
+    6 July   0.0771, better by 4.6
+    7 July   0.1776, better by 3.8
+    8 July   0.0481, better by 4.8
+    8 July   0.0900, better by 4.9
+    13 July  0.0821, better by 3.7
+
+3. THE USA SATELLITE, arXiv:astro-ph/0006234, table 1, page 4
+  10 Apr 18:27 to 11 Apr 06:31: 0.0689 (0.0011)
+  11 Apr 18:10 to 12 Apr 06:14: 0.0716 (0.0013)
+  12 Apr 19:34 to 13 Apr 05:56: 0.0724 (0.0007)
+  13 Apr 20:59 to 14 Apr 07:22: 0.0790 (0.0008)
+  14 Apr 14:02 to 15 Apr 00:20: 0.0818 (0.0018)
+  18 Apr 17:50 to 19 Apr 05:52: 0.0884 (0.0008)
+  20 Apr 14:01 to 21 Apr 00:18: 0.0827 (0.0014)
+  21 Apr 20:21 to 22 Apr 06:44: 0.0884 (0.0008)
+  23 Apr 19:46 to 24 Apr 09:46: 0.0885 (0.0014)
+  25 Apr 14:12 to 26 Apr 00:32: 0.0980 (0.0008)
+  26 Apr 13:59 to 26 Apr 22:37: 0.0930 (0.0012)
+  27 Apr 13:35 to 28 Apr 06:41: 0.0956 (0.0017)
+  29 Apr 16:22 to 30 Apr 07:50: 0.0955 (0.0010)
+  30 Apr 17:45 to 1 May 07:32: 0.1029 (0.0008)
+  1 May 15:47 to 1 May 22:51: 0.0979 (0.0010)
+  2 May 13:49 to 2 May 22:34: 0.1010 (0.0008)
+  3 May 18:35 to 4 May 08:22: 0.0990 (0.0007)
+  5 May 16:19 to 6 May 04:19: 0.1068 (0.0018)
+  6 May 12:47 to 6 May 19:46: 0.1106 (0.0020)
+  7 May 14:10 to 8 May 03:44: 0.1135 (0.0014)
+  9 May 05:04 to 9 May 20:35: 0.1133 (0.0013)
+  16 May 19:54 to 17 May 04:30: 0.1187 (0.0011)
+  17 May 23:00 to 18 May 07:41: 0.1140 (0.0019)
+  20 May 05:15 to 20 May 20:45: 0.1173 (0.0012)
+  25 May 17:17 to 26 May 00:18: 0.1272 (0.0006)
+  26 May 15:18 to 27 May 06:44: 0.1240 (0.0014)
+  27 May 16:42 to 28 May 09:56: 0.1273 (0.0036)
+  1 Jun 03:27 to 1 Jun 23:57: 0.1275 (0.0013)
+  3 Jun 13:01 to 4 Jun 02:40: 0.1247 (0.0022)
+  4 Jun 12:44 to 5 Jun 05:47: 0.1341 (0.0012)
+  30 readings, 0.0689 at the start of the list and 0.1341 at the end.
+
+4. THE BEPPOSAX SATELLITE, arXiv:astro-ph/0304261, table 5, page 22
+  14 to 15 April 0.1 to 1.5 thousand volts: 0.0781 (+0.0029, -0.0025), size 8.1, seen
+  14 to 15 April 1.6 to 10  thousand volts: 0.0811 (+0.0016, -0.0017), size 9.2, seen
+  14 to 15 April 15 to 200  thousand volts: 0.0782 (+0.0039, -0.0029), size 5.4, seen
+  24 to 25 May   1.6 to 10  thousand volts: 0.1208 (+0.0012, -0.0011), size 9.9, seen
+  24 to 25 May   15 to 200  thousand volts: 0.1220 (+0.0035, -0.0041), size 3.8, seen
+  26 to 27 June  0.1 to 1.5 thousand volts: 0.0729 (+0.0041, -0.0033), size 10.7, seen
+  26 to 27 June  0.1 to 0.5 thousand volts: 0.0729, size 19.1, speed held at 0.0729 by the authors
+  26 to 27 June  1.6 to 10  thousand volts: 0.0729, size under 5.9, not seen, speed held at 0.0729 by the authors
+  26 to 27 June  15 to 200  thousand volts: 0.0729, size under 3.0, not seen, speed held at 0.0729 by the authors
+  14 to 15 April 0.1 to 0.5 thousand volts: 0.0781, size under 12.8, not seen, speed held at 0.0781 by the authors
+  Page 10, on the June drop: "unexpectedly it again decreases, going back to the April 12 value".

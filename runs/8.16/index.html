@@ -23,6 +23,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 8.16 SOME_EMPTY_FOLDER
 We ran plant816.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script&#x27;s name
+- later_flares.py 1810.12641.pdf 2307.11821.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Added 30 December 2026: what a sliding window can tell about the order
 plant816.py makes up flares shaped like the one of 31 May 2006, starts the turn at a time we choose, adds noise and slides a 40 minute window along. plant816_out.text is what it printed. It is simpler than the published test, which also gives the brighter parts more weight. The times for the real flares were read off the published plots by eye, so there is no script for them.
 

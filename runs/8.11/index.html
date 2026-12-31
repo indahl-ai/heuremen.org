@@ -1,16 +1,18 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 8.11</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-eaf45175">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 8.11</h1><pre>Run files for finding 8.11: Infrared and X-ray light from GX 339-4 oscillate at a ratio of 2 to 1.
+<h1>Run files for finding 8.11</h1><pre>Run files for finding 8.11: One night in 2010, infrared and X-ray light from GX 339-4 oscillated at a ratio of 2 to 1.
 
-Source: Our analysis of public infrared data from ISAAC on the Very Large Telescope and X-rays from XMM-Newton, observation 0654130401. The two beats were first reported in arXiv:1510.08907; the weaker beat and the 1983 report, page 4; the jet, page 8. The other black holes, page 4 of the same paper, arXiv:2102.06710 and arXiv:2111.13642. Run files.
+Source: Our analysis of public infrared data from ISAAC on the Very Large Telescope and X-rays from XMM-Newton, observation 0654130401. The two beats were first reported in arXiv:1510.08907; the weaker beat and the 1983 report, page 4; the jet, page 8. The other black holes, page 4 of the same paper, arXiv:2102.06710 and arXiv:2111.13642. The 2015 night: arXiv:1911.06332, pages 1 and 3, and figure 3 on page 7. The calculated jet: arXiv:1807.09835, pages 8 and 13. Run files.
 
 Scripts
 - outside_beats.py
+- beats_2015.py
 - gx_read.py
 
 What they printed
 - outside_beats_out.text
+- beats_2015_out.text
 - gx_read_out.text
 
 Where the numbers come from
@@ -22,6 +24,11 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 8.11 SOME_EMPTY_FOLDER
 Run from the posted files alone, gx_read.py stops. It starts from four helper scripts and a plan of ours, which are not posted yet. The half-second counts it reads are beside finding 8.22: https://heuremen.org/runs/8.22/
 
+What to type after a script&#x27;s name
+- outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf
+- beats_2015.py 1911.06332.pdf 1807.09835.pdf   (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-eaf45175
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="gx_read.py">gx_read.py</a></li><li><a href="gx_read_out.text">gx_read_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="outside_beats.py">outside_beats.py</a></li><li><a href="outside_beats_out.text">outside_beats_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="beats_2015.py">beats_2015.py</a></li><li><a href="beats_2015_out.text">beats_2015_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="gx_read.py">gx_read.py</a></li><li><a href="gx_read_out.text">gx_read_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="outside_beats.py">outside_beats.py</a></li><li><a href="outside_beats_out.text">outside_beats_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

@@ -1,15 +1,22 @@
-Run files for finding 8.8: The oscillation of XTE J1118+480 keeps speeding up while its light rises and falls.
+Run files for finding 8.8: The oscillation of XTE J1118+480 sped up for eleven weeks while its light rose and fell.
 
-Source: Our analysis of public RXTE data from 2000. The rise was first reported in arXiv:astro-ph/0006234. Hubble and visible light, arXiv:astro-ph/0306626, pages 8 and 11. Run files.
+Source: Our analysis of public RXTE data from 2000. The rise was first reported in arXiv:astro-ph/0006234, with the USA satellite’s beats in table 1. BeppoSAX, arXiv:astro-ph/0304261, page 10 and table 5. Hubble and visible light, arXiv:astro-ph/0306626, pages 8 and 11. Run files.
 
 Scripts
 - shape1118.py
 - outside_beats.py
+- late_beat.py
+- faint_beat.py
 
 What they printed
 - rerun.text
 - outside_beats_out.text
+- late_beat_out.text
+- faint_beat_out.text
 - shape1118_out.text
+
+Data the reading uses
+- late_beat_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -24,12 +31,16 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.8 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, shape1118.py stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+For a stranger, shape1118.py stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding. late_beat.py and faint_beat.py do run from the posted files alone. We ran both that way on 31 December 2026 and got our printouts.
+
+What to type after a script's name
+- outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted
 - ~/repo/DISCO/holes: AH35_RULE.md, AH35_RULE.sha256, AH35_RULE_2.md, AH35_RULE_2.sha256. A plan or note of ours that the script checks before it starts.
-- ~/repo/DISCO/holes/raw/ah35: spectra.npz. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah35/xte: pick.tsv. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35: spectra.npz. A table of ours, made from the public data in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35/xte: pick.tsv. A table of ours, made from the public data in the finding's source line.
 - ~/work/second check/climbs: 7 files. A plan or note of ours that the script checks before it starts.
 
 The finding: https://heuremen.org/findings.html#f-f896dc7e

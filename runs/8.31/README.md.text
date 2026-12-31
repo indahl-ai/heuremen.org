@@ -16,7 +16,8 @@ Numbers on the page that these files do not print as such: 29, 18, 27, 23, 7, 26
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.31 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+get.py prints the command to start with, and names any Python package you are missing.
+We ran slow_light.py from the posted files alone on 31 December 2026. Every line it printed is the same as in our own printout.
 
 The finding: https://heuremen.org/findings.html#f-cf6df8fb
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

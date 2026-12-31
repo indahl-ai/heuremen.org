@@ -36,5 +36,8 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 8.22 SOME_EMPTY_FOLDER
 We ran gx_tie.py, gx_together.py, gx_two_lights.py and gx_second_ruler.py from the posted files alone on 30 December 2026. Every number they printed is the same as in our own printouts. The other scripts read telescope files that are not posted here.
 
+What to type after a script's name
+- tie.py file.npz [file2.npz ...]
+
 The finding: https://heuremen.org/findings.html#f-444852ee
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

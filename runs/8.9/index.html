@@ -59,11 +59,18 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, grs1915_shot_gate.py stops early. It also reads public data from others, linked in the finding.
 
+What to type after a script&#x27;s name
+- dips_color.py LIGHT_FOLDER
+- dips_second.py LIGHT_FOLDER    (needs numpy)
+- twelve_dips.py astro-ph_0510061.pdf      (needs pymupdf)
+- long_flares.py astro-ph_0008433.pdf      (needs pymupdf)
+- flare_starts.py astro-ph_0308096.pdf      (needs pymupdf)
+
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/curves: 11 files. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/curves: 11 files. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/grs1915/papers/n0001472/src_x: fig1.eps. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/grs1915/papers/n0501624: p.pdf. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding&#x27;s source line.
 
 Which X-ray color comes late
 Run python dips_color.py LIGHT_FOLDER, then python dips_second.py LIGHT_FOLDER. LIGHT_FOLDER holds the binned light of 13 pointings.

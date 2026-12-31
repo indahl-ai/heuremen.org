@@ -34,5 +34,11 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, nights.py stops early. It also reads the Python package pymupdf and the paper itself.
 
+What to type after a script's name
+- neutron_star_line.py 2001.00713.pdf      (needs pymupdf)
+- neighbor_team.py 2002.11873.pdf      (needs pymupdf)
+- flare_starts.py astro-ph_0308096.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-49cc861c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

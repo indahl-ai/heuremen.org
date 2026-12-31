@@ -81,19 +81,39 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, ah55_joules.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
 
+What to type after a script&#x27;s name
+- outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf
+- one_band.py ah46_ledger_rest.py
+- radio_back.py 0409092.pdf 1310.5482.pdf     (needs pymupdf)
+- delay.py FOLDER      (the folder that holds the four scripts above and their data; needs numpy)
+- delay_papers.py 2309.00200.pdf 2406.15994.pdf 2605.19473.pdf 2507.00578.pdf      (needs pymupdf)
+- late_only.py FOLDER [MADE-UP RETURNS]      (FOLDER as for delay.py, which has to sit beside this script; needs numpy)
+- delay_nir.py wait|count|worlds FOLDER      (FOLDER as for delay.py, with ah37_gxwait2.py and the table of arXiv:1203.5700 in it; needs numpy)
+- shape_nir.py FOLDER      (delay.py and delay_nir.py have to sit beside this script)
+- gx_2021.py GX_339-4.txt 2605.14003.pdf      (needs numpy, pymupdf)
+- inside_nir.py FOLDER      (FOLDER as for delay.py, which has to sit beside this script; needs numpy)
+- j1550_matched.py FOLDER      (FOLDER holds raw/; needs numpy and astropy)
+- two_more_papers.py 0705.3594.pdf 1310.5482.pdf NICER_PRINTOUT.txt      (needs pymupdf)
+- j1727_back.py 2506.07798.pdf      (needs pymupdf)
+- grs1739_all.py 1911.06447.pdf      (needs pymupdf, numpy)
+- j1535_fig2.py 1906.01000.pdf      (needs pymupdf, numpy)
+- plain_waits.py FOLDER      (FOLDER as for delay_nir.py; needs numpy; about a minute)
+- gx_2011_waits.py FOLDER      (needs numpy; a few minutes)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw files not posted
 - ~/repo/DISCO/holes: 8 files. A plan or note of ours that the script checks before it starts.
 - ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv, j1820_visible.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv, j1820_visible.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah37: half.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah37: half.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah46/1303.2551: 1303.2551.src. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46/beats: beat.tsv, every.tsv. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46: j1348_nicer.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah46/beats: beat.tsv, every.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah46: j1348_nicer.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah46/radio/2103.12190: 2103.12190.src. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/ah49/vizier: buxton2012_table3.tsv. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah55: j1820_xray_2_10.tsv. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah55: j1820_xray_2_10.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
 
 The finding: https://heuremen.org/findings.html#f-017b88ce
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

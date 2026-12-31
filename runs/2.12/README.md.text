@@ -18,5 +18,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 2.12 SOME_EMPTY_FOLDER
 We have not run this one from the posted files alone. It may stop on a file we do not post; the ones we know of are listed below.
 
+What to type after a script's name
+- start_free.py [folder with time_runs_ruler_copies.json]
+- outside_labs.py 1901.05352.pdf 1901.04417.pdf 1508.06299.pdf
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-bf70f84d
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

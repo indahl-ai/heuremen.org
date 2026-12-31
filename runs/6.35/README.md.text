@@ -17,5 +17,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 6.35 SOME_EMPTY_FOLDER
 We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
+What to type after a script's name
+- outside_lags.py 2309.00200.pdf 2605.19473.pdf 1812.09907.pdf 2507.23126.pdf 1809.10480.pdf
+- inner_light.py 1306.4348.pdf 2409.15639.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-3c04d76a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

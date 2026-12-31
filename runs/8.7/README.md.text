@@ -43,8 +43,8 @@ get.py prints the command to start with, and names any Python package you are mi
 For a stranger, grs1915_countdown.py read stops early. It also reads public data from others, linked in the finding.
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. A table of ours, made from the public data in the finding's source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding's source line.
 
 The finding: https://heuremen.org/findings.html#f-81847581
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
