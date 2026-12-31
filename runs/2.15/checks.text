@@ -3,6 +3,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/2.15.txt	3c2f9562745633f71c688f5e60d6eab59fea28410399788da315a17cc5bba285	
 ~/repo/papers/findings/section2_stated_length/fez_early.py	aed92854d4c435e169949310815c7aceca4958512c44731f126767b9fa30645e	
 ~/repo/papers/findings/section2_stated_length/fez_early_out.txt	e86cc3a3288f40e5de0fa43654d9169ccb19b19d981b268292e3f5ca7dd5c5d5	
+~/repo/papers/findings/recount_2.15/phoenix_second.py	9b6516f12609819c3844b1a2466728911cd561e6881569ed58ed784c67d6c184	
+~/repo/papers/findings/recount_2.15/phoenix_second_out.txt	b5956dfa7c7ec6cc88a099e75363570b0134ae123d68249ae7dfa3269ebff897	
+~/repo/papers/findings/recount_2.15/turn_share.py	ea8108f1596abb98453e77915ae23e5701d1418351108f35e07c9061d94106f5	
+~/repo/papers/findings/recount_2.15/turn_share_out.txt	55b0c47e6e15c9a7e5eac004366c90a32225e82146d1de65ee8e4d01b933dffd	
+~/repo/papers/findings/recount_1.1/phoenix_fig18.py	2da8858528f6ccf6869623942e60616610eb1ec14534a082f36e8a4f0c78bb28	
+~/repo/papers/findings/recount_1.1/phoenix_fig18_out.txt	b62bb8deb32d8f762897e14672bfcd89c239125adb15794a3a812889d3b9d793	
 ~/work/clock/last_ride/r3/count_held_out_out.txt	b90c941e222728131ca90667dbbb0583ee06c1c664d0fb40bed1b266927f501b	
 ~/work/second check/held_back_in/twelve/cost81_everyone.txt	d86c950d3d5c0b3b1652056f4e6bc38a0b39d4412b691d3c7ba0f1df96300e8b	
 ~/work/check_f/logic/cost81_out.txt	cebaed91c642fd392e6d85f5eb697376ea267eb80af5f5fc1da8a9539ee3d3d5	

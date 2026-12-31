@@ -1,0 +1,11 @@
+arXiv:1212.5459
+page 1: "Instead of the usual decaying sinusoid, we observe two. Repeated Ramsey experiments always reveal two frequencies, ﬂuctuating symmetrically about the average ω01 (Fig. 1c). The double frequency pattern result"
+page 2: "best-ﬁt sum of two decaying sinusoids"
+page 2: "The frequency diﬀerence 2∆f = fe −fo ranges from 0 to 1.76 MHz"
+page 2: "giving 1/Γrts = 0.79 ms"
+page 1: "The ﬂuctuation in the frequency diﬀerence ∆f is due to background charge motion slow compared to QP tunneling. The observation of two frequencies in every"
+page 2: "repeating this sequence every ∆texp = 6 µs"
+page 2: "postselects the qubit in |0⟩and even parity"
+page 3: "initially and ﬁnally in |1⟩, R11(τ) ≈exp(−2Γeo 11t). To do this, we use the same conditioning, but apply a π pulse after M1 and before M2. Exponential decay ﬁts give 1/Γeo 00 = 0.92 ± 0.04 ms and 1/Γeo 11 = 0.70 ± 0.06 ms. T"
+page 4: "FIG. 3. Rates of QP tunneling with and without qubit transitions. a, Pulse sequence measuring the autocorrelation function of charge parity. Two parity measurements M1 and M3 (see Fig. 2) are separated by a waiting time τ. Postselection on M1 = 1 [10] prepares the st"
+page 2, figure 1(a): the wait test runs to 12 microseconds; figure 1(c): repeats over 2.5 hours

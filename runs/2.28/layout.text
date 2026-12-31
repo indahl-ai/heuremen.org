@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/work/check_c/census_raw.py	census_raw.py
 ~/repo/papers/findings/recount_2.28/outside_labs.py	outside_labs.py
+~/repo/papers/findings/recount_2.28/delft_second.py	delft_second.py
 ~/repo/checks/claims_stack/shot_jumps/shot_jumps.py	shot_jumps.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json

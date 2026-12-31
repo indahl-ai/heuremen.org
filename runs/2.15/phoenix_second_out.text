@@ -1,0 +1,10 @@
+arXiv:2610.23840
+page 3: "standard and 1.14 µs readout"
+page 3: "Standard readout occupies 1.94 µs"
+page 4: "The prediction treats the 0.80 µs shorter wait as Paulitwirled relaxation and dephasing of the data qubit "
+page 4: "For this shorter wait, the median measured decrease in bitflip-associated pij is 0.22 percentage points, close to the 0.23 points predicted from T1. The phase-associated decrease is 0.95 points, compared with 0.22 points predicted from T2 (Fig. 2d). This additional phase sensitivity is consi"
+page 4: "accumulate phase at 0.119 rad µs−1 with the ancilla in |0⟩ and 0.199 rad µs−1 with it in |1⟩. The difference, 0.079 rad µs−1, is consistent with a contribution from residual ZZ coupling (Fig. 18a"
+page 18: "Across 54 comparisons per error class, the measured median reduction matches the prediction for bitflip-associated pairs but exceeds it for phase-associated pairs, which supports an additional phase-sensitive contribution. C3. "
+page 17: "The model predicts reductions of 0.34 percentage points in Z memory and 0.32 points in X memory between the two circuits, against measured point-estimate reductions of 0.53 and 0.79 points. The residuals hav"
+page 17: "The residuals have both signs, so they cannot be interpreted as a direct measurement of a single omitted error process. C2. Idle-"
+our sums: 0.95 / 0.22 = 4.3 times; 1.94 - 1.14 = 0.80

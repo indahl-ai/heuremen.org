@@ -2,6 +2,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/dyad.py	5397b41b8fd3ec1498fc7d7a98b986d7653c828c4bb87fbacb2f725d3cf40bf9	
 ~/repo/papers/findings/rerun2/2.29.txt	e602c3cebe2167e275de4b5abad84c86e21a824f4e4753a81856bbfe87ea8bd3	
 ~/repo/DISCO/holes/dyad_out.txt	e602c3cebe2167e275de4b5abad84c86e21a824f4e4753a81856bbfe87ea8bd3	
+~/repo/papers/findings/recount_2.29/atom_pairs.py	3fb8bc9a9f8aa4f997337a7c87ddb9dcc2f794c5b26594e0ecd38137c4993e7f	
+~/repo/papers/findings/recount_2.29/atom_pairs_out.txt	e4a0dc12eb0173e87843ef59f880aa3085aee0dcce2fd6d6a1c978463b50acfe	
 ~/work/clock/last_ride/s3/dyad_out.txt	e602c3cebe2167e275de4b5abad84c86e21a824f4e4753a81856bbfe87ea8bd3	
 ~/repo/DISCO/holes/links_dark.py	48097eaa71e1670318803436e3a06ffe6b6df5fb2dc8bbedc94c0fa28345045d	
 ~/repo/DISCO/holes/per_unit.py	1e3756046a44ef0ec0b63b4b402b0bfb7189462fff4e451fcf27d39d295f8817	

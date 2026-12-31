@@ -1,17 +1,21 @@
 Run files for finding 2.29: Linked pairs keep a shared signal that each qubit alone has lost.
 
-Source: Our data, October 2026, circuits with no pulses. Run files.
+Source: Our data, October 2026, circuits with no pulses. Atoms: arXiv:0706.3186, pages 4 to 6, and arXiv:1101.3766, pages 1 to 3. Run files.
 
 Scripts
 - dyad.py
+- atom_pairs.py
 
 What they printed
 - rerun2.text
 - dyad_out.text
+- atom_pairs_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 68. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - links_dark.py

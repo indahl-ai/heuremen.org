@@ -1,0 +1,14 @@
+ticks: 0, -0.2, -0.4 and -0.6 radians at [306.55, 330.98, 355.41, 379.84] ; 1, 2 and 3 microseconds at [317.12, 332.56, 418.72, 520.32]
+arXiv:2610.23840, figure 18b, page 19: turn in degrees, average of four neighbors
+  long readout, 1.94 microseconds, at 1.95: wait -25.37, pulse -26.78, the pulse adds 1.41
+  long readout, 1.94 microseconds, at 2.34: wait -29.85, pulse -30.90, the pulse adds 1.04
+  long readout, 1.94 microseconds, at 3.14: wait -39.18, pulse -40.25, the pulse adds 1.08
+  long readout, 1.94 microseconds: 1.2 degrees added on average (1.18; 95% range 0.80 to 1.56)
+    a pulse running 0.10 microseconds longer than stated would look the same
+  short readout, 1.14 microseconds, at 1.15: wait -16.55, pulse -16.93, the pulse adds 0.38
+  short readout, 1.14 microseconds, at 1.54: wait -20.88, pulse -21.46, the pulse adds 0.58
+  short readout, 1.14 microseconds, at 2.34: wait -29.76, pulse -30.43, the pulse adds 0.66
+  short readout, 1.14 microseconds: 0.5 degrees added on average (0.54; 95% range 0.13 to 0.95)
+    a pulse running 0.05 microseconds longer than stated would look the same
+the pulse adds turn at 6 of 6 points
+no pulse, pages 4 and 18: 0.119 with the qubit in 0 and 0.199 with it in 1, a gap of 0.079 radians a microsecond, or 4.5 degrees (4.1 to 5.0)

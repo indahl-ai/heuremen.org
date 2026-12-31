@@ -1,6 +1,9 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/count81_repro.py	count81_repro.py
 ~/repo/papers/findings/section2_stated_length/fez_early.py	fez_early.py
+~/repo/papers/findings/recount_2.15/phoenix_second.py	phoenix_second.py
+~/repo/papers/findings/recount_2.15/turn_share.py	turn_share.py
+~/repo/papers/findings/recount_1.1/phoenix_fig18.py	phoenix_fig18.py
 ~/work/clock/last_ride/r3/count_held_out.py	count_held_out.py
 ~/work/check_f/logic/cost81.py	cost81.py
 ~/repo/arxiv_one_readout/deciding_runs/analyze.py	analyze.py
