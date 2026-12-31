@@ -1,0 +1,29 @@
+middle ratio, then the range that holds 68% of single neighbors
+
+put in: turn per pulse at eight is 1.00 times the turn at four
+  lean 0.00 left in          middle 1.000, single neighbors 0.985 to 1.015
+  lean 0.00 taken out right  middle 1.000, single neighbors 0.985 to 1.015
+  lean 0.01 left in          middle 1.000, single neighbors 0.969 to 1.032
+  lean 0.01 taken out right  middle 1.000, single neighbors 0.985 to 1.015
+  lean 0.02 left in          middle 0.999, single neighbors 0.945 to 1.058
+  lean 0.02 taken out right  middle 1.000, single neighbors 0.985 to 1.016
+  lean 0.05 left in          middle 0.995, single neighbors 0.872 to 1.148
+  lean 0.05 taken out right  middle 1.000, single neighbors 0.985 to 1.015
+  lean 0.10 left in          middle 0.977, single neighbors 0.758 to 1.309
+  lean 0.10 taken out right  middle 1.000, single neighbors 0.985 to 1.015
+  lean 0.24 left in          middle 0.889, single neighbors 0.518 to 1.772
+  lean 0.24 taken out right  middle 1.000, single neighbors 0.985 to 1.016
+
+put in: turn per pulse at eight is 1.14 times the turn at four
+  lean 0.00 left in          middle 1.140, single neighbors 1.123 to 1.157
+  lean 0.00 taken out right  middle 1.140, single neighbors 1.124 to 1.157
+  lean 0.01 left in          middle 1.139, single neighbors 1.105 to 1.176
+  lean 0.01 taken out right  middle 1.140, single neighbors 1.123 to 1.156
+  lean 0.02 left in          middle 1.140, single neighbors 1.077 to 1.206
+  lean 0.02 taken out right  middle 1.140, single neighbors 1.124 to 1.157
+  lean 0.05 left in          middle 1.135, single neighbors 0.995 to 1.306
+  lean 0.05 taken out right  middle 1.140, single neighbors 1.124 to 1.157
+  lean 0.10 left in          middle 1.117, single neighbors 0.868 to 1.485
+  lean 0.10 taken out right  middle 1.140, single neighbors 1.124 to 1.157
+  lean 0.24 left in          middle 1.019, single neighbors 0.599 to 2.049
+  lean 0.24 taken out right  middle 1.140, single neighbors 1.123 to 1.157
