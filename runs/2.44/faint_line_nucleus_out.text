@@ -1,17 +1,19 @@
 magnesium  charge 12   457.2 nm  wait 0.0044 s        strength 3.22e-05 
-calcium    charge 20   657.5 nm  wait 0.00034 s shorter strength 0.00124 stronger
+calcium    charge 20   657.5 nm  wait 0.000425 s shorter strength 0.00099 stronger
 strontium  charge 38   689.5 nm  wait 2.13e-05 s shorter strength 0.0228 stronger
 cadmium    charge 48   326.2 nm  wait 2.3e-06 s shorter strength 0.0223 WEAKER
 barium     charge 56   791.4 nm  wait 1.345e-06 s shorter strength 0.546 stronger
 ytterbium  charge 70   555.8 nm  wait 8.726e-07 s shorter strength 0.291 WEAKER
-mercury    charge 80   253.7 nm  wait 1.19e-07 s shorter strength 0.203 WEAKER
+mercury    charge 80   253.7 nm  wait 1.251e-07 s shorter strength 0.193 WEAKER
 radium     charge 88   714.3 nm  wait 4.22e-07 s LONGER strength 1.28 stronger
 
 By column of the periodic table
   magnesium  wait 0.0044 s          strength 3.22e-05 
-  calcium    wait 0.00034 s shorter  strength 0.00124 stronger
+  calcium    wait 0.000425 s shorter  strength 0.00099 stronger
   strontium  wait 2.13e-05 s shorter  strength 0.0228 stronger
   barium     wait 1.345e-06 s shorter  strength 0.546 stronger
   radium     wait 4.22e-07 s shorter  strength 1.28 stronger
   cadmium    wait 2.3e-06 s          strength 0.0223 
-  mercury    wait 1.19e-07 s shorter  strength 0.203 stronger
+  mercury    wait 1.251e-07 s shorter  strength 0.193 stronger
+
+Mercury by the NIST rate: wait 1.19e-07 s, strength 0.203. Still shorter than radium, still stronger than cadmium: True

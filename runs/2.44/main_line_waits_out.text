@@ -1,0 +1,11 @@
+calcium: table 4.59 nanoseconds, strength 1.75. Newer 4.64, error 0.002, strength 1.73 (arXiv:2105.10534, page 17)
+strontium: table 4.98 nanoseconds, strength 1.92. Newer 5.22, error 0.014, strength 1.83 (arXiv:2501.07395, page 1)
+barium by its main line alone is 8.40; the page prints 8.38, which counts its side ways down too (second_check_2)
+waits, fastest light to slowest: beryllium 1.81, magnesium 2.04, calcium 4.64, strontium 5.22, radium 5.65, barium 8.40
+strengths: beryllium 1.37, magnesium 1.80, calcium 1.73, strontium 1.83, radium 1.85, barium 1.64
+from 1.37 (beryllium) to 1.85 (radium)
+longer at every step with the table alone: True
+longer at every step with the newer two moved by -3 errors: True
+longer at every step with the newer two moved by +0 errors: True
+longer at every step with the newer two moved by +3 errors: True
+faint line, thousandths of a second: magnesium 4.4 (error 0.2), calcium 0.425 (error 0.010), strontium 0.021. Shorter at every step: True

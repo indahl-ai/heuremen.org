@@ -1,11 +1,13 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
-~/repo/papers/findings/gaps/worked_out_out.txt	e6fc7d643e366f0f8824f2aa1369cd7fdad0071b6536911481a03e1ec4b745ad	
+~/repo/papers/findings/main_line_waits_out.txt	559d31fc018778787d3bfddd4ee5bc1fcfe5d7d13f7ce383c8fecd24ecea4710	
 ~/repo/papers/findings/gaps/worked_out.py	82f63b6da3a0921a8ee31ea95778ddf393abc5de2fa2c76b3ca2f72e049949a2	
+~/repo/papers/findings/gaps/worked_out_out.txt	e6fc7d643e366f0f8824f2aa1369cd7fdad0071b6536911481a03e1ec4b745ad	
 ~/repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_kingston.json	fe1e2f6599c6843c9e83787feabfd13dba0ee0a2bfe1f26cc8530d9b1c511ee7	
 ~/repo/the_show/runs/2026-10-31-keystone/fresh_kicks_ibm_kingston.json	87e78e78836a9e046572f625bed832fa7b7e6f45cbf904b5bcf3b436b879f19e	
 ~/repo/papers/findings/faint_line_waits.py	eccae752985f452a1ff38bbcddf7e7ecf4f112cc981d6764bc9376e2cadbac47	
 ~/repo/papers/findings/faint_line_waits_out.txt	10c0e676a213c6a59a6f5942540be69284adf7d4d09551cd8bd6cc09f0121150	
-~/repo/papers/findings/faint_line_nucleus.py	bcc14f15a3ee1552f55536348314f441c2acb90cd9c5905351b008b0cf3818ba	
-~/repo/papers/findings/faint_line_nucleus_out.txt	1d88bfacf3be5e41fd5f0ec1f0b42570b459310a04776130a5366165d63e7407	
+~/repo/papers/findings/faint_line_nucleus.py	36e8103ee27e4e4c59e510692e9a17bc969537763068f6787e7f695cada38760	
+~/repo/papers/findings/faint_line_nucleus_out.txt	28b372f337a7d4985ed234aa93197fdab98877052e3459872ef43e05a7bd2d13	
+~/repo/papers/findings/main_line_waits.py	9221bcad850208755004e91851d2a0f9bfcc91ff8f2c24ac943ebb3ec9b7e29d	
 ~/work/second check/second/5d6fdb21.txt	e4d04b60c8852d99d88f0ec049440342d5244c2286af3e96cb5b25b1c249731a	
 ~/work/check_f/last_ride/receipts/5d6fdb21.txt	4c8cb17c4c995ee8bc2e92e4c5800678d383250ff380acdb790e598f31139204	

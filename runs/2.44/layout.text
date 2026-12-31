@@ -4,4 +4,5 @@ where the scripts look for it	where it is
 ~/repo/the_show/runs/2026-10-31-keystone/fresh_kicks_ibm_kingston.json	fresh_kicks_ibm_kingston.json
 ~/repo/papers/findings/faint_line_waits.py	faint_line_waits.py
 ~/repo/papers/findings/faint_line_nucleus.py	faint_line_nucleus.py
+~/repo/papers/findings/main_line_waits.py	main_line_waits.py
 ~/repo/papers/findings/rerun2/2.24.txt	runs/2.24/rerun2.text

@@ -1,13 +1,15 @@
 Run files for finding 2.44: In one family of atoms, a faster main color goes with a shorter wait.
 
-Source: NIST Atomic Spectra Database; our comparison. Faint line: measured rows of table V in arXiv:physics/0102070, turned into waits by us. Run files.
+Source: NIST Atomic Spectra Database; strontium, arXiv:2501.07395, page 1; calcium, Vogt and others, 2007, as printed in arXiv:2105.10534, page 17, turned into a wait by us; our comparison. Faint line: magnesium, Hansen and others, 2008; calcium, Degenhardt and others, 2005, page 16; strontium, measured rows of table V in arXiv:physics/0102070, turned into waits by us. Run files.
 
 Scripts
 - worked_out.py
 - faint_line_waits.py
 - faint_line_nucleus.py
+- main_line_waits.py
 
 What they printed
+- main_line_waits_out.text
 - worked_out_out.text
 - faint_line_waits_out.text
 - faint_line_nucleus_out.text
