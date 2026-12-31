@@ -1,18 +1,32 @@
 where the scripts look for it	where it is
 ~/repo/qia_leads/replies/evidence/position_map/per_qubit_kicks.json	per_qubit_kicks.json
+~/work/check_c/last_ride/logic/sweep/bell.py	bell.py
+~/work/check_c/last_ride/logic/sweep/hs.py	hs.py
 ~/work/second check/number_ties/two_pulses.py	two_pulses.py
 ~/work/second check/butwhat/b11.py	b11.py
-~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/deciding_run/job_ibm_fez.json	experiments/2026-10-21-readout-vs-idle/job_ibm_fez.json
-~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
 ~/repo/arxiv_one_readout/deciding_run/raw_ibm_fez.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_fez.npz
-~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/repo/arxiv_one_readout/deciding_run/job_ibm_kingston.json	experiments/2026-10-21-readout-vs-idle/job_ibm_kingston.json
-~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
 ~/repo/arxiv_one_readout/deciding_run/raw_ibm_kingston.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_kingston.npz
-~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
 ~/repo/arxiv_one_readout/deciding_run/job_ibm_marrakesh.json	experiments/2026-10-21-readout-vs-idle/job_ibm_marrakesh.json
-~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
 ~/repo/arxiv_one_readout/deciding_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_marrakesh.npz
 ~/repo/arxiv_one_readout/deciding_run/job_ibm_pittsburgh.json	experiments/2026-10-21-readout-vs-idle/job_ibm_pittsburgh.json
 ~/repo/arxiv_one_readout/deciding_run/raw_ibm_pittsburgh.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_pittsburgh.npz
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy1.json
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz

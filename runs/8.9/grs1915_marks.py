@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); g = {'__file__': H + '/grs1915_dips.py', '__name__': 'x'}; exec(open(H + '/grs1915_dips.py').read(), g); light = lambda o: g['light'](o)[0]; q = {'__file__': H + '/grs1915_fetch.py', '__name__': 'x'}; exec(open(H + '/grs1915_fetch.py').read(), q); T = q['dips'](); M = q['match']()
 def rng(x,w):

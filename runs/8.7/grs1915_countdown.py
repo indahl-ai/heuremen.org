@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, glob, json, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -10,7 +10,7 @@ def lib(f): a = sys.argv; sys.argv = ['x', 'none', '']; N = {'__file__': H + '/'
 @functools.lru_cache(None)
 def RE(): return lib('grs1915_refill_every.py')
 def many(f, J, n=1):
-    None
+    ""
     if CORES == 1: return [f(j) for j in J]
     with ProcessPoolExecutor(CORES) as p: return list(p.map(f, J, chunksize=n))
 SLOW, PIVOT, STEP = 3.5, 17., 1.05
@@ -18,14 +18,14 @@ HALF = np.log(2); P37 = -3 / 7; FOLDS = 8; ED = np.exp(np.arange(np.log(3), np.l
 WHAT = ('the beat', 'soft', 'middle', 'hard', 'all light')
 @functools.lru_cache(None)
 def rows():
-    None
+    ""
     T = dict(RE()['table']()); RE()['released'](T); EV = RE()['EV'](); A = EV['LI']()['whole']()[1]; N = []
     for q in EV['every']():
         for s in q['stretch']: w = s['row']; N.append((A['nu'][slice(*s['track'])] if s['bright'] else A['s_nu'][w['nu_at']:w['nu_at'] + w['sec']]).astype(float))
     return T, N
 @functools.lru_cache(None)
 def lit():
-    None
+    ""
     T, _ = rows(); EV = RE()['EV'](); A = EV['LI']()['whole']()[1]; S = lib('grs1915_split.py'); M, Q = S['maps'](), S['maps'](15); O = []; j = -1
     for q in EV['every']():
         k = slice(q['at'], q['at'] + q['b'] - q['a']); X = np.array([np.asarray(A[c][k], float) for c in ('b0', 'b1', 'b2')])
@@ -44,7 +44,7 @@ def climbs(T, N, lo=2., hi=99., also=None):
     if also is not None: k &= also
     return [(int(i), N[i], int(T['n'][i])) for i in np.flatnonzero(k)]
 def books(T, k, name, show=False):
-    None
+    ""
     ap = {}
     for i in np.flatnonzero(~k):
         why = 'silent, no beat to count by' if not T['stand'][i] else 'the jump not seen, nothing to count back from' if T['end'][i] != 1 else 'a day with no release beat' if not np.isfinite(T['R'][i]) else 'a slow day' if T['R'][i] < SLOW else 'sank under 1' if T['sank'][i] < 1 else 'under 60 s'
@@ -53,21 +53,21 @@ def books(T, k, name, show=False):
 
 def binned(E, x, v): j = np.searchsorted(E, x, side='right') - 1; g = (j >= 0) & (j < len(E) - 1); c = np.bincount(j[g], minlength=len(E) - 1).astype(float); s = np.bincount(j[g], v[g], minlength=len(E) - 1); return np.where(c >= 2, s / np.maximum(c, 1), np.nan)
 def common(Y, it=60, floor=.05):
-    None
+    ""
     w = np.isfinite(Y).astype(float); Z = np.nan_to_num(Y); A = np.zeros(len(Y)); sg = np.ones(Y.shape[1]); dof = np.maximum(1 - w / np.maximum(w.sum(1, keepdims=True), 1), 0)
     for _ in range(it): f = ((Z - A[:, None]) * w).sum(0) / np.maximum(w.sum(0), 1); iv = w / sg ** 2; A = ((Z - f) * iv).sum(1) / iv.sum(1); r = (Z - A[:, None] - f) * w; sg = np.maximum(np.sqrt((r ** 2).sum(0) / np.maximum(dof.sum(0), 1)), floor)
     return f, A, sg, w.sum(0)
 def printed(v, L, w, c=None):
-    None
+    ""
     g = (L[:, None] + LG) ** P37; k = (v[:, None] * g * w[:, None]).sum(0) / (g * g * w[:, None]).sum(0) if c is None else np.full(len(LG), c); b = int(np.argmin((((v[:, None] - k * g) ** 2) * w[:, None]).sum(0))); return k[b], LG[b]
 NAMES = ('ONE CURVE IN SECONDS, own height', 'one curve in seconds, own scale', 'one curve in own ticks, own height', 'one curve in own ticks, own scale', 'their 3/7 as printed, two own numbers', 'their 3/7, one constant, own zero', 'their 3/7, one zero, own constant', 'log of the seconds, own height and step', 'LOG OF THE SECONDS, ONE STEP, own height', 'straight in time, own height and slope', 'stays where it was')
 WAYS = (('far says near: read 250 to 60 s before the jump, asked 50 to 8 s before', (60, 250), (8, 50)), ('near says far: read 50 to 8 s before, asked 250 to 60 s before', (8, 50), (60, 250)))
 @functools.lru_cache(None)
 def fold_of():
-    None
+    ""
     U = np.unique(rows()[0]['day']); return dict(zip(U, np.r_[0, np.cumsum(np.diff(U) > 30)] % FOLDS))
 class Laws:
-    None
+    ""
     def __init__(s, C):
         D = rows()[0]['day']; s.C = C; s.fold = np.array([fold_of()[D[i]] for i, _, _ in C]); Y = [[], [], [], []]; P = []
         for i, nu, n in C:
@@ -80,7 +80,7 @@ class Laws:
             for y, M in zip(Y, (MID, MID, MID * 7.3, MID * 7.3)): y = np.array(y)[m]; g = np.isfinite(y).sum(0) >= 8; h = np.isfinite(y[:, g]).sum(1) >= 3; o.append((np.log(M[g]), common(y[h][:, g])[0]))
             s.F.append(o); s.c.append(np.nanmedian(P[m, 0])); s.z.append(np.exp(np.nanmedian(np.log(P[m, 1])))); x, y = o[0]; g = (x > np.log(8)) & (x < np.log(250)); s.step.append(-np.polyfit(x[g], y[g], 1)[0])
     def say(s, j, fit, ask):
-        None
+        ""
         i, nu, n = s.C[j]; a, e = part(nu, n); L = (n - np.arange(a, e)).astype(float); v = nu[a:e]; K = ticks(nu, n)[a:e]; A = (L >= fit[0]) & (L <= fit[1]); B = (L >= ask[0]) & (L <= ask[1])
         if A.sum() < 40 or B.sum() < 15: return None
         f = s.fold[j]; w = 1 / L[A]; av = lambda y: (y * w).sum() / w.sum(); miss = lambda p: float(np.sqrt(np.mean((v[B] - p) ** 2))); r = []
@@ -98,28 +98,28 @@ def shown(C, T, nm):
     return Q, 2 * len(NAMES) * 2
 
 def own_step(L, v, lo=8, hi=250, need=40, span=1.2):
-    None
+    ""
     g = (L >= lo) & (L <= hi) & np.isfinite(v)
     if g.sum() < need or np.ptp(np.log(L[g])) < span: return np.nan, np.nan, np.nan
     w = 1 / L[g]; X = np.log(L[g] / PIVOT); mx = (X * w).sum() / w.sum(); mv = (v[g] * w).sum() / w.sum(); b = -((X - mx) * (v[g] - mv) * w).sum() / ((X - mx) ** 2 * w).sum(); return mv + b * mx, b, mv + STEP * mx
 def steps(C, **k): return np.array([own_step((n - np.arange(*part(nu, n))).astype(float), nu[slice(*part(nu, n))], **k) for _, nu, n in C]).reshape(-1, 3)
 def ups(x, y, d):
-    None
+    ""
     u, i, c = np.unique(d, return_inverse=True, return_counts=True); m = lambda v: np.bincount(i, v) / c; X, Y = m(x), m(y); X, Y = X - X.mean(), Y - Y.mean(); o = c[i] > 1; f = lambda v: (v - m(v)[i])[o]; w = 1 / (c[i][o] - 1.); return (w * f(x) * f(y)).sum() / (w * f(x) ** 2).sum(), (X * Y).sum() / (X * X).sum()
 def redrawn(f, d, n=600, seed=1):
-    None
+    ""
     U = np.unique(d); I = RE()['moods'](U); g = np.random.default_rng(seed); at = {u: np.flatnonzero(d == u) for u in U}; o = []
     for _ in range(n): days = np.concatenate([I[j] for j in g.integers(0, len(I), len(I))]); ix = [at[U[j]] for j in days]; o.append(f(np.concatenate(ix), np.repeat(np.arange(len(ix)), [len(i) for i in ix])))
     return np.nanquantile(np.array(o), [.025, .975], axis=0)
 def forms(Y, MID):
-    None
+    ""
     f, A, sg, _ = common(Y); w = np.isfinite(Y) / sg ** 2; Z = np.nan_to_num(Y); free = ((Z - A[:, None] - f) ** 2 * w).sum(); O = []
     m = lambda v: (v * w).sum(1, keepdims=True) / np.maximum(w.sum(1, keepdims=True), 1e-12)
     for nm, fn, grid in (('log of the seconds, one step', lambda z: -np.log(MID), [(0,)]), ('log of the seconds with a zero off the jump', lambda z: -np.log(MID + z), [(z,) for z in (0, 1, 2, 3, 5, 8, 12, 17)]), ('a power with a zero and a floor', lambda q, z: (MID + z) ** -q, [(q, z) for q in np.arange(.04, 1.2, .04) for z in (0, 1, 2, 3, 5, 7, 9, 12, 16, 21, 28, 40, 60)]), ('their 3/7 with a zero and an added floor', lambda z: (MID + z) ** P37, [(z,) for z in (0, 1, 2, 3, 5, 7, 9, 12, 16, 21, 28, 40, 60, 90)]), ('a fading rise', lambda z: np.exp(-MID / z), [(z,) for z in np.exp(np.arange(1.5, 8, .15))]), ('straight in time', lambda z: -MID, [(0,)])):
         best = min(((((Z - m(Z) - b * (g - m(g))) ** 2 * w).sum(), p, b) for p in grid for g in [fn(*p) * np.ones_like(Z)] for b in [((Z - m(Z)) * (g - m(g)) * w).sum() / ((g - m(g)) ** 2 * w).sum()]), key=lambda r: r[0]); O.append((nm, best[0] - free, best[1], best[2]))
     return O
 def cutset(T, N):
-    None
+    ""
     c = np.array([n - low_at(nu) for nu, n in zip(N, T['n'])]); return (T['start'] == 1) & (T['bright'] == 0) & (T['n'] >= 200) & (T['low'] < 5.5) & (c >= 51) & (np.fmax(T['rel'], T['sta']) >= 1.25 * T['low'])
 if mode == 'read':
     T, N = rows(); D = T['day']; looked = 0; books(T, seen(T) & (T['n'] >= 60) & (T['sank'] >= 1), 'GRS 1915+105, the countdown'); print('Beats a second; one vote a day; a law\'s common part always comes from other moods (runs of days within 30 of each other). Defined after the data.')
@@ -172,10 +172,10 @@ if mode == 'light':
 def folds(): T, N = rows(); return Laws(climbs(T, N, 1.))
 @functools.lru_cache(None)
 def when():
-    None
+    ""
     return np.array([q['tt'] + (s['t0'] - q['a']) / 86400. for q in RE()['EV']()['every']() for s in q['stretch']])
 def off_by(a):
-    None
+    ""
     i, back = a; T, N = rows(); D = T['day']; k = seen(T); F = folds().F[fold_of()[D[i]]][0]; n = int(T['n'][i]); nu = N[i]; x = np.arange(*part(nu, n)); L = (n - x - back).astype(float); v = nu[x]; u = (L >= 20) & (L <= 150); o = [np.nan] * 4
     if u.sum() < 60: return (i, back, *o)
     z = np.arange(-60, 601, 3.); G = np.array([np.interp(np.log(np.maximum(L[u] + y, 3.5)), *F) for y in z]); f0 = np.interp(np.log(PIVOT), *F); say = lambda h: float(z[np.argmin((((v[u] - G) - ((v[u] - G).mean(1, keepdims=True) if h is None else h - f0)) ** 2).sum(1))]); o[0] = say(None); O = np.flatnonzero(k & (D == D[i])); O = O[O != i]; P = O[T['sank'][O] >= 2]
@@ -183,7 +183,7 @@ def off_by(a):
     if len(P): o[2] = say(np.median(T['rel'][P]))
     j = k & (T['sank'] >= 2) & (T['n'] >= 60) & (D != D[i]); o[3] = say(mid(T['rel'][j], D[j])); return (i, back, *o)
 def ahead(i):
-    None
+    ""
     T, N = rows(); D = T['day']; w0 = when(); k = seen(T) & (w0 < w0[i]) & (w0 > w0[i] - 3.5); nu, n = N[i], int(T['n'][i]); O = []
     if not k.any(): return O
     R = np.median(T['rel'][k]); m = np.convolve(nu, np.ones(15) / 15, 'valid'); lo = np.minimum.accumulate(m); at = np.maximum.accumulate(np.where(m == lo, np.arange(len(m)), 0))
@@ -234,7 +234,7 @@ if mode == 'apart':
 
 @functools.lru_cache(None)
 def kit():
-    None
+    ""
     T, N = rows(); C = climbs(T, N); Q = Laws(C); W = []; S = []; x01 = np.linspace(0, 1, 41)
     for (i, nu, n), f in zip(C, Q.fold):
         a, e = part(nu, n); b = low_at(nu); m = sm(nu); x = np.linspace(b, e - 1, 41).astype(int); S.append((m[x] - m[b]) / max(np.median(nu[-25:-10]) - m[b], .5)); L = np.maximum(n - np.arange(len(nu)), 1).astype(float); w = np.where((L >= 8) & (L <= 250) & (np.arange(len(nu)) >= a), 1 / L, 0)
@@ -243,7 +243,7 @@ def kit():
     return C, Q, W, np.array([len(w) for w in W]), x01, np.nanmedian(np.array(S), 0)
 WORLDS = (('one curve, beats add', 0), ('one curve, beats add', .2), ('one curve, beats multiply', 0), ('one curve, beats multiply', .2), ('the log countdown, one step', 0), ('the log countdown, one step', .2), ('one climb stretched to each dip', 0), ('their 3/7 as printed', 0), ('straight up in time', 0), ('wanders up to a line and goes', 0))
 def world(nm, tilt, seed):
-    None
+    ""
     T, _ = rows(); C, Q, W, LEN, x01, S = kit(); g = np.random.default_rng([WORLDS.index((nm, tilt)), seed]); O = []; F = Q.F[0]
     for i, nu, n in C:
         m = len(nu); L = np.maximum(n - np.arange(m), 1).astype(float); b = low_at(nu); lo = T['low'][i]; r = np.median(nu[-25:-10]); X = np.log(np.maximum(L, 3.5) / PIVOT); t = np.exp(tilt * g.normal()); c = lambda q: np.interp(np.log(np.maximum(L, 3.5)), *F[q]) - np.interp(np.log(PIVOT), *F[q])
@@ -258,7 +258,7 @@ def world(nm, tilt, seed):
     return O
 DEEPER = ((2, 3), (3, 4), (4, 5), (5, 99))
 def profile(C):
-    None
+    ""
     T, _ = rows(); D = T['day']; _, R = race(C); i = np.array([c[0] for c in C]); d = D[i]; s = T['sank'][i]; X = steps(C); q = X[:, 1]; m = np.isfinite(q) & (q > .1); a, b = ups(np.log(X[m, 2]), np.log(q[m]), d[m]); return [mid(r[:, 1 + j], D[r[:, 0].astype(int)]) for r in R for j in range(len(NAMES))] + [mid(q[(s >= x) & (s < y)], d[(s >= x) & (s < y)]) for x, y in DEEPER] + [b, a]
 def sown(a): return a[0], a[1], profile(world(*a))
 if mode == 'plant':
@@ -268,10 +268,10 @@ if mode == 'plant':
     print('things looked at: %d' % looked)
 @functools.lru_cache(None)
 def places():
-    None
+    ""
     W = H + '/raw/grs1915/xte/'; F = {os.path.basename(p)[:-4]: W + f + 'cache/' for f in ('', 'more/', 'unseen/', 'all/') for p in sorted(glob.glob(W + f + 'cache/*.npz'))}; return [(q['obs'], int(s['t0']), F.get(q['obs'])) for q in RE()['EV']()['every']() for s in q['stretch']]
 def onlight(a):
-    None
+    ""
     i, w = a; T, N = rows(); DI = lib('grs1915_dips.py'); o, t0, K = places()[i]; DI['K'] = K; FS = 128; F, _, _, _, on = DI['light'](o); j1 = t0 + int(T['n'][i]); A, B = j1 - 320, min(j1 + 20, len(F))
     if A < 0: return None
     g = np.random.default_rng([i, w]); n = B - A; m = np.convolve(np.pad(np.nan_to_num(F * on, nan=np.nanmedian(F * on))[A:B], 1, mode='edge'), np.ones(3) / 3, 'valid'); s = np.arange(A, B); L = np.maximum(j1 - s, 1).astype(float); r = np.median(N[i][-25:-10]); nu = (np.full(n, max(r - 1.5, 2.)), np.where(s < j1, r - STEP * np.log(np.maximum(L, 2) / PIVOT), r + 1.5), np.maximum(r - 2.4 * L / 250., r - 2.4))[w]; nu = np.clip(nu, 1.6, 11.); t = np.arange(n * FS) / FS; v = np.interp(t, np.arange(n) + .5, nu)

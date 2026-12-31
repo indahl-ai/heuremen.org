@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, math, os, sys, time
 import numpy as np
 os.environ.setdefault('AWS_PROFILE', 'braket'); os.environ.setdefault('AWS_DEFAULT_REGION', 'us-west-1')

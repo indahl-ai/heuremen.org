@@ -23,14 +23,19 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.56 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, arrow.py real stops early. It also reads notes of ours that are not posted and our October runs, 14 GB and too large to post.
+We ran arrow.py real from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
 
 Raw files not posted
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 27 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 26 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 95 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 94 files. Our October runs, 14 GB in all, too large to post here.
 - ~/work/check_m/build45: ARROW_PLAN.md. A plan or note of ours that the script checks before it starts.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 27 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_fez: 26 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 95 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 94 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.56 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -38,4 +43,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-c6cf35b7
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="arrow.py">arrow.py</a></li><li><a href="arrow_out.text">arrow_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="f652_out.text">f652_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="per_unit.py">per_unit.py</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check_2.text">second_check_2.text</a></li><li><a href="shut_runs.py">shut_runs.py</a></li><li><a href="true_looks.py">true_looks.py</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="arrow.py">arrow.py</a></li><li><a href="arrow_out.text">arrow_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="f652_out.text">f652_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="per_unit.py">per_unit.py</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check_2.text">second_check_2.text</a></li><li><a href="shut_runs.py">shut_runs.py</a></li><li><a href="true_looks.py">true_looks.py</a></li></ul></body></html>

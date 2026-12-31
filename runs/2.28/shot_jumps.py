@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import collections, csv, hashlib, json, os, sys
 import numpy as np
 from scipy.stats import chi2, norm
@@ -11,12 +11,12 @@ JOBS = [('flipcheck_run', 'flipcheck_run/flipjob_ibm_%s.json', 'flipcheck_run/fl
 JOBS = [x + (None,) for x in JOBS] + [('deciding_runs distance, %s' % l, 'deciding_runs/job_distance_ibm_%s.json', 'deciding_runs/raw_distance_ibm_%s.npz', l) for l in ('ball', 'spread')] + [('reach_run layout %s' % l, 'reach_run/job_reach_ibm_%s.json', 'reach_run/raw_reach_ibm_%s.npz', l) for l in (-1, 0, 1, 2)]
 UNREAD = 'deciding_run (four-setting job), deciding_runs gates, order, neighbour and revival (other designs, no 117 neighbors half-way), and the ceiling, sweep, ladder, headline, length_repeat, dose_repeat and Hahn runs'
 def plain(m):
-    None
+    ""
     m = dict(m); m.setdefault('setting', {'X': 'XX', 'Y': 'YY'}.get(m.get('basis')))
     if 'pre' in m: m['mode'] = 'D' if m['pre'] in ('D72', 'M0') and m['win'] == 'D' else 'M'; m['N'] = int(m['pre'][1:]) + 9
     return m
 def series(job, jf, zf, c, only=None):
-    None
+    ""
     j = json.load(open(R + jf % c)); z = np.load(R + zf % c); M = [plain(m) for m in j['meta']]; S = [int(q) for q in (QC.names(j, dict(layout=only)) if only is not None else j.get('S') or j['info']['S'])]; QC.check(j, z); raw = any(np.iscomplexobj(z[k]) for k in z.files if k.startswith('fin_'))
     if raw: a0, a1, _, _ = QC.spots(j, z)
     for i, m in enumerate(M):
@@ -32,7 +32,7 @@ def series(job, jf, zf, c, only=None):
 def ll(k, n):
     p = np.clip(k / n, 1e-12, 1 - 1e-12); return k * np.log(p) + (n - k) * np.log1p(-p)
 def scan(B):
-    None
+    ""
     m = B.shape[1]; C = np.concatenate([np.zeros((len(B), 1)), np.cumsum(B, 1)], 1); I, J = np.triu_indices(m + 1, LEAST); ok = (J - I) <= m - LEAST; I, J = I[ok], J[ok]
     if not len(I): return np.zeros(len(B)), np.zeros(len(B), int), np.zeros(len(B), int)
     n = (J - I) * W; k = C[:, J] - C[:, I]; T = C[:, -1:]; s = 2 * (ll(k, n) + ll(T - k, m * W - n) - ll(T, m * W)); b = s.argmax(1); return np.sqrt(np.maximum(s.max(1), 0)), I[b], J[b]
@@ -41,7 +41,7 @@ def dev(B):
     n = (J - I) * W; k = C[:, J] - C[:, I]; T = C[:, -1:]; return np.maximum(2 * (ll(k, n) + ll(T - k, m * W - n) - ll(T, m * W)), 0), I, J
 def asz(x, k): return -norm.ppf(np.clip(chi2.sf(x, k), 1e-300, 1 - 1e-16))
 def added(Bs, lo=0, depth=0):
-    None
+    ""
     s, I, J = dev(Bs); g = s.sum(0); b = g.argmax(); z = asz(g[b], len(Bs))
     if z < BAR or depth > 3: return []
     i, j = I[b], J[b]; out = [(float(z), lo + i, lo + j)]
@@ -49,18 +49,18 @@ def added(Bs, lo=0, depth=0):
         if e - a >= 2 * LEAST: out += added(Bs[:, a:e], lo + a, depth + 1)
     return out
 def on(v, i, j):
-    None
+    ""
     n = (j - i) * W; k = v[i:j].sum(); T = v.sum(); N = len(v) * W; return max(2 * (ll(k, n) + ll(T - k, N - n) - ll(T, N)), 0)
 def crowd(B):
-    None
+    ""
     m = B.shape[1]; C = np.concatenate([np.zeros((len(B), 1)), np.cumsum(B, 1)], 1); I, J = np.triu_indices(m + 1, LEAST); ok = (J - I) <= m - LEAST; I, J = I[ok], J[ok]
     n = (J - I) * W; k = C[:, J] - C[:, I]; T = C[:, -1:]; s = 2 * (ll(k, n) + ll(T - k, m * W - n) - ll(T, m * W)); g = np.minimum(s, 9).sum(0); b = g.argmax(); return g[b], I[b], J[b], int((s[:, b] >= 6.25).sum())
 def zeros(b, g, n=40):
-    None
+    ""
     a = [crowd(blocks(shuffled(b, g))) for _ in range(n)]; o = [crowd(blocks(b[g.permutation(len(b))])) for _ in range(n)]; return [np.array([x[0] for x in y]) for y in (a, o)], np.mean([x[3] for x in a + o])
 def beats(v, Z): return all(v > z.max() and v > z.mean() + 5 * z.std() for z in Z)
 def pieces(v, lo=0, depth=0):
-    None
+    ""
     s, i, j = [a[0] for a in scan(v[None])]
     if s < BAR or depth > 6: return []
     out = [(s, lo + i, lo + j)]
@@ -68,7 +68,7 @@ def pieces(v, lo=0, depth=0):
         if b - a >= 2 * LEAST: out += pieces(v[a:b], lo + a, depth + 1)
     return out
 def shape(v, i, j):
-    None
+    ""
     m = len(v); p = np.clip(v.sum() / (m * W), 1 / (m * W), 1 - 1 / (m * W)); sd = np.sqrt(p * (1 - p) * W); inn = np.zeros(m, bool); inn[i:j] = True; x = np.linspace(-1, 1, m)
     d = ((v - np.polyval(np.polyfit(x, v, 2), x)) ** 2).sum() - ((v - np.where(inn, v[inn].mean(), v[~inn].mean())) ** 2).sum(); d /= sd ** 2; return d, 'STEP' if d > 9 else 'DRIFT' if d < -9 else 'STEP OR DRIFT'
 def flick(B):
@@ -78,7 +78,7 @@ mean = lambda v: 1 - 2 * v.sum() / (len(v) * W)
 def shuffled(b, g): return np.take_along_axis(b, g.random(b.shape).argsort(0), 0)
 WORDS = {}
 def every(kinds=None, fake=None):
-    None
+    ""
     for job, jf, zf, only in JOBS:
         for c in CH:
             for kind, lab, nm, b, m in series(job, jf, zf, c, only):
@@ -147,7 +147,7 @@ def real(h, fake=None, H=H):
     print('script', sha(__file__), '| REHEARSAL, every circuit shuffled, one made step' if fake is not None else '')
     return look(fake, H)
 def verdict(G):
-    None
+    ""
     z = {w: (float(asz(sum(v), len(v))), float(asz(sum(v) - max(v), len(v) - 1)) if len(v) > 1 else None, sum(x >= 6.25 for x in v)) for w, v in G.items()}; solid = lambda w: w in z and z[w][0] >= NEAR and z[w][1] is not None and z[w][1] >= NEAR
     if solid('calibration'): return 'READ-OUT', z
     if solid('no wait'): return 'THERE WITH NO WAIT' + ('' if 'calibration' in z else ', read-out not ruled out'), z

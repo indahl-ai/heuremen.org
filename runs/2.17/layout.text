@@ -1,3 +1,4 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/paper/time_hunt/clock2/s66.py	s66.py
 ~/repo/DISCO/paper/time_hunt/clock2/HASHES_S66.txt	runs/raw/working_files.zip > repo/DISCO/paper/time_hunt/clock2/HASHES_S66.txt
+~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json

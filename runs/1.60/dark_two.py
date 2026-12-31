@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np,dark as K
 S={'kingston':[1191,1192,1193,1201,1202,1203],'pittsburgh':[1281,1282,1283]}
 base=K.run

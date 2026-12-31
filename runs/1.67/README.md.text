@@ -27,5 +27,7 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+How big are the leans? The middle size of a lean here is 0.007 to 0.015 (lean_out). The test in plant_out shows what larger ones would do if left in: a lean of 0.02 pulls the middle ratio from 1.000 to 0.999, 0.05 to 0.995, 0.10 to 0.977 and 0.24 to 0.889. Taken out at the right size, every one comes back to 1.000.
+
 The finding: https://heuremen.org/findings.html#f-5dc4648b
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -17,7 +17,7 @@ Numbers on the page that these files do not print as such: 2. Some are sums, rou
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.11 SOME_EMPTY_FOLDER
-Run from the posted files alone, gx_read.py stops. It reads half-second counts we made from public telescope files, and helper scripts of ours that are not posted.
+Run from the posted files alone, gx_read.py stops. It starts from four helper scripts and a plan of ours, which are not posted yet. The half-second counts it reads are beside finding 8.22: https://heuremen.org/runs/8.22/
 
 The finding: https://heuremen.org/findings.html#f-eaf45175
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

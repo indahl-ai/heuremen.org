@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import math,os,re
 P=os.path.expanduser('~/work/check_m/last_ride/s2/bar_out.txt'); D={}
 for l in open(P):

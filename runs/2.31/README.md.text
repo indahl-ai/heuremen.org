@@ -30,18 +30,23 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.31 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, ibm_tug.py stops early. It also reads our October runs, 14 GB and too large to post, calibration records that IBM gives out itself and working files of ours that are not posted.
+For a stranger, ibm_tug.py prints only part of our printout. It also reads calibration records that IBM gives out itself and working files of ours that are not posted.
 
 Raw files not posted
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 36 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_boston: 18 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 38 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 80 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 52 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 28 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 92 files. Our October runs, 14 GB in all, too large to post here.
 - ~/repo/qia_mirror/records/ibm_aachen: 2026-10-28T17-42-46-04-00.json.gz. IBM's own calibration records, which IBM gives to account holders.
 - ~/repo/yo/history: 44 files. A working file of ours.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 36 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_boston: 18 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_fez: 38 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 80 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 52 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 28 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 92 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 2.31 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

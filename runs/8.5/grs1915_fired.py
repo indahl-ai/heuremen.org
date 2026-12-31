@@ -1,17 +1,17 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys, warnings; warnings.filterwarnings('ignore')
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/raw/grs1915/'
 def watch():
     a = sys.argv; sys.argv = ['x', 'none']; N = {'__file__': H + '/grs1915_watch.py', '__name__': 'x'}; exec(open(H + '/grs1915_watch.py').read(), N); sys.argv = a; return N
 def center(tt):
-    None
+    ""
     from astropy import units as u; from astropy.coordinates import EarthLocation, SkyCoord; from astropy.io import fits; from astropy.time import Time; from astropy.utils import iers; iers.conf.auto_download = False
     m = fits.open(D + 'xte/GRS1915+105.fits.gz')[1].data; p = [float(np.nanmedian(np.array(m[k], float))) for k in ('RA', 'DEC')]; assert abs(p[0] - 288.8) < .2 and abs(p[1] - 10.95) < .2, p; c = SkyCoord(p[0] * u.deg, p[1] * u.deg); t = Time(np.asarray(tt, float), format='mjd', scale='tt', location=EarthLocation.from_geocentric(0, 0, 0, unit=u.m)); x = (t.tdb + t.light_travel_time(c, 'barycentric', ephemeris='builtin')).mjd; assert np.isfinite(x).all(), 'a time came back empty'; return x
 def spans(k, hole=2):
-    None
+    ""
     i = np.flatnonzero(k); return [] if not len(i) else [(int(q[0]), int(q[-1]) + 1) for q in np.split(i, np.flatnonzero(np.diff(i) > hole + 1) + 1)]
 HEAD = 'pointing start end length_s start_seen fired why_not beat_share lowest_pitch under_7.3 release_pitch bottom_after_s closing_jump light_low light_middle light_outside outside_rests_on_s fall_of_light line_mJy smax15_mJy smax_index flare15_mJy flareK_mJy day_swing_mJy class_kw class_1005.3304 f522_dip radio_words'.split()
 if __name__ == '__main__' and sys.argv[1] == 'clock':
@@ -19,7 +19,7 @@ if __name__ == '__main__' and sys.argv[1] == 'clock':
 if __name__ == '__main__' and sys.argv[1] == 'table':
     N = watch(); K = N['kw'](); Y = N['lib']('grs1915_days.py'); sw = {o: (r['swing'], r['kind']) for r in Y['table']() for o in r['obs']}; R = [r for r in N['dips']() if r['len'] >= 100]; T = {int(l.split('\t')[0]): l.rstrip('\n').split('\t') for l in open(H + '/grs1915_throws.tsv') if l[0].isdigit()}; F5 = json.load(open(D + 'xte/dips.json')); P = json.load(open(D + 'curves/pairs.json')); out = {}
     def outside(d):
-        None
+        ""
         v = []
         for f, M in N['readers']().items():
             for o in M['OBS']:

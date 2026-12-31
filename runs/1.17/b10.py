@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,numpy as np,collections
 os.environ['HELD']=sys.argv[1]; sys.argv=['x']; sys.path.insert(0,'~/work/check_c/last_ride/logic/ll87'); import own87 as O
 R,nb=O.rows(); g=np.random.default_rng(10); ci=lambda v:np.percentile(np.median(np.array(v)[g.integers(0,len(v),(4000,len(v)))],1),[2.5,97.5]).round(2); print('SET-ASIDE OUT' if os.environ['HELD']=='1' else 'EVERY SEAT IN')

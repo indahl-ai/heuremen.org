@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,sys,numpy as np
 H='~/repo/the_show/runs/2026-10-31-keystone'; sys.path.insert(0,H); import keystone as K
 for c in('kingston','marrakesh'):

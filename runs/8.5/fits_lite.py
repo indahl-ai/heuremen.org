@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import glob, gzip, os, re, sys, types
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); KIND = dict(L='S1', X='u1', B='u1', I='>i2', J='>i4', K='>i8', E='>f4', D='>f8', A='S')
@@ -14,7 +14,7 @@ def value(v):
         try: return float(v.replace('D', 'E'))
         except ValueError: return v
 def header(b, at):
-    None
+    ""
     h = {}; last = None
     while True:
         c = b[at:at + 80].decode('latin-1'); at += 80; k = c[:8].rstrip()

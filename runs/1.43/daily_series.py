@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, statistics as st
 B='~/repo/darkwave_daily'
 WATCH={'ibm_kingston':[147,87,13,34,45,96,113],'ibm_marrakesh':[45,13,34,96,113,136,121,88,5,131]}

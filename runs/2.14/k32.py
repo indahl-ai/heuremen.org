@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,numpy as np
 from math import comb
 R=json.load(open('k32_rows.json')); N=('log-straight','curve','stretched','straight')

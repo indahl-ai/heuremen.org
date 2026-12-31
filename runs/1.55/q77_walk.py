@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, os, json, shutil, hashlib, numpy as np
 sys.path.insert(0, '~/repo/DISCO/holes'); import shut_runs, climb_flash as X, above_neighbor as A, above_lights as AL, first_lights as F, climb_lights as CL
 E, Q, START, STEP, SEEN = 85, 77, -3., -60., .56; PASS = A.W + 'q77_walk_pass.txt'; OFF = X.OFF[E]

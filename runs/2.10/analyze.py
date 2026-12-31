@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, os, sys
 from collections import deque
 import numpy as np
@@ -22,7 +22,7 @@ def boot2(a, b_):
     return float(np.median(a) - np.median(b_)), lo, hi, outcome(lo, hi, min(len(a), len(b_)))
 LOG = []; CUR = ['']
 def reading(label, f, unit='', stat='median'):
-    None
+    ""
     v0, v1, vp = f((0,)), f((1,)), f((0, 1))
     g = boot(v0 - v1, stat)
     if g[4] == 'ABOVE' or g[4] == 'BELOW':
@@ -159,7 +159,7 @@ def neighbour(J):
 
 DIP, REV = (26, 50), (58, 78)
 def fit_heldout(t, y):
-    None
+    ""
     tr = np.arange(len(t)) % 2 == 1; te = ~tr; Ts = np.geomspace(5, 500, 40); Ps = np.arange(40, 101, 1.0)
     def best(shapes):
         bs, bp = np.inf, None
@@ -181,7 +181,7 @@ def revival(J):
     for arm in ('0', '1', '+'):
         reading('R6.4 held-out SSE(plain decay) - SSE(damped beat), B in %s' % arm, lambda c, arm=arm: np.array([fit_heldout(taus, y) for y in C(c, arm)]))
 def summary():
-    None
+    ""
     print('=' * 100); print('ACROSS CHIPS (values and widths; a chip whose copies shifted is listed and left out of the combination)')
     by = {}
     for lab, chip, p in LOG: by.setdefault(lab, []).append((chip, p))

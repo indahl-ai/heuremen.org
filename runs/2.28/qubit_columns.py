@@ -1,10 +1,10 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, json, os
 import numpy as np
 def tested():
-    None
+    ""
     me = os.path.abspath(__file__); name = os.path.basename(me)
     if me != os.path.expanduser('~/repo/checks/tools/') + name: return
     with open(me, 'rb') as f: h = hashlib.sha256(f.read()).hexdigest()
@@ -14,7 +14,7 @@ def tested():
     if not ok: raise SystemExit('REFUSED: %s was changed without its test. Put the draft through checks/tools/save_columns.py' % name)
 if __name__ != '__main__': tested()
 def tied(j, m):
-    None
+    ""
     return bool(j.get('pairs')) and m.get('arm', 'P') == 'P'
 def names(j, m):
     if 'info' in j:
@@ -24,14 +24,14 @@ def names(j, m):
         return list(range(j['n_qubits'])) if j.get('run') == 'dd' else list(i['S'])
     return [q for p in j['pairs'] for q in p] + list(j.get('singles', [])) if tied(j, m) else list(j['S'])
 def spots(j, z):
-    None
+    ""
     out = []
     for s in '01': v = np.concatenate([z['c_%d' % i] for i, m in enumerate(j['meta']) if m.get('arm') == 'CAL' and m.get('state') == s]); c = np.median(v.real, 0) + 1j * np.median(v.imag, 0); out += [c, np.median(np.abs(v - c), 0) / 1.1774]
     return out[0], out[2], out[1], out[3]
 def near(j, z, i, q):
     a, b, sa, sb = spots(j, z); x = z['fin_%d' % i]; q = np.array(q); return float(((np.abs(x - a[q]) < 3 * sa[q]) | (np.abs(x - b[q]) < 3 * sb[q])).mean())
 def alike(j, z, i, q):
-    None
+    ""
     v = 1. - 2 * np.unpackbits(z['fin_%d' % i], axis=1)[:, ::-1][:, :len(q)]; at = {n: k for k, n in enumerate(q)}
     return float(np.median([abs((v[:, at[a]] * v[:, at[b]]).mean() - v[:, at[a]].mean() * v[:, at[b]].mean()) for a, b in j['pairs']]))
 def check(j, z, order=names):

@@ -5,8 +5,3 @@ where the scripts look for it	where it is
 ~/repo/DISCO/receipts/F645_S74_START/after_read.py	after_read.py
 ~/repo/DISCO/holes/ah36_juno_size.py	ah36_juno_size.py
 ~/repo/DISCO/holes/ah36_neutrino_beat.py	ah36_neutrino_beat.py
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/__init__.py	init__.py
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/config.py	config.py
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/inputs.py	inputs.py
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/model.py	model.py
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/oscillate.py	oscillate.py

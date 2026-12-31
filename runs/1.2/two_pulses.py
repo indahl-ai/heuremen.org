@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,numpy as np,os,sys
 A='~/repo/arxiv_one_readout/'; B=lambda a,n:np.unpackbits(a,axis=1)[:,::-1][:,:n]
 tot={0:[0,0],1:[0,0]}

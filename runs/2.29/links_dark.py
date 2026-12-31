@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, json, os, sys
 import numpy as np
 from concurrent.futures import ProcessPoolExecutor
@@ -15,7 +15,7 @@ def chip(c):
             for u, w in ((a, b), (b, a)): (f if v else blank)[S.index(u)].append((w, v))
     T2 = np.array([next((y['value'] for y in p['qubits'][q] if y['name'] == 'T2'), np.nan) for q in S]); return dict(S=S, us=us, f=f, blank=blank, T2=T2, L=np.array([[np.prod([abs(np.cos(np.pi * v * 1e-3 * us * N)) for _, v in g]) if g else 1. for N in NS] for g in f]))
 def table(y, L, w):
-    None
+    ""
     lg = 2 * np.log(np.maximum(L, 1e-3)); m = np.exp(-2 * AG[:, None] * NS)[None, :, None, None] * np.exp(-2 * BG[:, None] * NS ** 2)[None, None, :, None] * np.exp(np.clip(KG[None, :, None] * lg[:, None], -30, 8))[:, None, None]
     g = np.einsum('qn,qabkn->qabk', w * y, m, optimize=True); return ((w * y * y).sum(1)[:, None, None, None] - np.maximum(g, 0) ** 2 / np.einsum('qn,qabkn->qabk', w, m * m, optimize=True)).min(1)
 def best(t):
@@ -28,12 +28,12 @@ def fit(y, L, g, boot=60, deals=30, nl=None):
         D.append(best(table(y, L[o], w)))
     return k, e, np.array(D), t
 def word(ks, es, ds):
-    None
+    ""
     w = 1 / np.maximum(es, .05) ** 2; k = (w * ks).sum() / w.sum(); e = max(w.sum() ** -.5, np.std(ks, ddof=1) / len(ks) ** .5); d = (w[:, None] * ds).sum(0) / w.sum(); real = k - 2 * e > 0 and k > d.mean() + 2.5 * d.std()
     return ("AT THE CHIP'S OWN SIZE" if k - 2 * e < 1 < k + 2 * e and k - 2 * e > .3 else 'THERE, ANOTHER SIZE') if real else 'NOT THERE' if k + 2 * e < .5 else "CAN'T TELL", k, e, d
 def lens2(y, axis): return (y ** 2 - (1 - y ** 2) / (SH - 1)).sum(axis)
 def start(c):
-    None
+    ""
     return read(c, (0,))[:, :, 0]
 def read(c, waits=tuple(NS)):
     j = json.load(open(R + 'job_dd_ibm_%s.json' % c)); z = np.load(R + 'raw_dd_ibm_%s.npz' % c); S = np.array(j['info']['S']); m = {(e['dd'], e['mode'], e['N'], e['setting'], e['copy']): i for i, e in enumerate(j['meta'])}; ex = lambda *k: 1 - 2 * np.unpackbits(z['fin_%d' % m[k]], axis=1)[:, ::-1][:, S].mean(0)

@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); N = {'__file__': H + '/nodrop.py', '__name__': 'x'}; exec(compile(open(H + '/nodrop.py').read(), 'nodrop.py', 'exec'), N)

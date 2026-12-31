@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, sys, warnings; warnings.filterwarnings('ignore')
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ.setdefault(_k, '1')
 import multiprocessing as mp
@@ -11,7 +11,7 @@ N = lib('grs1915_shot_light.py'); points, ends, days, floor, rest, GRID, ledger 
 CURVES = [n for n in N['CURVES'] if sum(len(N['releases'](i, 'fixed')) for i, _, _ in points(n)[0])]; wave = lambda n: '%s %s' % (N['WAVE'][n.split('_')[0]], N['night'](n)); nt = lambda n: n[-5:]; NIGHTS = sorted({nt(n) for n in CURVES}); JULY = ('52482', '52483'); fork = mp.get_context('fork')
 VIEW, AT, STRETCH, LOW, RATIO, SANK, LONG, RELEASE, BEGUN = range(9); TAIL = {}
 def table(n):
-    None
+    ""
     O = []
     for v, (i, t, y) in enumerate(points(n)[0]):
         u = days()[int(Q[i]['tt'])]
@@ -21,7 +21,7 @@ def table(n):
             O.append((v, e['at'], e['stretch'], low, low / u['release'], u['release'] - low, z['length'] if z else np.nan, e['fixed'], bool(z and z['start'])))
     return np.array(O, float)
 def answers(n):
-    None
+    ""
     P = points(n)[0]; E = table(n); O = {}; m = sum(len(t) for _, t, _ in P)
     for g in GRID:
         C = np.zeros((m, len(E))); k = 0
@@ -34,7 +34,7 @@ def answers(n):
 T = {n: table(n) for n in CURVES}; Y = {n: np.concatenate([y for _, _, y in points(n)[0]]) for n in CURVES}
 K = {n: answers(n) for n in CURVES}
 def fit(n, y, rule):
-    None
+    ""
     x0 = rule(T[n]); V = ((y - y.mean()) ** 2).sum(); best = (np.inf, None, 0.)
     for g, (B, C) in K[n].items():
         c, r = rest(B, C @ x0), rest(B, y); a = c @ c; p = max(c @ r / a, 0) if a > 1e-9 else 0.; l = (r @ r - p * p * a) / V
@@ -43,7 +43,7 @@ def fit(n, y, rule):
 gate = lambda s, p: (lambda e: (e[:, STRETCH] >= s) * np.maximum(e[:, STRETCH], .02) ** p)
 LINE, GATE, LEAN = gate(0, 1), gate(.4, 0), gate(.4, .25); BINS = np.array([0, .03, .08, .15, .3, .45, .7, 1.1, 1.6, 9]); RB = np.array([9, 1.1, .95, .85, .75, .69, .6, .5, .4, 0.])
 def heights(YY, edges, val, cs, mem, turns=60):
-    None
+    ""
     X = {}; have = np.array([any((np.digitize(val(T[n]), edges) - 1 == k).any() for n in dict.fromkeys(cs)) for k in range(len(edges) - 1)]); top = [k for k in range(len(edges) - 4, len(edges) - 1) if have[k]]
     for n in dict.fromkeys(cs): B, C = K[n][mem[n]]; b = np.digitize(val(T[n]), edges) - 1; G = np.array([C[:, b == k].sum(1) for k in range(len(edges) - 1)]).T; X[n] = (rest(B, G), rest(B, YY[n]), ((YY[n] - YY[n].mean()) ** 2).sum())
     a = np.zeros(len(edges) - 1); a[top] = 1.; p = {}
@@ -61,7 +61,7 @@ def book(show=True):
             else: away[w] = 'stretch %.2f, %d points after it' % (e[STRETCH], (t > e[AT]).sum())
     ledger('ends of a stretch with a curve running', ids + list(TAIL), used, {'fewer than 3 points of the curve after it in that view: it stays in every fit, and can say nothing': away, 'the tail of a dip already counted': TAIL}, show=show); return used
 def alone(n, rule):
-    None
+    ""
     l, m, p = fit(n, Y[n], rule); B, C = K[n][m]; x = rule(T[n]); deep = T[n][:, STRETCH] >= .4; full = p * np.median(x[deep]) if deep.any() else np.nan; O = []
     for j in range(len(x)):
         A = np.column_stack([B, rest(B, C @ np.where(np.arange(len(x)) == j, 0, x))]); own = lambda v: v - A @ np.linalg.lstsq(A, v, rcond=None)[0]; c, r = own(C[:, j]), own(Y[n]); s = c @ c

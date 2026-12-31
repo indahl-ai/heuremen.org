@@ -3,10 +3,10 @@
 <p><a href="/findings.html#f-700685c5">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 1.31</h1><pre>Run files for finding 1.31: A correction measured 27 days earlier still works
 
-Finding 1.31: on 17 November a correction table from 21 October gave back 83% of the shift on fez and 90% on kingston, with the set-aside qubits (q84, q86, q144) left out. A fresh table gave back 86% to 93% on three processors.
+Finding 1.31: on 17 November a correction table from 21 October gave back 82% of the shift on fez and 90% on kingston, with every qubit in. A fresh table gave back 86% to 93% on three processors.
 
 Raw data
-The reader reads job_keystone_CHIP.json and raw_keystone_CHIP_A.npz and _B.npz from its own folder. Those raw files are not posted yet. The other correction run on the page is in our paper, with its own data: https://doi.org/10.5281/zenodo.24879355
+The reader reads job_keystone_CHIP.json and raw_keystone_CHIP_A.npz and _B.npz from its own folder. The files for fez are in https://heuremen.org/runs/raw/kick_today.zip. All three processors are in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under yo_school/research/kick_today/, with the old tables in table_a. We ran the reader on them on 30 December 2026. It printed the three out_CHIP.text files line for line. The other correction run on the page is in our paper, with its own data: https://doi.org/10.5281/zenodo.24879355
 
 Calculated
 - code/: the reader (analyze_keystone.py) and what it imports
@@ -35,4 +35,5 @@ Added 30 December 2026
 - pooters.py
 - rerun2.text
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.31 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+We ran analyze_keystone.py --real ibm_fez from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 </pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="analyze_k1_ibm_fez.log.text">analyze_k1_ibm_fez.log.text</a></li><li><a href="analyze_k1_ibm_kingston.log.text">analyze_k1_ibm_kingston.log.text</a></li><li><a href="analyze_k1_ibm_marrakesh.log.text">analyze_k1_ibm_marrakesh.log.text</a></li><li><a href="analyze_keystone.py">analyze_keystone.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="code/analyze_keystone.py">code/analyze_keystone.py</a></li><li><a href="code/keystone.py">code/keystone.py</a></li><li><a href="code/pooters.py">code/pooters.py</a></li><li><a href="commands.text">commands.text</a></li><li><a href="keystone.py">keystone.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="out_fez.text">out_fez.text</a></li><li><a href="out_kingston.text">out_kingston.text</a></li><li><a href="out_marrakesh.text">out_marrakesh.text</a></li><li><a href="pooters.py">pooters.py</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="source_20261031_keystone/control_run_20261021/analyze.py">source_20261031_keystone/control_run_20261021/analyze.py</a></li></ul></body></html>

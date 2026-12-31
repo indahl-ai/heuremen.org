@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, os, io, glob, json, contextlib, hashlib, datetime as dt
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.expanduser('~/repo/')
@@ -56,7 +56,7 @@ def band(f, n, seed=1, nb=2000):
     g = np.random.default_rng(seed); return np.percentile([f(g.integers(0, n, n)) for _ in range(nb)], [2.5, 97.5]).tolist()
 
 def light(kap, zD, zM, line=3.0, N=8, seed=1):
-    None
+    ""
     k, c = kap[:, 0], kap[:, 1]; ok = abs(zD) > .25; k, c, r = k[ok], c[ok], zM[ok] / zD[ok]; n = len(k)
     if n < 15: return dict(n=n, turn='NOT_READABLE', cost='NOT_READABLE', miss=np.nan)
     o = np.degrees(np.angle(r)); e = abs(w(o - N * k)); e0 = abs(o); g = np.random.default_rng(seed)
@@ -68,7 +68,7 @@ def light(kap, zD, zM, line=3.0, N=8, seed=1):
     return dict(n=n, turn=turn, miss=float(np.median(e)), ci=[round(v, 2) for v in ci], trap=float(np.median(tr)), trap_lo=tl, nolight=no,
                 signed=float(np.median(w(o - N * k))), cost=cost, cost_miss=float(np.median(ec)), cost_none=float(np.median(ec0)))
 def sameday(zD, zM, zDc, zMc):
-    None
+    ""
     ok = (abs(zD) > .25) & (abs(zDc) > .25); o = np.degrees(np.angle(zM[ok] / zD[ok])); t = np.degrees(np.angle(zMc[ok] / zDc[ok])); e = abs(w(o - t)); n = len(e)
     if n < 15: return np.nan, [np.nan, np.nan]
     return float(np.median(e)), [round(v, 2) for v in band(lambda i: np.median(e[i]), n, 4)]
@@ -77,7 +77,7 @@ def chip_verdict(v):
     if n < 5: return 'NOT_READABLE'
     return 'HIT' if v.count('HIT') >= .8 * n else 'MISS' if v.count('MISS') >= .5 * n else 'CANNOT_TELL'
 def drift(days, d21, dsame):
-    None
+    ""
     x = np.array(days, float); y = np.array(d21) - np.array(dsame); n = len(x)
     if n < 5: return 'NOT_READABLE', np.nan, [np.nan, np.nan]
     sl = lambda i: np.polyfit(x[i], y[i], 1)[0] if len(set(x[i])) > 1 else 0.
@@ -112,7 +112,7 @@ def clock_loader(c):
         yield os.path.basename(d), float(age), kap, z('D')[ix], z('M')[ix], zc('D')[ix], zc('M')[ix]
 
 def energy(M1, M0, line=.05, seed=1):
-    None
+    ""
     N = np.array([2, 4, 8]); ok = (M1[2] - M0[2]) > .5; n = int(ok.sum())
     if n < 15: return dict(n=n, u0='NOT_READABLE', u='NOT_READABLE')
     P = np.stack([M1[k][ok] for k in N]); Z = np.stack([M0[k][ok] for k in N]); seen = M1[16][ok]

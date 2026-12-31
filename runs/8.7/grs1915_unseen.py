@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
@@ -8,7 +8,7 @@ H = os.path.dirname(os.path.abspath(__file__)); U = H + '/raw/grs1915/xte/unseen
 G = {'__file__': H + '/grs1915_dips.py', '__name__': 'x'}; exec(open(H + '/grs1915_dips.py').read(), G); G['X'] = U; G['K'] = U + 'cache/'
 def load(o): return G['load'](o)
 def day(o, sec):
-    None
+    ""
     z = np.load(U + 'cache/' + o + '.npz'); return DAY0[o] + (float(z['a']) + float(z['z']) + sec) / 86400
 def zero(o):
     import glob
@@ -16,7 +16,7 @@ def zero(o):
     h = fits.open(sorted(glob.glob(U + 'obs/' + o + '/FS46*'))[0])[1].header; return float(h['MJDREFI']) + float(h['MJDREFF'])
 OBS = sorted(os.listdir(U + 'obs')) if os.path.isdir(U + 'obs') else []; DAY0 = {o: zero(o) for o in OBS}
 def runs(o):
-    None
+    ""
     M = {'__file__': H + '/grs1915_marks.py', '__name__': 'x'}; src = open(H + '/grs1915_marks.py').read(); F = G['light'](o)[0]; L = np.log(F); m = np.full(len(F), np.nan); rng = lambda x, w: (lambda p: np.nanmax(p, 1)[:len(x)] - np.nanmin(p, 1)[:len(x)])(np.lib.stride_tricks.sliding_window_view(np.pad(x, w // 2, constant_values=np.nan), w))
     import warnings; warnings.simplefilter('ignore')
     for i in range(len(F)): w = L[max(0, i - 1):i + 2]; m[i] = np.nanmedian(w) if np.isfinite(w).any() else np.nan
@@ -37,7 +37,7 @@ if __name__ == '__main__' and sys.argv[1] == 'marks':
         for o, n, R in p.map(runs, OBS): print('%-16s day %.4f, %d s: ' % (o, day(o, 0), n) + (' | '.join('%d to %d = %d s %s, least %d, ends day %.4f' % (a, b, b - a, c, k, day(o, b)) for a, b, c, k in R) or 'no quiet stretch'))
 LINE = lambda x: max(174.7 - 31.88 * x, 0.)
 def one(a):
-    None
+    ""
     o, i, j, cut, _ = a; F, s, x, ok, on = G['light'](o); S, f = G['spectra'](x, ok); nu, sc = G['ridge'](S, f, i, j); seen = np.isfinite(F[i:j]) & np.isfinite(S[i:j]).all(1); nu = G['fill'](np.where(seen, nu, np.nan)); L = G['fill'](np.where(seen, F[i:j], np.nan)); k = lambda v: np.convolve(np.pad(v, 7, mode='edge'), np.ones(15) / 15, 'valid'); m = k(nu); n = j - i
     P = np.nanmean(S[i + max(int(m.argmin()) - 7, 0):i + int(m.argmin()) + 8], 0); q = (f >= 1.5) & (f <= 12); top = float(f[q][P[q].argmax()])
     return dict(obs=o, a=i, b=j, cut=cut, day=round(day(o, j), 4), sec=n, unseen=int((~seen).sum()), beats=float(nu.sum()), low_pitch=float(m.min()), low_at=int(m.argmin()), climb_s=n - int(m.argmin()), end_pitch=float(np.median(nu[-25:-5])), low_light=float(k(L).min()), spike=float(np.nanmax(F[max(j - 3, 0):j + 3])), hard=float(np.nanmedian(s[2][i:j] / s[0][i:j])), sure=float(np.mean(sc > np.log(3))), summed_top=top, line=LINE(float(m.min())), _nu=nu.tolist(), _L=L.tolist())

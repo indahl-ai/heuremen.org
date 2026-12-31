@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import glob, math, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(os.path.join(H, '..', '..'))
 IDX = glob.glob(os.path.join(R, '*_science_depot', 'FINDINGS_INDEX.md'))[0]

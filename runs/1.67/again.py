@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,numpy as np
 H=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/');pm=lambda a,n:1-2.*np.unpackbits(a,axis=1)[:,::-1][:,:n]
 W=lambda x:(x+180)%360-180

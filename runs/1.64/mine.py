@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,collections,math,numpy as np
 R=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/'); med=np.nanmedian; rng=np.random.default_rng(1230)
 HOLD={'kingston':{84,86,144},'marrakesh':{13,15,84,86,113,115,144}}

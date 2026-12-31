@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,os,numpy as np
 sys.path.insert(0,os.path.expanduser('~/repo/DISCO/paper')); sys.argv=['x','none']; import score as S
 g=np.random.default_rng(135); X={'fez':{84,86,144},'kingston':{84,86,144},'marrakesh':{84,86,144,13,15,111,113,115,119}}

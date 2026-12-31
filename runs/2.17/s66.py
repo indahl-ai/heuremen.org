@@ -14,7 +14,7 @@ def solve(tau, b, d, r0, k):
     return brentq(g, 1e-6, 2000) if g(2000) < 0 else np.nan
 
 def fits(wt, V, R):
-    None
+    ""
     f = least_squares(lambda q: np.exp(-(wt / q[0]) ** q[1]) - V, [80, 1.0], bounds=([5, .3], [3000, 3]), x_scale=[50, 1]).x
     n = np.array(PULSES, float)
     d = least_squares(lambda q: 1 - (1 - q[0]) ** n - R, [.02], bounds=([0], [.5])).x[0]
@@ -22,7 +22,7 @@ def fits(wt, V, R):
     return f[0], f[1], d, q
 
 def call(runs):
-    None
+    ""
     nc = runs[0]['V'].shape[1]; nq = runs[0]['R'].shape[1]; wt = np.mean([r['wt'] for r in runs], axis=0)
     def one(ci, qi):
         V = np.median([np.nanmedian(r['V'][:, ci], axis=1) for r in runs], axis=0)
@@ -42,7 +42,7 @@ def call(runs):
 ALT = ('N* if pulse costs double', 'N* if pulse costs half')
 
 def outcome(point, ivs):
-    None
+    ""
     a, b = MEASURED[1], MEASURED[2]; out = lambda c: c[0] > b or c[1] < a
     if out(ivs['N* (call)']): return 'MISS'
     return 'HIT' if a <= point['N* (call)'] <= b and all(out(ivs[k]) for k in ALT) else 'CANNOT_TELL'

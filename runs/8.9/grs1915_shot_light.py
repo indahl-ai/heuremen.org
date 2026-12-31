@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, re, sys, warnings; warnings.filterwarnings('ignore')
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ.setdefault(_k, '1')
 import multiprocessing as mp
@@ -22,10 +22,10 @@ def record(): S = SP()['SI'](); return S['EV']()['every'](), S['LI']()['whole'](
 clock = lambda q: q['tt'] - (64.184 if q['tt'] > 51179 else 63.184) / 86400
 @functools.lru_cache(None)
 def energy(i):
-    None
+    ""
     Q, A = record(); q = Q[i]; k = slice(q['at'], q['at'] + q['b'] - q['a']); g = np.array([np.asarray(A[c][k], float) for c in ('b0', 'b1', 'b2')]); m = SP()['maps']()[int(np.searchsorted(SP()['GAIN'], q['tt']))]; return np.nan_to_num(m[:, :1] + m[:, 1:] @ g), np.nan_to_num(g.sum(0))
 def strokes(f):
-    None
+    ""
     s = open(f, 'rb').read().decode('latin1').replace('\r', '\n'); s = '\n'.join(l for l in s.split('\n') if not l.startswith('%')); s = s[s.rfind('bdef') + 4:]; st, P, cur, path = [], [], None, []
     for w in s.split():
         if re.fullmatch(r'-?\d+(\.\d+)?', w): st.append(float(w)); continue
@@ -36,7 +36,7 @@ def strokes(f):
         st = []
     return [np.array(p) for p in P + [path] if len(p) > 1]
 def july98():
-    None
+    ""
     P = strokes(D + 'papers/n0001472/src_x/fig1.eps'); T = lambda x: 51004 + (15000 + (x - 2569) / (14437 - 2569) * 15000) / 86400; box = lambda a, b: np.unique(np.concatenate([p for p in P if p[:, 1].min() > a and p[:, 1].max() < b and len(p) > 40 and p[:, 0].min() > 1778]), axis=0); v, x = box(6990, 12570), box(1400, 6980)
     return np.c_[T(v[:, 0]), (2.2 + (v[:, 1] - 8382) / (11875 - 8382)) * RED], np.c_[T(x[:, 0]), 10 + (x[:, 1] - 2515) / (5867 - 2515) * 30]
 @functools.lru_cache(None)
@@ -44,7 +44,7 @@ def curves(): C = dict(SP()['colors']()); C['infrared_51004'] = july98()[0]; ret
 UNSEEN = {('50125-01-04-01G', 1504): 1, ('50125-01-05-00G', 1244): 44, ('30182-01-03-00', 2432): 134, ('30182-01-03-00', 13760): 1}
 @functools.lru_cache(None)
 def days():
-    None
+    ""
     Q, A = record(); D = {int(n[-5:]) + k for n in curves() for k in (-1, 0, 1)}; O = {}
     for q in Q:
         if int(q['tt']) in D: [O.setdefault(int(q['tt']), []).append((float(z['row']['end_pitch']) if z['end'] and z['length'] >= 100 else np.nan, begin(z), z['pitch'])) for z in q['stretch']]
@@ -52,12 +52,12 @@ def days():
     for u, v in sorted(O.items()): v = np.array(v, float); rel, st = np.nanmedian(v[:, 0]), np.nanmedian(v[:, 1]); low = v[:, 2]; deep = low < OWN * rel; R[u] = dict(release=rel, start=st, stretch=float(np.median(st / low[deep] - 1)) if deep.any() else np.nan)
     return R
 def begin(z):
-    None
+    ""
     A = record()[1]; w = z['row']; nu = A['nu'][slice(*z['track'])] if z['bright'] else A['s_nu'][w['nu_at']:w['nu_at'] + w['sec']]; return float(np.median(nu[8:30])) if z['start'] and len(nu) > 40 else np.nan
 OWN, UP, LONG = .69, 1.3, 100
 @functools.lru_cache(None)
 def ends(i):
-    None
+    ""
     Q, _ = record(); q = Q[i]; n = q['b'] - q['a']; u = days().get(int(q['tt'])); O, dip = [], {k: np.zeros(n, bool) for k in ('fixed', 'own')}
     for z in q['stretch']:
         s, e = begin(z), float(z['row']['end_pitch']); s = s if np.isfinite(s) else u['start']; sunk = dict(fixed=z['pitch'] < 5.5, own=z['pitch'] < OWN * u['release']); back = z['length'] >= LONG and np.isfinite(e) and e > UP * z['pitch']
@@ -68,7 +68,7 @@ def ends(i):
     return sorted(O, key=lambda o: o['at']), dip
 releases = lambda i, how='own': [o for o in ends(i)[0] if o[how]]
 def zigzag(x, h):
-    None
+    ""
     y = np.log(np.convolve(np.pad(x, 1, 'edge'), np.ones(3) / 3, 'valid').clip(50)); hi = lo = d = 0; O = []
     for i, v in enumerate(y):
         if v > y[hi]: hi = i
@@ -78,7 +78,7 @@ def zigzag(x, h):
     return O, y
 @functools.lru_cache(None)
 def swings(i, h=.3, join=15):
-    None
+    ""
     x = energy(i)[1]; o = []
     for k in [int(k) for k, w in zigzag(x, h)[0] if w == 1]:
         if o and k - o[-1] < join: o[-1] = o[-1] if x[o[-1]] >= x[k] else k
@@ -93,7 +93,7 @@ def train(i, j, h=.3):
         r.append(k)
     return r
 def points(n, step=20):
-    None
+    ""
     Q, _ = record(); v = curves()[n]; O = []; inside = np.zeros(len(v), bool); fine = np.median(np.diff(v[:, 0])) * 86400 < 15
     for i, q in enumerate(Q):
         a = clock(q); L = q['b'] - q['a']
@@ -121,7 +121,7 @@ MEM = 1500
 
 TANK = [('tank', R, T) for R in (0, 60, 120, 200, 300, 450) for T in (40, 60, 100, 150, 200, 300, 450, 700, 1000)]; BELL = [('bell', D_, W) for D_ in (0, 60, 100, 140, 180, 240, 320, 420, 560) for W in (30, 60, 100, 140, 180, 240, 320)]; BOX = [('box', D_, N) for D_ in (0, 60, 120, 200) for N in (60, 120, 200, 300, 400, 500, 700, 900)]; LONGTANK = [('tank', R, T, D_) for R in (0, 120, 240, 400) for T in (60, 100, 200, 300, 450, 700, 1000) for D_ in (0, 120, 240, 400, 600)]
 def through(x, g, light):
-    None
+    ""
     if g[0] == 'tank':
         z = np.r_[np.full(g[3], x[:10].mean() if light else 0.), x][:len(x)] if len(g) > 3 and g[3] else x
         for s in g[1:3]: z = lfilter([1 - np.exp(-1 / s)], [1, -np.exp(-1 / s)], z) if s else z
@@ -130,7 +130,7 @@ def through(x, g, light):
 back = lambda g: tuple(s for s in g[1:3] if s) if g[0] == 'tank' else (150, 450)
 def rest(B, v): return v - B @ (B.T @ v)
 def floor(P, g):
-    None
+    ""
     m = sum(len(t) for _, t, _ in P); B = [np.ones(m)]; k = 0
     for _, t, _ in P:
         for s in back(g): b = np.zeros(m); b[k:k + len(t)] = np.exp(-t / s); B.append(b)
@@ -139,19 +139,19 @@ def floor(P, g):
 at = lambda z, t: z[np.clip(np.round(t).astype(int), 0, len(z) - 1)]
 def column(P, name, g, swap=None): return np.concatenate([at(through(swap[i] if swap else callers(i)[name], g, name in LIT), t) for i, t, _ in P])
 class Door:
-    None
+    ""
     def __init__(s, nights, grid, names=CALL): s.n, s.grid, s.names = tuple(nights), list(grid), names; s.P = {n: points(n)[0] for n in s.n}; s.Y = {n: np.concatenate([y for _, _, y in s.P[n]]) for n in s.n}; s.B = {(n, g): floor(s.P[n], g) for n in s.n for g in s.grid}; s.X = {(n, g, c): rest(s.B[n, g], column(s.P[n], c, g)) for n in s.n for g in s.grid for c in names}; s.set(s.Y)
     def set(s, Y): s.V = {n: float(((Y[n] - Y[n].mean()) ** 2).sum()) for n in s.n}; s.R = {(n, g): rest(s.B[n, g], Y[n]) for n in s.n for g in s.grid}; return s
     def price(s, c, g, ns): return sum(s.X[n, g, c] @ s.R[n, g] / s.V[n] for n in ns) / max(sum(s.X[n, g, c] @ s.X[n, g, c] / s.V[n] for n in ns), 1e-30)
     def left(s, c, g, n, p): return float(((s.R[n, g] - p * s.X[n, g, c]) ** 2).sum() / s.V[n])
     def best(s, c, ns=None):
-        None
+        ""
         ns = ns or s.n; return min(((np.mean([s.left(c, g, n, p) for n in ns]), g, p) for g in s.grid for p in [s.price(c, g, ns)] if p > 0), key=lambda z: z[0], default=(np.nan, s.grid[0], 0.))
 tell = lambda g: {'tank': 'fills %d s, empties %d s', 'bell': 'centered %d s back, %d wide', 'box': 'from %d s back, %d long'}[g[0]] % g[1:3] + (', %d s late' % g[3] if len(g) > 3 and g[3] else '')
 mean_age = lambda g: {'tank': lambda: g[1] + g[2] + (g[3] if len(g) > 3 else 0), 'bell': lambda: g[1], 'box': lambda: g[1] + g[2] / 2}[g[0]]()
 joule = lambda p, band='infrared': p * 1e-29 * HZ[band] / KEV
 def books(ns, what):
-    None
+    ""
     ids, used, away = [], [], {}
     for n in ns:
         v = curves()[n]; _, k = points(n); fine = np.median(np.diff(v[:, 0])) * 86400 < 15; b = ((v[:, 0] - v[0, 0]) * 86400 // 20).astype(int) if fine else np.arange(len(v))
@@ -163,22 +163,22 @@ def books(ns, what):
 @functools.lru_cache(None)
 def deals(n, m=20000): return np.argsort(np.random.default_rng([6, n]).random((m, n)), axis=1)
 def dealt(a, b):
-    None
+    ""
     z = lambda v: (v := rankdata(v) - (len(v) + 1) / 2) / max(np.sqrt((v * v).sum()), 1e-12); a, b = z(np.asarray(a, float)), z(np.asarray(b, float)); r = float(a @ b); return r, float(np.mean(np.abs(a[deals(len(a))] @ b) >= abs(r) - 1e-9))
 views = lambda n: [i for i, q in enumerate(record()[0]) if clock(q) <= curves()[n][-1, 0] and clock(q) + (q['b'] - q['a']) / 86400 >= curves()[n][0, 0]]
 def drawn():
-    None
+    ""
     O = []
     for p in strokes(D + 'papers/n0501624/src_x/f4.eps'):
         w = np.ptp(p, axis=0)
         if len(p) > 30 and 200 < w[0] < 240 and 200 < w[1] < 240: c = (p.min(0) + p.max(0)) / 2; O.append((int(round((c[0] - 1332) / 684.4)), float((c[1] - 1056) / 350.3)))
     return sorted(O)
 def valley(t, y, a, b, w=90):
-    None
+    ""
     T = np.arange(a, b + 1, 15.); m = np.array([np.median(y[k]) if (k := np.abs(t - u) <= w / 2).sum() > 1 else np.nan for u in T]); return (float(T[np.nanargmin(m)]), float(np.nanmin(m))) if np.isfinite(m).any() else None
 STILL = 300
 def cycles(n, how='fixed'):
-    None
+    ""
     Q, _ = record(); v = curves()[n]; t = (v[:, 0] - v[0, 0]) * 86400; y = v[:, 1]; J = sorted((((clock(Q[i]) - v[0, 0]) * 86400 + r['at'], i, r) for i in views(n) for r in releases(i, how)), key=lambda z: z[0]); J = [z for z in J if z[0] <= t[-1]]; O = []
     for t0, i, r in J:
         e, x = energy(i); j, L = r['at'], len(x); nx = min([u[0] for u in J if u[0] > t0 + 200] + [t[-1]]); c = {h: train(i, j, h) for h in (.2, .3, .4)}; last = c[.3][-1] if c[.3] else j; end = min(last + 30, L); o = dict(id='%s %s@%d' % (n, Q[i]['obs'], Q[i]['a'] + j), night=n, view=i, at=j, stretch=r['stretch'], count={h: len(u) for h, u in c.items()}, seconds=end - j, whole=L - last > STILL or any(z['at'] > last + 60 and z['fixed'] for z in ends(i)[0]), light=e[:, j:end].sum(1), sum=np.nan)
@@ -209,10 +209,10 @@ if mode == 'swings':
     print('\nlooked at: %d lines' % looked)
 SHAPES = (('a tank', TANK), ('a bell', BELL), ('a box', BOX))
 def pair(d, a, b, g, ns, p=None):
-    None
+    ""
     X = {n: np.array([d.X[n, g, c] for c in (a, b)]).T for n in ns}; p = np.linalg.lstsq(np.concatenate([X[n] / d.V[n] ** .5 for n in ns]), np.concatenate([d.R[n, g] / d.V[n] ** .5 for n in ns]), rcond=None)[0] if p is None else p; return p, {n: float(((d.R[n, g] - X[n] @ p) ** 2).sum() / d.V[n]) for n in ns}
 def borrowed(P, name, g, take):
-    None
+    ""
     s = {}
     for i, _, _ in P:
         x = callers(i)[name]; k = take[i]
@@ -260,7 +260,7 @@ if mode == 'seconds':
         print('   moved %+4d s: ' % s + ' | '.join(o))
     curves()['infrared_51004'] = v0; print('\nlooked at: %d lines' % looked)
 def before(n, W, how):
-    None
+    ""
     Q, _ = record(); v = curves()[n]; T0 = np.floor(v[0, 0]) - 1; N = int((v[-1, 0] - T0) * 86400) + 4000; seen, mid, let, dip = (np.zeros(N) for _ in range(4))
     for i, q in enumerate(Q):
         s = int(round((clock(q) - T0) * 86400)); L = q['b'] - q['a']
@@ -302,7 +302,7 @@ class Night:
         s.X = np.array([J] + [np.roll(J[:, ::-1] if k % 2 else J, int(g.integers(far, N - far)), axis=1) for k in range(turns)])
         s.V = float(((s.y - s.y.mean()) ** 2).sum()); s.B = {q: floor(s.P, q) for q in grid}; s.C = {}
     def columns(s, q):
-        None
+        ""
         O = []
         for (i, t, _), a, b in zip(s.P, s.cut, s.cut[1:]):
             z = s.X[:, :, a:b]; k = q[3] // STEP
@@ -312,13 +312,13 @@ class Night:
             z = z / np.where(np.isin(WHO, LIT), 1., STEP)[None, :, None]; x = t / STEP - 1; j = np.clip(np.floor(x).astype(int), 0, z.shape[2] - 1); m = np.minimum(j + 1, z.shape[2] - 1); f = np.clip(x - j, 0, 1); O.append(z[:, :, j] * (1 - f) + z[:, :, m] * f)
         return np.concatenate(O, 2)
     def alone(s, y=None):
-        None
+        ""
         y = s.y if y is None else y; V = float(((y - y.mean()) ** 2).sum()); L = np.full(s.X.shape[:2], np.inf); K = np.zeros(L.shape, int); p_ = np.zeros(L.shape); s.base = np.inf
         for k, q in enumerate(s.grid):
             B = s.B[q]; x = s.columns(q); x = x - (x @ B) @ B.T; r = rest(B, y); a = (x * x).sum(2); p = np.where(a > 1e-9, (x @ r) / np.maximum(a, 1e-9), 0.); l = np.where(p > 0, (r @ r - p * p * a) / V, np.inf); b = l < L; L[b], K[b], p_[b] = l[b], k, p[b]; s.base = min(s.base, float(r @ r) / V)
         return L, K, p_
     def added(s, first, k1, y=None):
-        None
+        ""
         y = s.y if y is None else y; V = float(((y - y.mean()) ** 2).sum()); f = WHO.index(first); q1 = s.grid[k1]; x1 = s.columns(q1)[0, f]; L = np.full(s.X.shape[:2], np.inf); K = np.zeros(L.shape, int); p_ = np.zeros(L.shape); one = np.inf
         for k, q in enumerate(s.grid):
             u, w, _ = np.linalg.svd(np.column_stack([s.B[q1], s.B[q]]), full_matrices=False); B = u[:, w > 1e-8 * w[0]]; r = rest(B, y); a1 = rest(B, x1); a1 = a1 / max(np.sqrt(a1 @ a1), 1e-12); r = r - a1 * max(a1 @ r, 0); x = s.columns(q); x = x - (x @ B) @ B.T; x = x - (x @ a1)[:, :, None] * a1; a = (x * x).sum(2); p = np.where(a > 1e-9, (x @ r) / np.maximum(a, 1e-9), 0.); gain = np.where(p > 0, p * p * a, 0.) / V; l = float(r @ r) / V - gain; b = l < L; L[b], K[b], p_[b] = l[b], k, p[b]; one = min(one, float(r @ r) / V)
@@ -364,7 +364,7 @@ if mode == 'color':
 WIN = {'just before the release, 25 to 10 s': (-25, -10), '6 to 60 s after': (6, 60), '60 to 300 s after': (60, 300), '300 to 600 s after': (300, 600), '6 to 600 s after': (6, 600)}
 @functools.lru_cache(None)
 def shots():
-    None
+    ""
     Q, _ = record(); L = [l.rstrip('\n').split('\t') for l in open(H + '/grs1915_split_shots.tsv') if l[:1] != '#']; W = [dict(zip(L[0], l)) for l in L[1:]]; F = {}; [F.setdefault(q['obs'], []).append(i) for i, q in enumerate(Q)]; O = []; num = lambda v: float(v) if v not in ('', 'nan', 'None') else np.nan
     def light(i, j, a, b): e = energy(i)[0]; n = e.shape[1]; return e[:, max(j + a, 0):min(j + b, n)].mean(1) if min(j + b, n) - max(j + a, 0) >= .5 * min(b - a, 150) else np.full(3, np.nan)
     @functools.lru_cache(None)
@@ -423,7 +423,7 @@ if mode == 'days':
 KIND = {'release': ('each release by its stretch', 'each release, 5.5 line'), 'light': ('middle light', 'soft light', 'hard light'), 'swings': ('each swing alike',)}
 USUAL = {'infrared': {'release': ('tank', 240, 450, 120), 'light': ('tank', 120, 100, 0), 'swings': ('tank', 60, 200, 0)}, 'radio': {'release': ('tank', 400, 1000, 600), 'light': ('tank', 240, 300, 400), 'swings': ('tank', 120, 200, 400)}}
 def many(s, Y):
-    None
+    ""
     V = ((Y - Y.mean(0)) ** 2).sum(0); L = np.full(s.X.shape[:2] + (Y.shape[1],), np.inf); p_ = np.zeros(L.shape); base = np.full(Y.shape[1], np.inf)
     for q in s.grid: B = s.B[q]; x = s.columns(q); x = x - (x @ B) @ B.T; R = Y - B @ (B.T @ Y); a = (x * x).sum(2)[:, :, None]; p = np.where(a > 1e-9, (x @ R) / np.maximum(a, 1e-9), 0.); l = np.where(p > 0, ((R * R).sum(0) - p * p * a) / V, np.inf); b = l < L; L[b] = l[b]; p_[b] = p[b]; base = np.minimum(base, (R * R).sum(0) / V)
     return L, p_, base

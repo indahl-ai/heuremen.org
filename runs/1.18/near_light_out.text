@@ -1,0 +1,9 @@
+Does the patch still count when the light close by is equal? Defined after the data, 30 December 2026. Every qubit in.
+Turns come from patch_own.py, read from the raw shots. The 12 qubits between patches have no patch, so they are not here.
+A cell = one processor, one number of links to the nearest pulsed qubit, one number of pulsed qubits within 4.3 sites on the plan. Only cells that hold both lit and dark readings are counted.
+
+all readings: own patch lit, turned 319 of 729 | dark 3 of 1221
+light close by made equal: own patch lit, turned 169 of 390 | dark 3 of 414 | cells 126
+   fez lit 32 of 130 | dark 0 of 138
+   kingston lit 67 of 130 | dark 0 of 138
+   marrakesh lit 70 of 130 | dark 3 of 138

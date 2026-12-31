@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -9,14 +9,14 @@ H = os.path.dirname(os.path.abspath(__file__)); D = H + '/raw/grs1915/'; TR = D 
 def lib(f): a = sys.argv; sys.argv = ['x', 'none', '']; N = {'__file__': H + '/' + f, '__name__': 'x'}; exec(open(H + '/' + f).read(), N); sys.argv = a; return N
 P = lib('grs1915_fired.py'); W = P['watch'](); readers = W['readers']; spans = P['spans']
 def swings(F, k):
-    None
+    ""
     from scipy.signal import find_peaks
     i = np.arange(len(F)); g = np.isfinite(F); y = np.interp(i, i[g], np.log(F[g])); y = np.convolve(np.pad(y, 2, mode='edge'), np.ones(5) / 5, 'valid'); lo, _ = find_peaks(-y, prominence=np.log(k)); hi, _ = find_peaks(y, prominence=np.log(k)); out = []
     for a in lo:
         n = hi[hi > a]; b = n[0] if len(n) else len(y) - 1; m = (y[a] + y[b]) / 2; c = np.flatnonzero(y[a:b + 1] >= m); out.append((int(a), int(a + c[0])))
     return out
 def runs():
-    None
+    ""
     ev = {}; R = []
     for r in W['dips'](): ev.setdefault((r['fold'], r['obs']), []).append(r)
     for f, G in readers().items():
@@ -32,24 +32,24 @@ def runs():
     n = sum(l.split('\t')[5] == '1' for l in open(H + '/grs1915_fired.tsv') if l[0].isdigit()); m = sum(s['fired'] for q in R for s in q['stretch']); assert m == n, 'fired here %d, fired in grs1915_fired.tsv %d' % (m, n); assert sum(len(q['stretch']) for q in R) == len(W['dips']()); return R
 def count(q, x, y): return dict(stretch=sum(x < s['t1'] <= y for s in q['stretch'] if s['end']), swing=sum(x < c[1] <= y for c in q['swing']), big=sum(x < c[1] <= y for c in q['big swing']))
 def spacings(R, pick):
-    None
+    ""
     return [dict(day=q['day'], run=q['id'], x=x, y=y, s=float(max(y - x, 1)), **{k: max(v, 1) for k, v in count(q, x, y).items()}) for q in R for t in [[s['t1'] for s in q['stretch'] if pick(s)]] for x, y in zip(t, t[1:])]
 CL = ('s', 'stretch', 'swing', 'big'); WORD = dict(s='our seconds', stretch='own stretches', swing='own swings', big='own big swings')
 def inside(x, day):
-    None
+    ""
     x, day = np.log(np.asarray(x, float)), np.asarray(day); n = d = 0
     for u in set(day): k = day == u; n += ((x[k] - x[k].mean()) ** 2).sum(); d += k.sum() - 1
     return np.sqrt(n / d) if d > 0 else np.nan
 def across(x, day): x, day = np.log(np.asarray(x, float)), np.asarray(day); m = [x[day == u].mean() for u in set(day)]; return np.std(m, ddof=1) if len(m) > 2 else np.nan
 def blocks(R, pick):
-    None
+    ""
     B = []
     for q in R:
         C = [s for s in q['stretch'] if s['end']]
         if len(C) > 1: B.append((q['day'], [(float(max(y['t1'] - x['t1'], 1)), 1, *[max(v, 0) for k, v in count(q, x['t1'], y['t1']).items() if k != 'stretch'], bool(pick(y)), y) for x, y in zip(C, C[1:])], bool(pick(C[0])), C[0]))
     return B
 def ordered(B, g=None):
-    None
+    ""
     O, N = [], []
     for day, b, f0, s0 in B:
         b = b if g is None else [b[i] for i in g.permutation(len(b))]; on, acc, last = f0, np.zeros(4), s0
@@ -65,7 +65,7 @@ pick_deep = lambda s: s['fired'] and s['deep']
 FIRED = {'deep dips': lambda s: s['fired'] and s['deep'], 'quiet stretches': lambda s: s['fired'] and not s['deep']}
 
 def waits(R, kind):
-    None
+    ""
     V = []
     for q in R:
         S = [s for s in q['stretch'] if s['deep']] if kind == 'deep dips' else [s for s in q['stretch'] if FIRED[kind](s)]
@@ -76,11 +76,11 @@ def waits(R, kind):
     return V
 def fair(V): return [v for v in V if v['seen'] and v['s'] >= 60 and v['swing'] >= 1]
 def measure(S, N, day):
-    None
+    ""
     S, N, day = np.asarray(S, float), np.maximum(np.asarray(N, float), 1), np.asarray(day); U = sorted(set(day)); m = lambda x: np.array([np.log(x[day == u]).mean() for u in U]); a, b = m(S), m(S / N); b0 = b - b.mean(); return np.array([across(S, day), across(N, day), inside(S, day), inside(N, day), float(b0 @ a / (b0 @ b0)) if len(U) > 3 else np.nan])
 RULES = ('the same count of its swings', 'the same seconds', 'at random')
 def rule(V, kind, g, own=0., miss=.1):
-    None
+    ""
     F = fair(V); P0, N0 = np.median([v['s'] for v in F]), np.median([v['swing'] for v in F]); pool = {}; f = {}; out = []
     for v in V: pool.setdefault(v['day'], []).append(v['gaps'])
     pool = {d: np.concatenate(x) for d, x in pool.items()}; every = np.concatenate(list(pool.values()))
@@ -98,7 +98,7 @@ def ruled(a):
         if len({x[2] for x in o}) > 4: out.append(np.r_[measure(*zip(*o)), len(o)])
     return np.array(out)
 def called(m, wild):
-    None
+    ""
     return 'at random' if min(m[0], m[1]) > wild else RULES[0] if m[1] < m[0] else RULES[1]
 if mode == 'lay':
     R = runs(); json.dump([{k: q[k] for k in ('day', 'id', 'a', 'b', 'obs', 'fold', 'flat')} for q in R], open(D + 'xte/flat_runs.json', 'w')); c = P['center']; K = {}; rows = []; t0 = [readers()[q['fold']]['day'](q['obs'], s) for q in R for s in (q['a'], q['b'])]; B = c(t0).reshape(-1, 2)
@@ -136,7 +136,7 @@ if mode == 'plant':
     for k, f in FIRED.items():
         O = spacings(R, f); t, d = np.array([o['s'] for o in O]), np.array([o['day'] for o in O]); cut = np.quantile(W['chances']((t, d, PS, 90, 400))[:, 1], .95); print('   %-16s %d spacings: ' % (k, len(t)) + ', '.join('scatter %d s found %.0f%%' % (e, 100 * np.mean([(lambda b: b[2] > cut and abs(b[3] / 100 - 1) < .03)(W['best'](np.maximum(np.round(W['blur'](t, d, g) / 100), 1) * 100 + g.normal(0, e, len(t)), d, PS)) for _ in range(100)])) for e in (5, 10, 20)))
 def longer(V, key, size):
-    None
+    ""
     P = {}
     for i, a in enumerate(V):
         for j, b in enumerate(V):

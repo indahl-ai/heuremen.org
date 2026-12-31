@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import io,contextlib,collections
 with contextlib.redirect_stdout(io.StringIO()): exec(open('patch_own.py').read())
 base=list(runs); ball=[]

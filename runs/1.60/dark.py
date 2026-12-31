@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,re,sys,numpy as np
 R=os.path.expanduser('~/repo/parallax/out/qubit_fifth_run/data/fire'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from fall import dist
 def run(chip,r):

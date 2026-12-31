@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 src=open('four.py').read().split("f=np.array([o in FOUR")[0]; exec(src.replace("os.path.abspath(__file__)","os.path.abspath('four.py')")); f=np.array([o in FOUR for o in O]); g=np.random.default_rng(2)
 for nm,w in(('one visit out',0),('ten days out',5)):
     print(nm);

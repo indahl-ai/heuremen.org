@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import re,sys,os,numpy as np
 t=open('~/repo/DISCO/holes/TONE_POWER_RESULT.md').read(); rows=[]
 for l in t.split('\n'):

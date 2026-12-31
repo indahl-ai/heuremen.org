@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 s=open('signs.py').read().split("for p,t in (")[0]; exec(s)
 exec("def cut("+open('~/work/seat/field/patch.py').read().split("def cut(")[1].split("def table(")[0]); B=cut(0,0)
 for q in range(156):

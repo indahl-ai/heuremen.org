@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,math,collections,itertools
 import numpy as np
 E=os.path.expanduser('~/work/seat/patch/exp/'); HELD=set()

@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); T = {'__file__': H + '/ah33_time.py', '__name__': 'x'}; exec(compile(open(H + '/ah33_time.py').read(), 'ah33_time.py', 'exec'), T)

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np
 r=np.random.default_rng(5); W=lambda x:(x+180)%360-180; N=20000
 def ratio(K): a=np.degrees(np.angle(K[0,1]*np.conj(K[0,0]))); b=np.degrees(np.angle(K[1,1]*np.conj(K[1,0]))); return ((2*a+W(b-2*a))/8)/(a/4)

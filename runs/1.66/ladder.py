@@ -23,7 +23,7 @@ class Run:
     def raw(s,k): return np.asarray(s.z[f'{k}__L{s.L[k]}'])
     def u(s,k): return ((s.raw(k)-s.c)*np.conj(s.d)).real/abs(s.d)**2
 def fold(Q,V,ns):
-    None
+    ""
     g=Q.mean(0); e=np.sqrt(V.sum(0))/len(Q)
     if ns[-1]!=9: return g,e,None,None
     i=[ns.index(n) for n in(1,2,3,4)]; return g,e,g[-1]-g[i].mean(0),np.sqrt(e[-1]**2+(e[i]**2).sum(0)/16)

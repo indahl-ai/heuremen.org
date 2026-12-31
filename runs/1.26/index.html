@@ -40,16 +40,19 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.26 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, who_alone.py stops early. It also reads our October runs, 14 GB and too large to post and working files of ours that are not posted. Run from the posted files alone, who_alone_curve.py stops early. It also reads our October runs, 14 GB and too large to post and working files of ours that are not posted.
+We ran who_alone_curve.py and who_alone.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.
 
-Raw files not posted
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 30 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_boston: 12 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_fez: 26 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 38 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 44 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 12 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 74 files. Our October runs, 14 GB in all, too large to post here.
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 30 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_boston: 12 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_fez: 26 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 38 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_marrakesh: 44 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_phoenix: 12 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 74 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.26 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -57,4 +60,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-4b9ec5f5
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="repeats.py">repeats.py</a></li><li><a href="repeats_all_runs.py">repeats_all_runs.py</a></li><li><a href="repeats_all_runs_out.text">repeats_all_runs_out.text</a></li><li><a href="repeats_everyone.py">repeats_everyone.py</a></li><li><a href="repeats_everyone_out.text">repeats_everyone_out.text</a></li><li><a href="repeats_out.text">repeats_out.text</a></li><li><a href="split.py">split.py</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation_rows.json">turn_equation_rows.json</a></li><li><a href="where.text">where.text</a></li><li><a href="who_alone.py">who_alone.py</a></li><li><a href="who_alone_curve.py">who_alone_curve.py</a></li><li><a href="who_alone_curve_out.text">who_alone_curve_out.text</a></li><li><a href="who_alone_out.text">who_alone_out.text</a></li><li><a href="worlds_noheld.py">worlds_noheld.py</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="repeats.py">repeats.py</a></li><li><a href="repeats_all_runs.py">repeats_all_runs.py</a></li><li><a href="repeats_all_runs_out.text">repeats_all_runs_out.text</a></li><li><a href="repeats_everyone.py">repeats_everyone.py</a></li><li><a href="repeats_everyone_out.text">repeats_everyone_out.text</a></li><li><a href="repeats_out.text">repeats_out.text</a></li><li><a href="split.py">split.py</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation_rows.json">turn_equation_rows.json</a></li><li><a href="where.text">where.text</a></li><li><a href="who_alone.py">who_alone.py</a></li><li><a href="who_alone_curve.py">who_alone_curve.py</a></li><li><a href="who_alone_curve_out.text">who_alone_curve_out.text</a></li><li><a href="who_alone_out.text">who_alone_out.text</a></li><li><a href="worlds_noheld.py">worlds_noheld.py</a></li></ul></body></html>

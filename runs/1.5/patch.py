@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import io,contextlib
 s=open('~/work/check_c/suspects_ten.py').read() if False else open('~/work/seat/field/suspects.py').read().split("def susp(")[0].split('"""',2)[2]
 with contextlib.redirect_stdout(io.StringIO()): exec(s)

@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import contextlib, csv, datetime, hashlib, math, os, sys
 try: import fcntl
 except ImportError: fcntl = None; import msvcrt
@@ -14,16 +14,16 @@ def sha(files):
 def wilson(k, n):
     z = 1.96; p = k / n; c = (p + z * z / 2 / n) / (1 + z * z / n); w = z * (p * (1 - p) / n + z * z / 4 / n / n) ** 0.5 / (1 + z * z / n); return max(0.0, c - w), min(1.0, c + w)
 def verdict(k, n, claimed, cell='whole', rule=''):
-    None
+    ""
     lo, hi = wilson(k, n); need = claimed - TOL.get(rule, 0.0) if cell == 'whole' else claimed - 0.05
     return 'FAIL' if hi < need else 'PASS' if lo >= claimed - 0.05 - 1e-12 else 'CANNOT_TELL'
 def unformable(lo, hi):
-    None
+    ""
     if math.isnan(lo) or math.isnan(hi): return 'not a number'
     if math.isinf(lo) or math.isinf(hi): return 'infinite'
     return '' if hi > lo else 'zero width' if hi == lo else 'ends reversed'
 def bad_widths(widths):
-    None
+    ""
     flat = widths.ravel().tolist() if hasattr(widths, 'ravel') else list(widths) if hasattr(widths, '__iter__') else [widths]
     w = [float(x) for x in flat]
     if not w: return 'no width handed over'
@@ -32,24 +32,24 @@ def bad_widths(widths):
         if n: return '%s in %d of %d' % (name, n, len(w))
     return ''
 def judged(r):
-    None
+    ""
     if r.get('verdict') == 'NOT_FORMABLE': return 'FAIL'
     n = int(float(r['n'])); return verdict(round(float(r['coverage']) * n), n, float(r['claimed']), r['cell'], r.get('rule') or '')
 def thin(mine):
-    None
+    ""
     at = lambda r: (r['range'], r['seed'], r['claimed'], r['cell']); top = {}
     for r in mine: top[at(r)] = max(top.get(at(r), 0), int(float(r['n'])))
     return {at(r) for r in mine if int(float(r['n'])) == top[at(r)] and judged(r) == 'CANNOT_TELL'}
 def rows():
     return list(csv.DictReader(open(REG), delimiter='\t')) if os.path.exists(REG) else []
 def same(r):
-    None
+    ""
     cols = ('reader', 'sha', 'range', 'n', 'cell', 'seed') if r['cell'].startswith('plan') else ('reader', 'sha', 'claimed', 'range', 'n', 'coverage', 'cell', 'seed')
     return tuple(str(r[c]) for c in cols) + (dataset(r),)
 def dataset(r): return r.get('data') or ''
 @contextlib.contextmanager
 def locked():
-    None
+    ""
     with open(REG + '.lock', 'a+') as f:
         if fcntl: fcntl.flock(f, fcntl.LOCK_EX)
         else:
@@ -61,12 +61,12 @@ def locked():
         finally:
             if not fcntl: f.seek(0); msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
 def mixes(have, r):
-    None
+    ""
     kinds = {bool(dataset(o)) for o in have if (o['reader'], o['sha']) == (r['reader'], r['sha'])}
     if not kinds or bool(dataset(r)) in kinds: return ''
     return 'refused: %s at code %s already holds %s rows; record this variant under its own reader name' % (r['reader'], r['sha'], 'named (data=)' if True in kinds else 'unnamed')
 def append(*new_rows, mixing_ok=False):
-    None
+    ""
     with locked():
         header()
         was = rows(); have = {same(o) for o in was}; add = []
@@ -84,7 +84,7 @@ def append(*new_rows, mixing_ok=False):
             with open(REG + '.count', 'w') as c: c.write(str(len(was) + len(add)))
     return add
 def header():
-    None
+    ""
     if not os.path.exists(REG): return
     with open(REG, newline='') as f: text = f.read()
     head, nl, rest = text.partition('\n'); names = head.rstrip('\r').split('\t')
@@ -93,7 +93,7 @@ def header():
         with open(REG + '.tmp', 'w', newline='') as f: f.write(head.rstrip('\r') + ''.join('\t' + c for c in new) + head[len(head.rstrip('\r')):] + nl + rest)
         os.replace(REG + '.tmp', REG)
 def merge(path, machine='gpuhost'):
-    None
+    ""
     come = list(csv.DictReader(open(path, newline=''), delimiter='\t'))
     for r in come:
         if not r['output'].startswith(machine + ':'): r['output'] = machine + ': ' + r['output']
@@ -108,7 +108,7 @@ def merge(path, machine='gpuhost'):
     return add, differ
 def now(): return datetime.datetime.now().strftime('%d %b %H:%M')
 def plan(reader, files, cells, output='', domain=None, data=''):
-    None
+    ""
     s = sha(files); base = dict(reader=reader, sha=s, claimed='', coverage='', wilson_lo='', wilson_hi='', verdict='PLAN', output=output, when=now(), data=data)
     for k, (lo, hi) in (domain or {}).items(): append(dict(base, range='%s %g %g' % (k, lo, hi), n='', cell='plan-domain', seed=''))
     if isinstance(cells, int):
@@ -116,10 +116,10 @@ def plan(reader, files, cells, output='', domain=None, data=''):
     else:
         append(*[dict(base, range=rng, n='', cell='plan', seed=seed) for rng, seed in cells])
 def void(r, why):
-    None
+    ""
     append(dict({c: '' if r.get(c) is None else r[c] for c in COLS}, cell='plan-void', verdict='NOT_FORMABLE', output=why, when=now(), rule=''))
 def record(reader, files, claimed, rng, k, n, seed, output, cell='whole', widths=None, data=''):
-    None
+    ""
     why = '' if widths is None else bad_widths(widths)
     lo, hi = wilson(k, n)
     r = dict(reader=reader, sha=sha(files), claimed='%.2f' % claimed, range=rng, n=n, coverage='%.3f' % (k / n), wilson_lo='%.3f' % lo, wilson_hi='%.3f' % hi,
@@ -129,14 +129,14 @@ def record(reader, files, claimed, rng, k, n, seed, output, cell='whole', widths
     if why: void(r, why)
     return 'FAIL' if why else r['verdict']
 def whole():
-    None
+    ""
     try: n = int(open(REG + '.count').read())
     except (OSError, ValueError): return True
     have = len(rows())
     if have < n: print('COVERAGE.tsv holds %d rows, %d were written: rows were lost, nothing is proven until they are back' % (have, n), file=sys.stderr)
     return have >= n
 def inside(every, have):
-    None
+    ""
     dom = {}
     for r in every:
         if r['cell'] == 'plan-domain':
@@ -147,17 +147,17 @@ def inside(every, have):
         if not all(lo <= x <= hi for x in vals): return False, '%s outside the planted range %g to %g' % (k, lo, hi)
     return True, ''
 def mine_at(reader, files):
-    None
+    ""
     now_sha = sha(files); return [r for r in rows() if r['reader'] == reader and r['sha'] == now_sha]
 def one_heap(every, have):
-    None
+    ""
     ok, why = judge_heap(every)
     if ok and have:
         fits, not_why = inside(every, have)
         if not fits: return False, not_why
     return ok, why
 def standing(reader, files, interval=None, data=None, **have):
-    None
+    ""
     if interval is not None and unformable(*interval): return False, 'interval not formable: ' + unformable(*interval)
     if not whole(): return False, 'registry rows were lost'
     every = mine_at(reader, files); sets = [data] if data is not None else sorted({dataset(r) for r in every}) or ['']
@@ -166,11 +166,11 @@ def standing(reader, files, interval=None, data=None, **have):
         if not ok: return False, why if len(sets) == 1 else 'data set %s: %s' % (d or '(none named)', why)
     return True, why if len(sets) == 1 else 'all %d data sets pass' % len(sets)
 def pooled(reader, files, **have):
-    None
+    ""
     if not whole(): return False, 'registry rows were lost'
     return one_heap(mine_at(reader, files), have)
 def judge(every):
-    None
+    ""
     sets = sorted({dataset(r) for r in every})
     if len(sets) < 2: return judge_heap(every)
     for d in sets:
@@ -178,7 +178,7 @@ def judge(every):
         if not ok: return False, 'data set %s: %s' % (d or '(none named)', why)
     return True, 'all %d data sets pass' % len(sets)
 def judge_heap(every):
-    None
+    ""
     mine = [r for r in every if not r['cell'].startswith('plan')]; have = {(r['range'], r['seed']) for r in mine}
     marks = {(r['range'], r['seed']): r['output'] for r in every if r['cell'] == 'plan-void'}
     if marks: return False, '%d cells interval not formable: %s' % (len(marks), sorted(set(marks.values()))[0])
@@ -194,7 +194,7 @@ def judge_heap(every):
     return True, 'all %d cells pass' % len(have)
 def proven(reader, files, **have): return standing(reader, files, **have)[0]
 def age_hours(when, at=None):
-    None
+    ""
     at = at or datetime.datetime.now()
     try: t = datetime.datetime.strptime('%d %s' % (at.year, when), '%Y %d %b %H:%M')
     except (ValueError, TypeError): return None
@@ -202,7 +202,7 @@ def age_hours(when, at=None):
     return (at - t).total_seconds() / 3600
 STALE_HOURS = float(os.environ.get('COVERAGE_STALE_H', 2))
 def stopped(every, at=None, hours=None):
-    None
+    ""
     hours = STALE_HOURS if hours is None else hours
     data = {(r['range'], r['seed']) for r in every if not r['cell'].startswith('plan')}
     keys = {(r['range'], r['seed']) for r in every if r['cell'] == 'plan'}; counts = [int(r['n']) for r in every if r['cell'] == 'plan-count']
@@ -212,7 +212,7 @@ def stopped(every, at=None, hours=None):
     if not left or not ages or min(ages) < hours: return ''
     return 'stopped run: %d of %d planned cells never scored, last row %s' % (left, need, max(ran, key=lambda r: -(age_hours(r['when'], at) or 1e9))['when'])
 def bracket(reader, files, lo, hi, fmt='[%.3g, %.3g]', **have):
-    None
+    ""
     no = unformable(lo, hi)
     if no: return fmt % (lo, hi) + ' interval not formable: ' + no
     ok, why = standing(reader, files, **have)

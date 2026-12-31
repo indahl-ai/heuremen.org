@@ -18,7 +18,7 @@ def exps(Z, i, n):
     if wide != -(-n // 8): raise SystemExit('STOPPED: fin_%d is %d bytes a shot, and %d qubits need %d. The echo run saves all 156 (bit q = qubit q)' % (i, wide, n, -(-n // 8)))
     return 1 - 2. * np.unpackbits(Z['fin_%d' % i], axis=1)[:, ::-1][:, :n].mean(0)
 def arrows(job, raw, ns, key):
-    None
+    ""
     J = json.load(open(R + job)); Z = np.load(R + raw); o = {}
     for i, m in enumerate(J['meta']):
         k = key(m)
@@ -26,7 +26,7 @@ def arrows(job, raw, ns, key):
         s = m.get('setting', m.get('basis', ''))[0]; o.setdefault((k, m['copy']), {})[s] = exps(Z, i, ns(k) if callable(ns) else ns)
     return J, {k: v['X'] + 1j * v['Y'] for k, v in o.items()}
 def far(c):
-    None
+    ""
     U = []; J = json.load(open(R + 'reach_run/job_reach_ibm_%s.json' % c)); L = J['info']['layouts']; _, A = arrows('reach_run/job_reach_ibm_%s.json' % c, 'reach_run/raw_reach_ibm_%s.npz' % c, 117, lambda m: (m['layout'], m['mode']) if m['N'] else None)
     for k, l in enumerate(L):
         for j, (q, d) in enumerate(zip(l['S'], l['d'])):
@@ -46,7 +46,7 @@ def far(c):
 def turns(M, D, n):
     g = np.angle(M * np.conj(D)); s = np.sqrt((1 / np.abs(M) ** 2 + 1 / np.abs(D) ** 2) / n[:, None]); return g, s
 def summ(g, s, q, r, B=2000):
-    None
+    ""
     ok = np.isfinite(g).all(1) & np.isfinite(s).all(1); g, s, q = deg(g[ok]), deg(s[ok]), q[ok]; w = 1 / (s ** 2).mean(1); u, inv = np.unique(q, return_inverse=True)
     A = np.stack([np.bincount(inv, x, len(u)) for x in (w, w * g.mean(1), w ** 2, w ** 2 * g[:, 0] * g[:, 1])]); f = lambda a: (a[1] / a[0], a[3] / a[2]); b = np.array([f(A[:, r.integers(0, len(u), len(u))].sum(1)) for _ in range(B)]); p = f(A.sum(1)); return p[0], *np.percentile(b[:, 0], [2.5, 97.5]), p[1], *np.percentile(b[:, 1], [2.5, 97.5]), len(g), len(u)
 BINS = [('1', 1, 1), ('2', 2, 2), ('3', 3, 3), ('4', 4, 4), ('5', 5, 5), ('6', 6, 6), ('7', 7, 7), ('8 on', 8, 99), ('5 on', 5, 99), ('6 on', 6, 99)]
@@ -70,13 +70,13 @@ def lengthrun(folder, c):
     J, A = arrows(folder + 'job_ibm_%s.json' % c, folder + 'raw_ibm_%s.npz' % c, 117, lambda m: (m['length'], m['mode'], m['N']) if m['arm'] == 'S' else None); S = np.array(J['S']); k = ~np.isin(S, list(HELD))
     return dict(S=S[k], d=place(c, J['S'])[0][k], n=J['shots'], L={x: v * J['dt'] * 1e9 for x, v in J['L_dt'].items()}, A={a: v[k] for a, v in A.items()})
 def ab(G, x):
-    None
+    ""
     a, B, e = [], [], []
     for cp in (0, 1):
         g4, g8 = (np.angle(G['A'][(x, 'M', N), cp] * np.conj(G['A'][(x, 'D', N), cp])) for N in (4, 8)); up = g4 + W(g8 - 2 * g4); a.append(up / 4); B.append(up - g4); v = lambda N: sum(1 / np.abs(G['A'][(x, m, N), cp]) ** 2 for m in 'MD') / G['n']; e.append(np.sqrt(v(8) + 4 * v(4)))
     return np.array(a), np.array(B), np.array(e)
 def lag(a, B, e, d, L, r, boots=1500):
-    None
+    ""
     w = 1 / (e ** 2).mean(0)
     def f(i):
         X = lambda c: np.stack([a[c][i], a[c][i] * (d[i] - 1)], 1) / L; t = lambda x: sum((w[i] * x[c][i] * B[1 - c][i]).sum() for c in (0, 1)) / (2 * (w[i] * x[0][i] * x[1][i]).sum()) * L; T = (X(0).T * w[i]) @ X(1); T = T + T.T; return np.append([t(a), t(a * d)], np.linalg.solve(T, (X(0).T * w[i]) @ B[1][i] + (X(1).T * w[i]) @ B[0][i])[1])
@@ -92,7 +92,7 @@ def fresh(c):
     J, A = arrows('deciding_runs/job_freshclock_ibm_%s.json' % c, 'deciding_runs/raw_freshclock_ibm_%s.npz' % c, 117, lambda m: (m['pre'], m['win'])); S = np.array(J['info']['S']); d, a0 = place(c, J['info']['S']); k = ~np.isin(S, list(HELD))
     P = json.load(open(SL.D + 'props_dd_ibm_%s.json' % c)); ed = {tuple(sorted(g['qubits'])) for g in P['gates'] if len(g['qubits']) == 2}; wired = np.array([any(tuple(sorted((s, e))) in ed for e in J['info']['E']) for s in S]); return dict(S=S[k], d=d[k], wired=wired[k], a0=a0[k], n=J['shots'], L=J['info']['L_dt'] * 4., A={x: v[k] for x, v in A.items()})
 def freshlag(G, r, late=('M72', 'D72'), who=None):
-    None
+    ""
     A = G['A']; pool = lambda k: (A[k, 0] + A[k, 1]) / 2; g = np.angle(pool(('M0', 'M')) * np.conj(pool(('M0', 'D')))); x = (g + 2 * np.pi * np.round((9 * G['a0'] - g) / (2 * np.pi))) / 9; y = np.angle(pool((late[0], 'D')) * np.conj(pool((late[1], 'D')))); e2 = sum(1 / np.abs(pool((k, 'D'))) ** 2 for k in late) / (2 * G['n']); who = np.ones(len(x), bool) if who is None else who; w = 1 / (e2 + np.median(np.abs(y[who])) ** 2); f = lambda i: G['L'] * (w[i] * x[i] * y[i]).sum() / (w[i] * x[i] ** 2).sum(); i = np.where(who)[0]; return f(i), *np.percentile([f(r.choice(i, len(i))) for _ in range(1500)], [2.5, 97.5]), deg(np.median(y[i])), deg(np.median(np.sqrt(e2[i])))
 def showfresh(FS, r):
     print('\nFRESH CLOCK, no flips: started right after the last of 72 pulses, then left dark. ns, a = its own turn a pulse. The control has no light in it at all');

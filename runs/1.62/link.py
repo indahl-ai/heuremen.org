@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np,dark as K
 for ch,rs in {'kingston':[1191,1192,1193,1201,1202,1203],'pittsburgh':[1281,1282,1283]}.items():
     X=[K.run(ch,r) for r in rs]; rd=set().union(*[x['rd'] for x in X]); at=lambda x,k,n,i=0:x[k][i][x['q'].index(n)]; W=[n for n in X[0]['q'] if n not in rd and min(K.dist(a).get(n,99) for a in rd)==1 and min(x['sep'][x['q'].index(n)] for x in X)>=3]; R=[]

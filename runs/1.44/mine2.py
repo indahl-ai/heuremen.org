@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,sys,math,collections,numpy as np
 R=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/'); H=os.path.expanduser('~/repo/arxiv_one_readout/'); rng=np.random.default_rng(77)
 def bits(a,n): return np.unpackbits(np.asarray(a,np.uint8),axis=1)[:,::-1][:,:n]

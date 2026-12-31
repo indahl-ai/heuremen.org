@@ -23,7 +23,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.14 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, standoff.py prints only part of our printout. It also reads notes of ours that are not posted.
+For a stranger, standoff.py prints only part of our printout. It also reads notes of ours that are not posted.
 
 Raw files not posted
 - ~/repo/DISCO/holes: TONE_POWER_RESULT.md. A plan or note of ours that the script checks before it starts.

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,sys,numpy as np
 from scipy.stats import spearmanr
 H='~/repo/arxiv_one_readout/reach_run/'; chip=sys.argv[1]; rec=json.load(open(H+'job_reach_%s.json'%chip)); z=np.load(H+'raw_reach_%s.npz'%chip); pr=json.load(open(H+'props_reach_%s.json'%chip)); g=np.random.default_rng(1)

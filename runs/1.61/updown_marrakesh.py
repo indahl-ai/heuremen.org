@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,sys,os,re,numpy as np
 np.seterr(all='ignore')
 from multiprocessing import Pool

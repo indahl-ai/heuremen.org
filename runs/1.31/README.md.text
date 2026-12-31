@@ -1,9 +1,9 @@
 Run files for finding 1.31: A correction measured 27 days earlier still works
 
-Finding 1.31: on 17 November a correction table from 21 October gave back 83% of the shift on fez and 90% on kingston, with the set-aside qubits (q84, q86, q144) left out. A fresh table gave back 86% to 93% on three processors.
+Finding 1.31: on 17 November a correction table from 21 October gave back 82% of the shift on fez and 90% on kingston, with every qubit in. A fresh table gave back 86% to 93% on three processors.
 
 Raw data
-The reader reads job_keystone_CHIP.json and raw_keystone_CHIP_A.npz and _B.npz from its own folder. Those raw files are not posted yet. The other correction run on the page is in our paper, with its own data: https://doi.org/10.5281/zenodo.24879355
+The reader reads job_keystone_CHIP.json and raw_keystone_CHIP_A.npz and _B.npz from its own folder. The files for fez are in https://heuremen.org/runs/raw/kick_today.zip. All three processors are in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under yo_school/research/kick_today/, with the old tables in table_a. We ran the reader on them on 30 December 2026. It printed the three out_CHIP.text files line for line. The other correction run on the page is in our paper, with its own data: https://doi.org/10.5281/zenodo.24879355
 
 Calculated
 - code/: the reader (analyze_keystone.py) and what it imports
@@ -32,3 +32,4 @@ Added 30 December 2026
 - pooters.py
 - rerun2.text
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.31 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+We ran analyze_keystone.py --real ibm_fez from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.

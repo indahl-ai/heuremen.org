@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 import numpy as np
@@ -14,11 +14,11 @@ rk = lambda a, b: float(np.corrcoef(rankdata(a), rankdata(b))[0, 1])
 def votes(x, day, f=np.nanmedian): x, day = np.asarray(x, float), np.asarray(day); return np.array([f(x[day == d]) for d in sorted(set(day))])
 def price(a, b, g, n=4000): c = rk(a, b); return c, float(np.mean([abs(rk(g.permutation(a), b)) >= abs(c) - 1e-9 for _ in range(n)]))
 def held(a, b, C, g, n=4000):
-    None
+    ""
     R = rankdata; M = np.column_stack([np.ones(len(b))] + [R(c) for c in C]); f = lambda y: y - M @ np.linalg.lstsq(M, y, rcond=None)[0]; w = f(R(b)); q = lambda x: np.corrcoef(f(R(x)), w)[0, 1]; c = q(a); return c, float(np.mean([abs(q(g.permutation(a))) >= abs(c) - 1e-9 for _ in range(n)]))
 @functools.lru_cache(None)
 def ticks():
-    None
+    ""
     L = LINE(); R = L['runs'](); A = L['whole']()[1]; out = []; light = {}
     for q in R:
         m = A['F'][q['at']:q['at'] + q['b'] - q['a']].copy(); [m.__setitem__(slice(max(s['t0'] - q['a'], 0), max(s['row']['b'] - q['a'], 0)), np.nan) for s in q['stretch']]; light.setdefault(q['day'], []).append(m[np.isfinite(m)])

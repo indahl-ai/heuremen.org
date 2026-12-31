@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import glob, json, os, numpy as np
 H = os.path.expanduser('~/repo/darkwave_daily')
 def coherence(z, key_n, arm, m):

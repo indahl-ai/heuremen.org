@@ -9,7 +9,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))+'/'; HOLES=os.path.expanduser('~
 NEEDS=[PLAN,HOLES+'shut_runs.py',HOLES+'shut_runs.txt']+[HERE+f for f in ('gx_read.py','gx_worlds.py','gx_worlds2.py','gx_worlds3.py','gx_worlds5.py','bars.json','data/ir_marks.npz','data/ir_half_seconds.npz')]
 full=lambda f: hashlib.sha256(open(f,'rb').read()).hexdigest()
 def passed(h):
-    None
+    ""
     if not os.path.exists(PASS): return 'refused: no pass file'
     if full(PASS)[:16]!=h: return 'refused: not the pass file named'
     P={}
@@ -34,7 +34,7 @@ if __name__=='__main__': sys.addaudithook(held)
 import numpy as np, gx_worlds as G, gx_worlds3 as T, gx_worlds5 as I
 MOVES=(('as loaded',0,None),('X-rays 1 s late',2,None),('X-rays 1 s early',-2,None),('X-rays half a second late',1,None))
 def one(L,okl,X,okx,pc,k=0,only=None):
-    None
+    ""
     if k: X,okx=np.roll(X,k),np.roll(okx,k)
     p=np.where(okl&okx,pc,-1); m=p>=0
     def lev(y):
@@ -57,7 +57,7 @@ def show(tag,A,B):
     else: w=MISS if W[0]=="CAN'T TELL" else W[0]
     return w,W[0],R+['  %-34s THE WORD: %s'%(tag,w)]
 def report(z,B):
-    None
+    ""
     S={}
     for side,key in (('with','x'),('without','x_nocenter')): S[side]=show('GX 339-4',infrared(z,'ir',key),B),show('faint star, must give nothing',infrared(z,'faint',key),B)
     g,f=S['with']; w=g[0]
@@ -68,7 +68,7 @@ def report(z,B):
     for side in S: o+=['','X-rays %s the center column%s'%(side,' (this one gives the word)' if side=='with' else '')]+S[side][0][2]+S[side][1][2]
     return o+['','HELD, not opened: V 1, V 2, U 1, U 4, U 5 and the rest of U 1, for a better reader.','ROWS: 1 night on file = 1 read + 0 kept apart; the faint star is a check, not a row.']
 def go(path,tag,B):
-    None
+    ""
     import scipy; z=np.load(path); k=len(z['t']); assert all(len(z[q])==k for q in ('ir','faint','okl','okx','x','x_nocenter')) and k<=I.n
     print(__doc__); print('%s | Python %s, numpy %s, scipy %s'%(tag,sys.version.split()[0],np.__version__,scipy.__version__)); print('\n'.join(report(z,B)))
 if __name__=='__main__':

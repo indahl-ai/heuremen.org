@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, os, json, shutil, hashlib, numpy as np
 sys.path.insert(0, '~/repo/DISCO/holes'); import above_neighbor as A, above_lights as AL, first_lights as F, climb_lights as CL
 sys.path.insert(0, '~/repo/checks/tools'); import qubit_columns

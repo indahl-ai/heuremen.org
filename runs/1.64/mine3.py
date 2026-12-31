@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np
 for c in ('kingston','marrakesh'):
     F=np.load(f'k_{c}.npz'); q,k,sw=F['q'],F['k'][0],F['sw'][0]; g=[(int(q[i]),round(float(k[i]),2),round(float(sw[i]),2)) for i in np.argsort(-k)[:7]]; print(c,'biggest gainers (name, kept, wait signal):',g)

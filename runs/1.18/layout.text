@@ -2,7 +2,11 @@ where the scripts look for it	where it is
 ~/work/check_c/last_ride/logic/ll87/own87.py	own87_2.py
 ~/work/second check/left_out_s1/bridges.py	bridges.py
 ~/work/second check/left_out_s1/patch_all/patch_reconcile.py	patch_reconcile.py
-~/work/aaron_20261230/post_1.18/same_qubit.py	same_qubit_2.py
+~/repo/papers/findings/patch_match/near_light.py	near_light.py
+~/repo/papers/findings/patch_match/tones.py	tones.py
+~/repo/papers/findings/patch_match/tones.json	tones.json
+~/repo/papers/findings/patch_match/matched.py	matched.py
+~/work/reader_check/post_1.18/same_qubit.py	same_qubit_2.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/check_f/last_ride/ll88/after.py	after.py
 ~/work/check_c/last_ride/logic/sweep/hs.py	hs_2.py
@@ -39,3 +43,18 @@ where the scripts look for it	where it is
 ~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_fez.npz
 ~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_kingston.npz
 ~/work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > work/seat/patch/exp/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz
+~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/lookTri2.npz	runs/2.34/lookTri2.npz
+~/work/experiments/2026-10-21-control-run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/work/experiments/2026-10-21-control-run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/work/experiments/2026-10-22-reach-run/job_reach_ibm_fez.json	experiments/2026-10-22-reach-run/job_reach_ibm_fez.json
+~/work/experiments/2026-10-22-reach-run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz
+~/work/experiments/2026-10-21-control-run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/work/experiments/2026-10-21-control-run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/work/experiments/2026-10-22-reach-run/job_reach_ibm_kingston.json	experiments/2026-10-22-reach-run/job_reach_ibm_kingston.json
+~/work/experiments/2026-10-22-reach-run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz
+~/work/experiments/2026-10-21-control-run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/work/experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/work/experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json	experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
+~/work/experiments/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
+~/work/reader_check/post_1.18/own87.py	runs/1.18/own87.py
+~/work/reader_check/post_1.18/hs.py	runs/1.18/hs.py

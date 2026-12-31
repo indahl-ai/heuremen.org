@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -10,7 +10,7 @@ def lib(f): a = sys.argv; sys.argv = ['x', 'none', '']; N = {'__file__': H + '/'
 FL = lib('grs1915_flat.py'); W = FL['W']; readers = FL['readers']; votes, rk = W['votes'], W['rk']; FS = 128
 smooth = lambda x, w=31: np.convolve(np.pad(x, w // 2, mode='edge'), np.ones(w) / w, 'valid')
 def releases():
-    None
+    ""
     Z = np.load(FL['TR']); out = []
     for q in FL['runs']():
         S = [s for s in q['stretch'] if s['deep']]
@@ -19,13 +19,13 @@ def releases():
     return out
 LINE, HOLD = 1.30, 15
 def silence(sc, t1, line=LINE):
-    None
+    ""
     m = smooth(sc[t1:]) if len(sc) - t1 > 60 else np.array([]); up = m > line; k = next((i for i in range(len(up) - HOLD - 15) if up[i:i + HOLD].all()), None); return (float(k), True) if k is not None else (float(max(len(sc) - t1, 1)), False)
 def noise(a):
-    None
+    ""
     f, o, x0, x1, seed = a; G = readers()[f]['G']; F, s, x, ok, on = G['light'](o); g = np.random.default_rng(seed); m = np.convolve(np.pad(np.nan_to_num(F * on, nan=1e3)[x0:x1], 8, mode='edge'), np.ones(17) / 17, 'valid'); y = g.poisson(np.repeat(m, FS) / FS).astype(np.float32); S, fr = G['spectra'](y, np.ones(len(y), bool)); return G['ridge'](S, fr, 0, x1 - x0)[1]
 def spliced(a):
-    None
+    ""
     pieces, T, seed = a; xs = []
     for f, o, i, j in pieces: G = readers()[f]['G']; xs.append(G['light'](o)[2][i * FS:j * FS].astype(np.float32))
     x = np.concatenate(xs); S, fr = G['spectra'](x, np.ones(len(x), bool)); sc = G['ridge'](S, fr, 0, len(x) // FS)[1]; return T, *silence(sc, 80)
@@ -82,7 +82,7 @@ if mode == 'read':
         for _ in range(4000): o = X.copy(); [o.__setitem__(i, X[g.permutation(i)]) for i in idx]; z.append(rk(o, Y))
         looked += 1; print('   %-64s %+.2f on %d days (%.4f)' % (tag + ', each detector setting evened out (%d settings)' % len(idx), c, len(X), np.mean(abs(np.array(z)) >= abs(c) - 1e-9)))
         def pairs(z, S=S):
-            None
+            ""
             v = {}
             for i, a in enumerate(S):
                 for k, b in enumerate(S[i + 1:], i + 1):

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, math, os, sys, warnings
 import numpy as np
 warnings.filterwarnings('ignore')
@@ -22,7 +22,7 @@ def calib(Z):
     return cal
 
 def solve(x, y_e, y_ba):
-    None
+    ""
     _, _, r0, m1, m2, eta = x
     def read0(P1, P2):
         P = np.array([1 - P1 - P2, P1, P2]); a = r0 * P[0] + m1 * P[1] + m2 * P[2]

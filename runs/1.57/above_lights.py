@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, numpy as np
 sys.path.insert(0, '~/repo/DISCO/holes'); import shut_runs
 R = '~/repo/arxiv_one_readout/'; RUNS = ('flipcheck_run', 'flipcheck_run2'); CHIPS = ('marrakesh', 'kingston', 'fez')

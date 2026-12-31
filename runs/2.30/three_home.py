@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, sys, json, hashlib; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import numpy as np, per_unit
 Z = H + '/../../arxiv_one_readout/zz_revival/'; SG = np.arange(.1, 2.5001, .01); G = lambda a: np.unpackbits(a, axis=1)[:, ::-1]
 class J:
@@ -11,11 +11,11 @@ class J:
     def arrow(s, arm): return np.array([[s.sgn(arm, t, 'X', cp) + 1j * s.sgn(arm, t, 'Y', cp) for t in s.t] for cp in (0, 1)])
     def sgn(s, arm, t, st, cp): return 1 - 2 * s.bit('a', arm, t, st, cp).mean(0)
 def size(x, f, t):
-    None
+    ""
     if not np.isfinite(f) or f <= 0: return np.nan
     return SG[((x[None] - abs(np.cos(np.pi * SG[:, None] * f * t[None]))) ** 2).sum(1).argmin()]
 def home(cz, c1, c2, c12, f, t):
-    None
+    ""
     n = lambda v: v.mean(0); sh = 1 / 2000 ** .5; ok = n(cz) > 5 * sh; x1, x2, x12 = [np.where(ok, n(v) / np.maximum(n(cz), 1e-3), np.nan) for v in (c1, c2, c12)]
     if ok.sum() < 8: return 'NOBODY TO READ', {}
     s = [size(x[ok], g, t[ok]) for x, g in ((x1, f[0]), (x2, f[1]))]
@@ -26,10 +26,10 @@ def home(cz, c1, c2, c12, f, t):
     word = 'HOME' if d > 3 * ed and x12[i] > .5 else 'PART WAY' if d > 3 * ed else 'NOT HOME' if x12[i] + 3 * e(i) < .5 else "CAN'T TELL"
     return word, dict(s=s, F=F, T=t[i], away=t[k], xT=x12[i], xA=x12[k], eT=e(i), one=(x1[i], x2[i]), mul=mul, ex=x12[i] - mul, ee=em, exA=x12[k] - x1[k] * x2[k], eeA=np.hypot(e(k), sh / n(cz)[k] * np.hypot(x1[k], x2[k])))
 def phi2(a, b, by=None):
-    None
+    ""
     a, b = a - a.mean(0), b - b.mean(0); return (a.T @ b) / len(a) / np.maximum(np.outer(a.std(0), b.std(0)), 1e-9)
 def clock(A, B):
-    None
+    ""
     tot, tim, hrd = 0, 0, 0
     for s in (0, 1):
         r = []
@@ -39,7 +39,7 @@ def clock(A, B):
     return tot, tim, hrd
 def ranks(S): return np.array([(S[i] > S[i, i]).sum() + 1 for i in range(len(S))])
 def fake(g, m, t, f, T1, T2, extra=0., heard=1., shots=1000):
-    None
+    ""
     A = np.zeros((2, 2, len(t), shots, m)); B = A.copy(); own = g.normal(0, .004, m); o = {}
     for s in (0, 1):
         for cp in (0, 1):

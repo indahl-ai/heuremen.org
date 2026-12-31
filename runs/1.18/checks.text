@@ -1,7 +1,10 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/work/check_c/last_ride/logic/ll87/own87.py	191811c8b9f02cb739e181caabdb17725381b6405dc8503435bade84874c50d8	
 ~/repo/papers/findings/reruns/1.18.txt	607c38dd073af8b304da33dd73f365c37d1c18c4120ba05cd510bfee169560cd	
-~/work/aaron_20261230/post_1.18/same_qubit_out.text	8a764f44b48aed46e7beec1c475e95df72fe767b793a9b39f4d5c106761daeaf	
+~/repo/papers/findings/patch_match/matched_out.txt	d521557fa611d82cf5fa69f098714bf112b8bffc2c1bf5ebe24cc18d8a1e2e8d	
+~/repo/papers/findings/patch_match/near_light_out.txt	bbc170582f5a113d78307c8bc54aff810f87b25407778854c0f9cff76eb63efa	
+~/repo/papers/findings/patch_match/tones_out.txt	f50922b5b4df78ac49a294b428e307d505dd00d23d4d4fb5042afbce433f41f2	
+~/work/reader_check/post_1.18/same_qubit_out.text	8a764f44b48aed46e7beec1c475e95df72fe767b793a9b39f4d5c106761daeaf	
 ~/work/second check/butwhat/b7_out.txt	e80a36b8266c3f9434886c6951335284b33072e6f3766d6592356db5cf6eed97	
 ~/work/second check/butwhat/own87_held0.txt	607c38dd073af8b304da33dd73f365c37d1c18c4120ba05cd510bfee169560cd	
 ~/work/second check/held_back_in/twelve/ball87_everyone.txt	4a6618aa056acee197898cd736076961ac987f244f637c698b85d58b332a683c	
@@ -11,8 +14,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/second check/left_out_s1/patch_all/patch_reconcile_out.txt	9312515aa5c55dc07045e96ab48e23f94ad224303c74c607d1846e68ed956893	
 ~/work/second check/left_out_s1/bridges.py	24908b991e34a48c1ce981306f13de070a89ff685eaa581dc284144f876b81df	
 ~/work/second check/left_out_s1/patch_all/patch_reconcile.py	a4ed0ddb0afbf6017f11b622d9174ba6b0bddbb5dceb5611f1f4b81c5d0c5204	
+~/repo/papers/findings/patch_match/near_light.py	c2abc0742b4ab18dc11859fa09c36ecbc4f58d4d91ff756987ed09c5d11188dc	
+~/repo/papers/findings/patch_match/tones.py	bf7269a1c50d670b42f2596ab7d81d16a670e7a9a8bd84d19504145425b69cc7	
+~/repo/papers/findings/patch_match/tones.json	663999b449bd1e113abb2f5635103da67baa649a69d5842f40a18d18f8a653c6	
+~/repo/papers/findings/patch_match/matched.py	f85ecc0c5b36b5a5423bf92533048d60036d23dc5a92eb8a8022d849d9e61544	
 ~/work/check_f/last_ride/ll88/after_out.txt	69394dad2cf55f64b1b8f90debe6fba1383ed039bb8d3745a144d9ddfbc7399c	
-~/work/aaron_20261230/post_1.18/same_qubit.py	97bd621df5840ee8fe37486db2defc533ea8bc5b875635230fc1b6ac1c188214	
+~/work/reader_check/post_1.18/same_qubit.py	97bd621df5840ee8fe37486db2defc533ea8bc5b875635230fc1b6ac1c188214	
 ~/work/second check/butwhat/b7.py	d4403d65a5bb29f0982bdef8b8f5295a0a3222d3cadd2e3a4844297a5a31fe2c	
 ~/work/check_f/last_ride/ll88/after.py	fea285c520f763ebb63250f8d559fcaec7b1b75480f190b237f6649550b19427	
 ~/work/check_c/last_ride/logic/sweep/hs.py	cc52c21c0c6880ae2215aa5b7ce23c9d7c235a12d17afeb53393d00e363db7d2	

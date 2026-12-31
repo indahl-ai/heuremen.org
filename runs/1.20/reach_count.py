@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,json,io,contextlib,numpy as np
 os.environ['HELD']='0'; sys.path.insert(0,'~/work/check_c/last_ride/logic/sweep'); sys.dont_write_bytecode=True; import analyze as A
 R='~/repo/arxiv_one_readout/reach_run'; T={}

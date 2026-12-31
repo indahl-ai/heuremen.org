@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, json, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -14,14 +14,14 @@ def lib(f, *swap):
 def FL(): return lib('grs1915_flat.py')
 @functools.lru_cache(None)
 def whole():
-    None
+    ""
     import hashlib
     D = json.load(open(W + 'whole.json')); bad = [f for f, s in D['sha'].items() if hashlib.sha256(open(H + '/' + f, 'rb').read()).hexdigest()[:16] != s]; assert not bad, 'whole.json was made by another version of %s' % bad
     Z = np.load(W + 'whole.npz'); return [r for r in D['pointings'] if r['runs']], {k: Z[k] for k in Z.files}, [r for r in D['pointings'] if not r['runs']]
 def kind(end, beat, deep, long): return 'end not seen' if not end else 'beat not standing' if not beat else ('fired, deep dip' if deep else 'fired, quiet stretch') if long else 'under 100 s, deep' if deep else 'under 100 s, quiet'
 @functools.lru_cache(None)
 def runs():
-    None
+    ""
     P, A, _ = whole(); R = []; sw = FL()['swings']
     for r in P:
         Q = []; at = r['at']
@@ -40,34 +40,34 @@ YEAR = lambda mjd: int(1996 + (mjd - 50083) // 365.25)
 ORBIT, ERR = 33.85, .16
 GRID = 1 / np.arange(1 / 3000, 1 / 2, 1 / 24000)
 def days(pick):
-    None
+    ""
     D = {}
     for q in runs():
         if q['b'] - q['a'] >= 200: v = D.setdefault(q['day'], [[], 0., False]); v[0].append((q['tt'], q['b'] - q['a'])); v[1] += q['b'] - q['a']; v[2] |= any(pick(s) for s in q['stretch'])
     k = sorted(D); return np.array([np.average([x for x, _ in D[d][0]], weights=[w for _, w in D[d][0]]) for d in k]), np.array([D[d][1] for d in k]) / 1000, np.array([D[d][2] for d in k], float)
 def rate(y, E):
-    None
+    ""
     lo, hi = 1e-6, 50.
     for _ in range(60): m = np.sqrt(lo * hi); lo, hi = (m, hi) if (1 - np.exp(-m * E)).sum() < y.sum() else (lo, m)
     return np.sqrt(lo * hi)
 def mood(t, y, E, width):
-    None
+    ""
     K = np.exp(-.5 * ((t[:, None] - t[None]) / width) ** 2); r = (K @ y + .5 * y.mean()) / (K @ E + .5 * E.mean()); m = r.copy()
     for _ in range(4): p = K @ (1 - np.exp(-m * E)) + .5 * y.mean(); m = m * (K @ y + .5 * y.mean()) / p
     return m
 def score(t, Y, E, P, width=None):
-    None
+    ""
     Y = np.atleast_2d(Y.T).T; C, S = np.cos(2 * np.pi * t[None] / P[:, None]), np.sin(2 * np.pi * t[None] / P[:, None]); out = np.empty((len(P), Y.shape[1]))
     for j in range(Y.shape[1]):
         y = Y[:, j]; mu = (rate(y, E) if width is None else mood(t, y, E, width)) * E; p = np.clip(1 - np.exp(-mu), 1e-9, 1); g = mu * (y / p - 1); w = mu ** 2 * np.exp(-mu) / p; g = g - w * g.sum() / w.sum(); a, b, cc, ss, cs, c, s = C @ g, S @ g, C ** 2 @ w, S ** 2 @ w, (C * S) @ w, C @ w, S @ w; W0 = w.sum(); cc, ss, cs = cc - c * c / W0, ss - s * s / W0, cs - c * s / W0; det = np.maximum(cc * ss - cs ** 2, 1e-9); out[:, j] = (a * a * ss - 2 * a * b * cs + b * b * cc) / det
     return out
 def slid(y, g, n):
-    None
+    ""
     return np.stack([np.roll(y, int(k)) for k in g.integers(20, len(y) - 20, n)], 1)
 band = lambda P: np.abs(P - ORBIT) <= 2 * ERR
 FINE = np.unique(np.r_[GRID[(GRID > 30) & (GRID < 38)], np.linspace(ORBIT - 2 * ERR, ORBIT + 2 * ERR, 17)])
 def made(a):
-    None
+    ""
     t, y, E, P0, A, seed, width, cut = a; g = np.random.default_rng(seed); m = np.roll(mood(t, y, E, 15.), int(g.integers(20, len(y) - 20))); lam = m * (1 + A * np.cos(2 * np.pi * (t / P0 + g.random()))) if P0 else m; lam = lam * rate(y, E) / max(np.average(lam, weights=E), 1e-9); z = (g.random(len(t)) < 1 - np.exp(-lam * E)).astype(float)
     if z.sum() < 5: return np.nan, np.nan, np.nan
     s = score(t, z, E, FINE, width)[:, 0]; w = score(t, z, E, GRID, width)[:, 0]; return s[band(FINE)].max(), w.max(), GRID[w.argmax()]
@@ -84,7 +84,7 @@ if mode == 'twin':
 if mode == 'table':
     P, A, none = whole(); R = runs(); T0 = {(r['fold'], r['obs']): r['t0'] for r in P}; B = center([q['tt'] + z / 86400 for q in R for z in (0, q['b'] - q['a'])]).reshape(-1, 2); K = {}; out = {}
     def outside(d):
-        None
+        ""
         v = []
         for q in R:
             if q['day'] == d: m = A['F'][q['at']:q['at'] + q['b'] - q['a']].copy(); [m.__setitem__(slice(max(s['t0'] - q['a'], 0), max(s['row']['b'] - q['a'], 0)), np.nan) for z in R if z['obs'] == q['obs'] and z['fold'] == q['fold'] for s in z['stretch']]; v.append(m[np.isfinite(m)])

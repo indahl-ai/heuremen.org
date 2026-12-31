@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, os, sys
 import numpy as np
 HERE = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__)); B = 2000; RNG = np.random.default_rng(20261033)
@@ -14,7 +14,7 @@ def boot(x):
 def bits(arr, n):
     return np.unpackbits(np.asarray(arr, np.uint8), axis=1, bitorder='big')[:, ::-1][:, :n]
 def zz_table(props, edges):
-    None
+    ""
     out = {}
     for g in props['general']:
         if not g['name'].startswith('zz_'): continue
@@ -34,7 +34,7 @@ class Job:
     def idx(s, **kw): return [i for i, m in enumerate(s.meta) if all(m.get(k) == v for k, v in kw.items())]
     def reg(s, name, i): return bits(s.z['%s_%d' % (name, i)], s.m)
 def expect(J, arm, tau, st, copies, cond=None, split=None):
-    None
+    ""
     num = np.zeros(J.m); den = np.zeros(J.m)
     for i in [i for c in copies for i in J.idx(arm=arm, tau_us=tau, setting=st, copy=c)]:
         a = J.reg('a', i); v = 1 - 2 * a.astype(float)
@@ -46,14 +46,14 @@ def expect(J, arm, tau, st, copies, cond=None, split=None):
 def coh(J, arm, tau, copies):
     x, n = expect(J, arm, tau, 'X', copies); y, _ = expect(J, arm, tau, 'Y', copies); return np.hypot(x, y), n
 def coh_cond(J, arm, tau, copies, reg):
-    None
+    ""
     tot = np.zeros(J.m); wsum = np.zeros(J.m)
     for b in (0, 1):
         x, n = expect(J, arm, tau, 'X', copies, cond=(reg, b)); y, _ = expect(J, arm, tau, 'Y', copies, cond=(reg, b))
         tot += np.hypot(x, y) * n; wsum += n
     return tot / np.maximum(wsum, 1)
 def coh_half(J, arm, tau, copies):
-    None
+    ""
     tot = np.zeros(J.m); wsum = np.zeros(J.m)
     for h in (0, 1):
         x0, n = expect(J, arm, tau, 'X', copies, split=11 + h * 1000); y0, _ = expect(J, arm, tau, 'Y', copies, split=11 + h * 1000)

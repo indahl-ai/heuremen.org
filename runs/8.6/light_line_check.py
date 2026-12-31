@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); f = H + '/grs1915_flip.py'; sys.argv = ['x', 'none', '']; G = {'__file__': f, '__name__': 'x'}; exec(compile(open(f).read(), f, 'exec'), G)

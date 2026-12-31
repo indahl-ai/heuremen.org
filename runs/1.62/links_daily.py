@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np,glob,json,os,sys
 from multiprocessing import Pool
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); from fall import dist

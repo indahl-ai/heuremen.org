@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS', 'MKL_NUM_THREADS'): os.environ[_k] = '1'
 import numpy as np
@@ -32,7 +32,7 @@ def beat(d, t):
     return 86.4 * 10 ** np.interp(t, d['beat'][0], lg(d['beat'][1]))
 T0 = {'GX 339-4 2010/11': (55593.3, 55594.7), 'MAXI J1820+070 2018': (58386.44, 58387.24), 'MAXI J1348-630 2019': (58597.5, 58603.2)}
 def book(n, band, rt, ry, ab, wide=1., g=None, re=None):
-    None
+    ""
     d = LEG[n]; x = d['x'][band]; t1 = min(rt[rt <= d['down'][1]].max(), x[0][(x[0] <= d['down'][1])].max()); t = np.arange(d['down'][0] - 3.2, t1, .05); K = ab[0].shape[1]; X = lit(x, t, 15); X = np.interp(t, t[np.isfinite(X)], X[np.isfinite(X)]); lin = on_line(ab, X); due = 10 ** lin; f = beat(d, t); t0 = d['down'][0] * np.ones(K)
     if g is None: ro = np.interp(t, rt, ry) - lin; tc = np.array([t[np.argmax((r >= -1e-3) & (t >= a - 1e-6))] if ((r >= -1e-3) & (t >= a - 1e-6)).any() else t1 for r, a in zip(ro, t0)])
     else:

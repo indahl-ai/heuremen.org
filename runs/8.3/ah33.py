@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, os, re, sys, tarfile
 import numpy as np
 from scipy.stats import t as tdist

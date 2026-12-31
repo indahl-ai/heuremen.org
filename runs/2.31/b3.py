@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,numpy as np
 V=[x for x in json.load(open(os.path.expanduser('~/repo/checks/reads_seat/heat_sound/ibm_tug_rows.json'))) if x['run'] not in('901','902','903',901,902,903)]
 g=np.random.default_rng(231); dg=lambda c:np.sign(c)*np.degrees(np.sqrt(np.abs(c)))

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,io,contextlib,numpy as np
 D=os.path.expanduser('~/repo/arxiv_one_readout/deciding_runs'); sys.path.insert(0,D); g=np.random.default_rng(3)
 with contextlib.redirect_stdout(io.StringIO()): import analyze as a

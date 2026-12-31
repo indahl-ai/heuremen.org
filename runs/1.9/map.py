@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import four as F, numpy as np, json, collections, math
 R=F.R; rng=np.random.default_rng(96)
 def geo(c):

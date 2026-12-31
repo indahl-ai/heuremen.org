@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,io,contextlib
 src=open(os.path.expanduser('~/work/second check/untraced/cepheus22.py')).read().split("m=np.minimum(w1,w2)")[0]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)

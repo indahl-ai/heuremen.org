@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,numpy as np
 for F in('excitation_kingston','deciding_runs'):
     A=os.path.expanduser('~/repo/arxiv_one_readout/%s/'%F); r=json.load(open(A+'job_excitation_ibm_kingston.json')); S=r['info']['S']; m=len(S); j=S.index(147)

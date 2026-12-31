@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, numpy as np
 sys.path.insert(0, '~/repo/DISCO/holes'); import first_lights as F
 def runs(u, t):

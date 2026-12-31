@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np

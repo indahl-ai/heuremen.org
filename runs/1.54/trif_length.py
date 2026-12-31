@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, hashlib, numpy as np
 from scipy.linalg import expm
 from scipy.optimize import least_squares

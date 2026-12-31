@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import csv, gzip, io, os, re, sys, tarfile
 import numpy as np
 from astropy.io import fits

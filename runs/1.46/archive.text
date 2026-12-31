@@ -1,0 +1,15 @@
+where the scripts look for it	DOI	pack to download	file inside it	sha256
+~/repo/experts/rigetti/kick_test/late/data/raw/late_15-16_0.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_15-16_0.json	a6ba6e33b352dcd9b8de354ea2ea05d2961dd100e2bf9d93cf8baa5b7bae8aec
+~/repo/experts/rigetti/kick_test/late/data/raw/late_15-16_1.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_15-16_1.json	2e1478f01699352a3f5c228fcf417d4563fec8eb7137e85d42bc502d145065bf
+~/repo/experts/rigetti/kick_test/late/data/raw/late_65-74_0.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_65-74_0.json	d47eb4a4246a9193c944b61c6706e2a594f6fda62c1c90f37732b5d4b659985b
+~/repo/experts/rigetti/kick_test/late/data/raw/late_65-74_1.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_65-74_1.json	1dd19e6cd043c404586ffd53cd786684fb37f41479cc294526439cb000c5be69
+~/repo/experts/rigetti/kick_test/late/data/raw/late_95-104_0.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_95-104_0.json	b537398162abd4a5113bcc460d58081d5436f226538447d6ded7206151908f4a
+~/repo/experts/rigetti/kick_test/late/data/raw/late_95-104_1.json	10.5281/zenodo.25304587	daily_braket_index.tar.gz	experts/rigetti/kick_test/late/data/raw/late_95-104_1.json	c29d584feb42f69701c358ec925fdcb16587af26112b88914c634988ce2002f7
+~/repo/freezer/rounds/20261207T074818Z/result.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T074818Z/result.json	e22203385a5ad338aecfacd8592ff9d336b90dd9b2e244ae3b76e0f6a9064d50
+~/repo/freezer/rounds/20261207T074818Z/round.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T074818Z/round.json	a7ccc3d5cd49b988fa08b643da6d3be5b9bb3c78dbaeb46319643e6517dab1c4
+~/repo/freezer/rounds/20261207T132113Z/result.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T132113Z/result.json	1483a0a4859f7c9968745ff4d91a870596fdcd9ea314571b8cbd5541aeec65f6
+~/repo/freezer/rounds/20261207T132113Z/round.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T132113Z/round.json	830ebb5d435b024bd717f2e1e1819a554a8a2e498c468564c79564ad6645c83f
+~/repo/freezer/rounds/20261207T165152Z/result.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T165152Z/result.json	7c1c41111337711f1b5048e850fc77c4c04b0089de021f795f8dc7e7966d9450
+~/repo/freezer/rounds/20261207T165152Z/round.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T165152Z/round.json	00702bdab3a73c816e895f5a4d431a974200ba9469c4f91f0facee7c5c74d427
+~/repo/freezer/rounds/20261207T204754Z/result.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T204754Z/result.json	a3a965fa3c4d83c2b51a8162f839637fa1520f5c58ca0d3a2327dafbc5c02cac
+~/repo/freezer/rounds/20261207T204754Z/round.json	10.5281/zenodo.25304674	raw_runs_more.tar.gz	freezer/rounds/20261207T204754Z/round.json	b91b9b5f68d0ab367eb82947ee2dabbc4f849cd1f44f3ebb989e91d160aa7ce2

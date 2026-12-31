@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import collections, functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 import numpy as np
@@ -12,10 +12,10 @@ def LI(): return lib('grs1915_line.py')
 ledger = lib('nodrop.py')['ledger']
 STANDS, DEEP, LEAST, LIGHT = .6, 5.5, 60, 2600.; GAIN = (50163, 50188, 51259, 51677)
 def quiet(F):
-    None
+    ""
     n = len(F); m = np.nanmedian(wins(np.pad(np.log(np.maximum(F, 1e-9)), 1, constant_values=np.nan), 3), 1); q = wins(np.pad(m, 5, constant_values=np.nan), 10); k = (np.nanmax(q, 1)[:n] - np.nanmin(q, 1)[:n]) < .45; e = np.flatnonzero(np.diff(np.r_[0, k.astype(int), 0])); return [(int(a), int(b - 1), float(np.exp(m[a:b].min()))) for a, b in zip(e[::2], e[1::2]) if b - 1 - a >= 50]
 def one(q, a, j, least, A):
-    None
+    ""
     at, n = q['at'], q['b'] - q['a']; F = A['F'][at:at + n].astype(float); e = j + int(np.argmax(F[j:j + 25])) if j + 25 < n else j; nu, sc = A['nu'][at + a:at + e].astype(float), A['sc'][at + a:at + e]; m = np.convolve(np.pad(nu, 7, mode='edge'), np.ones(15) / 15, 'valid'); low_at = int(m.argmin())
     lo, hi = max(a + low_at + 20, e - 250), min(e + 30, n - 1); z = [F[i] / np.median(F[i - 10:i - 2]) if i >= 10 else 0 for i in range(lo, hi)] if hi > lo + 5 else [0]; i = int(np.argmax(z)); jump = float(z[i]); s = lo + i if jump >= 1.5 else e
     after = F[e + 1:e + 61]; start, end = a >= 8, j + 20 < n and (after > 500).sum() >= 30; sure = float(np.mean(sc > np.log(3))); pitch = float(m.min()); length = s - a
@@ -24,7 +24,7 @@ def one(q, a, j, least, A):
     return dict(t0=q['a'] + a, t1=q['a'] + (s if end else e), start=start, end=end, beat=beat, deep=deep, pitch=pitch, length=length, fired=bool(end and beat and length >= 100), bright=least > LIGHT, row=dict(sure=sure, low_pitch=pitch, low_at=low_at, end_pitch=float(np.median(nu[-25:-5])), jump=jump, sec=e - a, a=q['a'] + a, b=q['a'] + e, spike_s=q['a'] + s, least=least), track=(at + a, at + e))
 @functools.lru_cache(None)
 def every():
-    None
+    ""
     P, A, _ = LI()['whole'](); W = {}; new = 0; out = []
     for q in LI()['runs'](): W.setdefault(q['obs'], []).append(q)
     for q in LI()['runs']():
@@ -37,7 +37,7 @@ def why(s): return ('bright, ' if s['bright'] else '') + ('silent' if not s['bea
 def named(E): return [('%s@%d%s' % (q['obs'], s['t0'], 'b' if s['bright'] else ''), q, s) for q in E for s in q['stretch']]
 reads = lambda s: '%d s%s, beat share %.2f, tracked %.1f a second' % (s['length'], '' if s['end'] and s['start'] else ' or more', s['row']['sure'], s['pitch'])
 def rows(sets='file', say=print):
-    None
+    ""
     let = {'file': [], 'all': ['short', 'silent', 'bright']}.get(sets, sets.split('+')); O, used, apart, N = [], [], {}, named(every())
     for i, q, s in N:
         out = 'an end not seen' if not (s['end'] and s['start']) else "on the tracker's lowest rung" if s['pitch'] <= 1.55 else next((k for k, m in (('bright', s['bright']), ('silent', not s['beat']), ('short', s['length'] < LEAST)) if m and k not in let), None)

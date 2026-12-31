@@ -65,7 +65,7 @@ def service():
     return QiskitRuntimeService(channel='ibm_quantum_platform', token=tok, instance=crn)
 
 def curves(meta, bits_of, sets):
-    None
+    ""
     raw = {}
     for i, m in enumerate(meta):
         S = sets[m['set']]; b = bits_of(i)
@@ -88,7 +88,7 @@ def curves(meta, bits_of, sets):
     return out
 
 def times(cv, free):
-    None
+    ""
     T = {}
     for q, R in cv.items():
         for rung, cps in R.items():
@@ -147,7 +147,7 @@ def readings(cv, stated, label):
     return res
 
 def synth(world, seed=5, nq=90):
-    None
+    ""
     rng = np.random.default_rng(seed); qs = list(range(nq)); T1 = {q: float(rng.uniform(120, 320)) for q in qs}
     stated = {'T1': dict(T1), 'T2': {}}; tp0 = {q: float(rng.uniform(150, 600)) for q in qs}
     meta, bits = [], []

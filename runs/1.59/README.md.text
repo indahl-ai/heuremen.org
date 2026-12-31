@@ -23,7 +23,17 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.59 SOME_EMPTY_FOLDER
-Run from the posted files alone, the scripts stop. They read the raw files of our October runs, about 100 MB a run, which are too large to post here.
+get.py prints the command to start with, and names any Python package you are missing.
+We ran recount.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_aachen: 18 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_fez: 24 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 36 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 52 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.59 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

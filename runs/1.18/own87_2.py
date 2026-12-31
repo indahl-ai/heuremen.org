@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,json,os,glob,collections,math,numpy as np
 sys.path.insert(0,'~/work/check_c/last_ride/logic/sweep'); import hs
 A='~/repo/arxiv_one_readout/'; W=lambda x:(x+np.pi)%(2*np.pi)-np.pi; bits=lambda a,n:np.unpackbits(a,axis=1)[:,::-1][:,:n]

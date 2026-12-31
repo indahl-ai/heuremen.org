@@ -3,7 +3,7 @@ Run files for finding 1.32: An entangled pair adds its qubits' shifts
 Finding 1.32: each qubit measured alone, then the pairs predicted. After eight pulses the typical miss was 2.9 degrees on fez, 3.0 on kingston and 5.4 on marrakesh. If the pulse did nothing, the misses would be 34.8, 82.6 and 59.5.
 
 Raw data
-rerun.py reads data/control_run/iqjob_ibm_CHIP.json and iqraw_ibm_CHIP.npz, and the pair runs in data/headline_run/ and data/entangle_run/. The iqjob files are posted at /experiments/2026-10-21-iq-run/. The iqraw shot files and the pair-run raw files under these names are not posted yet.
+rerun.py reads data/control_run/iqjob_ibm_CHIP.json and iqraw_ibm_CHIP.npz, and the pair runs in data/headline_run/ and data/entangle_run/. The iqjob files are posted at /experiments/2026-10-21-iq-run/. The iqraw shot files and the pair runs are in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under arxiv_one_readout/, in control_run, headline_run and entangle_run. Copy those three folders into a folder named data beside rerun.py. We did that on 30 December 2026, and rerun.py printed out.text line for line.
 
 Calculated
 - CALLS_1.md.text: the calls, written and hashed before the pairs were scored

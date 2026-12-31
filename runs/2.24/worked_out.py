@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import re,os,collections,math,json
 P=os.path.expanduser('~/repo/papers/findings/'); K=os.path.expanduser('~/repo/the_show/runs/2026-10-31-keystone/')
 R=[l for l in open(P+'rerun2/2.24.txt') if '<-q' in l and ' | dip ' in l]; C=collections.Counter(l.rsplit('|',1)[1].strip() for l in R); H={k.split('; ')[1]:v for k,v in C.items() if k.startswith('HOLDS IT')}

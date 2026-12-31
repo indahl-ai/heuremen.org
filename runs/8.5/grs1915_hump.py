@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import collections, functools, os, sys, warnings; warnings.filterwarnings('ignore')
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ.setdefault(_k, '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -18,13 +18,13 @@ def powers(x): y = np.vstack([x, x.sum(0)]); n = y.sum(1); t = np.fft.rfft(y, ax
 LONG = 32; FL0 = np.arange(1, 8 * LONG + 1) / LONG; EDGE = np.exp(np.arange(np.log(.08), np.log(8.2), .05)); IN = np.searchsorted(EDGE, FL0, 'right') - 1; OK_ = (IN >= 0) & (IN < len(EDGE) - 1); HAS = np.unique(IN[OK_]); NL = np.bincount(IN[OK_])[HAS]; FL = np.bincount(IN[OK_], FL0[OK_])[HAS] / NL
 def longpower(x): return np.bincount(IN[OK_], (2 * np.abs(np.fft.rfft(x)[1:8 * LONG + 1]) ** 2 / x.sum())[OK_])[HAS] / NL
 def mend(x, ok):
-    None
+    ""
     if ok.all(): return x
     s = ok.reshape(-1, FS); m = s.sum(1)
     if ok.mean() < .9 or (m < FS / 4).any(): return None
     y = x.reshape(len(x), -1, FS).copy(); f = (y * s).sum(2) / m; y[:, ~s] = np.broadcast_to(f[:, :, None], y.shape)[:, ~s]; return y.reshape(x.shape)
 def cut(a):
-    None
+    ""
     fold, obs, runs, rows = a; f = W + fold + 'cache/' + obs + '.npz'
     if not os.path.exists(f): return obs, None, None, {}
     z = np.load(f); X, ok = z['fast'], z['ok']; O, Z = [], []; whole = X.sum(0)[None]; bad = np.r_[0, np.cumsum(~ok)]; N = len(ok); st = lambda i, j: np.clip((np.arange(i, j) - 2) * FS + FS // 2, 0, N - 4 * FS); R = {t: float(np.mean(bad[(q := st(i, j)) + 4 * FS] == bad[q])) for t, i, j in rows if j > i and N >= 4 * FS}
@@ -59,34 +59,34 @@ USE = (FR >= 1) & (FR <= 20); FU = FR[USE]; NU = NB[USE]; FALL = np.linalg.qr(np
 lor = lambda f, f0, q: 2 * q / np.pi / f0 / (1 + (2 * q * (f - f0) / f0) ** 2)
 @functools.lru_cache(None)
 def back():
-    None
+    ""
     O, X, at = SP()['read'](); e = np.searchsorted(SP()['GAIN'], X[:, 0]); return {int(k): np.median(X[e == k][:, 12:15], 0) for k in set(e)}
 STEP = .04; PITCH = np.exp(np.arange(np.log(2), np.log(13.05), STEP)); SHARP = (1.5, 3., 6., 12.); HG = np.array([lor(FU, f, q) for q in SHARP for f in PITCH]); BLOCK = 8
 squares = lambda F: ((F[:, :, None] * F[:, None, :]).reshape(len(FU), -1), (HG.T[:, :, None] * F[:, None, :]).reshape(len(FU), -1)); FF, HF = squares(FALL)
 LOW = .3
 def level(P, w0, FALL=FALL, FF=FF, LOW=LOW):
-    None
+    ""
     M = np.repeat(((P * w0).sum(1) / w0.sum(1))[:, None], P.shape[1], 1)
     for _ in range(6): w = w0 / M ** 2; c = np.linalg.solve((w @ FF).reshape(-1, *[FALL.shape[1]] * 2), ((w * P) @ FALL)[..., None])[..., 0]; M = np.maximum(c @ FALL.T, LOW)
     return M
 def tabled(P, n, FALL=FALL, FF=FF, HF=HF, LOW=LOW):
-    None
+    ""
     A, E, L = [], [], []
     for i in range(0, len(P), 3000): p, w0 = P[i:i + 3000], n[i:i + 3000, None] * NU; M = level(p, w0, FALL, FF, LOW); w = w0 / M ** 2; hF = (w @ HF).reshape(len(p), len(HG), -1); s = np.linalg.solve((w @ FF).reshape(-1, *[FALL.shape[1]] * 2), np.concatenate([((w * p) @ FALL)[..., None], hF.transpose(0, 2, 1)], 2)); zz = w @ (HG.T ** 2) - np.einsum('bhk,bkh->bh', hF, s[:, :, 1:]); A.append(((w * p) @ HG.T - np.einsum('bhk,bk->bh', hF, s[:, :, 0])) / zz); E.append(zz ** -.5); L.append(M)
     f = lambda v: np.concatenate(v).reshape(len(P), len(SHARP), -1); return f(A), f(E), np.concatenate(L)
 @functools.lru_cache(None)
 def sights():
-    None
+    ""
     Q = SI()['EV']()['every'](); V_ = collections.defaultdict(list); [V_[q['obs']].append((q['a'], q['b'], i)) for i, q in enumerate(Q)]; one = {}
     for v in V_.values():
         v.sort()
         for k, (a, b, i) in enumerate(v): one[i] = one[v[k - 1][2]] if k and a - v[k - 1][1] <= 60 else i
     end = {}; [end.__setitem__(one[i], max(end.get(one[i], 0), Q[i]['b'])) for i in one]; return dict(V_), one, end
 def spots(t):
-    None
+    ""
     Q = SI()['EV']()['every'](); a, b = inside(t); b = max(b, a + 1); o = [np.arange(Q[i]['at'] + max(a, x) - x, Q[i]['at'] + min(b, y) - x) for x, y, i in sights()[0][t['obs']] if min(b, y) > max(a, x)]; return np.concatenate(o) if o else np.array([Q[t['run']]['at'] + min(max(a, Q[t['run']]['a']), Q[t['run']]['b'] - 1) - Q[t['run']]['a']])
 def lightledger(kinds, say=print):
-    None
+    ""
     T = SI()['table'](); _, _, run, sec, _ = pieces(); have = set(zip(run.tolist(), sec.tolist())); hold = read = 0
     for t in T:
         if t['kind'] not in kinds: continue
@@ -94,7 +94,7 @@ def lightledger(kinds, say=print):
     say('LEDGER of their light: %d whole pieces of 8 s in their views, %d read, %d apart (a gap inside the 8 s, or a color with no light)' % (hold, read, hold - read)); assert read >= .98 * hold, 'light of these stretches is being passed over'; return hold, read
 @functools.lru_cache(None)
 def blocks(kinds=('silent',), size=BLOCK):
-    None
+    ""
     S = SI(); T = S['table'](); Q = S['EV']()['every'](); A = S['LI']()['whole']()[1]; _, _, run, sec, cnt = pieces(); V_, one, _ = sights(); obs = {o: k for k, o in enumerate(V_)}; code = np.array([obs[q['obs']] for q in Q])[run]; o = np.lexsort((sec, code)); lo, hi = np.searchsorted(code[o], np.arange(len(obs))), np.searchsorted(code[o], np.arange(len(obs)), 'right'); place = np.array([q['at'] - q['a'] for q in Q])[run] + sec; M = SP()['maps'](); bk = back(); rel = collections.defaultdict(list); K3 = kindof()[0]; B = collections.defaultdict(list); [B[one[t['run']]].append((i, t)) for i, t in enumerate(T)]; O, none = [], {}
     for p in S['pairs_'](): rel[p['day']].append(p['rel'])
     rel = {d: float(np.median(v)) for d, v in rel.items()}
@@ -112,14 +112,14 @@ def blocks(kinds=('silent',), size=BLOCK):
 def unit(b, j=3): g, n = (b['gross'].sum(), b['net'].sum()) if j == 3 else (b['gross'][j], b['net'][j]); return 1e4 * g / max(n, .05) ** 2 / b['on']
 def powered(B, j=3): P = pieces()[0]; return np.array([np.asarray(P[np.sort(b['k']), j][:, USE], np.float64).mean(0) for b in B])
 def tables(B, j=3):
-    None
+    ""
     A, E, M = tabled(powered(B, j), np.array([b['n'] for b in B], float)); u = np.array([unit(b, j) for b in B])[:, None, None]; return A * u, E * u, M
 def gains(a, e): return np.where(a > 0, (a / e) ** 2, 0)
 def at(G, lf):
-    None
+    ""
     x = np.clip((lf - np.log(PITCH[0])) / STEP, 0, len(PITCH) - 1.001); i = x.astype(int); f = x - i; r = np.arange(len(G)); return G[r, i] * (1 - f) + G[r, i + 1] * f
 def inday(G, X, d, PP):
-    None
+    ""
     U, at_ = np.unique(d, return_inverse=True); o = np.argsort(at_, kind='stable'); st = np.searchsorted(at_[o], np.arange(len(U))); X = X - (np.array([np.bincount(at_, x) for x in X.T]) / np.bincount(at_)).T[at_]; G, X = np.asarray(G, np.float32)[o], X[o]; c = np.arange(len(PITCH)); O = np.empty((len(PP), len(U))); r = np.arange(len(G))[:, None]
     for i, p in enumerate(PP): z = np.clip(c[None] + (X @ np.atleast_1d(p) / STEP)[:, None], 0, len(PITCH) - 1.001); k = z.astype(np.int32); f = (z - k).astype(np.float32); Y = G[r, k] * (1 - f) + G[r, k + 1] * f; O[i] = np.add.reduceat(Y, st, axis=0).max(1)
     return O, U
@@ -128,61 +128,61 @@ logs = lambda B: dict(soft=np.log(np.clip([b['E'][0] for b in B], .1, None)), mi
 CALL = (('soft', 'soft light'), ('middle', 'middle light'), ('hardlight', 'hard light'), ('light', 'all light'), ('hard', 'hard share'), ('into', 'seconds into the silence'))
 def moods(U): return SI()['RE']()['seasons'](np.asarray(U, float))
 def again(U, g, n=1000):
-    None
+    ""
     m = moods(U); K = m.max() + 1; return np.array([np.bincount(g.integers(0, K, K), minlength=K)[m] for _ in range(n)])
 def best(G, x, d, g=None, PP=INP):
-    None
+    ""
     O, U = inday(G, x[:, None], d, PP[:, None]); t = O.sum(1); i = int(t.argmax()); z = int(np.argmin(abs(PP))); r = [float(PP[i]), float(t[i] - t[z]), int((O[i] > O[z] + .5).sum()), float(np.maximum(O[i] - O[z], 0).sum()), int((O[i] < O[z] - .5).sum()), float(np.maximum(O[z] - O[i], 0).sum()), len(U), float(t[z])]
     if g is not None: r += list(np.quantile(PP[(again(U, g) @ O.T).argmax(1)], [.025, .975]))
     return r
 def lined(G, S, p, d, k=None):
-    None
+    ""
     U, i = np.unique(d, return_inverse=True); T = np.zeros((len(U), len(LP)))
     for c, l in enumerate(LP): np.add.at(T[:, c], i, at(G, np.clip(l + p * (S - TEN), LP[0], LP[-1])))
     return U, T
 def signed(a, e, lf):
-    None
+    ""
     lf = np.clip(lf, LP[0], LP[-1]); return at(a, lf), at(e, lf)
 root = lambda x: float(np.sign(x) * np.sqrt(abs(x)))
 def mean(A, E, d, g=None):
-    None
+    ""
     U, i = np.unique(d, return_inverse=True); w = 1 / E ** 2; n, m = np.bincount(i, A * w), np.bincount(i, w); v = n / m; g = g or np.random.default_rng(5); q = [root(np.median(v[k])) for k in g.integers(0, len(U), (1000, len(U)))]; return root(np.median(v)), *np.quantile(q, [.025, .975]), len(A), len(U), root(n.sum() / m.sum())
 SLOW = np.exp(np.arange(np.log(.25), np.log(6.05), .05)); SQ = (3., 6., 12.); EDGE16 = .16; TOPSLOW, SWING, SURE, HARDEST = 2.6, 5., 50., .25
 def near(P, n):
-    None
+    ""
     G, A = np.zeros((len(P), len(SLOW), len(SQ))), np.zeros((len(P), len(SLOW), len(SQ)))
     for i, f in enumerate(SLOW):
         k = (FL >= f / 3) & (FL <= f * 3); x = f / FL[k]; B = np.linalg.qr(np.column_stack([np.ones(len(x)), x, x ** 2]))[0]; Z = np.array([lor(FL[k], f, q) for q in SQ]); y = P[:, k]; l = np.pad(np.log(np.maximum(y, 1e-3)), ((0, 0), (2, 2)), 'edge'); w = n[:, None] * NL[k] / np.exp(2 * sum(l[:, j:j + len(x)] for j in range(5)) / 5)
         s = np.linalg.solve((w @ (B[:, :, None] * B[:, None, :]).reshape(len(x), -1)).reshape(-1, 3, 3), np.concatenate([((w * y) @ B)[..., None], (w @ (Z.T[:, :, None] * B[:, None, :]).reshape(len(x), -1)).reshape(len(P), len(SQ), 3).transpose(0, 2, 1)], 2)); hF = (w @ (Z.T[:, :, None] * B[:, None, :]).reshape(len(x), -1)).reshape(len(P), len(SQ), 3); zz = w @ (Z.T ** 2) - np.einsum('bhk,bkh->bh', hF, s[:, :, 1:]); a = ((w * y) @ Z.T - np.einsum('bhk,bk->bh', hF, s[:, :, 0])) / zz; A[:, i] = a; G[:, i] = np.where(a > 0, a * a * zz, 0)
     return G, A
 def lit(t):
-    None
+    ""
     A = SI()['LI']()['whole']()[1]; u = spots(t); c = np.array([np.nanmean(A[x][u]) for x in ('b0', 'b1', 'b2')]); on = float(np.nanmean(A['on'][u])); m = SP()['maps']()[t['ep']]; return m[:, 0] + m[:, 1:] @ c, 1e4 * c.sum() / max((c - back()[t['ep']]).sum(), .05) ** 2 / on
 def topped(P, n, u):
-    None
+    ""
     G, A = near(P, n); k = G.reshape(len(P), -1).argmax(1); i, j = np.unravel_index(k, G.shape[1:]); r = np.arange(len(P)); a = A[r, i, j] * u; return np.column_stack([SLOW[i], np.sign(a) * np.sqrt(abs(a)), G[r, i, j]])
 @functools.lru_cache(None)
 def longs():
-    None
+    ""
     z = np.load(PD + 'slow.npz'); R, at_, n = np.unique(z['row'], return_index=True, return_counts=True); return R, np.add.reduceat(z['power'].astype(float), at_, axis=0) / n[:, None], n.astype(float)
 @functools.lru_cache(None)
 def slowest():
-    None
+    ""
     T = SI()['table'](); O = np.full((len(T), 8), np.nan); l = [lit(t) for t in T]; O[:, 4:7], O[:, 7] = np.array([x[0] for x in l]), [x[1] for x in l]; O[:, 3] = 0; R, P, n = longs(); O[R, :3] = topped(P, n, O[R, 7]); O[R, 3] = LONG * n; return O
 isslow = lambda f, s, g, h=1.: (f < TOPSLOW) & (s >= SWING) & (g >= SURE) & (h >= HARDEST)
 READ = .75
 def could(): return np.load(PD + 'slow.npz')['could']
 @functools.lru_cache(None)
 def kindof():
-    None
+    ""
     S = slowest(); h = S[:, 6] / S[:, 4:7].sum(1); return np.where(could() < READ, 'unread', np.where(isslow(S[:, 0], S[:, 1], S[:, 2], h), 'slow', np.where(h >= EDGE16, 'hard', 'soft'))), h
 def multi(): import multiprocessing as m; return m.current_process().name != 'MainProcess'
 def load(kinds, k3=('hard', 'soft'), j=3):
-    None
+    ""
     B, none = blocks(kinds); I = [i for i, b in enumerate(B) if b['k3'] in k3]; C = [B[i] for i in I]; a, e, M = tables(C, j); apart, odd = {}, {}; [(odd if b['k3'] == 'unread' else apart).setdefault(b['id'], 'a slow beat: read by mode slow' if b['k3'] != 'unread' else 'listed by mode three') for b in B if b['k3'] not in k3]; lightledger(kinds) if kinds == ('silent',) and not multi() else None; return C, a, e, gains(a, e), logs(C), M, (sorted({b['id'] for b in B} | set(none)), sorted({b['id'] for b in C}), {w: v for w, v in {'a slow beat, read by its own reader in mode slow': apart, 'never read by the first tracker (holes in the light), listed one by one in mode three': odd, 'no whole 8 s with light in it': dict(none)}.items() if v})
 OWN, SLOWDAY = .69, 3.5
 def turned(a):
-    None
+    ""
     G, x, d, seeds = a; o = []
     for s in seeds:
         g = np.random.default_rng(s); y = x.copy()
@@ -190,16 +190,16 @@ def turned(a):
         o.append(best(G, y, d, PP=ROUGH)[1])
     return o
 def same(T, U, T2, U2):
-    None
+    ""
     K = np.arange(-24, 13); D = sorted(set(U) & set(U2)); O = np.zeros((len(K), len(D)))
     for j, D_ in enumerate(D): r, c = T[list(U).index(D_)], int(T2[list(U2).index(D_)].argmax()); O[:, j] = r[np.clip(c + K, 0, len(LP) - 1)]
     return np.exp(K * STEP), O, np.array(D)
 def dealt(T, U, T2, U2, g, n=2000):
-    None
+    ""
     K = np.arange(-24, 13); D = np.array(sorted(set(U) & set(U2))); R = np.array([T[list(U).index(x)] for x in D]); c = np.array([int(T2[list(U2).index(x)].argmax()) for x in D]); r = np.arange(len(D))[:, None]; f = lambda c: R[r, np.clip(c[:, None] + K[None], 0, len(LP) - 1)].sum(0).max(); se = SI()['RE']()['seasons'](D); M = [np.flatnonzero(se == k) for k in range(se.max() + 1)]
     a = np.array([f(g.permutation(c)) for _ in range(n)]); b = np.array([f(np.roll(c[np.concatenate([M[k] for k in g.permutation(len(M))])], g.integers(len(c)))) for _ in range(n)]); return f(c), a, b, len(M)
 def within(x, Z, n, cut, d):
-    None
+    ""
     from scipy.optimize import minimize
     from scipy.special import log_ndtr
     S = SI(); NODE, WEIGHT = S['NODE'], S['WEIGHT']; Z = np.asarray(Z, float).reshape(len(x), -1); i = np.argsort(d, kind='stable'); x, Z, y, cut = x[i], Z[i], np.log(np.asarray(n, float)[i]), cut[i]; U, st, k = np.unique(d[i], return_index=True, return_inverse=True); m = np.bincount(k); mid = lambda v: (np.bincount(k, v) / m)[k]; xb = mid(x); X = np.column_stack([xb - xb.mean()] + [z - mid(z) for z in Z.T]); lo = np.log(S['FEWEST']); q = X.shape[1]
@@ -213,7 +213,7 @@ def within(x, Z, n, cut, d):
         if out is None or F < out[0]: out = (F, p)
     return -2 * out[0], out[1][2:1 + q], (out[1][0], out[1][1], *np.exp(out[1][-2:]))
 def lengths(a):
-    None
+    ""
     law, seed, x, ramp, d, left, W, p = a; g = np.random.default_rng(seed); U, i = np.unique(d, return_inverse=True); xb = (np.bincount(i, x) / np.bincount(i))[i]; Z = {'slope': x, 'ramp': ramp, 'none': 0 * x}[law]; mu = p[0] + p[1] * (xb - xb.mean()) + g.normal(0, p[2], len(U))[i] + W * (Z - (np.bincount(i, Z) / np.bincount(i))[i]); y = np.full(len(x), -1.); lo = np.log(SI()['FEWEST'])
     for _ in range(200): k = y < lo; y[k] = mu[k] + g.normal(0, p[3], k.sum())
     y = np.maximum(y, lo + .01); c = y > np.log(left - 9); n = np.minimum(np.exp(y), left - 9); s, r = within(x, x, n, c, d), within(x, ramp, n, c, d); return law, r[0] - s[0], s[1][0], r[1][0]
@@ -290,12 +290,12 @@ if mode == 'pitch':
         print('    %d: %5.2f a second at soft light 10, gain %5.0f, %3d blocks; standing beat %s; release beat %s' % (u, PITCH[j], T1[i][j], (d[k] == u).sum(), '%.2f' % np.exp(own[u]) if u in own else 'none that day', '%.2f' % rl[u] if np.isfinite(rl[u]) else 'none'))
     print('    %d more days with gains of %s' % (len(rest), ' '.join('%.0f' % v for v in rest))); print('\nthings looked at: %d' % looked)
 def called(B, L, B2, L2, G2):
-    None
+    ""
     k = np.exp(L2['soft']) >= 6; U2, T2 = lined(G2[k][:, W6], L2['soft'][k], P0, L2['day'][k]); n = {u: (L2['day'][k] == u).sum() for u in U2}; c = {u: LP[T2[i].argmax()] for i, u in enumerate(U2) if n[u] >= 5}; all_ = LP[T2.sum(0).argmax()]; f = lambda L: np.array([c.get(x, all_) for x in L['day']]) + P0 * (L['soft'] - TEN); return f(L), f(L2), float(np.exp(all_)), len(c)
 say = lambda r: '%+.2f [%+.2f, %+.2f], %4d blocks, %3d days (pooled %+.2f)' % r
 SHARE = (0, .06, .08, .09, .10, .11, .12, .13, .14, .15, .16, .17, .18, .19, .20, .22, .24, .27, .31, .36, .6)
 def two():
-    None
+    ""
     B, a, e, G, L, M, led = load(('silent',)); B2, a2, e2, G2, L2, M2, _ = load(('deep', 'quiet'), ('soft', 'hard', 'slow', 'unread')); lf, lf2, all_, own = called(B, L, B2, L2, G2); return B, a, e, G, L, M, led, lf, B2, a2, e2, G2, L2, M2, lf2, all_, own
 if mode == 'strength':
     g = np.random.default_rng(2); B, a, e, G, L, M, led, lf, B2, a2, e2, G2, L2, M2, lf2, all_, own = two(); A, E = signed(a[:, W6], e[:, W6], lf); A2, E2 = signed(a2[:, W6], e2[:, W6], lf2); d, d2 = L['day'], L2['day']; hd, hd2 = np.array([b['hard'] for b in B]), np.array([b['hard'] for b in B2]); af = np.array([b['after'] for b in B]); so, so2 = np.exp(L['soft']), np.exp(L2['soft']); looked = 0
@@ -334,12 +334,12 @@ if mode == 'slow':
     print('\nAS STRONG, BUT IN SOFTER LIGHT (under %d of 100 hard), one by one: slow waves of short bright stretches, and slow companions under a faint fast beat' % (100 * HARDEST)); [print('   %d %-20s %5d s, %-8s hard share %2.0f | %.2f a second, %.1f in 100, gain %.0f' % (d[i], T[i]['obs'], n[i], T[i]['kind'], 100 * h[i], *L[i, :3])) for i in np.flatnonzero(ODD)]
     print('\nthings looked at: %d' % looked)
 def ties(B, lf, half=1 / 6., col=2):
-    None
+    ""
     C = pieces()[1]; O = np.zeros((len(B), 2), complex)
     for i, b in enumerate(B): z = np.asarray(C[np.sort(b['k'])][:, col:col + 2], np.float64).sum(0); z = (z[0] + 1j * z[1]) * NB; f = np.exp(lf[i]); r = FR / f; m, s = abs(r - 1) <= half, ((r >= .55) & (r <= .8)) | ((r >= 1.25) & (r <= 1.8)); O[i] = z[m].sum(), z[s].sum() * NB[m].sum() / max(NB[s].sum(), 1)
     return O
 def lag(z, d, f, g):
-    None
+    ""
     U, i = np.unique(d, return_inverse=True); v = np.bincount(i, z.real, len(U)) + 1j * np.bincount(i, z.imag, len(U)); p = lambda x: -100 * np.angle(x) / 2 / np.pi; m = float(np.exp(np.average(np.log(f)))); q = [p(v[k].sum()) for k in g.integers(0, len(U), (1000, len(U)))]; return p(v.sum()), *np.quantile(q, [.025, .975]), 10 * p(v.sum()) / m, m, len(z), len(U)
 if mode == 'tie':
     g = np.random.default_rng(3); B, a, e, G, L, M, led, lf, B2, a2, e2, G2, L2, M2, lf2, all_, own = two(); hd, hd2 = np.array([b['hard'] for b in B]), np.array([b['hard'] for b in B2]); looked = 0; f, f2 = np.exp(lf), np.exp(lf2); ledger('silent stretches of the record', *led, show=False); SLOWS = [b for b in blocks(('silent',))[0] if b['k3'] == 'slow']; SL = slowest(); lf3 = np.log(SL[[b['row'] for b in SLOWS], 0]); d3 = np.array([b['day'] for b in SLOWS])
@@ -353,7 +353,7 @@ if mode == 'tie':
         for lo, hi in ((.35, .7), (.7, 1), (1, 1.5), (1.5, 2.6)): looked += 1; print('    %.2f to %.2f a second: SLOW silences %s' % (lo, hi, one(Z3, (np.exp(lf3) >= lo) & (np.exp(lf3) < hi), d3, np.exp(lf3))))
     print('\nthings looked at: %d' % looked)
 def topline(P, n, s, draws, g):
-    None
+    ""
     A, E, M = tabled(P, n); sh = n[:, None] * NU; c = np.clip((LP[None] + P0 * (s - np.average(s, weights=n))[:, None] - LP[0]) / STEP, 0, len(LP) - 1.001); i = c.astype(int); f = c - i; r = np.arange(len(n))[:, None]; tot = lambda G: (G[..., r, i] * (1 - f) + G[..., r, i + 1] * f).sum(-2)
     T = tot(gains(A, E).transpose(1, 0, 2)); q, j = np.unravel_index(T.argmax(), T.shape); p = np.clip(LP[j] + P0 * (s - np.average(s, weights=n)), LP[0], LP[-1]); X = (M[None] * g.gamma(sh, size=(draws,) + M.shape) / sh).reshape(-1, len(FU)); a, e, _ = tabled(X, np.tile(n, draws)); W_ = gains(a, e).reshape(draws, len(n), len(SHARP), -1).transpose(0, 2, 1, 3); return T[q, j], int(q), int(j), at(A[:, q], p), at(E[:, q], p), float(np.mean(tot(W_).reshape(draws, -1).max(1) >= T[q, j]))
 def lines(a): return [topline(P, n, s, 100, np.random.default_rng(seed)) for P, n, s, seed in a]
@@ -377,7 +377,7 @@ MORE = np.linalg.qr(np.column_stack([np.ones(len(FU)), FU ** -.5, 1 / FU, FU ** 
 MORES = lambda more: (MORE, *squares(MORE), 1.2) if more else ()
 def perday(G, d): U, i = np.unique(d, return_inverse=True); T = np.zeros((len(U),) + G.shape[1:]); np.add.at(T, i, G); return T
 def halves(a, e, d, pick=None, read=None):
-    None
+    ""
     O = []
     for u in np.unique(d):
         j = np.flatnonzero(d == u); W_ = [(j[s::2], j[1 - s::2]) for s in (0, 1)] if pick is None else [(j[pick[j]], j[read[j]])]
@@ -386,15 +386,15 @@ def halves(a, e, d, pick=None, read=None):
             C = gains(a[x], e[x]).sum(0); q, p = np.unravel_index(C.argmax(), C.shape); w = 1 / e[y, q, p] ** 2; O.append((u, q, p, (a[y, q, p] * w).sum() / w.sum(), w.sum() ** -.5, len(j)))
     return np.array(O)
 def voted(O, g):
-    None
+    ""
     U, i = np.unique(O[:, 0], return_inverse=True); v = np.bincount(i, O[:, 3]) / np.bincount(i); z = np.bincount(i, O[:, 3] / O[:, 4]) / np.bincount(i); q = [root(np.median(v[k])) for k in g.integers(0, len(U), (1000, len(U)))]; return '%+.2f in 100 [%+.2f, %+.2f] on the middle one of %d days; over 3 errors on %d of them' % (root(np.median(v)), *np.quantile(q, [.025, .975]), len(U), (z > 3).sum())
 def empty(a):
-    None
+    ""
     seed, M, n, u, d, more, s, tick = a; g = np.random.default_rng(seed); X = M
     if s: U, i = np.unique(d, return_inverse=True); X = M + (s ** 2 / u)[:, None] * lor(FU[None], np.exp(g.uniform(np.log(3), np.log(9), len(U)))[i][:, None], 3.)
     sh = n[:, None] * NU; A, E, _ = tabled(X * g.gamma(sh) / sh, n, *MORES(more)); T = perday(gains(A, E), d); A, E = A * u[:, None, None], E * u[:, None, None]; return T.reshape(len(T), -1).max(1), T.max(2).sum(0), halves(A, E, d), halves(A, E, d, ~tick, tick), halves(A[tick], E[tick], d[tick])
 def agree(p, v, d, g, n=2000):
-    None
+    ""
     f = lambda x: int((abs(np.log(p / x)) < .1).sum()); se = SI()['RE']()['seasons'](d); M = [np.flatnonzero(se == k) for k in range(se.max() + 1)]; r = [f(np.roll(v[np.concatenate([M[k] for k in g.permutation(len(M))])], g.integers(len(v)))) for _ in range(n)]; return f(v), np.median(r), np.mean(np.array(r) >= f(v))
 if mode == 'soft':
     g = np.random.default_rng(8); B, a, e, G, L, M, led, lf, B2, a2, e2, G2, L2, M2, lf2, all_, own = two(); ledger('silent stretches of the record', *led, show=False); hd = np.array([b['hard'] for b in B]); k = np.flatnonzero(hd < EDGE16); K = [B[i] for i in k]; d = L['day'][k]; n = np.array([b['n'] for b in K], float); u = np.array([unit(b) for b in K]); P = powered(K); U = np.unique(d); m = lambda v: np.array([np.median(v[d == x]) for x in U]); tick = np.array([b['after'] for b in K]) == 'tick'; looked = 0; N = 60; OUT = {}
@@ -424,16 +424,16 @@ if mode == 'soft':
     for j in np.argsort(-t)[:40]: z = O[:, 0] == U[j]; print('     %d %4d | %5.2f a second, %.2f wide, %s in 100, gain %4.0f | %4.1f, %2.0f of 100 | %s' % (U[j], (d == U[j]).sum(), PITCH[p[j]], 1 / SHARP[q[j]], '%+.1f' % root(O[z, 3].mean()) if z.any() else ' one block', t[j], so[j], 100 * m(hd[k])[j], '%.2f' % (s_[j] * (so[j] / 10) ** P0) if np.isfinite(s_[j]) else 'no standing beat'))
     print('\nthings looked at: %d' % looked)
 def beating(g, rate, f0, q, s, red, late, n=8, seg=SEG):
-    None
+    ""
     m = n * seg * FS; f = np.fft.rfftfreq(m, 1 / FS); w = lambda S: np.fft.irfft((g.standard_normal(len(f)) + 1j * g.standard_normal(len(f))) * np.sqrt(S), m); norm = lambda x, r: x / x.std() * r / 100 if r else 0 * x; b = norm(w(np.where(f > 0, lor(f, f0, q), 0)), s); slow = norm(w(np.where((f > .02) & (f < 30), 1 / np.maximum(f, .02) ** 1.3, 0)), red); y = b + slow; F = np.fft.rfft(y); soft = np.fft.irfft(F * np.exp(-2j * np.pi * f * late), m); lam = np.clip(1 + np.array([soft, y, y]), .01, None) * np.asarray(rate)[:, None] / FS; X = g.poisson(lam).astype(float); return [X[:, i * seg * FS:(i + 1) * seg * FS] for i in range(n)]
 def planted(a):
-    None
+    ""
     seed, rates, f0, q, s, late = a; g = np.random.default_rng(seed); z = [[powers(x) for x in beating(g, r, f0, q, s, 4., late)] for r in rates]; P = np.array([np.mean([x[0][3] for x in v], 0) for v in z]); u = np.array([1e4 / r.sum() for r in rates])[:, None, None]; A, E, _ = tabled(P[:, USE], np.full(len(z), 8.)); G = gains(A, E)[:, W6]; A, E = A * u, E * u; C = np.array([np.sum([x[2] for x in v], 0) for v in z]) * NB; x = FR / f0; m, k = abs(x - 1) <= 1 / 6., ((x >= .55) & (x <= .8)) | ((x >= 1.25) & (x <= 1.8)); lf = np.full(len(z), np.log(f0)); return at(A[:, W6], lf), at(E[:, W6], lf), PITCH[G.argmax(1)], C[:, m].sum(1) - C[:, k].sum(1) * NB[m].sum() / NB[k].sum()
 def slowplant(a):
-    None
+    ""
     seed, rates, f0, s, red = a; g = np.random.default_rng(seed); P = np.array([np.mean([longpower(x.sum(0)) for x in beating(g, r, f0, 5., s, red, 0., 10, LONG)], 0) for r in rates]); return topped(P, np.full(len(P), 10.), np.array([1e4 / r.sum() for r in rates]))
 def world(a):
-    None
+    ""
     kind, seed, M, n, u, amp, lf, X, d, T2, U2, hard = a; g = np.random.default_rng(seed); U, i = np.unique(d, return_inverse=True); day = g.normal(0, .06 if kind != 'steady' else .2, len(U))[i]; f = lf
     if kind in CALLP: x = X[kind]; m = np.bincount(i, x) / np.bincount(i); f = np.log(7.) + CALLP[kind] * (x - m[i]) + day
     if kind == 'steady': f = np.log(7.) + day

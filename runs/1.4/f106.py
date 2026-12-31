@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,glob,math,collections
 import numpy as np
 H=os.path.expanduser; X=H('~/repo/heuremen.org/experiments/'); A=H('~/repo/arxiv_one_readout/'); HELD={84,86}
@@ -14,7 +14,7 @@ def mean(z,reg,ix,n):
     if a.dtype!=np.int8 and a.shape[1]!=n: a=np.unpackbits(a[:,::-1],axis=1,bitorder='little')[:,:n]
     return 1-2*a.astype(float).mean(0), len(a)
 def turn(z,meta,n,Ns,sel):
-    None
+    ""
     tot=None;
     for N in Ns:
         ph=0; v=0

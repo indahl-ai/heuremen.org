@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, hashlib, json, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -16,7 +16,7 @@ lib('fits_lite.py')['stand_in'](); L = lib('xte_loader.py'); spans = lib('grs191
 def all_of(): return [(f, o) for f in FOLDS if os.path.isdir(W + f + 'obs') for o in sorted(os.listdir(W + f + 'obs'))]
 @functools.lru_cache(None)
 def reader(f):
-    None
+    ""
     N = lib('grs1915_unseen.py', ('xte/unseen/', 'xte/' + f), ("OBS = sorted(os.listdir(U + 'obs')) if os.path.isdir(U + 'obs') else []; DAY0 = {o: zero(o) for o in OBS}", 'OBS = []; DAY0 = {}')); s = text('grs1915_flares.py'); i = s.index('def closing('); exec(s[i:s.index('\ndef ', i + 5)], N); N['light0'], N['spectra0'] = N['G']['light'], N['G']['spectra']; return N
 def load(a):
     f, o = a
@@ -26,7 +26,7 @@ def load(a):
     if r[3]: z = np.load(W + f + 'cache/' + o + '.npz'); g = z['ok'].reshape(-1, FS).all(1); P = np.where(z['pcu'] > 5, z['pcu'], 0).sum(0); x = z['fast'].sum(0).reshape(-1, FS).sum(1); k = g & (P > 100); ratio = float(np.median(x[k] / P[k])) if k.any() else np.nan
     return f, *r, ratio
 def rows(N, o):
-    None
+    ""
     out, bad = [], []
     for r in N['runs'](o)[2]:
         try: q = N['one']((o, *r)); N['closing'](q, N); out.append(q)
@@ -46,7 +46,7 @@ def read(a):
         return out, dict(F=c(F), nu=c(nu), sc=c(sc), b0=c(s[0]), b1=c(s[1]), b2=c(s[2]), on=c(on), s_nu=np.concatenate([np.array(r['_nu'], np.float32) for r in out['rows']] or [np.zeros(0, np.float32)]))
     except Exception as e: return out | dict(why='FAILED %s: %s' % (type(e).__name__, str(e)[:160])), None
 def thin(a):
-    None
+    ""
     f, o, k, seed = a; N = reader(f); N['DAY0'][o] = N['zero'](o); F, s, x, ok, on = N['light0'](o); g = np.random.default_rng(seed); p = np.minimum(k / on, 1); y = g.binomial(np.round(x).astype(int), np.repeat(p, FS)).astype(np.float32); f1 = y.reshape(-1, FS).sum(1) / np.minimum(on, k); F1 = np.where(np.isfinite(F), f1, np.nan); stand(N, o, (F1, s * (F1 / F), y, ok, np.minimum(on, k))); R, bad = rows(N, o); return f, o, k, float(np.median(on[np.isfinite(F)])), [{u: r[u] for u in ('a', 'b', 'cut', 'sure', 'low_pitch', 'open', 'spike_s', 'low_at', 'jump')} for r in R]
 fired = lambda r: r['spike_s'] - r['a'] >= 100 and r['sure'] >= .6 and r['cut'] not in ('end', 'both') and not r['open']
 if mode == 'load':

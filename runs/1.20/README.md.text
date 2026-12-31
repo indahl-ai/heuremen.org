@@ -1,16 +1,17 @@
 Run files for finding 1.20: The shift reaches qubits with no direct connection to the pulsed one
 
-Finding 1.20: in one layout, qubits three to four links away shifted 0.81 degrees a pulse on fez and 1.77 on kingston, on 15 qubits each, and 1.35 on marrakesh, on 14. In three other layouts, qubits four links away shifted 0.13 to 0.27.
+Finding 1.20: in one layout, qubits three to four links away shifted 0.81 degrees a pulse on fez, 1.77 on kingston and 1.30 on marrakesh, on 15 qubits each. In three other layouts, qubits four links away shifted 0.13 to 0.40.
 
-Saved output, held out. The files ending _0 have every qubit in. "Held out" means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
-- dist_1.text: "R1.2 kick size, ball layout, d=3-4": fez +0.8068 on n=15, kingston +1.766 on n=15, marrakesh +1.353 on n=14.
-- reach_1.text: "RR1 kick size at d=4": fez +0.1936, kingston +0.1333, marrakesh +0.2708.
+Saved output. The page uses the files ending _0, which have every qubit in. The files ending _1 are our first counts. Those leave out qubits we were holding for other tests: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- dist_0.text: "R1.2 kick size, ball layout, d=3-4": fez +0.8068, kingston +1.766 and marrakesh +1.298, each on n=15. In dist_1.text marrakesh is +1.353 on n=14.
+- reach_0.text: "RR1 kick size at d=4": fez +0.1936, kingston +0.1333, marrakesh +0.4035. In reach_1.text marrakesh is +0.2708.
 
 Raw data
 - The ball layout: /experiments/2026-10-22-deciding-runs/ (job_distance_ibm_CHIP.json, raw_distance_ibm_CHIP.npz).
-- The other layouts: /experiments/2026-10-22-reach-run/. Its job files are posted, its raw .npz files are not yet.
+- The other layouts: /experiments/2026-10-22-reach-run/ has the job files. The raw files are in https://heuremen.org/runs/raw/reach_run.zip. They are also in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under arxiv_one_readout/reach_run/, with the three props_reach files the script reads.
 
-The recount script that printed these files is not posted yet.
+Run it
+Python 3 with numpy. analyze.py, in the folder of the ball layout, prints dist_0.text among its other runs. analyze_reach.py, in the folder of the other layouts, prints reach_0.text. It calls that same analyze.py, so put the two side by side, with the raw files and the props_reach files. We ran both from those files alone on 30 December 2026. Every number in dist_0.text and reach_0.text came out the same.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

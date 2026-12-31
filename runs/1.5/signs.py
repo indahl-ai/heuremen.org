@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import io,contextlib,sys,itertools
 sys.path.insert(0,'~/work/check_f/logic'); from held import HELD
 with contextlib.redirect_stdout(io.StringIO()): exec(open('~/work/seat/field/patch.py').read().split("def cut(")[0])

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,sys,collections,numpy as np
 F=sorted(glob.glob(os.path.expanduser('~/repo/darkwave_daily/day_*_ibm_marrakesh/kick_table_*.json'))); J=[json.load(open(f))['kicks'] for f in F]; Q=[q for q in J[0]]; g=lambda q,k:np.array([np.nan if (v:=j.get(q,{}).get(k)) is None else v for j in J],float)
 K={q:g(q,'coherence_kept') for q in Q}; I={q:g(q,'coherence_idle') for q in Q}

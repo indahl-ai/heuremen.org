@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os, sys, json, math, datetime
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.expanduser('~/repo/')

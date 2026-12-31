@@ -1,9 +1,11 @@
 Run files for finding 1.24: The shift comes back the next day
 
-Finding 1.24: the turn per pulse measured on 21 October, times eight, landed within two errors on 308 of 351 neighbors on 22 October, with nothing refitted. If the pulse did nothing, 93 would have. With the qubit names shuffled, 84 would have. The same printout gives finding 1.25's counts: run backward from eight pulses to four, 319 landed, against 115 with nothing undone.
+Finding 1.24: the turn per pulse measured on 21 October, times eight, landed within two errors on 308 of 351 neighbors on 22 October, with nothing refitted. If the pulse did nothing, 93 would have. With the qubit names shuffled, 84 would have. The same printout gives the counts of finding 1.25, which runs the turn backward.
 
 Raw data
-turns.py reads data/control_run/job_ibm_CHIP.json and raw_ibm_CHIP.npz, the 21 October run, which are posted at /experiments/2026-10-21-control-run/. It also reads data/flipcheck_run2/flipjob_ibm_CHIP.json and flipraw_ibm_CHIP.npz, the 22 October run. The job files are posted at /experiments/2026-10-22-flip-check-run2/. The raw shot files for 22 October are not posted yet.
+turns.py reads data/control_run/job_ibm_CHIP.json and raw_ibm_CHIP.npz, the 21 October run, which are posted at /experiments/2026-10-21-control-run/. It also reads data/flipcheck_run2/flipjob_ibm_CHIP.json and flipraw_ibm_CHIP.npz, the 22 October run. The job files are posted at /experiments/2026-10-22-flip-check-run2/. The raw shot files for 22 October are in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under arxiv_one_readout/flipcheck_run2/.
+
+The two days are not set up the same way. On 22 October the pulsed qubits get an X gate just before the neighbors are read, with the readout pulses and without them. On 21 October they do not. turns.py corrects the second day for readout mix-ups with that day's own 0 and 1 shots, and leaves the first day as read. lean_seat.py and lean_seat_out.text try the other choices, every qubit in: 295 to 313 of the 351 land. 308 is with the first day as read.
 
 Calculated
 - turns.py: the script
@@ -23,6 +25,7 @@ Added 30 December 2026
 - 1.24_all.text
 - 1.24_held.text
 - a24_out.text
+- archive.text
 - audit.py
 - audit_out.text
 - audit_rms.py
@@ -32,9 +35,12 @@ Added 30 December 2026
 - checks.text
 - commands.text
 - layout.text
+- lean_seat.py
+- lean_seat_out.text
 - numbers.text
 - second_check.text
 - turns_2.py
 - where.text
 turns_2.py is the same program as turns.py with its notes taken out, set up for get.py.
-To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.24 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.24 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.24 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+We ran turns.py all and lean_seat.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.

@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, importlib.util, ast, glob, hashlib, io, os, re, sys, tokenize
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,7 +35,7 @@ COUNTSAID = re.compile(r'(?i)\b\d[\d,]*\s+(of\s+\d[\d,]*\s+)?([\w-]{1,20}\s+){0,
 ROWS = re.compile(r'^\W*ROWS\W*:\W*(?:([\d,]+) on file = ([\d,]+) used \+ ([\d,]+) kept apart|none \(\S.*\))', re.M)
 
 def ledger(name, on_file, used, apart, say=print, show=True):
-    None
+    ""
     on_file, used = list(on_file), list(used); kept = [i for rows in apart.values() for i in rows]
     twice = {i for i in on_file if on_file.count(i) > 1}
     if twice: raise ValueError('%s: the same row is on file twice: %s' % (name, sorted(map(str, twice))[:5]))
@@ -51,7 +51,7 @@ def ledger(name, on_file, used, apart, say=print, show=True):
     return len(on_file), len(used), len(kept)
 
 def words(node):
-    None
+    ""
     out = set()
     for n in ast.walk(node):
         s = n.id if isinstance(n, ast.Name) else n.attr if isinstance(n, ast.Attribute) else n.value if isinstance(n, ast.Constant) and isinstance(n.value, str) and ' ' not in n.value.strip() else None
@@ -59,7 +59,7 @@ def words(node):
     return out
 
 def cuts(src):
-    None
+    ""
     try: tree = ast.parse(src)
     except SyntaxError as e: return [(e.lineno or 1, {'unparsed'}, 'this script does not parse, so nothing in it was checked')]
     L = src.split('\n'); quiet = set(); out = {}
@@ -80,7 +80,7 @@ def cuts(src):
 HANDSETS = {'EM', 'LIT', 'NEAR', 'UNTUNED', 'READERS'}
 
 def handsets(tree):
-    None
+    ""
     out = set()
     for a in ast.walk(tree):
         if isinstance(a, ast.Assign) and len(a.targets) == 1 and isinstance(a.targets[0], ast.Name):
@@ -90,7 +90,7 @@ def handsets(tree):
     return out
 
 def qubits(src):
-    None
+    ""
     try: tree = ast.parse(src)
     except SyntaxError: return []
     L = src.split('\n'); quiet = set(); out = {}
@@ -134,7 +134,7 @@ def qubits(src):
     return [(k, out[k], L[k - 1].strip()) for k in sorted(out)]
 
 def kept_for(src, line):
-    None
+    ""
     try: tree = ast.parse(src)
     except SyntaxError: return False
     defs = [n for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]
@@ -148,7 +148,7 @@ def keeps(src):
     except SyntaxError: return False
 
 def scripts(H=HERE):
-    None
+    ""
     found = [(os.path.relpath(f, H), f) for f in sorted(glob.glob(H + '/*.py') + glob.glob(H + '/h2/*.py'))]
     root = os.path.normpath(os.path.join(H, '..', '..', 'experts'))
     for d, ds, fs in os.walk(root):
@@ -157,11 +157,11 @@ def scripts(H=HERE):
     return [(n, f) for n, f in found if not SKIP.search(n)]
 
 def literal(x):
-    None
+    ""
     return not any(isinstance(m, ast.Subscript) or (isinstance(m, ast.Name) and not m.id.isupper() and m.id not in ('np', 'math', 'float', 'int', 'abs', 'log10', 'log', 'sqrt')) for m in ast.walk(x))
 
 def names_in(x):
-    None
+    ""
     called = {id(m.func) for m in ast.walk(x) if isinstance(m, ast.Call)}
     return [m.id if isinstance(m, ast.Name) else m.attr for m in ast.walk(x) if isinstance(m, (ast.Name, ast.Attribute)) and id(m) not in called]
 
@@ -170,23 +170,23 @@ def constant(x): return isinstance(x, ast.Constant) and type(x.value) in (int, f
 def called(x): return getattr(x.func, 'attr', getattr(x.func, 'id', '')) if isinstance(x, ast.Call) else ''
 
 def noise_scale(m):
-    None
+    ""
     if any(NOISEMARK.search(n) for n in names_in(m)): return True
     by_k = any(isinstance(x, ast.BinOp) and isinstance(x.op, (ast.Mult, ast.Div)) and (constant(x.left) or constant(x.right)) for x in ast.walk(m))
     return by_k and any(called(x) == 'sqrt' for x in ast.walk(m))
 
 def sigma_cut(measured, mark):
-    None
+    ""
     if called(measured) not in ('abs', 'fabs', 'absolute') or not measured.args: return False
     if isinstance(measured.args[0], ast.BinOp) and isinstance(measured.args[0].op, ast.Sub): return False
     return isinstance(mark, ast.BinOp) and isinstance(mark.op, ast.Mult) and any(constant(x) and 1.5 <= x.value <= 10 for x in (mark.left, mark.right)) and not literal(mark)
 
 def reads(x):
-    None
+    ""
     return any(isinstance(m, ast.Subscript) or (isinstance(m, ast.Name) and m.id not in ('np', 'math', 'float', 'int', 'abs', 'log10', 'log', 'sqrt')) for m in ast.walk(x))
 
 def noise_floor(c):
-    None
+    ""
     if not any(isinstance(o, ORDER) for o in c.ops): return False
     sides = [c.left] + c.comparators
     for mark in sides:
@@ -196,7 +196,7 @@ def noise_floor(c):
     return False
 
 def marks(src):
-    None
+    ""
     try: tree = ast.parse(src)
     except SyntaxError: return []
     L = src.split('\n'); quiet, counted, assigned, sliced, tests, loops = set(), set(), {}, set(), [], set()
@@ -262,7 +262,7 @@ def marks(src):
     return [(k, out[k], L[k - 1].strip()) for k in sorted(out)]
 
 def size_floor(c, named=()):
-    None
+    ""
     sides = [c.left] + c.comparators
     for a, o, b in zip(sides, c.ops, sides[1:]):
         size, mark = (a, b) if isinstance(o, (ast.Gt, ast.GtE)) else (b, a) if isinstance(o, (ast.Lt, ast.LtE)) else (None, None)
@@ -271,11 +271,11 @@ def size_floor(c, named=()):
     return False
 
 def size_of(v):
-    None
+    ""
     return called(v) in ('abs', 'fabs', 'absolute', 'hypot', 'norm') and bool(v.args) and not (isinstance(v.args[0], ast.BinOp) and isinstance(v.args[0].op, ast.Sub)) and reads(v)
 
 def lengths(tree):
-    None
+    ""
     scopes, out = (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda), {}
     def walk(node, around):
         bound = {a.arg: False for a in ast.walk(node.args) if isinstance(a, ast.arg)} if isinstance(node, scopes) else {}
@@ -297,7 +297,7 @@ def lengths(tree):
     return out
 
 def masks(tree):
-    None
+    ""
     up = {id(c): p for p in ast.walk(tree) for c in ast.iter_child_nodes(p)}
     joins = lambda x: isinstance(x, ast.BinOp) and isinstance(x.op, (ast.BitAnd, ast.BitOr))
     over = lambda x: called(x) in ('all', 'any') and (any(k.arg == 'axis' for k in x.keywords) or len(x.args) > (0 if isinstance(x.func, ast.Attribute) and getattr(x.func.value, 'id', '') not in ('np', 'numpy') else 1))
@@ -318,7 +318,7 @@ def masks(tree):
         yield n
 
 def numbers(H=HERE, kinds=None):
-    None
+    ""
     out = {}
     for name, f in scripts(H):
         raw = open(f, 'rb').read(); src = raw.decode(errors='replace')
@@ -327,7 +327,7 @@ def numbers(H=HERE, kinds=None):
     return out
 
 def said(src):
-    None
+    ""
     out, run, last = [], [], None
     try:
         for n in ast.walk(ast.parse(src)):
@@ -342,7 +342,7 @@ def said(src):
     return out + (['\n'.join(run)] if run else [])
 
 def prose(text):
-    None
+    ""
     out = []
     for block in text.split('\n\n'):
         if KEEP.search(block) or COUNTSAID.search(block): continue
@@ -353,7 +353,7 @@ def prose(text):
 def key(name, line): return hashlib.sha256((name + '\t' + line.strip()).encode()).hexdigest()
 
 def prosed(H=HERE):
-    None
+    ""
     out = []
     for f in sorted(glob.glob(H + '/*.md')):
         if not f.endswith('CHECKS.md'): out += [(os.path.basename(f), l) for l in prose(open(f, errors='replace').read()) if not D.search(l)]
@@ -363,7 +363,7 @@ def prosed(H=HERE):
     return out
 
 def paper(H=HERE):
-    None
+    ""
     bad = []
     for f in sorted(glob.glob(H + '/*.md')):
         if f.endswith('CHECKS.md'): continue
@@ -388,7 +388,7 @@ def scan(H=HERE):
 def pages(H=HERE): return sorted(os.path.basename(f) for f in glob.glob(H + '/*RESULT*.md'))
 
 def rows(H=HERE):
-    None
+    ""
     try: old = set(open(H + '/' + PAGES).read().split('\n'))
     except OSError: return [PAGES + ' is missing: the list of result pages older than the no-drop rule']
     bad = []; n = lambda v: int(v.replace(',', ''))
@@ -400,11 +400,11 @@ def rows(H=HERE):
     return bad
 
 def listed(H, name):
-    None
+    ""
     return {l.split('\t')[0]: l.split('\t')[1] for l in open(H + '/' + name).read().split('\n')[1:] if l}
 
 def ship(H=HERE):
-    None
+    ""
     f, g, b = (H + '/' + x for x in (SIDECAR, PAGES, PROSEBASE))
     have = open(f).read() if os.path.exists(f) else 'script\tsha256\tcuts\tfirst_line\twords\n'; known = {l.split('\t')[0] for l in have.split('\n')}
     found = {n: (h, len(k), k[0][0], ','.join(sorted(set().union(*(w for _, w, _ in k))))) for n, (h, k) in scan(H).items()}
@@ -424,7 +424,7 @@ def ship(H=HERE):
 
 PARKED_OLDER = {'h2/ah22_chip.py': '174e286c48474d39', 'h2/ah22_chip_v2.py': 'b158fe7ea68c22f5', 'ah71_dip.py': 'e0028efa2e70c134', 'ah71_late.py': '2a01197c36923272'}
 def parked(H=HERE):
-    None
+    ""
     out = []
     for name, p in scripts(H):
         s = open(p, errors='replace').read()
@@ -436,7 +436,7 @@ def parked(H=HERE):
     return out
 
 def listed_parked(H=HERE, catalog=None, fire=None):
-    None
+    ""
     catalog = catalog or os.path.join(H, '../../checks/layout_catalog.json'); fire = fire or os.path.join(H, '../../parallax/out/qubit_fifth_run/data/fire/')
     if not (os.path.exists(catalog) and os.path.isdir(fire)): return []
     import numpy as np
@@ -457,7 +457,7 @@ def listed_parked(H=HERE, catalog=None, fire=None):
     return out
 
 def hands(H=HERE):
-    None
+    ""
     p = os.path.join(H, 'fixed_state.py')
     if not os.path.exists(p): return []
     import numpy as np
@@ -481,12 +481,12 @@ def sends(s):
     return bool(re.search(r'create_quantum_task|AwsDevice', s) and re.search(r'create_quantum_task|(?<!subprocess)\.run\(', s))
 
 def unsaved_frames(H=HERE):
-    None
+    ""
     return ['%s sends tasks and saves no drive frames: call frames.save(device, folder, tag) from ~/repo/lib just before the send' % n
             for n, s in new_scripts(H, 'nodrop_senders_old.tsv') if sends(s) and 'frames.save(' not in s]
 
 def lone_lines(src):
-    None
+    ""
     if 'per_unit.beside(' in src or not re.search(r'fixed_state|np\.angle\(|(?i:coheren|kept signal|squared (kept|signal))', src): return []
     hits = []
     for i, line in enumerate(src.split('\n'), 1):
@@ -496,7 +496,7 @@ def lone_lines(src):
     return hits
 
 def lone_means(H=HERE):
-    None
+    ""
     out = []
     for n, s in new_scripts(H, 'nodrop_averagers_old.tsv'):
         L = lone_lines(s)

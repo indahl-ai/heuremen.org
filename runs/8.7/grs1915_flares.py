@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/raw/grs1915/'
@@ -9,7 +9,7 @@ def bitmap():
     return np.array(PdfReader(D + 'papers/n0501624/p.pdf').pages[2].images[0].image.convert('L'))
 BM = {'infrared_52482': (22.0, 185.0, 52482 + (4 * 3600 + 32 * 60 + 46) / 86400), 'infrared_52483': (450.0, 613.0, 52483 + (3 * 3600 + 28 * 60 + 1) / 86400)}
 def lift(a, r120, r60, t0):
-    None
+    ""
     o = []; k = lambda m: r120 + (120 - m) / 60 * (r60 - r120)
     for c in range(95, 1064):
         if min(abs(c - 111 - 32.12 * i) for i in range(30)) < .6: lo, hi = int(k(115)), int(k(63))
@@ -25,7 +25,7 @@ def curve(n):
     v = np.loadtxt(D + 'curves/' + n + '.tsv'); return v[~((v[:, 0] > 50583.6) & (v[:, 0] < 50584) & (v[:, 1] > 75) | (v[:, 0] > 50583.67) & (v[:, 0] < 50584) | (v[:, 0] > 50700.3785) & (v[:, 0] < 50701))]
 RULE = {'infrared': (90, -500, 200, 0, 1400), 'radio15': (200, -300, 900, 500, 1900), 'radio8': (200, -300, 900, 500, 1900)}
 def flare(v, t0, band, wide=None):
-    None
+    ""
     w, a, b, c, d = RULE[band]; w = wide or w; s = (v[:, 0] - t0) * 86400; T = np.arange(a, d + 1, 15.); n = np.array([(abs(s - t) <= w / 2).sum() for t in T]); need = 2 if band != 'infrared' or wide else 3; m = np.array([np.median(v[abs(s - t) <= w / 2, 1]) if k >= need else np.nan for t, k in zip(T, n)])
     p = (T >= c) & np.isfinite(m); q = (T >= a) & (T <= b) & np.isfinite(m)
     if p.sum() < 10 or q.sum() < 3: return None
@@ -33,11 +33,11 @@ def flare(v, t0, band, wide=None):
     if q.sum() < 3: return None
     j = np.where(q)[0][np.nanargmin(m[q])]; g = lambda t, r: np.isfinite(m[(T >= t - r) & (T <= t + r)]).all(); hole = ('' if g(T[i], 120) else 'top by a hole ') + ('' if g(T[j], 100) else 'valley by a hole'); return dict(size=float(m[i] - m[j]), top=float(m[i]), valley=float(m[j]), top_s=float(T[i]), valley_s=float(T[j]), hole=hole.strip())
 def closing(r, N):
-    None
+    ""
     F = N['G']['light'](r['obs'])[0]; b = r['b']; lo = max(r['a'] + r['low_at'] + 20, b - 250); hi = min(b + 30, len(F) - 1); z = [F[i] / np.nanmedian(F[i - 10:i - 2]) if np.isfinite(F[i]) and np.isfinite(F[i - 10:i - 2]).sum() > 4 else 0 for i in range(lo, hi)] if hi > lo + 5 else [0]; i = int(np.argmax(z)); r['jump'] = float(z[i]); s = lo + i if z[i] >= 1.5 else b
     after = F[b + 1:b + 61]; r['open'] = bool((np.isfinite(after) & (np.nan_to_num(after) > 500)).sum() < 30); r['spike_day'] = N['day'](r['obs'], s) - (63.184 if r['day'] < 51179 else 64.184) / 86400; r['spike_s'] = s; return r
 def dips():
-    None
+    ""
     src = open(H + '/grs1915_unseen.py').read(); O = []; sys.argv = sys.argv + ['']
     for f in ('', 'more/'):
         N = {'__file__': H + '/grs1915_unseen.py', '__name__': 'x'}; exec(src.replace('xte/unseen/', 'xte/' + f), N); J = json.load(open(D + 'xte/' + (f + 'dips.json' if f else 'dips_marks.json')))
@@ -64,7 +64,7 @@ HAND = [('radio15_50583', '20187-02-02-00', 50583.5681, (50583.575, 50583.595), 
         ('radio8_50583', '20187-02-02-00', 50583.4980, (50583.405, 50583.421), (50583.505, 50583.55), 'the same dip at 8 GHz')]
 RED = {'infrared_50674': 20.9, 'infrared_50675': 20.9}
 def pairs():
-    None
+    ""
     R = dips(); out = []
     for n in NIGHTS:
         v = curve(n); band = n.split('_')[0]; k = RED.get(n, 1.); C = []
@@ -82,7 +82,7 @@ def pairs():
 def ALL(o):
     J = [r for f in ('dips_marks.json', 'more/dips.json') for r in json.load(open(D + 'xte/' + f))]; return [r for r in J if r['obs'] == o]
 def light_out(obs):
-    None
+    ""
     src = open(H + '/grs1915_unseen.py').read(); v = []
     for o in obs:
         f = next(x for x in ('', 'more/') if os.path.exists(D + 'xte/' + x + 'cache/' + o + '.npz')); N = {'__file__': H + '/grs1915_unseen.py', '__name__': 'x'}; exec(src.replace('xte/unseen/', 'xte/' + f), N); L = N['G']['light'](o)[0]; m = np.isfinite(L)

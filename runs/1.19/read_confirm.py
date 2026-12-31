@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, math, random, statistics as st
 P=json.load(open('~/repo/qia_leads/replies/evidence/ishibashi_distance/results_single_read_distance.json'))['per_qubit']
 rows=P['2026-10-22-dose-repeat|ibm_fez|K10']

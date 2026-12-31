@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import sys, os, json, hashlib, numpy as np
 from multiprocessing import Pool
 from scipy.optimize import least_squares
@@ -9,7 +9,7 @@ HERE = '~/work/clock/sound/q147/'; sys.path[:0] = [HERE, os.path.dirname(HERE[:-
 KINDS = {'plain': 0, 'bell': 0, 'wiring': 0, 'both': 1, 'pull free': 1, 'plain + shift': 1, 'wiring + shift': 1, 'plain + wrong way': 1, 'wiring + wrong way': 1, 'falls': 0, 'falls, other sign': 0, 'falls + shift': 1, 'falls + wrong way': 1}
 def beat(t, zz, s=1.): return np.prod([np.cos(np.pi * s * z * t) for z in zz], axis=0) if len(zz) else np.ones(len(t))
 def fall(t, zz, g, sign, flips):
-    None
+    ""
     F = np.ones(len(t), complex)
     for z, r in zip(zz, g):
         if flips: h = r / 2; w = np.sqrt((np.pi * z) ** 2 - h * h + 0j); F = F * np.exp(-h * t) * (np.cos(w * t) + h * t * np.sinc(w * t / np.pi))
@@ -24,7 +24,7 @@ def shape(kind, N, t, W, c, x):
     if kind == 'pull free': return np.exp(-c * N) * beat(t, zz, x)
     return np.exp(-c * N)
 def fit(kind, N, t, z, n, W, mid):
-    None
+    ""
     ex = KINDS[kind]; sh = '+' in kind; way = 1 - 1j if 'wrong' in kind else 1 + 1j; s = np.sqrt(np.r_[1 - np.clip(z.real, -.99, .99) ** 2, 1 - np.clip(z.imag, -.99, .99) ** 2] / n); v = np.r_[z.real, z.imag] / s; K = np.arange(0, 2 * np.pi / np.gcd.reduce(N[N > 0]), .8 / N.max()); T = []
     for c in (.003, .01, .02, .04, .08):
         for x in ((.25, .6, 1., 1.5, 2.2) if kind == 'pull free' else (.005, .015, .04) if kind == 'both' else (0,)):
@@ -53,18 +53,18 @@ def plants(names=40):
                 z = r.uniform(.9, 1) * F * np.exp(1j * (np.radians(-90 + r.normal(0, 4)) + k * N)) + (.05 * (1 + 1j) if 'shift' in what else 0); d = lambda v: 1 - 2 * r.binomial(n, (1 - np.clip(v, -1, 1)) / 2) / n; O.append(name(N, t, d(z.real) + 1j * d(z.imag), n, (zz, g if 'falls' in what else np.full(len(zz), 1 / .15), 'flips' in run), -np.pi / 2))
             line(what, O, N)
 def record(c, run):
-    None
+    ""
     P = json.load(open(R0 + ('dd_run/props_dd_ibm_%s.json' if 'echo' in run else 'deciding_runs/props_count_ibm_%s.json') % c)); Z = {x['name'][3:]: x['value'] * 1e6 for x in P['general'] if x['name'].startswith('zz_')}; W = {}
     for g in P['gates']:
         if len(g['qubits']) == 2: a, b = g['qubits']; W[min(a, b), max(a, b)] = Z.get('%d%d' % (a, b), Z.get('%d%d' % (b, a)))
     G = {q: next((1e3 / x['value'] for x in l if x['name'] == 'T1' and x['value'] > 0), 0.) for q, l in enumerate(P['qubits'])}; return W, G
 def one(a):
-    None
+    ""
     q, N, t, z, n, W, mid, bor = a; r = name(N, t, z, n, W, mid)
     for k in ('wiring', 'falls'): m = np.array([fit(k, N, t, z, n, w, mid)[0] for w in bor]) - r[k][0]; r['own ' + k] = np.mean(np.where(abs(m) < 1e-3, .5, m > 0))
     return q, r
 def made(world, N, t, n, W, r):
-    None
+    ""
     c, g, k = r.uniform(.005, .03), r.uniform(.01, .04), np.radians(r.uniform(-8, 8)); F = np.exp(-(g * N) ** 2) if world == 'none' else np.exp(-c * N) * (beat(t, W[0]) if world == 'wiring' else fall(t, *W[:2], 1, W[2])); z = r.uniform(.9, 1) * F * np.exp(1j * (np.radians(-90 + r.normal(0, 4)) + k * N)); d = lambda v: 1 - 2 * r.binomial(n, (1 - np.clip(v, -1, 1)) / 2) / n; return d(z.real) + 1j * d(z.imag)
 def walk(world=None):
     import edge as E, meter as M; rng = np.random.default_rng(5); mk = np.random.default_rng(83); OUT = {}; NONE = json.load(open(HERE + 'fade_none.json')) if world is None else {}

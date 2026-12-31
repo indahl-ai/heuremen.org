@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,os; sys.dont_write_bytecode=True; sys.path.insert(0,os.path.expanduser('~/repo/papers/findings/disco_holes'))
 import numpy as np, gx_two_lights as W
 CH=[('steps only',{}),('.05 to .11',dict(lo=.05,hi=.11)),('.03 to .13',dict(lo=.03,hi=.13)),('.06 to .10',dict(lo=.06,hi=.10)),('loud beats',dict(loud=True)),('X echo off',dict(echo=True)),('loud, echo off',dict(loud=True,echo=True))]

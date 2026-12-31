@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys; sys.path[:0]=['~/repo/DISCO/holes','~/repo/checks/tools']
 import shut_runs, json, os, numpy as np, qubit_columns as QC
 R='~/repo/arxiv_one_readout/'; rng=np.random.default_rng(261226)

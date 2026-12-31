@@ -1,7 +1,11 @@
 """get.py FINDING FOLDER: gets one finding's scripts and the raw files they read, and puts each where the scripts look for it.
 Example: python3 get.py 2.24 my_empty_folder
+Some raw files are too large for this site and sit in our public archive on Zenodo. archive.text in a finding's folder names them.
+Download and unpack those parts yourself, then add the folder you unpacked them in: python3 get.py 1.24 my_empty_folder --archive UNPACKED_FOLDER
 Then run a script with HOME set to that folder. get.py prints the command, and names any Python package you still need."""
-import ast,io,os,sys,zipfile,urllib.request,urllib.error,importlib.util
+import ast,hashlib,io,os,sys,zipfile,urllib.request,urllib.error,importlib.util
+ARC=None
+if '--archive' in sys.argv[1:-1]: i=sys.argv.index('--archive'); ARC=os.path.abspath(sys.argv[i+1]); del sys.argv[i:i+2]
 if len(sys.argv)<3: sys.exit(__doc__)
 n,out=sys.argv[1],os.path.abspath(sys.argv[2]); site=os.environ.get('SITE','https://heuremen.org/').rstrip('/')+'/'; Z={}
 def get(p):
@@ -36,6 +40,18 @@ for l in lay.splitlines()[1:]:
         for x in (b'~/repo',b'~/work'): b=b.replace(x,(out+x.decode()[1:]).encode())
     open(p,'wb').write(b)
     if place.endswith('.py'): first.append(p)
+left={}
+for l in (there('runs/%s/archive.text'%n) or '').splitlines()[1:]:   # raw files that sit in our Zenodo archive
+    place,doi,pack,inside,h=l.split('\t'); p=os.path.normpath(os.path.join(out,place[2:]))
+    if not p.startswith(out+os.sep): sys.exit('bad place: '+place)
+    a=os.path.normpath(os.path.join(ARC,inside)) if ARC else None
+    if a and a.startswith(ARC+os.sep) and os.path.isfile(a):
+        d=hashlib.sha256()
+        with open(a,'rb') as f:
+            for b in iter(lambda:f.read(1<<22),b''): d.update(b)
+        if d.hexdigest()!=h: sys.exit('This file is not the one we used, its fingerprint differs: '+a)
+        os.makedirs(os.path.dirname(p),exist_ok=True); os.path.lexists(p) or os.symlink(a,p)
+    else: left.setdefault((doi,pack),[]).append(inside)
 try: C=[l.split('\t') for l in get('runs/%s/checks.text'%n).decode().splitlines()[1:]]
 except Exception: C=[]
 have=set()
@@ -64,4 +80,5 @@ M=[m[0] for m in main]; A=set().union(*[wants(p)[0] for p in M]); B=set().union(
 if A: print('Install these first, the start command needs them:',', '.join(sorted(A)))
 if B: print('Needed only by the other scripts:' if main else 'Needed by at least one script:',', '.join(sorted(B)))
 if O: print('Scripts of ours that are not posted:',', '.join(sorted(O))+'. Do not install a package by one of these names. A script that asks for one will stop.')
+for (doi,pack),f in sorted(left.items()): print('Still needed: %d file%s from our public archive, https://doi.org/%s (%s). archive.text lists them.%s'%(len(f),'' if len(f)==1 else 's',doi,pack,' They were not in the folder you gave.' if ARC else ' Unpack it, then run get.py again with --archive and that folder.'))
 print('The README says whether we ran it this way and what we got: https://heuremen.org/runs/%s/'%n)

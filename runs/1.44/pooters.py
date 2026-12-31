@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, sys, os, itertools
 import numpy as np
 from scipy.optimize import least_squares
@@ -22,12 +22,12 @@ def evec_of_rho(rho):
 E_IDEAL = evec_of_rho(np.outer(ideal_psi(), ideal_psi().conj()))
 
 def probs_of_counts(c):
-    None
+    ""
     p = np.zeros((2, 2, 2)); n = sum(c.values())
     for k, v in c.items(): p[int(k[-1]), int(k[-2]), int(k[-3])] += v
     return p / n, n
 def evec(P):
-    None
+    ""
     E = np.zeros(64); E[0] = 1.0
     sgn = np.array([1, -1])
     for a, b, c in itertools.product(range(4), repeat=3):
@@ -40,7 +40,7 @@ def evec(P):
         E[a * 16 + b * 4 + c] = np.mean(vals)
     return E
 def cond_s(P, t):
-    None
+    ""
     x0, x1 = t % 2, t // 2; out = {}
     for b in 'XYZ':
         p = P['ZZ' + b][x0, x1, :]; out[b] = (p[0] - p[1]) / p.sum() if p.sum() > 0 else np.nan
@@ -53,7 +53,7 @@ def qmap(phi, lam):
     M[1, 1], M[1, 2], M[2, 1], M[2, 2] = lam * c, -lam * s, lam * s, lam * c
     return M
 def fit_look(ED, EM, x0=None):
-    None
+    ""
     def res(x):
         T = kron3(qmap(x[0], x[3]), qmap(x[1], x[4]), qmap(x[2], x[5])); return (T @ ED - EM)[1:]
     lb, ub = [-np.pi] * 3 + [0] * 3, [np.pi] * 3 + [1.5] * 3
@@ -63,7 +63,7 @@ def fit_look(ED, EM, x0=None):
 def fidelity(E): return float(E @ E_IDEAL) / 8.0
 
 def readout_none_P(p10, p01, theta=THETA):
-    None
+    ""
     rho = np.outer(ideal_psi(theta), ideal_psi(theta).conj()); return {st: assign(probs_exact(rho, st), p10, p01) for st in SETTINGS}
 def probs_exact(rho, st):
     U = kron3(ROT[st[0]], ROT[st[1]], ROT[st[2]]); return np.real(np.diag(U @ rho @ U.conj().T)).reshape(2, 2, 2).clip(0)
@@ -86,7 +86,7 @@ def resample(C, rng):
     return {st: dict(zip(c.keys(), rng.multinomial(sum(c.values()), np.array(list(c.values())) / sum(c.values())))) for st, c in C.items()}
 def to_P(C): return {st: probs_of_counts(c)[0] for st, c in C.items()}
 def coherent_enough(PD, n):
-    None
+    ""
     ED = evec(PD); ok = []
     for q in range(3):
         idx = [i for i, (a, b, c) in enumerate(itertools.product(range(4), repeat=3)) if (a, b, c)[q] in (1, 2)]

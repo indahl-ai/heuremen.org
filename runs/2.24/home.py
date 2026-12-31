@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, os, sys
 import numpy as np
 from scipy.optimize import least_squares
@@ -9,17 +9,17 @@ Z = os.path.join(H, '..', '..', 'arxiv_one_readout', 'zz_revival'); sys.path.ins
 A.HERE = Z
 CH = ('fez', 'phoenix'); FG = np.arange(0, 60, .02); SIDE = (('P1', 0, 'b1'), ('P2', 2, 'b2')); SH = 2000; HC = SH // 2; LINE = 2.
 def arrows(f, d, u, t):
-    None
+    ""
     a, b, c, e = -u, d, u, -d + 2j * np.pi * f * 1e-3; m, q = (a + e) / 2, np.sqrt((a - e) ** 2 / 4 + b * c + 0j); q = np.where(abs(q) < 1e-12, 1e-12, q); E, C, S = np.exp(m * t), np.cosh(q * t), np.sinh(q * t) / q
     return .5 * E * (C + S * (a - m + b)), .5 * E * (C + S * (e - m + c))
 def pop(p0, d, u, t): k = d + u + 1e-12; return u / k + (p0 - u / k) * np.exp(-k * t)
 def rates(o1, z0, t):
-    None
+    ""
     fn = lambda p: np.r_[p[2] + (1 - p[2] - p[3]) * pop(1., p[0], p[1], t) - o1, p[2] + (1 - p[2] - p[3]) * pop(0., p[0], p[1], t) - z0]; r = [least_squares(fn, (1 / g, 1e-4, .01, .02), bounds=([1e-5, 0, 0, 0], [1, .5, .4, .4])) for g in (30, 150)]; return min(r, key=lambda x: x.cost).x
 def mix(s, e01, e10): return (1 - e01) * s[0] + e10 * s[1], e01 * s[0] + (1 - e10) * s[1]
 def length(x, y, v): return np.sqrt(np.maximum(x ** 2 + y ** 2 - v, 0))
 def read(D, g, nd=300):
-    None
+    ""
     t = D['t']; vz = (2 - D['zx'] ** 2 - D['zy'] ** 2) / SH; L = length(D['zx'], D['zy'], vz); P = np.hypot(D['px'].sum(0), D['py'].sum(0)); d, u, e01, e10 = rates(D['o1'], D['z0'], t); F = abs(sum(arrows(FG[:, None], d, u, t[None]))); f = FG[((np.sqrt((L * F) ** 2 + 2 / SH) - P) ** 2).sum(1).argmin()]
     out = dict(f=f, T1=1 / d, u=u, e01=e01, e10=e10, L=L)
     for nm, tm in (('dip', 500 / f if f else np.inf), ('home', 1000 / f if f else np.inf)):
@@ -34,7 +34,7 @@ def read(D, g, nd=300):
         out[nm] = r
     return out
 def fake(chip, g, odd=None, miss=.5, scale=None, hop=None, lean=0.):
-    None
+    ""
     J = A.Job('ibm_' + chip); t = np.array(J.taus, float); prs = printed(J, chip); D = []
     for i, r in enumerate(prs):
         f, T1, e01, e10, T2 = r['pr'][0], *r['pr'][1:4], r['T2']; f = (f if np.isfinite(f) else 0.) * (scale or {'fez': 1., 'phoenix': .5}[chip]) * np.exp(.1 * g.normal()); d = np.exp(.2 * g.normal()) / T1; u = d * .01; T2 = T2 * np.exp(.2 * g.normal()); L = .96 * np.exp(-t / T2); ph = 2 * np.pi * g.normal() * 1e-3 * t; bn = lambda p: g.binomial(SH, np.clip(p, 0, 1)) / SH; s = np.array(mix(arrows(f, d, u, t), e01, e10)) * L * np.exp(1j * ph)
@@ -49,7 +49,7 @@ def printed(J, chip):
         for j, tr in enumerate(J.trip): a, b = tr[1], tr[side]; ro = q(b, 'readout_error', .02); R.append(dict(chip=chip, arm=arm, reg=reg, j=j, a=a, b=b, pr=(zz.get((min(a, b), max(a, b)), np.nan) / 1e3, q(b, 'T1', 100.), q(b, 'prob_meas1_prep0', ro), q(b, 'prob_meas0_prep1', ro)), T2=q(a, 'T2', 100.), lean=q(a, 'prob_meas0_prep1', np.nan) - q(a, 'prob_meas1_prep0', np.nan)))
     return R
 def real(chip):
-    None
+    ""
     J = A.Job('ibm_' + chip); t = np.array(J.taus, float); m = J.m; S = {}
     for arm in ('Z', 'P1', 'P2', 'O1'):
         for k, tau in enumerate(J.taus):
@@ -62,7 +62,7 @@ def real(chip):
         px, py, n = cut(j); wx, wy, wn = cut(far); z0 = one('Z'); o1 = one('O1') if reg == 'b1' else 2 * one('P2') - z0; D.append(dict(r, t=t, zx=col('Z', 'X'), zy=col('Z', 'Y'), px=px, py=py, n=n, pc=[cut(j, slice(c * HC, (c + 1) * HC), HC) for c in (0, 1)], wx=wx, wy=wy, wn=wn, o1=o1, z0=z0))
     return D
 def gaps(r):
-    None
+    ""
     q = r.get('dip'); h = r.get('home'); m = [(q[k][2] - q['split']) / q[k][3] for k in ('own', 'printed')] if q else [np.nan] * 2; c = [(h['alone'] - h[k][0]) / h[k][1] for k in ('own', 'printed')] if h else [np.nan] * 2; return m, c
 def words(r):
     m, c = gaps(r); q = r.get('dip'); a = "NOT ON THE GRID" if not q else 'SHORT, %s' % ('BOTH COPIES' if np.min(q['left']) > LINE else 'ONE COPY') if min(m) > 3 else 'HOLDS IT' if (q['split'] - q['alone']) > 3 * q['own'][4] and max(m) < 3 else "CAN'T TELL"; b = 'NOT ON THE GRID' if 'home' not in r else 'COMES HOME TALL' if min(c) > 3 else 'COMES HOME SHORT' if max(c) < -3 else 'HOME AS FORETOLD' if max(map(abs, c)) < 3 else "CAN'T TELL"; return a, b

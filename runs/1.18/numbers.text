@@ -20,6 +20,22 @@ angle alone, 21 of the 1,221	q0far_everyone.txt	dark 1221 at 3 degrees or more 2
 8 of 112 comparisons	patch_reconcile_out.txt	pairs 112 dark as many or more 8
 on 24 of 57 comparisons with	same_qubit_out.text	comparisons 57 | turned with the patch lit 24 | turned with it dark 0
 none of the 57 with it	same_qubit_out.text	comparisons 57 | turned with the patch lit 24 | turned with it dark 0
+169 of 390 readings shifted with their own patch lit, and 3 of 414 with it dark	near_light_out.txt	own patch lit, turned 169 of 390 | dark 3 of 414
+64 of 82 readings shifted	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
+patch dark, 0 of 48 did	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
+fez 24 of 41	matched_out.txt	fez       inside turned 24 of 41 | outside turned 0 of 24
+marrakesh 40 of 41	matched_out.txt	marrakesh inside turned 40 of 41 | outside turned 0 of 24
+39 of 41 against 0 of 24	matched_out.txt	kingston  inside turned 39 of 41 | outside turned 0 of 24
+7 of 9 against 0 of 18	matched_out.txt	only one pulsed qubit within 4.3 sites: inside turned 7 of 9 | outside turned 0 of 18
+and one did not	matched_out.txt	3 columns, 0 rows: sets 68 | inside turned 61 of 72 | outside turned 0 of 48
+218 of 291 readings shifted	tones_out.txt	within 100 MHz: turned 218 of 291 | all further off: 101 of 438
+101 of 438 did	tones_out.txt	within 100 MHz: turned 218 of 291 | all further off: 101 of 438
+gave −0.11 to 0.05	tones_out.txt	distance held: -0.11
+−0.11 to 0.05	tones_out.txt	distance held: +0.05
+100 neighbors there	tones_out.txt	neighbors 100 |
+against 0.57 to 0.77	tones_out.txt	tone 0.57, place 0.08
+0.57 to 0.77 on	tones_out.txt	tone 0.77, place 0.37
+up to about 0.25 would	tones_out.txt	-0.15 to +0.25
 in none of 51 with both dark	bridges_out.txt	no pulsed qubit in either patch: 0 of 51 loud
 21 of 105 readings	bridges_out.txt	not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud
 21 of 105 readings	bridges_out.txt	wired to a pulsed qubit: 9 of 39 loud

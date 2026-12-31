@@ -10,8 +10,3 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/receipts/F645_S74_START/after_read.py	bd7a78bba5baa5f6321ec34b83a46a9a1398516e898ded1eb6f3913daaaf6d04	
 ~/repo/DISCO/holes/ah36_juno_size.py	38cd29e355976f0c5fa92a751c996ef22a2220bab03b9facc104ccaeb3034f43	
 ~/repo/DISCO/holes/ah36_neutrino_beat.py	f9bcef6bc7aff61c353c855da8ccc5c59b5b8efbdea90312d414d95c881d923c	
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/__init__.py	98c0babbac7480607c6510c0cf915ac3ea90f19b90829059355e04de2f109162	
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/config.py	c08505fda79d714007a0b5fae55a310aa118433202cc7017dcebf61f4697cc6c	
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/inputs.py	51575a337ff8813b25db9c576f370dce1521f1765aa476abfa19cae368dcfcea	
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/model.py	2422e0e673907c8e3ef05b9f05010711241a7b63300845fc25e981334d7dc2a7	
-~/repo/DISCO/holes/raw/ah36/juno/supp/junofit/oscillate.py	6fffca8b8735c0bcdb7404437acfb2b024832994229c80b8f736172672b25230	

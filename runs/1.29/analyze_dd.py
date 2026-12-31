@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os, sys, glob
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'deciding_runs'))
@@ -50,7 +50,7 @@ def dd(J):
     for N in NSTEP: R('R7 echo on the idle arm, N=%d (D on - D off)' % N, lambda c, N=N: co(c, 'on', 'D', N) - co(c, 'off', 'D', N))
 A.RUNS['dd'] = dd
 def tally():
-    None
+    ""
     k = {'ABOVE': 0, 'BELOW': 0, 'CONSISTENT': 0, 'CANNOT TELL': 0}
     for lab, chip, p in A.LOG: k['CANNOT TELL' if p is None else p[4]] += 1
     print('TALLY readings %d: ABOVE %d, BELOW %d, CONSISTENT %d, CANNOT TELL %d' % (len(A.LOG), k['ABOVE'], k['BELOW'], k['CONSISTENT'], k['CANNOT TELL'])); return k

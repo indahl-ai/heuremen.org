@@ -3,17 +3,18 @@
 <p><a href="/findings.html#f-76d3a180">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 1.15</h1><pre>Run files for finding 1.15: On marrakesh a shorter pulse gives a smaller shift
 
-Finding 1.15: on marrakesh a 1.884 microsecond pulse gave 0.58 (0.42 to 0.71) of the shift of a 2.684 microsecond pulse after four pulses, and 0.50 (0.36 to 0.65) after eight. On kingston a pulse 0.63 times as long gave 0.96 (0.78 to 1.29) after eight pulses, and 0.95 and 1.03 in two more runs.
+Finding 1.15: on marrakesh a 1.884 microsecond pulse gave 0.58 (0.44 to 0.73) of the shift of a 2.684 microsecond pulse after four pulses, and 0.51 (0.36 to 0.65) after eight. On kingston a pulse 0.63 times as long gave 0.98 (0.77 to 1.28) after eight pulses, and 0.99 and 1.01 in two more runs.
 
-Saved output, held out. The files ending _0 have every qubit in. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
-- len_1.text: marrakesh &quot;R2 ratio ... N=4: 0.575 [0.419, 0.707]&quot; and &quot;N=8: 0.503 [0.355, 0.646]&quot;, and kingston &quot;N=8: 0.947&quot;.
-- lenr2_1.text: kingston, second run, &quot;N=8: 0.964 [0.777, 1.294]&quot;.
-- len2_1.text: kingston, the repeat, &quot;N=8: 1.026&quot;. The first part of this printout stopped because the length run&#x27;s raw files were not on the machine that ran it. That part is in len_1.text.
+Saved output. The page uses the files ending _0, which have every qubit in. The files ending _1 are our first counts. Those leave out qubits we were holding for other tests: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- len_0.text: marrakesh &quot;R2 ratio ... N=4: 0.576 [0.435, 0.732]&quot; and &quot;N=8: 0.508 [0.364, 0.650]&quot;, and kingston &quot;N=8: 0.986&quot;. In len_1.text these are 0.575, 0.503 and 0.947.
+- lenr2_0.text: kingston, second run, &quot;N=8: 0.981 [0.773, 1.284]&quot;. In lenr2_1.text it is 0.964.
+- lenrep_0.text: kingston, the repeat, &quot;N=8: 1.008 [0.799, 1.372]&quot;. In len2_1.text it is 1.026. The first part of len2_0.text and len2_1.text stopped because the length run&#x27;s raw files were not on the machine that ran it. That part is in the len files.
 
 Raw data
-/experiments/2026-10-22-length-run/ and /experiments/2026-10-22-length-repeat/, each with its plan and analyze_len.py.
+/experiments/2026-10-22-length-run/ and /experiments/2026-10-22-length-repeat/, each with its plan, its job files and the script, analyze_len.py. The raw files of the repeat are there too. The length run&#x27;s raw files for fez and kingston are in https://heuremen.org/runs/raw/length_run.zip. The one for marrakesh is in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, as arxiv_one_readout/length_run/raw_ibm_marrakesh.npz.
 
-The recount script that printed these files is not posted yet.
+Run it
+Python 3 with numpy. Put the raw files beside analyze_len.py, then python3 analyze_len.py ibm_fez ibm_kingston ibm_marrakesh. In the repeat folder the names are ibm_kingston, ibm_kingston_r2 and ibm_fez_r2. We ran the posted scripts from those files alone on 30 December 2026. Every number in the _0 files came out the same.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

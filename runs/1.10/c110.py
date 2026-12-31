@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,io,contextlib,numpy as np
 s=open(os.path.expanduser('~/work/second check/turn_loss/audit.py')).read(); i=s.index("print('== 1.10"); g={'__name__':'x','__file__':os.path.expanduser('~/work/second check/turn_loss/audit.py')}
 with contextlib.redirect_stdout(io.StringIO()): exec(s[:i],g)

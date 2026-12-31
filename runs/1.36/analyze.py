@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, os, sys
 import numpy as np
 
@@ -34,7 +34,7 @@ def analyse(rec, z, out):
     def idx(**kw):
         return [i for i, m in enumerate(meta) if all(m.get(k) == v for k, v in kw.items())]
     def expv(arm, mode, N, setting, copies, K=None):
-        None
+        ""
         kw = dict(arm=arm, mode=mode, N=N, setting=setting)
         if K is not None: kw['K'] = K
         arrs = [z['fin_%d' % i] for c in copies for i in idx(copy=c, **kw)]

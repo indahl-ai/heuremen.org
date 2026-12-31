@@ -1,13 +1,13 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import glob, json, os, re, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); D = H + '/raw/grs1915/'; X = D + 'xte/'; K = X + 'cache/'; FS = 128
 def bands(desc):
-    None
+    ""
     return [tuple(map(int, (b + '~' + b).split('~')[:2])) if '~' not in b else tuple(map(int, b.split('~'))) for b in re.search(r'C\[([^\]]*)\]', desc)[1].split(',')]
 def load(o):
     from astropy.io import fits
@@ -34,18 +34,18 @@ def load(o):
     os.makedirs(K, exist_ok=True); np.savez_compressed(K + o + '.npz', a=a, z=z0, pcu=P, fast=G, ok=ok, top=top)
     on = np.nansum(P > 5, 0); g = ok.reshape(-1, FS).all(1); return o, n, int(np.isfinite(P[0]).sum()), int(g.sum()), int((ok & ~top).sum() / FS), dict(zip(*np.unique(on[g], return_counts=True))), float(np.nanmedian((np.where(P > 5, P, 0).sum(0) / np.maximum(on, 1))[g])), float(np.median(G.sum(0).reshape(-1, FS).sum(1)[g] / np.maximum(np.where(P > 5, P, 0).sum(0)[g], 1)))
 def light(o):
-    None
+    ""
     z = np.load(K + o + '.npz'); P, G, ok = z['pcu'], z['fast'], z['ok']; n = P.shape[1]; g = ok.reshape(-1, FS).all(1); s = G.reshape(3, -1, FS).sum(2); on = np.nansum(P > 5, 0).astype(float); on[on == 0] = np.nan; i = np.arange(n); k = np.isfinite(on); on = on[k][np.clip(np.searchsorted(i[k], i), 0, k.sum() - 1)]
     F = np.where(g, s.sum(0) / on, np.nan); F[F < 200] = np.nan; return F, s / on, G.sum(0), ok, on
 WIN, PAD, DF = 4, 4, 1 / 16
 def spectra(x, ok):
-    None
+    ""
     n = len(x) // FS; h = np.hanning(WIN * FS); c = np.r_[np.repeat(x[:FS], 1), x]; k = np.arange(n); st = np.clip((k - WIN // 2) * FS + FS // 2, 0, len(x) - WIN * FS); f = np.arange(WIN * FS * PAD // 2 + 1) * FS / (WIN * FS * PAD); m = (f >= 1) & (f <= 16); S = np.full((n, m.sum()), np.nan)
     for b in range(0, n, 512):
         i = st[b:b + 512, None] + np.arange(WIN * FS); v = ok[i].all(1); y = x[i].astype(float); tot = y.sum(1); q = np.arange(WIN * FS) - (WIN * FS - 1) / 2; sl = (y * q).sum(1) / (q * q).sum(); y = y - y.mean(1, keepdims=True) - sl[:, None] * q; P = np.abs(np.fft.rfft(y * h, WIN * FS * PAD, axis=1)) ** 2 * 2 / (np.maximum(tot, 1) * (h ** 2).mean())[:, None]; P[~v | (tot < 100)] = np.nan; S[b:b + 512] = P[:, m]
     return S, f[m]
 def ridge(S, f, a, b, sig=.03, lo=1.5, hi=12.):
-    None
+    ""
     T = np.arange(a, b); g = np.geomspace(lo, hi, 260); R = np.full((len(T), len(g)), 0.)
     for j, t in enumerate(T):
         if np.isfinite(S[t]).all(): p = S[t]; c = np.median(np.lib.stride_tricks.sliding_window_view(np.pad(p, 40, mode='reflect'), 81), 1); R[j] = np.interp(g, f, np.log(np.maximum(p, .3) / np.maximum(c, 1.)))
@@ -55,10 +55,10 @@ def ridge(S, f, a, b, sig=.03, lo=1.5, hi=12.):
     for j in range(len(T) - 1, 0, -1): k.append(B[j][k[-1]])
     k = np.array(k[::-1]); return g[k], R[np.arange(len(T)), k]
 def beats(x, ok, nu, a):
-    None
+    ""
     n = len(nu); t = np.arange(n * FS) / FS; v = np.interp(t, np.arange(n) + .5, nu); ph = np.cumsum(v) / FS; y = x[a * FS:(a + n) * FS].astype(float); m = np.convolve(np.pad(y, FS, mode='reflect'), np.ones(2 * FS) / (2 * FS), 'same')[FS:-FS]; y = np.where(ok[a * FS:(a + n) * FS], y / np.maximum(m, 1e-9) - 1, 0); z = y * np.exp(-2j * np.pi * ph); w = np.hanning(FS + 1); w /= w.sum(); z = np.convolve(z, w, 'same'); d = np.angle(z[1:] * np.conj(z[:-1])); A = np.abs(z); return ph[-1], ph[-1] + float(d.sum()) / (2 * np.pi), z
 def plant(o, a, b, seed, q=8., rms=.12, noise=.12):
-    None
+    ""
     g = np.random.default_rng(seed); F, s, x, ok, on = light(o); n = b - a; m = np.convolve(np.pad(np.nan_to_num(F * on, nan=1e3)[a:b], 8, mode='edge'), np.ones(9) / 9, 'same')[8:-8]; u = np.linspace(0, 1, n); lo = g.uniform(2.2, 3.8); nu = lo + g.uniform(4, 6) * np.exp(-u * n / g.uniform(40, 90)) + g.uniform(1, 2.5) * u ** 1.5 + g.uniform(1, 2.5) * np.exp(-(1 - u) * n / 50); t = np.arange(n * FS) / FS; v = np.interp(t, np.arange(n) + .5, nu); base = np.interp(t, np.arange(n) + .5, m) / FS
     def lor(v, dv):
         z = np.zeros(len(v), complex); e = (g.normal(size=len(v)) + 1j * g.normal(size=len(v))); k = np.exp(-np.pi * dv / FS); r = np.exp(2j * np.pi * v / FS) * k; s0 = np.sqrt(1 - k ** 2); c = 0j
@@ -79,20 +79,20 @@ DIPS = [(1, '10408-01-44-00', 6406, 7932, ''), (2, '10408-01-44-00', 18364, 1969
  (0, '50703-01-36-00G', 2534, 2660, 'end'), (0, '50703-01-38-00', 0, 743, 'start'), (0, '50703-01-38-01', 2346, 2495, 'end'), (0, '90701-01-34-00', 5199, 5377, 'start'), (0, '90701-01-10-01', 2080, 2262, 'end'), (0, '91701-01-39-01', 1479, 1846, 'end'),
  (0, '20402-01-45-00', 16367, 16512, 'both'), (0, '20402-01-45-00', 17807, 17901, 'start')]
 def one(d):
-    None
+    ""
     row, o, a, b, cut = d; F, s, x, ok, on = light(o); S, f = spectra(x, ok); nu, sc = ridge(S, f, a, b); tr, ph, z = beats(x, ok, nu, a); return dict(row=row, obs=o, a=a, b=b, cut=cut, nu=nu.tolist(), sc=sc.tolist(), track=float(tr), phase=float(ph))
 def fill(v):
-    None
+    ""
     v = np.array(v, float); k = np.isfinite(v) & (v > 0); return np.exp(np.interp(np.arange(len(v)), np.flatnonzero(k), np.log(v[k])))
 def epoch(o): return 3 if o[:5] in ('10408', '20402') else 4 if o[:5] == '40703' else 5
 def sky(o):
-    None
+    ""
     from astropy.io import fits
     z = np.load(K + o + '.npz'); f = glob.glob(X + 'obs/' + o + '/x*.xfl.gz')
     if not f: return None
     d = fits.open(f[0])[1].data; T = np.arange(z['pcu'].shape[1]) + float(z['a']); i = np.clip(np.searchsorted(d['Time'], T) - 1, 0, len(d) - 1); return (d['ELV'][i] > 10) & (d['OFFSET'][i] < .02)
 def column(d):
-    None
+    ""
     row, o, a, b, cut = d; F, s, x, ok, on = light(o); S, f = spectra(x, ok); nu, sc = ridge(S, f, a, b); tr, ph, z = beats(x, ok, nu, a); seen = np.isfinite(F[a:b]) & np.isfinite(S[a:b]).all(1); q = sky(o); n = b - a; nu = fill(np.where(seen, nu, np.nan)); L = fill(np.where(seen, F[a:b], np.nan)); r = dict(row=row, obs=o, a=a, b=b, cut=cut, sec=n, unseen=int((~seen).sum()), sky=float('nan') if q is None else float(q[a:b].mean()), beats=float(nu.sum()), phase=ph + float(nu.sum()) - tr)
     N = np.nanmean(x.reshape(-1, FS)[a:b].sum(1)); w = np.hanning(FS + 1); w /= w.sum(); w2 = (w ** 2).sum(); amp = lambda i, j: float(np.sqrt(max(2 * (np.mean(np.abs(z[i * FS:j * FS]) ** 2) - w2 * FS / np.mean(x[(a + i) * FS:(a + j) * FS].reshape(-1, FS).sum(1))), 0))) if j - i > 5 else float('nan')
     broad = lambda i, j: float(np.sqrt(max(np.nanmean((S[a + i:a + j] - 2).sum(1) * (f[1] - f[0]) / (F * on)[a + i:a + j]), 0)))
@@ -105,7 +105,7 @@ def column(d):
     for c, v in lev.items(): r['level_' + c] = v; g = 1 - L / v; r['gone_s_' + c] = float(g.sum()); r['gone_b_' + c] = float((g * nu).sum()); r['gone_counts_' + c] = float((v - L).sum())
     r['light_sum'] = float(L.sum()); r['_nu'], r['_L'] = nu.tolist(), L.tolist(); return r
 def rival(R):
-    None
+    ""
     P = sorted({r['obs'] for r in R}); st = 5; Y = [(r['obs'], epoch(r['obs']), np.log(np.array(r['_L'])[::st]), np.log(np.array(r['_nu'])[::st])) for r in R]
     for r in R:
         A, y = [], []
@@ -146,10 +146,10 @@ def rank(x, y):
     from scipy.stats import rankdata
     return float(np.corrcoef(rankdata(x), rankdata(y))[0, 1])
 def days(R, k, y, pick):
-    None
+    ""
     f = (lambda v: v) if k == 'early_fall' else np.log; q = [r for r in R.values() if pick(r) and np.isfinite(r[k]) and np.isfinite(r[y]) and (k == 'early_fall' or r[k] > 0)]; D = sorted({r['day'] for r in q}); return D, np.array([np.mean([f(r[k]) for r in q if r['day'] == d]) for d in D]), np.array([np.mean([np.log(r[y]) for r in q if r['day'] == d]) for d in D]), len(q)
 def miss(x, y):
-    None
+    ""
     e = [];
     for i in range(len(x)): k = np.arange(len(x)) != i; c = np.polyfit(x[k], y[k], 1); e.append(y[i] - np.polyval(c, x[i]))
     return np.array(e)
@@ -168,7 +168,7 @@ if __name__ == '__main__' and sys.argv[1] == 'compare':
             for r in sorted(rows, key=lambda r: -abs(r[0])): print('   rank %+.2f, shuffled days as strong %.4f | a line through the other days misses by x%.2f | slope %+.2f | %s%s' % (*r[:4], r[6], '' if r[5] == rows[0][5] else ' (%d dips on %d days)' % (r[5], r[4])))
     print('\nlooked at %d column-by-throw readings (%d columns, 3 measures of the throw, %d sets)' % (looks, len(COLS), len(SETS)))
 def partial(x, y, z):
-    None
+    ""
     from scipy.stats import rankdata
     a, b, c = (rankdata(v) for v in (x, y, z)); left = lambda v: v - np.polyval(np.polyfit(c, v, 1), c); u, v = left(a), left(b); g = np.random.default_rng(6); r = np.corrcoef(u, v)[0, 1]; m = np.array([np.corrcoef(u, v[g.permutation(len(v))])[0, 1] for _ in range(4000)]); return r, float((np.abs(m) >= abs(r) - 1e-9).mean())
 if __name__ == '__main__' and sys.argv[1] == 'more':
@@ -233,7 +233,7 @@ if __name__ == '__main__' and sys.argv[1] == 'line':
         for k in ('low_pitch', 'end_pitch', 'low_light', 'end_light', 'spike', 'sec', 'beats'): y = np.array([np.mean([np.log(r[k]) for r in v if r['obs'][:11] == u]) for u in U]); y2 = y - np.array([y[E == e].mean() for e in E]); out.append('%s x%.2f, evened out x%.2f' % (k, np.exp(y.std(ddof=1)), np.exp(np.sqrt((y2 ** 2).sum() / (len(U) - len(set(E)))))))
         print('   %s: %s' % (s, ' | '.join(out)))
 def beside(r, R0):
-    None
+    ""
     F, s, x, ok, on = light(r['obs']); S, f = spectra(x, ok); g = ~(np.isfinite(F) & np.isfinite(S).all(1)); same = sorted((q for q in R0 if q['obs'] == r['obs']), key=lambda q: q['a']); i = [q['a'] for q in same].index(r['a']); whole = lambda a, b: b > a and max([0] + [len(k) for k in np.split(np.flatnonzero(g[a:b]), np.flatnonzero(np.diff(np.flatnonzero(g[a:b])) > 1) + 1)]) <= 60; out = dict(row=r['row'], obs=r['obs'], a=r['a'])
     def gap(a, b): nu, sc = ridge(S, f, a, b); return dict(s=int(b - a), beats=float(nu.sum()), seen=float(np.mean(sc > np.log(3))))
     if i and same[i - 1]['cut'] not in ('end', 'both') and r['cut'] not in ('start', 'both') and whole(same[i - 1]['b'], r['a']): out['before'] = gap(same[i - 1]['b'], r['a']); out['before']['prev'] = same[i - 1]['row']; out['before']['prev_sec'] = same[i - 1]['sec']; out['before']['prev_beats'] = same[i - 1]['beats']

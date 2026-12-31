@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import hashlib,os,re
 B=os.path.expanduser('~/repo/'); P=B+'papers/findings/disco_holes/'; J=os.path.expanduser('~/work/second check/j1820_2019/'); h=lambda f:hashlib.sha256(open(f,'rb').read()).hexdigest()
 W={P+'PLAN_J1820_2019.md':'49f5f43b09cf77540337cceebca21ec7f30d67f22544f64d225b9572a7048133',P+'PLAN_J1820_2019_ADDENDUM1.md':'e1b7a3c0fafea1d3211c3eb6e0e372a343950ec291f368e4b5e7e1ab11b9bba4',

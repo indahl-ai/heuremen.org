@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, os
 import numpy as np
 from qiskit import QuantumCircuit, ClassicalRegister
@@ -70,7 +70,7 @@ def phase(meta, bits, arm, N, nq, kind='main'):
     x = expv(meta, bits, dict(arm=arm, N=N, setting='X'), nq, kind); y = expv(meta, bits, dict(arm=arm, N=N, setting='Y'), nq, kind)
     return np.arctan2(y, x), np.hypot(x, y)
 def slopes(meta, bits, a, b):
-    None
+    ""
     d = np.array([np.degrees(wrap(phase(meta, bits, a, N, len(NB))[0] - phase(meta, bits, b, N, len(NB))[0])) for N in NS])
     c = np.array([np.log(phase(meta, bits, a, N, len(NB))[1] / phase(meta, bits, b, N, len(NB))[1]) for N in NS])
     n = np.array(NS, float)[:, None]; den = float((n ** 2).sum())

@@ -1,4 +1,4 @@
-"""LL87 from raw, own sums (Cosmic Check, 26 Dec 2026). Turn = phase(pulses) less phase(equal wait) after 8, divided by 8. Loud = 3 degrees a pulse or more AND over 3 of its own errors.
+"""LL87 from raw, own sums (second check, 26 Dec 2026). Turn = phase(pulses) less phase(equal wait) after 8, divided by 8. Loud = 3 degrees a pulse or more AND over 3 of its own errors.
 Places from the plan: qubit n: n%20<16 is column n%20 of row n//20; the four others are bridges between rows. Wires from IBM's own list, checked against the plan. Patch = 4 columns by 2 rows, bridges in the patch only if both ends agree.
 Held neighbors out (HELD=1) or in (0). No row dropped for being faint: faint ones can't be called loud, and are counted."""
 import sys,json,os,glob,collections,math,numpy as np
@@ -23,6 +23,7 @@ def rows():
     R=[]; nb=collections.defaultdict(set)
     for c in ('fez','kingston','marrakesh'):
         J=json.load(open(A+'2026-10-22-reach-run/job_reach_ibm_%s.json'%c)); _rp=A+'2026-10-22-reach-run/raw_reach_ibm_%s.npz'%c; z=np.load(_rp) if os.path.exists(_rp) else None
+        if z is None: print('reach run left out on %s: no raw file at %s'%(c,_rp))
         for a,b in J['info']['coupling_edges']: nb[a].add(b); nb[b].add(a)
         for i,l in enumerate(J['info']['layouts'] if z is not None else []): t,e,r=turn(z,J['meta'],len(l['S']),dict(layout=i,N=8)); R+=[(c,'reach%d'%l['centre'],q,t[k],e[k],r[k],frozenset(l['E'])) for k,q in enumerate(l['S'])]
         J=json.load(open(A+'2026-10-21-control-run/job_ibm_%s.json'%c)); z=np.load(A+'2026-10-21-control-run/raw_ibm_%s.npz'%c)

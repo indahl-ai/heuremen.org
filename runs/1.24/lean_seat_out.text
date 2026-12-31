@@ -1,0 +1,29 @@
+Finding 1.24, second count: does the count of 351 hang on how the first day's readout is corrected? Written 30 December 2026, after seeing the data. My own reading, no code shared with turns.py.
+Each qubit's 0/1 mix-up (a = chance a 0 reads 1, b = chance a 1 reads 0) comes off the averages: v -> (v-(b-a))/(1-a-b). Turn per pulse: the slope that best fits runs of 2, 4 and 8 pulses.
+first day none second day cal  | land 308 of 351 | if the pulse did nothing 93 | misses fez 14, kingston 7, marrakesh 22 | called over 30 degrees: 104 of 129 land, 7 if nothing
+first day ibm  second day cal  | land 295 of 351 | if the pulse did nothing 93 | misses fez 13, kingston 15, marrakesh 28 | called over 30 degrees: 89 of 126 land, 7 if nothing
+   fez now lands: q72 (off -15, 2 errors 63; was -20, 19)
+   fez now misses: none
+   kingston now lands: q58 (off -5, 2 errors 6; was -8, 6)
+   kingston now misses: q1 (off 54, 2 errors 13; was -1, 6) q9 (off -33, 2 errors 7; was 3, 8) q76 (off 8, 2 errors 7; was 5, 7) q83 (off -8, 2 errors 5; was 2, 6) q96 (off -7, 2 errors 6; was -1, 6) q101 (off -14, 2 errors 6; was -2, 6) q115 (off -38, 2 errors 37; was -32, 38) q121 (off -176, 2 errors 70; was -19, 57) q131 (off 121, 2 errors 29; was -15, 19)
+   marrakesh now lands: q18 (off -7, 2 errors 8; was -9, 8)
+   marrakesh now misses: q13 (off 32, 2 errors 8; was 3, 6) q23 (off -15, 2 errors 8; was -4, 8) q43 (off 11, 2 errors 9; was -0, 8) q61 (off -20, 2 errors 8; was -1, 8) q87 (off -6, 2 errors 6; was -5, 6) q121 (off -8, 2 errors 8; was -7, 8) q155 (off 7, 2 errors 7; was 2, 6)
+first day cal  second day cal  | land 313 of 351 | if the pulse did nothing 93 | misses fez 11, kingston 8, marrakesh 19 | called over 30 degrees: 106 of 127 land, 6 if nothing
+   fez now lands: q19 (off 8, 2 errors 8; was 9, 8) q59 (off 7, 2 errors 7; was 8, 7) q72 (off -18, 2 errors 39; was -20, 19)
+   fez now misses: none
+   kingston now lands: none
+   kingston now misses: q121 (off 177, 2 errors 69; was -19, 57)
+   marrakesh now lands: q76 (off 35, 2 errors 42; was 52, 43) q91 (off 13, 2 errors 14; was 17, 15) q104 (off 10, 2 errors 10; was 11, 10)
+   marrakesh now misses: none
+first day none second day none | land 310 of 351 | if the pulse did nothing 92 | misses fez 12, kingston 8, marrakesh 21 | called over 30 degrees: 105 of 129 land, 7 if nothing
+   fez now lands: q19 (off 6, 2 errors 8; was 9, 8) q72 (off 5, 2 errors 7; was -20, 19)
+   fez now misses: none
+   kingston now lands: none
+   kingston now misses: q131 (off -25, 2 errors 19; was -15, 19)
+   marrakesh now lands: q91 (off 14, 2 errors 15; was 17, 15) q104 (off 10, 2 errors 11; was 11, 10) q136 (off 46, 2 errors 46; was 49, 40)
+   marrakesh now misses: q28 (off -11, 2 errors 11; was -10, 11) q113 (off 86, 2 errors 15; was 34, 49)
+
+when IBM measured the readout it lists, against when each first-day job ran
+   fez dbck9v424mrc73cjqiig {} | record 2026-10-21 18:41:29-04:00 | readout entries ['2026-10-21 16:41']
+   kingston dbck8c9gv2cc73eahbc0 {} | record 2026-10-21 15:04:52-04:00 | readout entries ['2026-10-21 07:07']
+   marrakesh dbck95c24mrc73cjqgi0 {} | record 2026-10-21 18:44:03-04:00 | readout entries ['2026-10-21 15:48']

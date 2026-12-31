@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,sys,numpy as np
 H=os.path.expanduser('~/repo/'); sys.path.insert(0,H+'lib'); import ibm_records as IR
 R=H+'parallax/out/qubit_fifth_run/data/reads/'; W=json.load(open(R+'witness_run.json'))[0]; RO=json.load(open(R+'witness_roles.json')); wof={int(k):v for k,v in RO['witness_of'].items()}; far=RO['far']; EM=set(RO['emitters'])

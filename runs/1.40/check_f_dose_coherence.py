@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, os
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); B = 2000

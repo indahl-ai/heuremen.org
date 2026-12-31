@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, os, math
 import numpy as np
 exec(open(os.path.expanduser('~/work/second check/turns/turns.py')).read().split('def ev(')[0])

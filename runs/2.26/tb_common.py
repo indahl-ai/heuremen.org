@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import math, numpy as np
 from qiskit import QuantumCircuit
 from qiskit.circuit.library import RYGate, StatePreparation
@@ -19,7 +19,7 @@ def textbook(var):
     V = VARIANTS[var]; psi = vec(V['support']); phi = vec(V['support'], V['sign']); den = np.vdot(phi, psi)
     return {b: float(np.real(np.conj(phi[int(b, 2)]) * psi[int(b, 2)] / den)) for b in BOXES}
 def circuit(var, box, eps):
-    None
+    ""
     V = VARIANTS[var]; qc = QuantumCircuit(3, 3, name=f'{var}_{box}_{eps:.2f}')
     qc.append(StatePreparation(vec(V['support'])), [0, 1])
     b1, b0 = int(box[0]), int(box[1])
@@ -33,11 +33,11 @@ def circuit(var, box, eps):
 def keys():
     return [(v, b, e) for v in VARIANTS for e in EPS for b in BOXES]
 def xp_from_bits(bits):
-    None
+    ""
     k = ((bits & 1) == 0) & (((bits >> 1) & 1) == 0)
     return 1.0 - 2.0 * ((bits >> 2) & 1)[k]
 def fit_SP(eps, y, s):
-    None
+    ""
     e = np.asarray(eps); X = np.column_stack([np.ones_like(e), np.sin(2 * e)]); W = 1 / np.asarray(s) ** 2
     A = X.T @ (X * W[:, None]); b = np.linalg.solve(A, X.T @ (W * np.asarray(y))); r = np.asarray(y) - X @ b
     return float(b[0]), float(b[1]), float((W * r ** 2).sum() / max(1, len(y) - 2))

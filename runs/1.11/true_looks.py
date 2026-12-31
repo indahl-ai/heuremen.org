@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,re,glob,sys
 P=os.path.expanduser('~/repo/parallax/out/qubit_fifth_run/data/fire/')
 def ours(chip,run):
@@ -10,7 +10,7 @@ def ours(chip,run):
         if mm and 'n_looks' in x: out[int(mm.group(1))]=int(x['n_looks'])-1
     return out
 def copies(chip,run):
-    None
+    ""
     o=ours(chip,run); seen={}; dup=[]
     for k in sorted(o):
         if o[k] in seen: dup.append(k)

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,json,math,random,hashlib
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.dirname(H))
 import numpy as np, kick_lib as K
@@ -29,7 +29,7 @@ def circ(T,p):
     for q in p['measured']: o.measure(q)
     return o
 def read(C,seed=1,n=2000):
-    None
+    ""
     g=np.random.default_rng(seed); k={(c['target'],c['arm'],c['seq'],c['depth']):c['success']/c['shots'] for c in C}; tg=sorted({c['target'] for c in C})
     def one(b):
         o={}; S={}

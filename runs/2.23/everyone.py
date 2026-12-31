@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,numpy as np
 K=json.load(open('~/repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_marrakesh.json'))['kicks_deg_per_readout']
 F=json.load(open('~/repo/the_show/runs/2026-10-31-keystone/fresh_kicks_ibm_marrakesh.json'))['kicks']

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,os
 p=os.path.expanduser('~/work/check_m/last_ride/h03/turns.py'); s=open(p).read(); a="    for a,b_ in x.items(): tot"
 assert s.count(a)==1

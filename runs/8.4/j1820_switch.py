@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, sys
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ[_k] = '1'
 import gzip, hashlib, json, multiprocessing
@@ -40,7 +40,7 @@ def header(f):
         if x[8:10] == '= ': v = x[10:].split('/')[0].strip().strip("'").strip(); c[x[:8].strip()] = v
     return c
 def events(path):
-    None
+    ""
     f = gzip.open(path, 'rb'); header(f); h = header(f); assert int(h['NAXIS1']) == ROW.itemsize and h['EXTNAME'] == 'EVENTS'; n = int(h['NAXIS2']); size = n * ROW.itemsize
     yield h
     while n:
@@ -65,19 +65,19 @@ def count(a):
 
 LSEG = 16; NB = int(LSEG / DT); BANDS = ('all', 'hard', 'soft')
 def visit(o):
-    None
+    ""
     G = []
     for m in GROUPS[o]:
         z = np.load(OUT + 'group_%s_%d.npz' % (o, m)); lo, hi, on = z['low'].astype(np.int32), z['high'].astype(np.int32), z['on'].astype(int); n = min(len(lo) // 128, len(on)); a = (lo + hi)[:n * 128].reshape(n, 32, 4).sum(2); live = on[:n] > 0; assert np.median(a[live]) > 60
         G.append((lo, hi, on[:n], live & (a == 0).any(1))); t0, ref = float(z['t0']), float(z['ref'])
     n = min(len(g[2]) for g in G); return [(lo, hi, on[:n], h[:n]) for lo, hi, on, h in G], n, t0, ref
 def crossed(lo, hi):
-    None
+    ""
     X = [np.fft.rfft(v, axis=1)[:, 1:-1] for v in (lo, hi)]; nl, nh = lo.sum(1), hi.sum(1); Sl, Sh = X[0].sum(0), X[1].sum(0); Nl, Nh = nl.sum(), nh.sum()
     if len(lo) < 2: return Sl, Sh, Nl, Nh, (np.full(len(Sl), np.nan),) * 3
     return Sl, Sh, Nl, Nh, ((abs(Sl) ** 2 - (abs(X[0]) ** 2).sum(0)) / (Nl ** 2 - (nl ** 2).sum()), (abs(Sh) ** 2 - (abs(X[1]) ** 2).sum(0)) / (Nh ** 2 - (nh ** 2).sum()), (np.conj(Sl) * Sh - (np.conj(X[0]) * X[1]).sum(0)) / (Nl * Nh - (nl * nh).sum()))
 def stretches(o):
-    None
+    ""
     G, n, t0, ref = visit(o); T, _, ang, tot, s, m, b = mkf(o); aim = np.zeros(n, bool); k = np.floor(T - t0).astype(int); w = (k >= 0) & (k < n); aim[k[w & (ang < .015)]] = True; L = []
     for v in (s, m, b): u = np.full(n, np.nan); u[k[w]] = v[w]; L.append(u)
     lit = np.sum([g[2] for g in G], 0) > 0; R = {q: [] for q in ('t', 'on', 'groups', 'whole', 'rate', 'soft', 'mid', 'hard', 'share', 'P', 'LL', 'HH', 'LH', 'NX')}; seen = np.zeros(n, bool); last = None
@@ -100,7 +100,7 @@ def stretches(o):
     R = {q: np.array(v) for q, v in R.items()}; R['whole'][(R['whole'] == 1) & (R['P'][:, 0][:, np.arange(1, NB // 2) / LSEG >= 40].mean(1) > 2.6)] = 2
     return R, dict(on_target=int((aim & lit).sum()), read=int(seen.sum()), one=int(np.any([g[3] for g in G], 0).sum()), every=int(np.all([g[3] | (g[2] == 0) for g in G], 0)[lit].sum()))
 def pointings(S, most=1000, whole=1):
-    None
+    ""
     k = np.flatnonzero(S['whole'] == whole); k = k[np.argsort(S['t'][k])]
     return [q for g in np.split(k, np.flatnonzero(np.diff(S['t'][k]) * 86400 > 600) + 1) if len(g) for q in np.array_split(g, max(1, int(round(len(g) / most))))]
 def piece(S, k): return dict(mjd=S['t'][k].mean(), a=S['t'][k].min() - 8 / 86400, z=S['t'][k].max() + 8 / 86400, M=len(k), P=S['P'][k].mean(0), rate=S['rate'][k].mean(0), light=np.nanmean(S['mid'][k]), color=np.nanmean(S['hard'][k]) / np.nanmean(S['mid'][k]), share=S['share'][k].mean(), on=S['on'][k].mean(), groups=S['groups'][k].mean())
@@ -116,30 +116,30 @@ RHO = (0., .3, .8, 1.6)
 peak = lambda f0, q: rebin(f0 / 2 / q / np.pi / ((F - f0) ** 2 + (f0 / 2 / q) ** 2)); GRID = [(f0, q) for q in QS for f0 in F0]; PK = np.array([peak(f0, q) for f0, q in GRID]); PO = np.array([peak(2 * f0, q) if 2 * f0 < 60 else np.zeros(len(E_)) for f0, q in GRID])
 SETS = [(f0, q, r) for r in RHO for f0, q in GRID]; PT = np.concatenate([PK + r * PO for r in RHO]); A0 = B[None]; A1 = np.concatenate([np.broadcast_to(B, (len(PT),) + B.shape), PT[:, None]], 1); PH = np.array([peak(f0, 1.5) for f0 in F0]); AH = np.concatenate([np.broadcast_to(B, (len(PH),) + B.shape), PH[:, None]], 1)
 def climb(Q, w, A, n=300, c=nh - 1):
-    None
+    ""
     x = np.full(A.shape[:2], .02); x[:, c] = 2.; T = A.transpose(0, 2, 1)
     for _ in range(n): mu = (T @ x[:, :, None])[:, :, 0]; x = x * np.sqrt((A @ (w * Q / mu ** 2)[:, :, None])[:, :, 0] / np.maximum((A @ (w / mu)[:, :, None])[:, :, 0], 1e-300))
     mu = (T @ x[:, :, None])[:, :, 0]; return -(w * (np.log(mu) + Q / mu)).sum(1), x
 def beat(P, M):
-    None
+    ""
     Q = rebin(P); w = M * W_; n0, _ = climb(Q, w, A0); nb, y = climb(Q, w, AH); h = int(np.argmax(nb)); n1, x = climb(Q, w, A1); k = int(np.argmax(n1)); u = np.exp(n1 - n1[k]).reshape(-1, len(F0)).sum(0); c = np.cumsum(u) - u / 2; q = np.exp(np.interp(np.array([.025, .5, .975]) * u.sum(), c, np.log(F0)))
     return dict(f=q[1], lo=q[0], hi=q[2], gain=2 * (n1[k] - max(n0[0], nb[h])), best=SETS[k][0], q=SETS[k][1], rho=SETS[k][2], power=x[k, nh], floor=x[k, :nh - 1].sum(), u=u / u.sum(), hump=F0[h], humpgain=2 * (nb[h] - n0[0]), humppower=y[h, nh])
 
 def two(P, M):
-    None
+    ""
     Q = rebin(P); w = M * W_; n0, _ = climb(Q, w, A0); n1, x = climb(Q, w, A1); k = int(np.argmax(n1)); C = np.concatenate([B[:-1], PT[k][None], B[-1:]]); n2, y = climb(Q, w, np.concatenate([np.broadcast_to(C, (len(PT),) + C.shape), PT[:, None]], 1), c=nh); j = int(np.argmax(n2))
     return (SETS[k], 2 * (n1[k] - n0[0]), x[k, nh]), (SETS[j], 2 * (n2[j] - n1[k]), y[j, -1])
 
 def lag(S, k, lo, up, n=400, seed=1):
-    None
+    ""
     q = (F >= lo) & (F < up); z = S['LH'][k][:, q].mean(1); ok = np.isfinite(z); z = z[ok]; c = z.mean(); fc = F[q].mean(); g = np.random.default_rng(seed); b = np.angle((z * np.conj(c))[g.integers(0, len(z), (n, len(z)))].mean(1)) / 2 / np.pi; t = np.angle(c) / 2 / np.pi; ll, hh = [S[v][k][ok][:, q].real.mean() for v in ('LL', 'HH')]
     return dict(turn=t, err=b.std(), ms=1e3 * t / fc, lo=1e3 * (t + np.quantile(b, .025)) / fc, hi=1e3 * (t + np.quantile(b, .975)) / fc, se=1e3 * b.std() / fc, step=abs(c) / np.sqrt(ll * hh) if ll > 0 and hh > 0 else np.nan, soft=100 * np.sqrt(max(ll, 0)), hard=100 * np.sqrt(max(hh, 0)), M=len(z), f=fc)
 T_ = np.arange(-60, 300.1, .25) / 1e3; PHI = np.arange(-.5, .5, .0005); BB = np.arange(.02, 1.001, .02); TP = np.arange(2, 301, 2) / 1e3
 def binned(S, k, lo, up, w):
-    None
+    ""
     ed = np.arange(lo, up + 1e-9, w); Z = np.array([S['LH'][k][:, (F >= a) & (F < b)].mean(1) for a, b in zip(ed[:-1], ed[1:])]).T; return (ed[:-1] + ed[1:]) / 2 - 1 / 32, Z[np.isfinite(Z[:, 0])]
 def shapes(f, Z):
-    None
+    ""
     M = len(Z); c = Z.mean(0); e = np.sqrt((abs(Z - c) ** 2).sum(0) / 2 / M / (M - 1)); x = 2 * np.pi * f
     def like(th): r = c * np.exp(-1j * th); return -.5 * ((r.imag ** 2 + np.minimum(r.real, 0) ** 2) / e ** 2).sum(-1)
     def rng(l, v): w = np.exp(l - l.max()); return [float(q) for q in np.interp([.5, .025, .975], (np.cumsum(w) - w / 2) / w.sum(), v)]
@@ -148,7 +148,7 @@ def shapes(f, Z):
 SHAPE = ('one wait', 'one turn', 'held and let go', 'leaking')
 def said(r): b = max(r['lnl'].values()); return 'best: %s (misfit %.0f on %d bins) | behind it, 2 log odds: %s; no wait at all %.0f | one wait %.0f ms, one turn %.3f, held %.2f for %.0f ms, leaking %.2f over %.0f ms' % (max(r['lnl'], key=r['lnl'].get), -2 * b, r['n'], ', '.join('%s %.0f' % (q, 2 * (b - v)) for q, v in r['lnl'].items()), 2 * (b - r['none']), r['wait'][0], r['turn'][0], r['held'][0], r['held'][1][0], *r['leak'])
 def crossing(S, k, n=400, seed=2):
-    None
+    ""
     f, Z = binned(S, k, 1.5, 16, .25); g = np.random.default_rng(seed); z = lambda c: (lambda t: float(f[1:-1][np.argmax((t[:-1] < 0) & (t[1:] < 0))]) if ((t[:-1] < 0) & (t[1:] < 0)).any() else 16.)(np.convolve(c, np.ones(3) / 3, 'valid').imag)
     return z(Z.mean(0)), np.array([z(Z[g.integers(0, len(Z), len(Z))].mean(0)) for _ in range(n)])
 LEVEL = (('climbing', 58305., 58305.65), ('the switch pointing', 58305.65, 58305.72), ('narrow beat, jet lights', 58305.72, 58305.84), ('steady, no beat printed', 58305.84, 58306.43), ('light falling', 58306.43, 58306.55), ('a beat is back', 58306.55, 58307.))
@@ -157,7 +157,7 @@ def level(S, L): O = []; [O.append((nm, [k for k in L if a <= S['t'][k].mean() <
 KIND = ('humps', 'twice bent', 'drifting')
 def noise(P, n, g): f = np.fft.rfftfreq(n, DT); return np.fft.irfft((g.normal(size=len(f)) + 1j * g.normal(size=len(f))) * np.sqrt(np.where(f > 0, P, 0) * n / DT / 4), n)
 def planted(kind, f0, q, r, M, rate, g):
-    None
+    ""
     n = 1 << int(np.ceil(np.log2(max(M, 64) * NB * 1.1))); f = np.fft.rfftfreq(n, DT); u = np.maximum(f, 1e-6); v = g.uniform(.01, .08) ** 2; b = f0 * g.uniform(.15, .8)
     if kind == 'twice bent': s = 1 / (1 + (u / (b / 8)) ** 2) ** .5 / (1 + (u / b) ** 4) ** .5; s = s / np.trapezoid(s, u)
     else: s = .5 * 2 / np.pi / b / (1 + (u / b) ** 2) + .5 * 2 / np.pi / (4 * b) / (1 + (u / 4 / b) ** 2)
@@ -167,13 +167,13 @@ def planted(kind, f0, q, r, M, rate, g):
 def _plant(a):
     kind, seed, r = a; g = np.random.default_rng([seed, KIND.index(kind), int(1e4 * r)]); f0, q = np.exp(g.uniform(np.log(1.5), np.log(16))), np.exp(g.uniform(np.log(2.5), np.log(12))); M = int(g.integers(40, 76)) if g.random() < .7 else int(g.integers(250, 821)); rate = g.uniform(3300, 5800) if g.random() < .3 else g.uniform(21900, 35000); d = beat(planted(kind, f0, q, r, M, rate, g), M); return kind, r, f0, d['f'], d['lo'], d['hi'], d['gain'], M, rate
 def _lagplant(a):
-    None
+    ""
     ms, step, seed = a; g = np.random.default_rng([seed, int(ms), int(100 * step)]); M = int(g.integers(62, 135)); n = 1 << int(np.ceil(np.log2(M * NB + 400))); f = np.fft.rfftfreq(n, DT); P = 1 / (1 + (f / 3) ** 2); h, s = g.uniform(.009, .03), g.uniform(.003, .008); x, y = noise(P, n, g), noise(P, n, g); T = np.arange(M * NB) * DT + 2; t = np.arange(n) * DT
     hard, soft = h * np.interp(T, t, x), s * (step * np.interp(T - ms / 1e3, t, x) + np.sqrt(1 - step ** 2) * np.interp(T, t, y)); R = {q: [] for q in ('LL', 'HH', 'LH')}
     for i in range(M): q = slice(i * NB, (i + 1) * NB); c = crossed(*[g.poisson(np.maximum(rt * DT * (1 + v[q]), 0), (7, NB)).astype(float) for rt, v in ((2700., soft), (330., hard))])[4]; [R[k].append(2 * LSEG * v) for k, v in zip(('LL', 'HH', 'LH'), c)]
     d = lag({k: np.array(v) for k, v in R.items()}, np.arange(M), 2, 3); return ms, step, d['ms'], d['lo'], d['hi'], d['step']
 def _shapeplant(a):
-    None
+    ""
     kind, seed, up = a; g = np.random.default_rng([seed, SHAPE.index(kind), 11 if up else 7]); M = 1061 if up else int(g.choice([800, 930])); n = 1 << int(np.ceil(np.log2(M * NB + 400))); f = np.fft.rfftfreq(n, DT); P = 1 / (1 + (f / 5) ** 2); own = g.uniform(.92, .98) if up else g.uniform(.5, .8); x = np.fft.rfft(noise(P, n, g)); w = 2 * np.pi * f; ms, tn, q, hm, ql, lm = [g.uniform(*v) for v in (((2, 8), (.012, .03), (.08, .2), (40, 80), (.15, .4), (30, 70)) if up else ((30, 100), (.04, .15), (.4, .65), (60, 150), (.5, .8), (50, 120)))]
     R_ = {'one wait': np.exp(-1j * w * ms / 1e3), 'one turn': np.exp(-2j * np.pi * tn) * np.ones(len(f)), 'held and let go': 1 - q + q * np.exp(-1j * w * hm / 1e3), 'leaking': 1 - ql + ql / (1 + 1j * w * lm / 1e3)}[kind]; t = {'one wait': ms, 'one turn': tn, 'held and let go': hm, 'leaking': lm}[kind]
     h, v, y0 = np.fft.irfft(x, n), np.fft.irfft(x * R_, n), noise(P, n, g); st = g.uniform(.075, .13) if up else g.uniform(.022, .036); hard, soft = st * h[:M * NB] / h.std(), st * g.uniform(.25, .33) * (own * v / v.std() + np.sqrt(1 - own ** 2) * y0 / y0.std())[:M * NB]; L = []
@@ -185,7 +185,7 @@ def table(o):
     S, c = stretches(o); L = pointings(S, 75); return S, c, [k for k in L if len(k) >= 4], [k for k in L if len(k) < 4], pointings(S, whole=0)
 def _fit(a): P, M = a; return beat(P, M)
 def tilt(U, x, n=np.linspace(-14, 14, 281)):
-    None
+    ""
     d = np.log(F0[1] / F0[0]); l = np.log(x / np.exp(np.mean(np.log(x)))); a = np.arange(len(F0)); T = np.array([np.sum([np.log(.05 / len(F0) + .95 * np.interp(a + p * v / d, a, u, left=0, right=0)) for u, v in zip(U, l)], 0) for p in n]); w = np.exp(T - T.max()).sum(1); c = np.cumsum(w) - w / 2; return np.interp(np.array([.5, .025, .975]) * w.sum(), c, n)
 
 def fork(n=4): return ProcessPoolExecutor(n, mp_context=multiprocessing.get_context('fork'))

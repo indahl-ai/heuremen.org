@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,os,io,contextlib,numpy as np
 sys.dont_write_bytecode=True; H=os.path.expanduser('~/'); os.chdir(H+'repo/experts/rigetti/grow32/tone8')
 sys.path.insert(0,os.getcwd()); src=open('like8.py').read().split("print('spectators'")[0]; exec(src)

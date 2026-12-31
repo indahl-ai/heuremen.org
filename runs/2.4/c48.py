@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,sys,io,contextlib,numpy as np
 src=open(os.path.expanduser('~/work/clock/last_ride/s6/clock8.py')).read().split("print('### 5.4')")[0]; exec(src)
 R=H+'the_show/runs/2026-10-31-darkwave-clock/'; k=[(a,s,N) for N in(4,8) for s in 'XY' for a in 'DM']

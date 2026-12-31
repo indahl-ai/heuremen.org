@@ -21,7 +21,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.14 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, ah73_braid.py read 421 stops early. It also reads public data from others, linked in the finding.
+For a stranger, ah73_braid.py read 421 stops early. It also reads public data from others, linked in the finding.
 
 Raw files not posted
 - ~/repo/DISCO/holes/raw/ah73: bat421w.txt, fermi_421_weekly.json, pairs_421.tsv. Public data from others, named in the finding's source line.

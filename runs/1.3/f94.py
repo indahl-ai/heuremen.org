@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,math,numpy as np
 exec(compile(open(os.path.expanduser('~/work/second check/turns/turns.py')).read().split('A={}\nfor day')[0],'turns.py','exec'))
 NB=[1,2,3,16,20,21,23,36]

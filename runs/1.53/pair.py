@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import sys, json, numpy as np; H = '~/work/clock/sound/q147/'; sys.path[:0] = [H, H[:-6], '~/repo/DISCO/holes', '~/repo/checks/tools']; import shut_runs, qubit_columns as QC, edge as E, fade as F
 r = np.random.default_rng(17); Q = F.R0 + 'dd_run/'
 for c in E.CH:

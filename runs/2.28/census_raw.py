@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,csv,collections as C,re; P='~/repo/checks/claims_stack/shot_jumps/'; sys.path.insert(0,P); sys.argv=['x']; import shot_jumps as J, numpy as np
 job=[x for x in J.JOBS if x[0]=='echo run'][0]; g=np.random.default_rng(3); B=C.defaultdict(list)
 rows=[l.split('\t') for l in open(P+'echo_hops.tsv').read().split('\n')[1:] if l]; best={}

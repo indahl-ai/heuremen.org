@@ -1,16 +1,16 @@
 Run files for finding 2.5: Waiting alone predicts what pulses will cost
 
-Finding 2.5: fitting only the waits on pittsburgh, then calling the coherence after four pulses, the 83 neighbors kept 0.995 (0.986 to 1.006) of the predicted value. A cost of half a wait or of two waits is ruled out.
+Finding 2.5: fitting only the waits on pittsburgh, then calling the coherence after four pulses, the 86 neighbors kept 0.995 (0.986 to 1.004) of the predicted value. A cost of half a wait or of two waits is ruled out.
 
 Saved output
-- t3_1.text: held out, "spectators 83", "call (pulse = wait) seen/predicted 0.995 [0.986, 1.006] inside", with "pulse costs double" at 1.090 and "pulse costs half" at 0.945, both outside.
-- t3_0.text: every qubit in, 86 neighbors, 0.995 [0.986, 1.004].
+- t3_0.text: every qubit in, 86 neighbors, "call (pulse = wait) seen/predicted 0.995 [0.986, 1.004] inside".
+- t3_1.text: our first count, with three qubits we were holding for other tests left out. "spectators 83", 0.995 [0.986, 1.006], with "pulse costs double" at 1.090 and "pulse costs half" at 0.945, both outside.
 
 Script
-- reproduce3.py: reprints that block. It calls the scorer module from the same analysis, which is not posted here yet, so it does not run from this site alone.
+- reproduce3.py: reprints that block. It calls the scorer, score3_time.py, from the same analysis. reproduce3_2.py is the same program set up for get.py. With the archive files below added, it printed every number the same on 30 December 2026.
 
 Raw data
-Pittsburgh runs 1271 to 1273, 7 October 2026. That day's runs are described in /experiments/2026-10-07-equal-idle/.
+Pittsburgh runs 1271 to 1273, 7 October 2026. That day's runs are described in /experiments/2026-10-07-equal-idle/. The raw files are in part 2 of our public archive, https://doi.org/10.5281/zenodo.25262742, under parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh/.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
@@ -24,6 +24,7 @@ Added 30 December 2026
 - 2.5_5.text
 - 2.5a.text
 - 2.5b.text
+- archive.text
 - checks.text
 - commands.text
 - layout.text
@@ -33,4 +34,5 @@ Added 30 December 2026
 - time_calls_out.text
 - where.text
 reproduce3_2.py is the same program as reproduce3.py with its notes taken out, set up for get.py.
-To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 2.5 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 2.5 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 2.5 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+We ran reproduce3.py 0 and reproduce3.py 1 from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.

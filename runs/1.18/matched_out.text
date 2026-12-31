@@ -1,0 +1,80 @@
+One neighbor, two pulsed qubits matched in wiring, distance and readout tone. One is in the neighbor's patch, the other is not. Does the turn care? Defined after the data, 30 December 2026. Every qubit in.
+Matched = the same number of links from the neighbor, the same distance on the plan, and tone gaps to the neighbor within 20 MHz of each other, on fez's plan and on marrakesh's. The inside gap is 100 MHz at most.
+Inside = a run with the inside qubit pulsed and the outside one not. Outside = a run with the outside one pulsed and nothing pulsed in the neighbor's patch. Turned = 3 degrees a pulse or more, and past three errors. A reading counts once.
+Tones: see tones.py. Kingston is read with fez's tones, an assumption, so it is printed apart.
+
+matched sets 92
+
+1. ONE NEIGHBOR, TWO PULSED QUBITS
+   fez       inside turned 24 of 41 | outside turned 0 of 24
+   marrakesh inside turned 40 of 41 | outside turned 0 of 24
+   kingston  inside turned 39 of 41 | outside turned 0 of 24
+   fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
+   all three: inside turned 103 of 123 | outside turned 0 of 72
+   only one pulsed qubit within 4.3 sites: inside turned 7 of 9 | outside turned 0 of 18
+   neighbors, by qubit number: inside 22 | outside 21
+   by neighbor, fez and marrakesh: every reading, inside | outside. A neighbor on each processor is its own row
+     fez       q5 1/1|-, q23 0/3|-, q25 -|0/1, q27 1/1|0/1, q29 -|0/1, q31 -|0/1, q33 1/1|0/2, q35 -|0/1, q40 2/3|-, q44 2/3|-, q45 1/2|-, q48 1/1|-, q51 -|0/1, q61 3/3|-, q63 -|0/1, q65 0/1|0/1, q69 -|0/1, q80 -|0/1, q83 -|0/2, q85 0/1|-, q87 -|0/1, q88 0/1|-, q91 0/2|-, q101 2/2|-, q105 2/2|0/1, q109 1/1|-, q111 0/2|-, q115 3/4|-, q121 0/2|-, q124 -|0/2, q125 -|0/1, q127 -|0/1, q128 -|0/1, q129 -|0/1, q131 2/2|-, q133 0/1|0/1, q147 -|0/1, q151 2/2|-
+     marrakesh q5 1/1|-, q23 3/3|-, q25 -|0/1, q27 1/1|0/1, q29 -|0/1, q31 -|0/1, q33 1/1|0/2, q35 -|0/1, q40 3/3|-, q44 3/3|-, q45 2/2|-, q48 1/1|-, q51 -|0/1, q61 3/3|-, q63 -|0/1, q65 1/1|0/1, q69 -|0/1, q80 -|0/1, q83 -|0/2, q85 1/1|-, q87 -|0/1, q88 1/1|-, q91 2/2|-, q101 2/2|-, q105 2/2|0/1, q109 1/1|-, q111 2/2|-, q115 4/4|-, q121 1/2|-, q124 -|0/2, q125 -|0/1, q127 -|0/1, q128 -|0/1, q129 -|0/1, q131 2/2|-, q133 1/1|0/1, q147 -|0/1, q151 2/2|-
+   neighbors that turned at least once: inside 36 of 44, outside 0 of 42
+   inside share 0.78, 95% range from redrawing neighbors, 1,000 draws, seed 1: 0.66 to 0.89
+   inside share 0.78, 95% range from redrawing neighbors, 1,000 draws, seed 2: 0.66 to 0.89
+
+2. ONE PULSED QUBIT, ONE RUN, TWO NEIGHBORS. Only the inside one turned in:
+   all three: 31 of 39 pairs, only the outside one in 0
+   fez       6 of 13 pairs, only the outside one in 0
+   marrakesh 13 of 13 pairs, only the outside one in 0
+   kingston  12 of 13 pairs, only the outside one in 0
+   fez and marrakesh: 19 of 26 pairs, only the outside one in 0
+   the outside one had as many other pulsed qubits within 4.3 sites, or more: 16 of 21 pairs, only the outside one in 0
+   pulsed places 10 | the inside one turned more often at 10
+   by name: processor, run, pulsed qubit | inside: turn (error), other pulsed qubits close by | outside: the same. * turned
+     fez       10-21 10 lit q53  | q55    -0.5 (0.3)   0 | q33    -0.0 (0.2)   0
+     fez       10-21 10 lit q53  | q55    -0.5 (0.3)   0 | q51    -0.4 (0.5)   0
+     fez       10-21 10 lit q63  | q61    -3.4 (0.3)*  1 | q65     0.2 (0.4)   0
+     fez       10-21 10 lit q89  | q91    -1.6 (0.7)   0 | q87    -0.1 (0.2)   0
+     fez       10-21 10 lit q103 | q101   -3.6 (0.7)*  2 | q105    1.0 (0.6)   1
+     fez       10-21 10 lit q123 | q121   -1.2 (0.3)   2 | q125    0.2 (0.4)   2
+     fez       10-21 10 lit q129 | q131   -3.7 (0.3)*  2 | q127   -0.2 (0.3)   3
+     fez       10-21 10 lit q149 | q151   -4.3 (0.3)*  2 | q147   -0.1 (0.6)   2
+     fez       reach 0      q53  | q55    -2.4 (0.1)   8 | q33     0.1 (0.1)   7
+     fez       reach 0      q63  | q40    -3.2 (0.1)*  0 | q80    -0.1 (0.1)   0
+     fez       reach 0      q107 | q84    -2.7 (0.1)  13 | q124   -0.1 (0.1)   2
+     fez       reach 1      q29  | q31    -2.5 (0.2)  15 | q27     0.2 (0.3)  10
+     fez       reach 2      q113 | q115   -6.4 (0.1)* 11 | q133   -0.3 (0.3)  10
+     kingston  10-21 10 lit q53  | q55   -21.0 (0.3)*  0 | q33    -0.1 (0.3)   0
+     kingston  10-21 10 lit q53  | q55   -21.0 (0.3)*  0 | q51    -0.2 (0.3)   0
+     kingston  10-21 10 lit q63  | q61   -14.0 (0.3)*  1 | q65    -0.4 (0.3)   0
+     kingston  10-21 10 lit q89  | q91   -21.9 (0.3)*  0 | q87     0.4 (0.4)   0
+     kingston  10-21 10 lit q103 | q101   -9.8 (0.3)*  2 | q105    0.3 (0.3)   1
+     kingston  10-21 10 lit q123 | q121   -0.2 (1.1)   2 | q125   -1.7 (0.8)   2
+     kingston  10-21 10 lit q129 | q131   21.7 (1.7)*  2 | q127   -0.2 (0.1)   3
+     kingston  10-21 10 lit q149 | q151   -7.3 (0.2)*  2 | q147   -0.4 (0.4)   2
+     kingston  reach 0      q53  | q55    11.5 (0.1)*  8 | q33    -0.2 (0.1)   7
+     kingston  reach 0      q63  | q40   -14.7 (0.1)*  0 | q80    -0.0 (0.1)   0
+     kingston  reach 0      q107 | q84    -8.6 (0.2)* 13 | q124   -0.1 (0.1)   2
+     kingston  reach 1      q29  | q31    -5.3 (0.1)* 15 | q27     0.1 (0.2)  10
+     kingston  reach 2      q113 | q115   21.4 (1.4)* 11 | q133    0.0 (0.2)  10
+     marrakesh 10-21 10 lit q53  | q55    -3.7 (0.6)*  0 | q33     0.5 (0.3)   0
+     marrakesh 10-21 10 lit q53  | q55    -3.7 (0.6)*  0 | q51    -0.0 (0.2)   0
+     marrakesh 10-21 10 lit q63  | q61   -15.7 (0.5)*  1 | q65    -0.5 (0.8)   0
+     marrakesh 10-21 10 lit q89  | q91   -13.5 (1.8)*  0 | q87     0.3 (0.3)   0
+     marrakesh 10-21 10 lit q103 | q101   -5.7 (0.6)*  2 | q105   -0.1 (0.4)   1
+     marrakesh 10-21 10 lit q123 | q121    4.5 (0.3)*  2 | q125    0.0 (0.8)   2
+     marrakesh 10-21 10 lit q129 | q131   -5.2 (0.3)*  2 | q127   -1.2 (2.1)   3
+     marrakesh 10-21 10 lit q149 | q151  -15.3 (0.4)*  2 | q147   -0.2 (0.3)   2
+     marrakesh reach 0      q53  | q55    -7.3 (0.3)*  8 | q33    -0.0 (0.2)   7
+     marrakesh reach 0      q63  | q40   -19.0 (0.5)*  0 | q80    -0.0 (0.2)   0
+     marrakesh reach 0      q107 | q84     5.4 (0.2)* 13 | q124    0.4 (0.3)   2
+     marrakesh reach 1      q29  | q31    -8.1 (0.3)* 15 | q27    -0.3 (0.1)  10
+     marrakesh reach 2      q113 | q115  -22.0 (0.2)* 11 | q133   -0.3 (0.2)  10
+
+3. THE BORDERS MOVED, sets made again each time, all three processors
+   0 columns, 0 rows (as drawn): sets 92 | inside turned 103 of 123 | outside turned 0 of 72 | one run, two neighbors: only the inside one in 31 of 39 pairs, only the outside one in 0
+   0 columns, 1 rows: sets 87 | inside turned 55 of 117 | outside turned 29 of 63 | one run, two neighbors: only the inside one in 22 of 48 pairs, only the outside one in 5
+   1 columns, 0 rows: sets 63 | inside turned 19 of 72 | outside turned 4 of 27 | one run, two neighbors: only the inside one in 2 of 30 pairs, only the outside one in 13
+   1 columns, 1 rows: sets 68 | inside turned 20 of 99 | outside turned 20 of 21 | one run, two neighbors: only the inside one in 0 of 30 pairs, only the outside one in 22
+   2 columns, 0 rows: sets 63 | inside turned 19 of 72 | outside turned 6 of 30 | one run, two neighbors: only the inside one in 2 of 30 pairs, only the outside one in 13
+   2 columns, 1 rows: sets 68 | inside turned 20 of 99 | outside turned 26 of 27 | one run, two neighbors: only the inside one in 0 of 30 pairs, only the outside one in 19
+   3 columns, 0 rows: sets 68 | inside turned 61 of 72 | outside turned 0 of 48 | one run, two neighbors: only the inside one in 24 of 30 pairs, only the outside one in 0
+   3 columns, 1 rows: sets 63 | inside turned 46 of 78 | outside turned 5 of 30 | one run, two neighbors: only the inside one in 20 of 39 pairs, only the outside one in 2

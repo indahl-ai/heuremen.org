@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,numpy as np
 H=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/'); O=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'lean_21oct.json')))
 P=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'lean_ibm_record.json')))

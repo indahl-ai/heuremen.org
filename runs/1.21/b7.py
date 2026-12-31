@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,collections,numpy as np
 os.environ['HELD']=sys.argv[1]; sys.argv=['x']; sys.path.insert(0,'~/work/check_c/last_ride/logic/ll87'); import own87 as O
 R,nb=O.rows(); B=O.cut(nb=nb); g=np.random.default_rng(87)

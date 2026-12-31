@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 s=open('fresh.py').read().split("for lab,fl in (")[0]; exec(s)
 P,_=pairs(D,N.FAINT); new=('aachen','boston','pittsburgh'); go('three new chips',{k:v for k,v in P.items() if k[0] in new}); go('without aachen',{k:v for k,v in P.items() if k[0]!='aachen'}); go('fez kingston marrakesh',{k:v for k,v in P.items() if k[0] not in new})
 bl=collections.defaultdict(lambda:[0,0]); T=collections.defaultdict(lambda:[0,0,0,0]); nm=[]

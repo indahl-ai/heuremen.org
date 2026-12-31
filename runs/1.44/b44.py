@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,numpy as np
 R=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/')
 def pm(a,n): return np.where(np.unpackbits(np.asarray(a,np.uint8),axis=1)[:,::-1][:,:n]==1,-1.,1.)

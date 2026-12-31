@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import sys, os, re, glob, json, collections, hashlib, multiprocessing, numpy as np; from scipy.stats import t as student
 H = os.path.dirname(os.path.abspath(__file__)) + '/'; sys.path[:0] = [os.path.expanduser('~/repo/DISCO/holes'), os.path.expanduser('~/repo/checks/tools')]; import shut_runs, true_looks, per_unit
 F = os.path.expanduser('~/repo/parallax/out/qubit_fifth_run/data/fire/'); CATF = os.path.expanduser('~/repo/checks/layout_catalog.json'); LEAD_CHIPS = ('kingston', 'pittsburgh'); BESIDE = ('fez', 'aachen'); LOUD = {'kingston': 129, 'pittsburgh': 83}
@@ -16,7 +16,7 @@ def runs(chip):
         if not e: yield run, None, None, 'S1 rows but no layout in the catalog'; continue
         true_looks.ours(chip, run); yield run, z, e, rows
 def lit_records(chip, want_neighbors=False):
-    None
+    ""
     R, notes, AR = [], [], collections.defaultdict(list)
     for run, z, e, rows in runs(chip):
         if z is None: notes.append((run, rows)); continue
@@ -35,12 +35,12 @@ def lit_records(chip, want_neighbors=False):
                 R.append(r)
     return R, notes, AR
 def sort_falls(b):
-    None
+    ""
     N = len(b) - 1; up = b.cumprod(0).sum(0); back = np.array([b[u:, s].any() for s, u in enumerate(up)]); kind = np.where(up == N + 1, 0, np.where(back, 4, np.where(up == N, 2, np.where(up == 0, 3, 1))))
 
     left = np.where(kind == 0, 0., np.where(kind == 2, .25, np.where(kind == 3, N - .25, np.where(kind == 4, (~b[:-1]).sum(0), N - up)))); return kind, left
 def miss_rate(R, chip_lit):
-    None
+    ""
     n, k = collections.Counter(), collections.Counter()
     for r in R:
         b = r['up']
@@ -49,13 +49,13 @@ def miss_rate(R, chip_lit):
         for i, q in enumerate(r['lit']): n[q] += int(mid[:, i].sum() if mid.ndim == 2 else mid[:, :, i].sum()); k[q] += int((mid[..., i] & ~b[1:-1][..., i]).sum())
     return {q: k[q] / max(n[q], 1) for q in n}
 def units(R):
-    None
+    ""
     U, two = collections.defaultdict(list), collections.defaultdict(list)
     for i, r in enumerate(R):
         for w, qs in r['nb'].items(): (U if len(qs) == 1 else two)[(r['set'], w, tuple(qs))].append(i)
     return U, two
 def design(R, idx, w, q, last_in):
-    None
+    ""
     lit = R[idx[0]]['lit']; near = [j for j in lit if j != q and np.hypot(*np.subtract(xy(j), xy(w))) <= 4.5]; G = []
     for n, i in enumerate(idx):
         r = R[i]; b = r['up']; a = r['lit'].index(q); kind, left = sort_falls(b[:, :, a]); S = b.shape[1]; t = np.linspace(-1, 1, S); oth = [(~b[:-1, :, r['lit'].index(j)]).sum(0) for j in near]; fell = np.isin(kind, (1, 2) if last_in else (1,)); ar = around(kind)
@@ -63,7 +63,7 @@ def design(R, idx, w, q, last_in):
     return near, G
 def around(kind): f = (kind > 0) * 1.; n = np.convolve(np.ones(len(f)), np.ones(41), 'same') - 1; a = (np.convolve(f, np.ones(41), 'same') - f) / n; return (a - a.mean()) / max(a.std(), 1e-6)
 def resting(AR, runs, q, bit):
-    None
+    ""
     x = []
     for run in runs:
         for a in AR.get(run, []):
@@ -73,7 +73,7 @@ def resting(AR, runs, q, bit):
     if not x: return np.nan, np.nan
     d, var = np.array(x).T; return (d / var).sum() / (1 / var).sum(), (1 / var).sum() ** -.5
 def fit(G, bits, half=None, only=False):
-    None
+    ""
     rows = sorted({(g[2], g[3]) for g in G}); at = {k: n for n, k in enumerate(rows)}; X, T, I, Yax, V, K, SH = [], [], [], [], [], [], []
     for g, v in zip(G, bits):
         s = np.arange(len(v)); m = np.ones(len(v), bool) if half is None else s % 2 == half; m = m & (g[6] == 1) if only else m; X.append(g[4][m]); T.append(g[5][m]); I.append(np.full(m.sum(), at[g[2], g[3]])); Yax.append(np.full(m.sum(), g[1] == 'Y')); V.append(2. * v[m] - 1); K.append(g[6][m])
@@ -91,7 +91,7 @@ def fit(G, bits, half=None, only=False):
         if abs(st[4 * n:][use]).max() < 2e-5: settled = True; break
     C = np.linalg.inv(M) * (e @ e) / max(len(e) - 4 * n - p, 1); b = slice(4 * n, 4 * n + 2); return np.degrees(be), np.degrees(np.sqrt(np.diag(C)[4 * n:])), np.degrees(np.degrees(C[b, b])), settled, (rows, th[:n], th[n:2 * n], th[2 * n:3 * n], th[3 * n:4 * n])
 def alone(G, bits, base, last_in, half=None):
-    None
+    ""
     rows, A0, p0, d1, d2 = base; at = {k: n for n, k in enumerate(rows)}; P = []
     for g, v in zip(G, bits):
         s = np.arange(len(v)); m = np.isin(g[6], (1, 2) if last_in else (1,)) & (True if half is None else s % 2 == half); k = at[g[2], g[3]]; left = g[4][:, 0] if last_in else np.where(g[6] == 2, 0, g[4][:, 0]); t = g[5][m]; mm = g[3] - left[m]
@@ -112,7 +112,7 @@ def read_unit(R, idx, w, q, bits, rest0):
         out[li] = dict(w=w, q=q, contrast=ct, contrast_se=ct_se, true_cut=np.radians(full[0][-5]) - ct, true_cut_se=np.hypot(np.radians(full[1][-5]), ct_se), slope=a[0][0], gap=a[0][1], se=a[1], sA=h[0][0][0], gA=h[0][0][1], sB=h[1][0][0], gB=h[1][0][1], vA=h[0][2], vB=h[1][2], step=full[0][1], step_se=full[1][1], line=full[0][0], cut=np.radians(full[0][-5]), cut_se=np.radians(full[1][-5]), last_step=full[0][2], last_step_se=full[1][2], last_cut=np.radians(full[0][-4]), last_cut_se=np.radians(full[1][-4]), lean=np.radians(full[0][-1]), n=np.bincount(np.concatenate([g[6] for g in G]), minlength=5), others=near, ok=full[3] and a[3] and h[0][3] and h[1][3])
     return out
 def lead(U, g, draws=1000):
-    None
+    ""
     if len(U) < 3: return None
     a = np.array([[u['sA'], u['gA'], u['sB'], u['gB'], u['se'][1]] for u in U]); wt = 1 / np.maximum(a[:, 4], .5) ** 2 / (1 + (np.array([u['se'][0] for u in U]) / .5) ** 2); L = lambda a, k: (k * wt * (a[:, 0] * a[:, 3] + a[:, 2] * a[:, 1])).sum() / max((k * wt * 2 * a[:, 0] * a[:, 2]).sum(), 1e-9); S = lambda a, k: (k * wt * a[:, 0] * a[:, 2]).sum(); one = np.ones(len(a)); nm = sorted({u['w'] for u in U}); at = [np.array([u['w'] == n for u in U]) for n in nm]; byn, bys, sl = [], [], []
     ch = [(np.linalg.cholesky(u['vA'] + 1e-9 * np.eye(2)), np.linalg.cholesky(u['vB'] + 1e-9 * np.eye(2))) for u in U]
@@ -122,18 +122,18 @@ def lead(U, g, draws=1000):
         bys.append(L(b, one)); sl.append(S(b, one))
     lo, hi = min(np.percentile(byn, 2.5), np.percentile(bys, 2.5)), max(np.percentile(byn, 97.5), np.percentile(bys, 97.5)); return dict(L=L(a, one), lo=lo, hi=hi, line=S(a, one) / max(np.std(sl), 1e-9), names=len(nm), up=sum(u['gap'] * u['slope'] > 0 for u in U), units=len(U))
 def cut(U, g, draws=1000):
-    None
+    ""
     nm = sorted({u['w'] for u in U}); at = [[i for i, u in enumerate(U) if u['w'] == n] for n in nm]; t, ts, l, ls = (np.array([u[k] for u in U]) for k in ('step', 'step_se', 'true_cut', 'true_cut_se')); has = np.isfinite(l) & np.isfinite(ls); l, ls = np.where(has, l, 0), np.where(has, ls, 1e3); wt, wl = 1 / np.maximum(ts, .5) ** 4, 1 / np.maximum(ls, .005) ** 2; f = lambda i: (wt[i] * (t[i] ** 2 - ts[i] ** 2)).sum() / wt[i].sum(); h = lambda i: (wl[i] * l[i]).sum() / wl[i].sum(); al = np.arange(len(U)); D = np.array([(f(i), h(i)) for i in (np.concatenate([at[j] for j in g.integers(0, len(nm), len(nm))]).astype(int) for _ in range(draws))]); lo, hi = np.percentile(D, [.5, 99.5], axis=0); less = np.array([h(np.array([i for i in al if i not in at[j]])) for j in range(len(nm))]); wide = student.ppf(.995, max(len({u['w'] for u, y in zip(U, has) if y}) - 1, 1)) * np.sqrt((len(nm) - 1) / len(nm) * ((less - less.mean()) ** 2).sum()); lo[1], hi[1] = min(lo[1], h(al) - wide), max(hi[1], h(al) + wide); q = lambda x: np.sign(x) * np.sqrt(abs(x))
     return dict(turn=q(f(al)), tlo=q(lo[0]), thi=q(hi[0]), length=h(al), llo=lo[1], lhi=hi[1], word=('A CUT IN TURN' if lo[0] > 0 else '') + (' AND IN LENGTH' if lo[0] > 0 and (lo[1] > 0 or hi[1] < 0) else 'A CUT IN LENGTH' if lo[1] > 0 or hi[1] < 0 else '') or 'NO CUT SEEN')
 def chip_cut(U, loud, g):
-    None
+    ""
     a = cut(U, g); b = cut([u for u in U if u['q'] != loud and loud not in u['others']], g) if loud else a; a['without'] = b; a['word'] = a['word'] if a['word'] == b['word'] else "CAN'T TELL, the loud light decides"; return a
 def word(x):
     if x is None: return "CAN'T TELL, too few names"
     if x['line'] < 3: return "CAN'T TELL, the line itself isn't seen"
     return 'TOWARD A LEAD' if x['lo'] > 0 else 'NO 4-PULSE LEAD' if x['hi'] < 3 and x['lo'] > -3 else "CAN'T TELL"
 def chip_word(U_in, U_out, loud, g):
-    None
+    ""
     w = {}
     for lab, U in (('last-pulse falls out', U_out), ('last-pulse falls in', U_in)):
         for l2, V in (('every name', U), ('without q%s' % loud, [u for u in U if u['q'] != loud and loud not in u['others']])):
@@ -142,13 +142,13 @@ def chip_word(U_in, U_out, loud, g):
     s = {v[0] for v in w.values()}; return (s.pop() if len(s) == 1 else "CAN'T TELL, the ways differ"), w
 RULED = "CAN'T TELL, a cut in length could make it"
 def after_rule(lead_word, cut_word):
-    None
+    ""
     return RULED if lead_word == 'TOWARD A LEAD' and cut_word == 'A CUT IN LENGTH' else lead_word
 WORLDS = ('LINE', 'LINE, SMALL PULL', 'NO PULL', 'WANDERS', 'WANDERS WITH THE FALLS', 'END READING LEANS', 'OTHERS PULL TOO', 'FALL SEEN HALF A PULSE LATE', 'MARKED FROM THE START', 'FIXED STEP', 'CUT LENGTH', 'CONTRAST SHIFT', 'LEAD 1', 'LEAD 2', 'LEAD 4', 'LEAD 8', 'WANDERS WITH THE FALLS AROUND IT', 'CUT LENGTH AND LEAD 4', 'FIXED STEP AND CUT LENGTH', 'WANDERS WITH THE FALLS AND CUT LENGTH', 'MARKED FROM THE START AND CUT LENGTH')
 BOTH = 'CUT LENGTH AND LEAD 4'; STEPCUT = 'FIXED STEP AND CUT LENGTH'; LATER = WORLDS[WORLDS.index(BOTH):]; PAIRS = [(k, c) for k in ('CUT LENGTH', 'LEAD 2', 'LEAD 4', 'LEAD 8') for c in ('kingston', 'pittsburgh')] + [('FALL SEEN HALF A PULSE LATE', 'kingston')] + [(BOTH, c) for c in ('kingston', 'pittsburgh', 'fez', 'aachen')] + [(STEPCUT, c) for c in ('kingston', 'pittsburgh', 'fez', 'aachen')] + [(k, 'kingston') for k in LATER[2:]]
 START = json.load(open(H + 'start_angles.json')) if os.path.exists(H + 'start_angles.json') else {}; WAY = ['real', 'every row']; SHORT_ROW = .1
 def bunched(chip, R, idx, w):
-    None
+    ""
     v = np.array([START[chip][k] for k in sorted({'%d,%d,%d' % (R[i]['run'], R[i]['N'], w) for i in idx})]); return abs(np.exp(1j * np.radians(v[:, 0])).mean()), np.median(v[:, 1])
 def made_bits(kind, R, idx, w, q, near, G, miss, g, pull, chip=None):
     out = []; L = float(kind.split('LEAD ')[1][0]) if 'LEAD' in kind else 0.; base = {}; mark = g.normal(0, 8) if 'MARKED' in kind else 0.; tau, b = g.uniform(60, 160), g.uniform(1, 1.6); op = {j: .5 * pull[j, w] for j in near}
@@ -200,24 +200,24 @@ def made(reps):
         for n, z in enumerate(pool.imap(run_line, [(k, c, reps) for k, c in J])): print(z, flush=True)
 PAIR = [False]
 def pairs_part(z):
-    None
+    ""
     n = collections.Counter((x[0], x[8]['word']) for x in z); r = collections.Counter(after_rule(*p) for p in n.elements()); took = [x[1] for x in z if after_rule(x[0], x[8]['word']) == RULED]
     return ' || BOTH WORDS: ' + '; '.join('%s + %s %d' % (*p, v) for p, v in n.most_common()) + ' || AFTER THE RULE: ' + '; '.join('%s %d' % x for x in r.most_common()) + ' || SHORT where the rule took the word: ' + (' '.join('%+.2f' % v for v in sorted(took)) or 'none') + ' || SHORT on the chips still TOWARD A LEAD: ' + (' '.join('%+.2f' % v for v in sorted(x[1] for x in z if after_rule(x[0], x[8]['word']) == 'TOWARD A LEAD')) or 'none')
 def run_line(a):
     k, c, reps = a; z = [once((k, c, i)) for i in range(reps)]; W = collections.Counter(x[0] for x in z); f = lambda j: np.nanpercentile([x[j] for x in z] if np.isfinite([x[j] for x in z]).any() else [0.], [16, 50, 84]); return '%-28s %-10s | %s | SHORT %+.2f (%+.2f to %+.2f), last falls in %+.2f | range low %+.2f high %+.2f | line %.1f | fits not settled %d | the step beside, in pulses %+.2f' % (k, c, ', '.join('%s %d' % x for x in W.most_common()), *(f(1)[[1, 0, 2]]), f(5)[1], f(2)[1], f(3)[1], f(4)[1], sum(x[6] for x in z), np.median([x[7] for x in z])) + ' | SHORT ranges past 100 pulses %d of %d with a line' % (sum(x[9] for x in z), sum(x[4] >= 3 for x in z)) + ' | CUT: ' + ', '.join('%s %d' % x for x in collections.Counter(x[8]['word'] for x in z).most_common()) + ', turn %.1f degrees, length %+.3f' % (np.median([x[8]['turn'] for x in z]), np.median([x[8]['length'] for x in z])) + (pairs_part(z) if PAIR[0] else '')
 FILES = [(f, H + f) for f in ('ARROW_PLAN.md', 'arrow.py', 'start_angles.json', 'made_real_out.txt', 'made_pairs_out.txt')] + [('layout_catalog.json', CATF), ('true_looks.py', true_looks.__file__), ('shut_runs.py', shut_runs.__file__), ('per_unit.py', per_unit.__file__)]
 def seen_here(chip):
-    None
+    ""
     if not os.path.exists(H + 'made_real_out.txt'): return 'the made table is not here yet'
     T = {m[1]: m[2] for m in (re.match(r'(.+?)\s+%s\s*\| (.+)' % chip, l) for l in open(H + 'made_real_out.txt')) if m}; n = lambda k, w: sum(int(x) for x in re.findall(re.escape(w) + r' (\d+)', T[k])) if k in T else 'not run'
     two = lambda k, w: n(k, w) + n(k, 'A CUT IN TURN AND IN LENGTH') if k in T else 'not run'; return 'of 80 made chips each: a step in turn found on %s, a tenth off the length on %s, a 4-pulse lead on %s' % (two('FIXED STEP', 'A CUT IN TURN'), two('CUT LENGTH', 'A CUT IN LENGTH'), n('LEAD 4', 'TOWARD A LEAD')) + '. With nothing planted: a step in turn on %s, a cut in length on %s, a lead on %s' % (two('LINE', 'A CUT IN TURN'), two('LINE', 'A CUT IN LENGTH'), n('LINE', 'TOWARD A LEAD'))
 def seen_rule(chip):
-    None
+    ""
     if not os.path.exists(H + 'made_pairs_out.txt'): return 'the pairs table is not here yet'
     T = {m[1]: m[2] for m in (re.match(r'(.+?)\s+%s\s*\| .+ \|\| AFTER THE RULE: (.+?) \|\|' % chip, l) for l in open(H + 'made_pairs_out.txt')) if m}; n = lambda k, w: 'not run' if k not in T else sum(int(x) for x in re.findall(re.escape(w) + r' (\d+)', T[k]))
     return 'after the rule, TOWARD A LEAD on: a 4-pulse lead %s, a cut in length with no lead %s, both together %s (the rule took %s)' % (n('LEAD 4', 'TOWARD A LEAD'), n('CUT LENGTH', 'TOWARD A LEAD'), n(BOTH, 'TOWARD A LEAD'), n(BOTH, RULED))
 def beside_lead(chip, lead_word, cut_word):
-    None
+    ""
     if lead_word != 'TOWARD A LEAD' or cut_word not in ('A CUT IN TURN AND IN LENGTH', "CAN'T TELL, the loud light decides"): return ''
     T = {m[1]: m[2] for m in (re.match(r'(.+?)\s+%s\s*\| (.+)' % chip, l) for l in open(H + 'made_pairs_out.txt')) if m} if os.path.exists(H + 'made_pairs_out.txt') else {}; out = []
     for k, lab in ((STEPCUT, 'a step and a cut with no lead'), (BOTH, 'a cut with a real lead of 4')):
@@ -226,7 +226,7 @@ def beside_lead(chip, lead_word, cut_word):
     return ' BESIDE THE LEAD WORD: ' + '; '.join(out)
 def locks(): return {f: hashlib.sha256(open(p, 'rb').read()).hexdigest()[:16] for f, p in FILES}
 def show(made_kind=None):
-    None
+    ""
     for chip in LEAD_CHIPS + BESIDE:
         R, notes, AR = lit_records(chip, want_neighbors=made_kind is None); U, two = units(R); miss = miss_rate(R, None); g = np.random.default_rng([43, len(chip)]); pull = {(q, w): 1.7 * g.lognormal(0, .5) for r in R for w in r['nb'] for q in r['lit']} if made_kind else None; O = {True: [], False: []}; aside = []
         print('\n===== %s%s: runs %s%s' % (chip, ', LEADS' if chip in LEAD_CHIPS else ', beside', sorted({r['run'] for r in R}), ''.join(' | %s %s' % n for n in notes)))

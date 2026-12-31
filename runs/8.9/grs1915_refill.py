@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -15,7 +15,7 @@ def EV(): return lib('grs1915_every.py')
 ledger = lib('nodrop.py')['ledger']; aloud = print if __name__ == '__main__' else (lambda *a: None)
 def votes(x, day): x, day = np.asarray(x, float), np.asarray(day); return np.array([np.nanmedian(x[day == d]) for d in sorted(set(day))])
 def ranked(x):
-    None
+    ""
     return rankdata(np.asarray(x, float))
 rk = lambda a, b: float(np.corrcoef(ranked(a), ranked(b))[0, 1])
 def price(a, b, g, n=20000):
@@ -30,7 +30,7 @@ def swings():
 LEAST = 60
 @functools.lru_cache(None)
 def stretches():
-    None
+    ""
     O, used, apart, N = [], [], {}, EV()['named'](EV()['every']())
     for i, q, s in N:
         if not s['bright'] and s['beat'] and s['end'] and s['start'] and s['length'] >= LEAST and s['pitch'] > 1.55: used.append(i); O.append((q['day'], float(s['length']), float(s['pitch']), bool(s['deep'] and s['length'] >= 100), bool(s['deep']), q['fold'] == 'all/'))
@@ -38,7 +38,7 @@ def stretches():
     ledger('GRS 1915+105 refill, the first door', [i for i, _, _ in N], used, apart, say=aloud, show=False)
     return np.array(O, float)
 def parts(y, day):
-    None
+    ""
     U = [y[day == d] for d in sorted(set(day))]; two = [u for u in U if len(u) > 1]; k = sum(len(u) - 1 for u in two); inn = sum(((u - u.mean()) ** 2).sum() for u in two) / k; m = np.array([u.mean() for u in U]); nb = np.mean([1 / len(u) for u in U]); return np.sqrt(inn), np.sqrt(max(m.var(ddof=1) - inn * nb, 0)), len(two)
 if mode == 'days':
     g = np.random.default_rng(1); S = swings(); d = np.array([s['day'] for s in S]); U = sorted(set(d)); from_ = {}
@@ -52,12 +52,12 @@ if mode == 'days':
         y = np.log(votes([f(s) for s in S], d)); E = abs(y[:, None] - y[None])[iu]; T = D[iu]; far = np.median(E[T >= 400]); near = E[(T < 7)]; N = np.array([np.median(abs(z[:, None] - z[None])[iu][T < 7]) for z in (g.permutation(y) for _ in range(2000))]); looked += len(B); print('   %-22s %s | as close within a week by chance %.4f' % (nm, ', '.join('%d to %d days x%.2f (%d)' % (lo, hi, np.exp(np.median(E[(T >= lo) & (T < hi)])), ((T >= lo) & (T < hi)).sum()) for lo, hi in B), np.mean(N <= np.median(near))))
     print('\nthings looked at: %d' % looked)
 def inside(y, X, day):
-    None
+    ""
     y, X, day = np.asarray(y, float), np.asarray(X, float), np.asarray(day); k = np.array([(day == d).sum() for d in day]); o = k > 1; y, X, day, k = y[o].copy(), X[o].copy(), day[o], k[o]
     for d in set(day): m = day == d; y[m] -= y[m].mean(); X[m] -= X[m].mean(0)
     w = np.sqrt(1 / (k - 1.)); return np.linalg.lstsq(X * w[:, None], y * w, rcond=None)[0], len(set(day)), len(y), (y, X, day, w)
 def shuffledin(y, X, j, day, g, n=4000):
-    None
+    ""
     b, nd, ny, (yy, XX, dd, w) = inside(y, X, day); c = 0; ix = [np.flatnonzero(dd == d) for d in set(dd)]
     for _ in range(n):
         Z = XX.copy()
@@ -73,7 +73,7 @@ if mode == 'pace':
     print('\nthings looked at: %d' % looked)
 def constant(A, p): return np.log(A[:, 1]) + p * np.log(A[:, 2])
 def link(A, p, g, n=4000, deep_only=False):
-    None
+    ""
     R = []
     for u in sorted(set(A[:, 0])):
         a = A[A[:, 0] == u]; t, q = a[a[:, 3] == 1], a[a[:, 3] == 0]; q = q[q[:, 4] == 1] if deep_only else q
@@ -104,7 +104,7 @@ if mode == 'refill':
         for nm, deep in (('all that do not throw', False), ('only deep ones under 100 s', True)): R = link(A, p, g, deep_only=deep); r = price(R[:, 0], R[:, 1], g); e = R[:, 1] - R[:, 0]; r2 = price(R[:, 0], R[:, 2], g); looked += 3; print('   %-26s %-28s %3d days | constant against constant: rank %+.2f (%.4f); the thrower\'s is x%.2f of the others\', spread x%.2f | constant against its length alone %+.2f (%.4f)' % (lab, nm, len(R), r[0], r[1], np.exp(np.median(e)), np.exp(e.std(ddof=1)), r2[0], r2[1]))
     R = link(A, free, g); rr = price(R[:, 3], R[:, 2], g); looked += 1; print('   beside it, the shortest thrower\'s own length against its own lowest beat: %+.2f (%.4f)' % (rr[0], rr[1])); print('\nthings looked at: %d' % looked)
 def seen(A):
-    None
+    ""
     A = A[(A[:, 1] >= LEAST) & (A[:, 2] > 1.55)].copy(); A[:, 4] = A[:, 2] < 5.5; A[:, 3] = (A[:, 4] == 1) & (A[:, 1] >= 100); assert (A[:, 1] == A[:, 1].min()).mean() < .01, 'planted lengths pile up at the cut: lifted, not dropped'; return A
 def pref(a):
     law, seed = a; g = np.random.default_rng(seed); A = stretches().copy(); f = readrefill(A, g, draws=1)['every stretch'][0]; y = constant(A, f); U = sorted(set(A[:, 0])); K = {u: np.median(y[A[:, 0] == u]) for u in U}; e = g.permutation(y - np.array([K[u] for u in A[:, 0]])); sp = np.std(list(K.values()))
@@ -120,20 +120,20 @@ if mode == 'plant':
         for nm, _ in KIND: v = np.array([x[1][nm] for x in r]); t = 0 if l == 'nothing' else l; print('        read on %-34s %.2f (%.2f to %.2f) | 95 in 100 ranges that hold it: %d of 24' % (nm, np.nanmedian(v[:, 0]), *np.nanquantile(v[:, 0], [.05, .95]), ((v[:, 1] <= t) & (v[:, 2] >= t)).sum()))
 
 def redrawn(y, X, j, day, g, n=2000):
-    None
+    ""
     b, nd, ny, (yy, XX, dd, w) = inside(y, X, day); I = [np.flatnonzero(dd == d) for d in sorted(set(dd))]; B = []
     for _ in range(n): i = np.concatenate([I[k] for k in g.integers(0, len(I), len(I))]); B.append(np.linalg.lstsq(XX[i] * w[i][:, None], yy[i] * w[i], rcond=None)[0][j])
     return b[j], *np.quantile(B, [.025, .975])
 @functools.lru_cache(None)
 def climbs():
-    None
+    ""
     O = []
     for s in BA()['dips']():
         v, b, n = s['v'], s['b'], s['n']; x = np.cumsum(v[b:n - 10]) / 1000.; y = np.log(v[b:n - 10] / s['low'])
         if len(y) >= 120: O.append(dict(day=s['day'], new=s['new'], low=s['low'], x=x, y=y, rel=np.median(v[-25:-10])))
     return O
 def speedup(C):
-    None
+    ""
     G = np.arange(0, 6.01, .25); E = []
     for m in G:
         e = []
@@ -145,7 +145,7 @@ def speedup(C):
     return float(G[int(np.argmin(E))]), E
 def own_a(c, m): q = np.polyfit(c['x'], np.exp(-m * c['y']) if m else c['y'], 1, w=1 / (m * np.exp(-m * c['y'])) if m else None); return max(-q[0] / m if m else q[0], 1e-3)
 def called(a):
-    None
+    ""
     law, m, seed = a; g = np.random.default_rng(seed); C = [c for c in climbs()]; d = np.array([c['day'] for c in C]); A = np.array([own_a(c, m) for c in C]); low = np.array([c['low'] for c in C]); top = np.log(np.array([c['rel'] for c in C])); lev = lambda x: np.array([np.median(x[d == u]) for u in d]); s = np.std(top - lev(top)) * 1.2
     if law == 'height': aim = lev(top) + g.normal(0, s, len(C)) - np.log(low)
     else: P = lev(np.log(A) + m * (top - np.log(low))); aim = (P - np.log(A)) / m + g.normal(0, s, len(C))
@@ -169,7 +169,7 @@ if mode == 'called':
     for tag, V in (('all', S), ('first 104 pointings', [s for s in S if not s['new']]), ('new ones', [s for s in S if s['new']])): d = [s['day'] for s in V]; f = lambda k: np.log([s[k] for s in V]); print('      %-20s alone %+.2f (%+.2f to %+.2f) | with the bottom even %+.2f (%+.2f to %+.2f)' % (tag, *redrawn(f('rel'), f('pace')[:, None], 0, d, g), *redrawn(f('rel'), np.column_stack([f('pace'), f('low')]), 0, d, g)))
     print('\nthings looked at: %d' % 7)
 def curve(A):
-    None
+    ""
     x = np.log(A[:, 2] / 5.); return inside(np.log(A[:, 1]), np.column_stack([x, x * x]), A[:, 0])[0]
 def left(A, b): x = np.log(A[:, 2] / 5.); return np.log(A[:, 1]) - b[0] * x - b[1] * x * x
 def linked(A, b):
@@ -180,13 +180,13 @@ def linked(A, b):
     return np.array(R)
 def even(R): Z = np.column_stack([np.ones(len(R)), R[:, 2], R[:, 3]]); f = lambda y: y - Z @ np.linalg.lstsq(Z, y, rcond=None)[0]; return f(R[:, 0]), f(R[:, 1])
 def powboth(A):
-    None
+    ""
     o = {}
     for nm, lo, hi in (('sank under 4', 0, 4), ('sank to 4 to 5.5', 4, 5.5), ('stayed over 5.5', 5.5, 99)): a = A[(A[:, 2] >= lo) & (A[:, 2] < hi)]; o[nm] = -inside(np.log(a[:, 1]), np.log(a[:, 2])[:, None], a[:, 0])[0][0]
     for nm, lo, hi in (('60 to 100 s', LEAST, 100), ('100 to 400 s', 100, 400), ('400 s or more', 400, 1e9)): a = A[(A[:, 1] >= lo) & (A[:, 1] < hi)]; o[nm] = -inside(np.log(a[:, 2]), np.log(a[:, 1])[:, None], a[:, 0])[0][0]
     return o
 def pbend(a):
-    None
+    ""
     law, seed = a; g = np.random.default_rng(seed); A = stretches().copy(); p = 2.33; x = np.log(A[:, 2]); y = np.log(A[:, 1]) + p * x; U = sorted(set(A[:, 0])); K = {u: np.median(y[A[:, 0] == u]) for u in U}; e = g.permutation(y - np.array([K[u] for u in A[:, 0]])); sp = np.std(list(K.values())); mid = np.median(list(K.values())); T = np.array([mid + g.normal(0, sp) for _ in U]); k = T[np.searchsorted(U, A[:, 0])]
     if law == 'no day constant': k = mid + g.normal(0, sp, len(A)); e2, e1 = e * 0, e
     elif law == 'scatter in the length': e1, e2 = e, e * 0
@@ -216,13 +216,13 @@ if mode == 'bend':
 
 @functools.lru_cache(None)
 def swinglight():
-    None
+    ""
     O = []
     for s in BA()['stretches']():
         if np.isfinite(s['L']).all() and (s['L'] > 0).all(): O.append((s['day'], s['ep'], s['n'], s['v'].sum(), np.median(s['v'][8:30]), s['low'], *np.median(s['L'][:, 8:30], 1), *np.median(s['L'], 1), float(s['deep'] and s['fired'])))
     return np.array(O, float)
 def bandlight(j):
-    None
+    ""
     X = swinglight(); out = {}
     for e in sorted(set(X[:, 1])):
         A = X[X[:, 1] == e]; U = sorted(set(A[:, 0]))
@@ -233,11 +233,11 @@ def bandlight(j):
 def SH(): return lib('grs1915_shrink.py')
 @functools.lru_cache(None)
 def sky():
-    None
+    ""
     D, r, own = SH()['monitor'](); o = own & (r > 0); m = np.median(np.log(r[o])); return {int(a): float(np.log(b) - m) for a, b in zip(D[o], r[o])}
 def seasons(day, gap=30): return np.r_[0, np.cumsum(np.diff(day) > gap)]
 def bymood(a, b, day, g, n=4000):
-    None
+    ""
     i = np.argsort(day); a, b, s = a[i], b[i], seasons(day[i]); r = rk(a, b); P = [a[s == k] for k in range(s[-1] + 1)]; c = 0
     for _ in range(n): z = np.concatenate([P[k] for k in g.permutation(len(P))]); c += abs(rk(np.roll(z, g.integers(len(z))), b)) >= abs(r) - 1e-12
     return r, c / n, len(a), len(P)
@@ -249,12 +249,12 @@ def constants(A, b, least=2):
     return o
 def meet(K, L): u = np.array(sorted(set(K) & set(L))); return u, np.array([K[x] for x in u]), np.array([L[x] for x in u])
 def pow_(x, y, day, g, n=1000):
-    None
+    ""
     s = seasons(day); I = [np.flatnonzero(s == k) for k in range(s[-1] + 1)]; B = []
     for _ in range(n): i = np.concatenate([I[k] for k in g.integers(0, len(I), len(I))]); B.append(np.polyfit(x[i], y[i], 1)[0] if np.ptp(x[i]) > 0 else np.nan)
     return np.polyfit(x, y, 1)[0], *np.nanquantile(B, [.025, .975])
 def plight(a):
-    None
+    ""
     law, seed = a; mine = isinstance(law, tuple); law, ours = (law[1], True) if mine else (law, False); g = np.random.default_rng(seed); A = stretches().copy(); b = curve(A); y = left(A, b); U = np.array(sorted(set(A[:, 0]))); K = np.array([np.median(y[A[:, 0] == u]) for u in U]); at = np.searchsorted(U, A[:, 0]); e = g.permutation(y - K[at]); L = sky(); O = bandlight(0); l = np.array([(O if ours else L).get(u, 0.) for u in U]); s = seasons(U); P = [K[s == k] for k in range(s[-1] + 1)]; K2 = np.concatenate([P[k] for k in g.permutation(len(P))]); K2 = np.roll(K2, g.integers(len(K2))); K2 = K2 - np.median(K2) + np.median(K) + (0 if law == 'none' else law) * l
     x = np.log(A[:, 2] / 5.); A[:, 1] = np.exp(K2[at] + e + b[0] * x + b[1] * x * x); A = seen(A); b2 = curve(A); u, k, m = meet(constants(A, b2), L); return ('ours', law) if ours else law, rk(k, m), np.polyfit(m, k, 1)[0]
 if mode == 'sky':
@@ -300,13 +300,13 @@ if mode == 'plight':
     for l in PL: v = np.array([r[1:] for r in R if r[0] == l]); print('   %-28s rank %+.2f (%+.2f to %+.2f), power read %+.2f (%+.2f to %+.2f)' % ('follows nothing' if l == 'none' else 'as OUR light to the %+g' % l[1] if isinstance(l, tuple) else 'as the light to the %+g' % l, *np.quantile(v[:, 0], [.5, .05, .95]), *np.quantile(v[:, 1], [.5, .05, .95])))
 
 def held_out(X, y, day, folds=10, seed=0):
-    None
+    ""
     g = np.random.default_rng(seed); U, at, k = np.unique(day, return_inverse=True, return_counts=True); s = seasons(U); fo = (g.permutation(s[-1] + 1) % folds)[s][at]; w = np.sqrt(1 / k[at]); Z = np.column_stack([np.ones(len(y)), X]); p = np.zeros(len(y))
     for f in range(folds): o = fo != f; p[~o] = Z[~o] @ np.linalg.lstsq(Z[o] * w[o][:, None], y[o] * w[o], rcond=None)[0]
     return np.bincount(at, (y - p) ** 2) / k, p
 @functools.lru_cache(None)
 def table_what(kind):
-    None
+    ""
     X = swinglight(); E = [e for e in sorted(set(X[:, 1])) if len(set(X[X[:, 1] == e, 0])) >= 10]; X = X[np.isin(X[:, 1], E)]; X = X[X[:, 14] == 1] if kind == 'throwers' else X[X[:, 5] < 5.5] if kind == 'deep' else X[X[:, 14] == 0] if kind == 'not throwers' else X
     d = X[:, 0]
     def c(v):
@@ -317,7 +317,7 @@ def table_what(kind):
 sq = lambda x: np.column_stack([x, x * x])
 MODELS = (('nothing', lambda q: np.zeros((len(q['low']), 0))), ('the lowest beat', lambda q: sq(q['low'])), ('its sink, start over lowest', lambda q: sq(q['sink'])), ('lowest and start beat', lambda q: np.column_stack([sq(q['low']), q['start']])), ('lowest beat and the start\'s light', lambda q: np.column_stack([sq(q['low']), q['light0']])), ('lowest beat and the light inside', lambda q: np.column_stack([sq(q['low']), q['light']])), ('lowest beat and the start\'s parcel', lambda q: np.column_stack([sq(q['low']), q['parcel0']])), ('lowest, start beat, start\'s light', lambda q: np.column_stack([sq(q['low']), q['start'], q['light0']])), ('lowest beat and the sky\'s light', None))
 def movelight(a):
-    None
+    ""
     kind, seed = a; g = np.random.default_rng(seed); X, d, q = table_what(kind); U = np.array(sorted(set(d))); at = np.searchsorted(U, d); lev = np.array([np.median(q['light0'][d == u]) for u in U]); s = seasons(U); P = [lev[s == k] for k in range(s[-1] + 1)]; z = np.roll(np.concatenate([P[k] for k in g.permutation(len(P))]), g.integers(len(U))); l = q['light0'] - lev[at] + z[at]; b = held_out(sq(q['low']), q['seconds'], d)[0].mean(); return b - held_out(np.column_stack([sq(q['low']), l]), q['seconds'], d)[0].mean()
 if mode == 'what':
     print('WHAT DOES THE LENGTH FOLLOW? Miss on moods not fitted, in times; one vote a day; every light set to its detector setting\'s own middle; a bend allowed in the first number'); looked = 0
@@ -340,10 +340,10 @@ if mode == 'what':
 
 @functools.lru_cache(None)
 def clock():
-    None
+    ""
     B = BA(); T = [(s['length'], q['tt'] + ((s['t0'] + s['t1']) / 2 - q['a']) / 86400) for q in B['LU']()['LINE']()['runs']() for s in q['stretch'] if s['beat'] and s['end'] and s['start'] and s['length'] >= 60]; S = B['stretches'](); assert [t[0] for t in T] == [s['n'] for s in S]; return {id(s): t[1] for s, t in zip(S, T)}
 def others(S, f, near=None):
-    None
+    ""
     C = clock(); tm = np.array([C[id(s)] for s in S])
     d = np.array([s['day'] for s in S]); y = np.array([f(s) for s in S]); o = np.full(len(S), np.nan)
     for i in range(len(S)):
@@ -354,7 +354,7 @@ def others(S, f, near=None):
 REL, LOW, STA = (lambda s: np.log(np.median(s['v'][-25:-10]))), (lambda s: np.log(s['low'])), (lambda s: np.log(np.median(s['v'][8:30])))
 NEAR = (.75, 3.5)
 def callers(a):
-    None
+    ""
     return [float(x.mean()) for x in worth(a)]
 def worth(a): Z, ends, day, cols = a; R, y, I = BA()['steps'](Z, ends); G = BA()['RATE']()[1]; return [G(R, y, I, day, [0] * len(day), list(c), False) for c in cols]
 if mode == 'line':
@@ -405,7 +405,7 @@ if mode == 'keep':
     print('\nthings looked at: %d' % looked)
 def hardness(s, base): return np.log(s['L'][3] / s['L'][1]) - base[s['ep']]
 def quietbase():
-    None
+    ""
     Q = [(s['ep'], s['day'], np.median(np.log(s['L'][3] / s['L'][1])), np.median(np.log(s['L'][0]))) for s in BA()['stretches']() if s['low'] >= 5.5 and np.isfinite(s['L']).all() and (s['L'] > 0).all()]; E = sorted({q[0] for q in Q})
     pick = lambda e, k: float(np.median(votes([q[k] for q in Q if q[0] == e], [q[1] for q in Q if q[0] == e]))); return {e: pick(e, 2) for e in E}, {e: pick(e, 3) for e in E}, {e: len({q[1] for q in Q if q[0] == e}) for e in E}
 if mode == 'hard':

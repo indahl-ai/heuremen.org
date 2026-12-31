@@ -1,11 +1,11 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np
 
 READ = .2
 
 def beside(values, contrast, name, ref=None, power=4, say=True, ids=None):
-    None
+    ""
     v = np.asarray(values, float).ravel(); c = np.ones(v.shape) if contrast is None else np.abs(np.asarray(contrast, float).ravel())
     d = v - (0 if ref is None else np.asarray(ref, float).ravel()); ok = np.isfinite(v); w = np.where(ok, np.nan_to_num(c) ** power, 0.0)
     seen = np.isfinite(d)

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import math, heapq, json, random, collections
 import numpy as np
 S2 = 1 / math.sqrt(2); I2 = np.eye(2, dtype=complex)
@@ -26,7 +26,7 @@ def table2():
 ONEQ = sorted(_table([('rx', 0, RX90, 10), ('rz', 0, RZ90, 1)], 2).values())
 assert len(ONEQ) == 24
 def sequence(m, rng):
-    None
+    ""
     word = []; U = np.eye(4, dtype=complex)
     for _ in range(m):
         for t in (0, 1):

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys; sys.path.insert(0,'~/repo/lib')
 src=open('~/work/seat/field/level.py').read().split("for c in ('fez','kingston','marrakesh'):")[0]; exec(src)
 from scipy.optimize import minimize

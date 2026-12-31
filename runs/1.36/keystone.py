@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, os, sys, itertools
 import numpy as np
 from qiskit import QuantumCircuit, ClassicalRegister
@@ -21,14 +21,14 @@ THETA = PW.THETA
 def table(chip):
     return json.load(open(f'{HERE}/committed_kicks_{chip}.json'))
 def committed_corr(chip, N):
-    None
+    ""
     K = table(chip)['kicks_deg_per_readout']; f = 8 if N == 4 else 6
     return {int(q): v[f] for q, v in K.items()}
 def fresh_corr(chip, N):
     F = json.load(open(f'{HERE}/fresh_kicks_{chip}.json'))['kicks']; return {int(q): v[f'k{N}'] for q, v in F.items()}
 
 def choose_clock(chip, coupling_edges, rec_ok, edge_ok=lambda a, b: True):
-    None
+    ""
     K = table(chip)['kicks_deg_per_readout']; S = set(int(q) for q in K)
     def good(q):
         v = K[str(q)]; ks = (v[6], v[7], v[8])
@@ -53,7 +53,7 @@ def rot(qc, q, b):
     elif b == 'Z0': qc.sxdg(q)
 
 def look_block(qc, E, N, arm, targets, corr, L_dt, regs):
-    None
+    ""
     for k in range(N):
         if arm in ('D', 'DE'):
             for q in E: qc.delay(L_dt, q, unit='dt')
@@ -88,7 +88,7 @@ def circ_P(n, E, pairs, singles, arm, st, corr, L_dt, N=N_P):
     return qc
 
 def circ_C(n, E, clock, arm, st, corr, L_dt, N=N_C):
-    None
+    ""
     c0, s, c1 = clock
     regs = [ClassicalRegister(len(E), f'm{k}') for k in range(N)]; fin = ClassicalRegister(3, 'fin'); qc = QuantumCircuit(n)
     for r in regs: qc.add_register(r)
@@ -101,7 +101,7 @@ def circ_C(n, E, clock, arm, st, corr, L_dt, N=N_C):
     return qc
 
 def keys_main():
-    None
+    ""
     ks = []
     for st in SET_S:
         for a in ARMS: ks.append(('S', a, st))
@@ -121,13 +121,13 @@ def boot_med(x, rng, B=2000, band=(0.5, 99.5)):
     b = np.median(rng.choice(x, (B, len(x))), axis=1); lo, hi = np.percentile(b, band); return float(np.median(x)), float(lo), float(hi), len(x)
 
 def spect_expect(arrs, nq):
-    None
+    ""
     a = np.concatenate(arrs); return np.array([(1 - 2 * bits(a, k)).mean() for k in range(nq)])
 def spect_p1(arrs, nq):
     a = np.concatenate(arrs); return np.array([bits(a, k).mean() for k in range(nq)])
 
 def fresh_from_cal(chip, Z, Scal):
-    None
+    ""
     K = table(chip)['kicks_deg_per_readout']; out = {}
     ph = {}
     for N in (4, 8):
@@ -141,7 +141,7 @@ def fresh_from_cal(chip, Z, Scal):
     return out
 
 def read_S(Zc, S, rng):
-    None
+    ""
     nq = len(S); r = {}
     ph, co, p1 = {}, {}, {}
     for a in ARMS:
@@ -181,11 +181,11 @@ def ideal_mid_E(theta=THETA):
     return PW.E_IDEAL
 
 def end_correct(E, tot_deg):
-    None
+    ""
     M = PW.kron3(PW.qmap(np.radians(-tot_deg[0]), 1), PW.qmap(np.radians(-tot_deg[1]), 1), PW.qmap(np.radians(-tot_deg[2]), 1)); return M @ E
 
 def read_C(Cc, tot_end):
-    None
+    ""
     F = {a: PW.fidelity(PW.evec(PW.to_P(Cc[a]))) for a in ARMS}
     F['M_endcorr'] = PW.fidelity(end_correct(PW.evec(PW.to_P(Cc['M'])), tot_end))
     return F

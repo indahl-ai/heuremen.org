@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, os, json, numpy as np
 sys.dont_write_bytecode = True; sys.path.insert(0, os.path.expanduser('~/repo/experts/rigetti/PAIR_LOOK')); import p0_floor as F, tone8 as T
 R = F.load('lookTri2'); z = np.load('tone8.npz'); mq = json.load(open('meta.json'))['measured_qubits']; sp = [q for q in T.SPECT if q in mq and q in F.IDX]; lit = T.LIT; NS = [1, 2, 3, 4, 6]

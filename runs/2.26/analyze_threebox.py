@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, math, numpy as np
 from tb_common import EPS, BOXES, VARIANTS, textbook, xp_from_bits, fit_SP
 NB = 2000; MINKEPT = 50; rng = np.random.default_rng(20261022)
@@ -9,7 +9,7 @@ def outcome(lo, hi, gap=None, enough=True):
     if gap is not None and (gap[0] > 0 or gap[1] < 0): return 'CANNOT_TELL (copies disagree)'
     return 'ABOVE' if lo > 0 else 'BELOW' if hi < 0 else 'CONSISTENT'
 def boot_P(arrs):
-    None
+    ""
     n = np.array([len(a) for a in arrs]); m = np.array([a.mean() if len(a) else 0 for a in arrs]); se = np.sqrt(np.maximum(1 - m ** 2, 1e-6) / np.maximum(n, 1))
     S, P, chi = fit_SP(EPS, m, se); ph = (1 + m) / 2; draws = []
     for _ in range(NB):
@@ -51,7 +51,7 @@ def report(results):
             L.append(f"R3  {v} unused box {ub}: S offset {r['S']:+.3f}, P {r['P']:+.3f} (IBM-model P {r['Pm']:+.3f})")
     return '\n'.join(L)
 def combined(results):
-    None
+    ""
     L = ['\nCOMBINED across chips (R2, per variant; sigma = 95% width / 3.92):']
     for v, V in VARIANTS.items():
         nb = [b for b, s in V['sign'].items() if s < 0][0]; pb = [b for b, s in V['sign'].items() if s > 0]; vals = []

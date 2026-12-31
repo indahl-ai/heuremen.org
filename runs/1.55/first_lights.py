@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, numpy as np
 sys.path.insert(0, '~/repo/DISCO/holes'); import above_neighbor as A
 SP = json.load(open(A.SPOTS)); WHO = [('kingston', q) for q in (145, 85, 35)] + [('marrakesh', q) for q in (53, 85, 22)]

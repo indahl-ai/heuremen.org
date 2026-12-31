@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,io,contextlib; os.chdir('~/work/check_f/last_ride/ll88')
 s=open('overlap.py').read().split("for p,t in ((5")[0]
 with contextlib.redirect_stdout(io.StringIO()): exec(s)

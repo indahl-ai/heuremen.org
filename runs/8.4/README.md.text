@@ -23,7 +23,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.4 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, j1820_switch.py read stops early. It also reads public data from others, linked in the finding.
+For a stranger, j1820_switch.py read stops early. It also reads public data from others, linked in the finding.
 
 Raw files not posted
 - ~/repo/DISCO/holes/raw/ah46/nicer: ni1200120197.mkf.gz, ni1200120198.mkf.gz. Public data from others, named in the finding's source line.

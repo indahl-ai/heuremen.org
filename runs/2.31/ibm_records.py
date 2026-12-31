@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import glob, os, re, gzip, json
 B = os.path.expanduser('~/repo')
 def _stamp(f):
@@ -30,7 +30,7 @@ def files(chip, since=None, until=None):
 def load(f):
     return json.load(gzip.open(f))
 def stated_date(s):
-    None
+    ""
     import datetime as dt
     from zoneinfo import ZoneInfo
     s = str(s or '').strip()
@@ -40,7 +40,7 @@ def stated_date(s):
     return t.astimezone(dt.timezone.utc)
 
 def join_report(chip, fname, t, entries, prefix='zz_', unit='GHz', label=''):
-    None
+    ""
     import datetime as _dt
     st = None
     try:

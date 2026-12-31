@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,json; D=os.path.expanduser('~/work/second check/climbs/')
 def load(SET): os.environ['SET']=SET; sys.argv=['x','none']; d={'__file__':D+'climbs.py','__name__':'x'}; exec(compile(open(D+'climbs.py').read(),'climbs.py','exec'),d); return d
 def two(np,x,y,e,dn):

@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import glob, os, re, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -8,11 +8,11 @@ import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); FS = 128; TICKS = 256
 def band(c): return np.where(c <= 13, 0, np.where(c <= 35, 1, 2))
 def xenon(words, row_time):
-    None
+    ""
     u = np.asarray(words).astype(np.int64).reshape(len(row_time), -1) & 0xFFFF; new = np.r_[True, np.diff(row_time) != 0]; blk = np.repeat(np.cumsum(new) - 1, u.shape[1]); u = u.ravel(); ev = u >> 15 == 1; mk = (u >> 15 == 0) & ((u >> 3 & 0xFFF) == 0xFFF); n = np.cumsum(mk); first = np.r_[0, np.flatnonzero(np.diff(blk)) + 1]; base = (n - mk)[first]; k = n - base[blk] - 1
     held = np.bincount(blk[mk], minlength=len(first)); g = ev & (k >= 0) & (k < TICKS); return blk[g], k[g], u[g] >> 1 & 255, u[g] >> 12 & 7, np.asarray(row_time)[new], np.minimum(held, TICKS)
 def channel(bits, desc):
-    None
+    ""
     w = desc.split(')^(')[0].strip('('); at = 0
     for name, n in re.findall(r'([A-Z])\[(?:[^\[\]]|\[[^\[\]]*\])*\]\{(\d+)\}', w):
         if name == 'C': lo = np.array([int(re.split('[~:]', b)[0]) for b in re.search(r'C\[([^\]]*)\]\{', w)[1].split(',')]); i = (bits[:, at:at + int(n)] * (1 << np.arange(int(n))[::-1])).sum(1); return lo[np.minimum(i, len(lo) - 1)]
@@ -35,7 +35,7 @@ def load(folder, o, cache, only=None):
     for t, c in slow: i = int(round(t - a)) * 8; P8[:, i:i + 1024] = c
     P = P8.reshape(5, n, 8).sum(2); N = n * FS; G = np.zeros((3, N), np.float32); ok = np.zeros(N, bool); top = np.zeros(N, bool); used = []
     def put(kind, i, b, good):
-        None
+        ""
         g = np.zeros(N, bool); [g.__setitem__(slice(max(x, 0), max(y, 0)), True) for x, y in good]; g &= ~ok; k = (i >= 0) & (i < N); k[k] = g[i[k]]
         for q in range(3): G[q] += np.bincount(i[k & (b == q)], minlength=N).astype(np.float32)
         ok[g] = True; used.append('%s %.0f s' % (kind, g.sum() / FS)) if g.any() else None; return g
@@ -55,10 +55,10 @@ def load(folder, o, cache, only=None):
             e = np.array(h.data['Event']).astype(int); t = np.array(h.data['Time'], float); v = e[:, 0] == 1; c = channel(e[v], h.header['TEVTB2']); J = [x.data for x in whole if x.name == 'GTI'][0]; g = put('events', np.floor((t[v] - a) * FS + 1e-6).astype(int), band(c), [(int(np.ceil((x['Start'] - a) * FS)), int(np.floor((x['Stop'] - a) * FS))) for x in J]); top |= g
     os.makedirs(cache, exist_ok=True); np.savez_compressed(cache + o + '.npz', a=a, z=z0, pcu=P, pcu8=P8.astype(np.float32), fast=G, ok=ok, top=top); return o, n, int(np.isfinite(P[0]).sum()), int(ok.reshape(-1, FS).all(1).sum()), ', '.join(used) or 'no fast file'
 def light(f, dark):
-    None
+    ""
     z = np.load(f); P, G, ok = z['pcu'], z['fast'], z['ok']; n = P.shape[1]; g = ok.reshape(-1, FS).all(1); s = G.reshape(3, -1, FS).sum(2); on = np.nansum(P > 5, 0).astype(float); on[on == 0] = np.nan; i = np.arange(n); k = np.isfinite(on); on = on[k][np.clip(np.searchsorted(i[k], i), 0, k.sum() - 1)]; F = np.where(g, s.sum(0) / on, np.nan); F[F < dark] = np.nan; return F, s / on, G.sum(0), ok, on
 def spelled(seed, blocks=20, rate=9.):
-    None
+    ""
     g = np.random.default_rng(seed); rows, times, true = [], [], []
     for b in range(blocks):
         w = []; ticks = TICKS if b % 7 else int(g.integers(40, TICKS))
@@ -67,14 +67,14 @@ def spelled(seed, blocks=20, rate=9.):
         w += [0] * (-len(w) % 256); r = np.array(w, np.uint16).astype(np.int16).reshape(-1, 256); rows.append(r); times += [1000. + 2 * b] * len(r)
     return np.concatenate(rows), np.array(times), np.array(true)
 def against(a):
-    None
+    ""
     folder, o, cache, only = a; r = load(folder, o, cache + (only or 'all') + '/', only)
     if not r[3]: return o, only, r[4], None
     z = np.load(cache + (only or 'all') + '/' + o + '.npz'); P = z['pcu8'].sum(0); x = z['fast'].sum(0).reshape(-1, 16).sum(1); k = z['ok'].reshape(-1, 16).all(1) & np.isfinite(P); hp = lambda y: y - np.convolve(np.where(k, y, 0), np.ones(9), 'same') / np.maximum(np.convolve(k, np.ones(9), 'same'), 1); p, q = np.where(k, hp(np.nan_to_num(P)), 0), np.where(k, hp(x), 0); c = [float((p[16:-16] * np.roll(q, s)[16:-16]).sum()) for s in range(-8, 9)]
     if not P[k].sum(): return o, only, r[4], None
     return o, only, r[4], (float(x[k].sum() / P[k].sum()), int(np.argmax(c)) - 8, float(max(c) / np.sqrt((p ** 2).sum() * (q ** 2).sum())), int(k.sum() / 8))
 def same(o):
-    None
+    ""
     X = H + '/raw/grs1915/xte/'; load(X + 'obs/', o, X + 'cache_check/'); a, b = np.load(X + 'cache/' + o + '.npz'), np.load(X + 'cache_check/' + o + '.npz'); r = all(np.array_equal(a[k], b[k], equal_nan=k == 'pcu') for k in ('a', 'z', 'pcu', 'fast', 'ok', 'top')); os.remove(X + 'cache_check/' + o + '.npz'); return o, r, float(a['fast'].sum())
 if __name__ == '__main__' and sys.argv[1] == 'plant':
     hit = 0

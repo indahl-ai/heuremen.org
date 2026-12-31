@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,json,numpy as np
 B=os.path.expanduser('~/repo/arxiv_one_readout/control_run/'); X={'fez':{84,86,144},'kingston':{84,86,144},'marrakesh':{84,86,144,13,15,111,113,115,119}}; wr=lambda x:(x+180)%360-180; bit=lambda a,k:(a[:,a.shape[1]-1-k//8]>>(k%8))&1
 for c in X:

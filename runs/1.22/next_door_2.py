@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,json,collections
 import numpy as np
 LEFT={'fez':{84,86,144},'kingston':{84,86,144},'marrakesh':{13,15,84,86,113,115,144}}

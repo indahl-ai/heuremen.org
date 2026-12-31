@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 R=[('magnesium',12,457.24,4.4e-3),('calcium',20,657.46,3.4e-4),('strontium',38,689.45,2.13e-5),('cadmium',48,326.20,2.30e-6),('barium',56,791.35,1.345e-6),('ytterbium',70,555.80,8.726e-7),('mercury',80,253.73,1.2512e-7),('radium',88,1e7/13999.269,4.22e-7)]
 
 R=[(n,z,l,1/8.40e6 if n=='mercury' else t) for n,z,l,t in R]

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import re, hashlib, numpy as np
 P = '~/repo/DISCO/holes/t2t1_hold_out.txt'; s = open(P).read(); print('from t2t1_hold_out.txt', hashlib.sha256(s.encode()).hexdigest()[:16]); chip = None; R = {}
 for l in s.splitlines():

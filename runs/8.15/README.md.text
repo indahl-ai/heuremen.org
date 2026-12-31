@@ -24,7 +24,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.15 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, nights.py stops early. It also reads the Python package pymupdf and the paper itself.
+For a stranger, nights.py stops early. It also reads the Python package pymupdf and the paper itself.
 
 The finding: https://heuremen.org/findings.html#f-49cc861c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

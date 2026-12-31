@@ -11,12 +11,14 @@ Scripts
 - together.py
 - fall.py
 - recount.py
+- dark.py
 
 What they printed
 - link_out.text
 - links_daily_out.text
 - together_out.text
 - fall_out.text
+- dark_out.text
 
 Data the reading uses
 - layout_156_family.json
@@ -27,7 +29,16 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.62 SOME_EMPTY_FOLDER
-Run from the posted files alone, the scripts stop. They read the raw files of our October runs, about 100 MB a run, which are too large to post here.
+get.py prints the command to start with, and names any Python package you are missing.
+We ran link.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran links_daily.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_fez: 6 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 12 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 6 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.62 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -35,4 +46,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-f9fa1307
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="fall.py">fall.py</a></li><li><a href="fall_out.text">fall_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="layout_156_family.json">layout_156_family.json</a></li><li><a href="link.py">link.py</a></li><li><a href="link_out.text">link_out.text</a></li><li><a href="links_daily.py">links_daily.py</a></li><li><a href="links_daily_out.text">links_daily_out.text</a></li><li><a href="recount.py">recount.py</a></li><li><a href="together.py">together.py</a></li><li><a href="together_out.text">together_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="dark.py">dark.py</a></li><li><a href="dark_out.text">dark_out.text</a></li><li><a href="fall.py">fall.py</a></li><li><a href="fall_out.text">fall_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="layout_156_family.json">layout_156_family.json</a></li><li><a href="link.py">link.py</a></li><li><a href="link_out.text">link_out.text</a></li><li><a href="links_daily.py">links_daily.py</a></li><li><a href="links_daily_out.text">links_daily_out.text</a></li><li><a href="recount.py">recount.py</a></li><li><a href="together.py">together.py</a></li><li><a href="together_out.text">together_out.text</a></li></ul></body></html>

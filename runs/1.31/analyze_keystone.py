@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, os, sys, itertools
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -17,7 +17,7 @@ def theil_sen(x, y):
     x = np.asarray(x); y = np.asarray(y); i, j = np.triu_indices(len(x), 1); dx = x[j] - x[i]; ok = np.abs(dx) > 1e-9
     return float(np.median((y[j] - y[i])[ok] / dx[ok]))
 def split_reading(xA, yB, xB, yA, rng, B=600):
-    None
+    ""
     n = len(xA); out = {}
     def one(f):
         v = f(np.arange(n)); bs = [f(rng.integers(0, n, n)) for _ in range(B)]; lo, hi = np.percentile(bs, [0.5, 99.5]); return v, lo, hi
@@ -27,7 +27,7 @@ def split_reading(xA, yB, xB, yA, rng, B=600):
     return out
 
 def split_diff(R, a1, a2, rng, B=600):
-    None
+    ""
     xA, xB = R['A']['M']['kick'], R['B']['M']['kick']; n = len(xA); out = {}
     def sl(a, ix, which):
         return theil_sen(xB[ix], R['A'][a]['kick'][ix]) if which == 'A' else theil_sen(xA[ix], R['B'][a]['kick'][ix])
@@ -39,14 +39,14 @@ def split_diff(R, a1, a2, rng, B=600):
     return out
 
 def share_reading(absX, absM, rng, ref=0.5, B=2000):
-    None
+    ""
     absX = np.asarray(absX); absM = np.asarray(absM); n = len(absX)
     f = lambda ix: 1 - np.median(absX[ix]) / np.median(absM[ix])
     v = f(np.arange(n)); bs = [f(rng.integers(0, n, n)) for _ in range(B)]; lo, hi = np.percentile(bs, [0.5, 99.5])
     return dict(v=float(v), lo=float(lo), hi=float(hi), n=n, out=K.outcome(lo, hi, ref))
 
 def part_S(ZA, ZB, S, rng):
-    None
+    ""
     res = {}
     sets = {'A': {k: [v] for k, v in ZA.items()}, 'B': {k: [v] for k, v in ZB.items()}, 'pooled': {k: [ZA[k], ZB[k]] for k in ZA}}
 
@@ -104,14 +104,14 @@ def part_P(ZA, ZB, pairs, rng):
     return res
 
 def part_C(CA, CB, tot_end, rng, B=400):
-    None
+    ""
     pooled = {a: {st: {k: CA[a][st].get(k, 0) + CB[a][st].get(k, 0) for k in sorted(set(CA[a][st]) | set(CB[a][st]))} for st in K.SET_C} for a in K.ARMS}
     res = {}
     EA = {a: PW.evec(PW.to_P(CA[a]))[1:] for a in ('D', 'M')}; EB = {a: PW.evec(PW.to_P(CB[a]))[1:] for a in ('D', 'M')}
     FLOORC = (float(np.sum((EA['D'] - EB['D']) ** 2)) + float(np.sum((EA['M'] - EB['M']) ** 2))) / 4
     for c, Cc in (('A', CA), ('B', CB), ('pooled', pooled)):
         def readings(C, infl=1):
-            None
+            ""
             F = K.read_C(C, tot_end); r = {}
             for a in ('M', 'MC', 'MF', 'ME'): r[f'C1 dF {a} minus none'] = F[a] - F[K.NONE[a]]
             r['C1 dF M with the total put back at the END minus D'] = F['M_endcorr'] - F['D']
@@ -138,7 +138,7 @@ def part_C(CA, CB, tot_end, rng, B=400):
     return res
 
 def final(res):
-    None
+    ""
     f = {}
     for k, v in res['pooled'].items():
         if not isinstance(v, dict) or 'out' not in v: continue
@@ -151,7 +151,7 @@ GATES = {'C1 dF M minus none': ('BELOW', ('C2 F(MC) minus F(M) (given back)', 'C
          'P4a |pair phase| M minus copy floor (gate)': ('ABOVE', tuple(f'P4 pair-phase share given back {a} vs 0.5' for a in ('MC', 'MF', 'ME'))),
          'P1 Bell fidelity M minus none': ('BELOW', ('P3 Bell fidelity MC minus M (given back)',))}
 def apply_gates(f):
-    None
+    ""
     for g, (want, deps) in GATES.items():
         if g in f and f[g]['final'] != want:
             for d in deps:
@@ -173,10 +173,10 @@ K_CHG = 'K-CHG M kick today minus Table A (deg/readout)'
 K_OVER = 'K-OVER S1 MC in the direction of M (ABOVE = over-correction)'
 K_PRED = 'K-PRED MC residual minus job-C prediction (deg/readout)'
 def wrapN(x_deg, N=K.N_S):
-    None
+    ""
     return np.degrees(wrap(np.radians(N * np.asarray(x_deg, float)))) / N
 def part_K(ZA, ZB, S, tabA6, dpred, rng):
-    None
+    ""
     sets = {'A': {k: [v] for k, v in ZA.items()}, 'B': {k: [v] for k, v in ZB.items()}, 'pooled': {k: [ZA[k], ZB[k]] for k in ZA}}
     a6 = np.array([tabA6[q] for q in S]); dp = None if dpred is None else np.array([dpred[q] for q in S]); res = {}
     for c, Zc in sets.items():
@@ -185,13 +185,13 @@ def part_K(ZA, ZB, S, tabA6, dpred, rng):
         res[c] = out
     return res
 def k1_final(fK, fS):
-    None
+    ""
     f = final(fK); kg = fS['KG kick M (deg/readout)']; s1 = fS['S1 signed residual MC (deg/readout)']
     if kg['final'] != 'BELOW': f[K_CHG] = dict(f[K_CHG], final='CANNOT_TELL', gated='M kick not resolved')
     f[K_OVER] = dict(s1, final=s1['final'] if kg['final'] == 'BELOW' else 'CANNOT_TELL')
     return f
 def k_chg_words(r):
-    None
+    ""
     if r['final'] in ('ABOVE', 'BELOW'): return 'moved' if abs(r['v']) >= 0.5 else f'resolved but under 0.5 deg ({r["v"]:+.3f}): not called moved'
     return 'no change resolved' if r['final'] == 'CONSISTENT' else 'CANNOT_TELL'
 def k_pred_words(r):
@@ -199,7 +199,7 @@ def k_pred_words(r):
     if r['final'] == 'CONSISTENT': return 'the prediction holds' if (r['hi'] - r['lo']) / 2 <= 0.5 else 'too wide to test'
     return 'CANNOT_TELL'
 def mf_age_gate(f, why='table age'):
-    None
+    ""
     for k in list(f):
         if ' MF ' in f' {k} ': f[k] = dict(f[k], final='CANNOT_TELL', gated=why)
     return f

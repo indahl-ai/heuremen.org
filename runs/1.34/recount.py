@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,re,numpy as np
 B=os.path.expanduser('~/repo/heuremen.org/experiments/'); g=np.random.default_rng(7); rm=lambda x:float(np.sqrt(np.mean(x**2)))
 X={'fez':{84,86,144},'kingston':{84,86,144},'marrakesh':{84,86,144,13,15,111,113,115,119},'pittsburgh':{84,86,144}}

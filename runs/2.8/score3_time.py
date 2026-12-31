@@ -11,7 +11,7 @@ ALTS = {'call (pulse = wait)': 1.0, 'light costs no time': 0.0, 'pulse costs dou
 CALL = 'call (pulse = wait)'; BAND = 0.03; NB = 2000; SEEDS = (1, 2); PAINT = ['0', 'H', '1']
 
 def power(px, py):
-    None
+    ""
     h = px.mean(0) - 1j * py.mean(0)
     return np.abs(h) ** 2 - (px.var(0) / len(px) + py.var(0) / len(py)), np.abs(h)
 
@@ -30,7 +30,7 @@ def fit_run(run, ids, skip=None):
     return 1.0, r.x[0], r.x[1], s0
 
 def stats(runs, ids, N):
-    None
+    ""
     out = {a: [] for a in ALTS}; extra = {'pulse/matched wait': [], 'time factor k': [], 'predicted': []}; kg = {}
     for run in runs:
         base = ids[np.isin(ids, run['W'])]
@@ -55,7 +55,7 @@ def stats(runs, ids, N):
     return {a: m(v) for a, v in out.items()}, {a: m(v) for a, v in extra.items()}, {k: m(v) for k, v in kg.items()}
 
 def known_good(runs, ids, kg_labels, primary):
-    None
+    ""
     stripped = [dict(r, pulses=[]) for r in runs]
     _, _, kg = stats(stripped, ids, primary)
     v = {k: x for k, x in kg.items() if k[0] in kg_labels}
@@ -98,7 +98,7 @@ def judge(runs, kg_labels, primary, N, nb=NB, seeds=SEEDS):
 def ci(v): return [float(np.nanpercentile(v, q)) for q in (2.5, 97.5)]
 
 def reading(c):
-    None
+    ""
     lo, hi = 1 - BAND, 1 + BAND
     if c[0] > hi: return 'ABOVE'
     if c[1] < lo: return 'BELOW'

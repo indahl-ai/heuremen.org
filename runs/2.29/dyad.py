@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, json, os, sys
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import links_dark as LD, per_unit
@@ -9,17 +9,17 @@ CH, NS, SH = LD.CH, LD.NS, LD.SH; NAMED = {'fez': (139, 155), 'marrakesh': (130,
 def pairs(q): S = q['S']; return [(i, S.index(w), f) for i, g in enumerate(q['f']) for w, f in g if i < S.index(w)]
 def cosD(q, i, skip=None): return np.prod([np.cos(np.pi * f * 1e-3 * q['us'] * NS) for w, f in q['f'][i] if w != skip] or [np.ones(len(NS))], 0)
 def single(z, L):
-    None
+    ""
     m = np.abs(z[:, :1]) * L[None]; u = np.exp(-AG[:, None] * NS)[:, None] * np.exp(1j * WG[:, None] * NS)[None]; p = np.angle(z[:, 0]); t = z * np.exp(-1j * p)[:, None]
     c = (np.abs(m) ** 2) @ np.exp(-2 * AG[:, None] * NS).T; x = np.einsum('kn,awn->kaw', (t * m)[:, 1:], np.conj(u[..., 1:]), optimize=True).real; j = (c[:, :, None] - 2 * x).reshape(len(z), -1).argmin(1); a, w = AG[j // len(WG)], WG[j % len(WG)]; return np.abs(z[:, :1]) * np.exp(-a[:, None] * NS), p[:, None] + w[:, None] * NS
 def score(za, zb, XX, YY, f, La, Lb, us, n=2 * SH):
-    None
+    ""
     c = np.cos(np.pi * f * 1e-3 * us * NS); ra, pa = single(za, c * La); rb, pb = single(zb, c * Lb); G = (1 - c ** 2) * ra * rb * La * Lb; F = np.stack([G * np.cos(pa) * np.cos(pb), G * np.sin(pa) * np.sin(pb)], 1)[:, :, 1:]; Y = np.stack([XX, YY], 1)[:, :, 1:]
     V = np.stack([(1 - za.real ** 2) * (1 - zb.real ** 2), (1 - za.imag ** 2) * (1 - zb.imag ** 2)], 1)[:, :, 1:] / n + 1e-7; s = (F * F / V).sum((1, 2)); return (F * Y / V).sum((1, 2)) / np.maximum(s, 1e-9), np.maximum(s, 1e-9) ** -.5, G
 def word(k, e): return np.where(k - 3 * e > .5, 'HOLDS IT', np.where((k + 3 * e < .5), 'GONE', "CAN'T TELL"))
 I2, PX, PY, PZ, LW = np.eye(2), np.array([[0, 1], [1, 0]]), np.array([[0, -1j], [1j, 0]]), np.diag([1., -1]), np.array([[0, 1.], [0, 0]]); OB = [np.kron(PX, I2), np.kron(PY, I2), np.kron(I2, PX), np.kron(I2, PY), np.kron(PX, PX), np.kron(PY, PY)]
 def exact(f, T1, T2, det, us, echo, La, Lb):
-    None
+    ""
     H = np.pi * f * 1e-3 / 2 * np.kron(PZ, PZ) + np.pi * 1e-3 * (det[0] * np.kron(PZ, I2) + det[1] * np.kron(I2, PZ)); J = [np.kron(LW, I2) / T1[0] ** .5, np.kron(I2, LW) / T1[1] ** .5] + [m * (max(1 / t2 - .5 / t1, 0) / 2) ** .5 for m, t1, t2 in ((np.kron(PZ, I2), T1[0], T2[0]), (np.kron(I2, PZ), T1[1], T2[1]))]; E = np.eye(4); G = -1j * (np.kron(H, E) - np.kron(E, H.T))
     for l in J: n = l.conj().T @ l; G = G + np.kron(l, l.conj()) - .5 * (np.kron(n, E) + np.kron(E, n.T))
     x = np.kron(PX, PX); F = np.kron(x, x); st = expm(G * us / 4) @ F @ expm(G * us / 2) @ F @ expm(G * us / 4) if echo else expm(G * us); s2 = st @ st; v = np.kron(*[np.array([1, -1j]) / 2 ** .5] * 2); r = np.outer(v, v.conj()).reshape(-1); o = []
@@ -32,7 +32,7 @@ def clocks(c):
 def noiseless(o, f, La, Lb, us): return score((o[:, 0] + 1j * o[:, 1])[None], (o[:, 2] + 1j * o[:, 3])[None], (o[:, 4] - o[:, 0] * o[:, 2])[None], (o[:, 5] - o[:, 1] * o[:, 3])[None], f, La, Lb, us)
 def plain(q, a, b, f, echo): La, Lb = cosD(q, a, q['S'][b]), cosD(q, b, q['S'][a]); k, e, G = noiseless(.96 * exact(f, q['t1'][[a, b]], q['t2'][[a, b]], (0., 0.), q['us'], echo, La, Lb) * np.array([1, 1, 1, 1, .96, .96]), f, La, Lb, q['us']); return k[0], e[0], G[0]
 def truth(q, a, b, f, kind, m, g, echo, pk, sets=6):
-    None
+    ""
     La, Lb = cosD(q, a, q['S'][b]), cosD(q, b, q['S'][a]); K, Er = [], []
     for _ in range(sets):
         o = exact(f, q['t1'][[a, b]] * np.exp(.2 * g.normal(size=2)), q['t2'][[a, b]] * np.exp(.2 * g.normal(size=2)), g.normal(size=2) * (.3 if echo else 5.), q['us'], echo, La, Lb) * np.array([.96] * 4 + [.96 ** 2] * 2); r = []
@@ -45,7 +45,7 @@ def steps(c, S):
     for k in range(156): A = np.minimum(A, A[:, k:k + 1] + A[k:k + 1])
     return A[np.ix_(S, S)]
 def data(c, d, lag=0):
-    None
+    ""
     j = json.load(open(LD.R + 'job_dd_ibm_%s.json' % c)); z = np.load(LD.R + 'raw_dd_ibm_%s.npz' % c); S = np.array(j['info']['S']); m = {(e['dd'], e['mode'], e['N'], e['setting'], e['copy']): i for i, e in enumerate(j['meta'])}; A, B = np.zeros((2, len(NS), 2, len(S))), np.zeros((2, len(NS), 2, len(S), len(S)))
     for cp in (0, 1):
         for i, N in enumerate(NS):

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,sys,numpy as np
 H=os.path.expanduser('~/repo/the_show/runs/2026-10-31-darkwave-clock/'); R=os.path.expanduser('~/repo/arxiv_one_readout/control_run/')
 rng=np.random.default_rng(int(sys.argv[1]) if len(sys.argv)>1 else 7); W=lambda x:(x+180)%360-180; f=lambda d:', '.join('%g us %.2f'%(k,v) for k,v in d.items())

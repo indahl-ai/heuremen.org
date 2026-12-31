@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import collections, functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -20,7 +20,7 @@ def kind(w, s):
     return 'deep' if s['pitch'] < 5.5 else 'quiet'
 @functools.lru_cache(None)
 def table(bright=True):
-    None
+    ""
     P, A, _ = LI()['whole'](); hb, lb, _ = RE()['quietbase'](); gain = RE()['BA']()['GAIN']; O = []
     for r, q in enumerate(EV()['every']()):
         W = [s for s in q['stretch'] if bright or not s['bright']]
@@ -31,11 +31,11 @@ def table(bright=True):
     return O
 V = lambda x, d: RE()['votes'](x, d)
 def rank(x, y, d, g, n=4000):
-    None
+    ""
     x, y, d = (np.asarray(v, float) for v in (x, y, d)); o = np.isfinite(x) & np.isfinite(y); x, y, d = x[o], y[o], d[o]; U = np.array(sorted(set(d))); r = RE()['bymood'](V(x, d), V(y, d), U, g, n); return r[0], r[1], len(U)
 def even(y, X): Z = np.column_stack([np.ones(len(y)), X]); return y - Z @ np.linalg.lstsq(Z, y, rcond=None)[0]
 def redrawn(f, d, g, n=1000):
-    None
+    ""
     U = np.array(sorted(set(d))); se = RE()['seasons'](U); at = se[np.searchsorted(U, d)]; I = [np.flatnonzero(at == k) for k in range(se[-1] + 1)]; return np.nanquantile([f(np.concatenate([I[k] for k in g.integers(0, len(I), len(I))])) for _ in range(n)], [.025, .975])
 if mode == 'list':
     T = table(); B = {}; [B.setdefault(t['run'], []).append(t) for t in T]; h = ('pointing', 'day', 'from_s', 'seconds', 'end_seen', 'start_seen', 'bright', 'beat_share', 'tracked_beat', 'light', 'hardness_over_quiet', 'closing_jump', 'before', 'seconds_after_it', 'its_seconds', 'its_lowest_beat'); S = [t for t in T if t['kind'] == 'silent']
@@ -67,7 +67,7 @@ if mode == 'order':
     print('   the quiet rule looks at 10 s at a time, so a stretch cannot begin sooner than about that after a jump: the 9 s is the ruler\'s'); print('\nthings looked at: 9')
 NODE, WEIGHT = (lambda a: (a[0] * np.sqrt(2), np.log(a[1] / np.sqrt(np.pi))))(np.polynomial.hermite.hermgauss(15)); FEWEST = 51
 def atleast(x, n, cut, d, tests=True):
-    None
+    ""
     from scipy.optimize import minimize
     from scipy.special import log_ndtr
     i = np.argsort(d, kind='stable'); x, y, cut, d = np.asarray(x, float)[i], np.log(np.asarray(n, float)[i]), np.asarray(cut, bool)[i], np.asarray(d)[i]; U, at, k = np.unique(d, return_index=True, return_inverse=True); xb = np.array([x[k == j].mean() for j in range(len(U))])[k]; m0 = xb.mean(); X = np.vstack([xb - m0, x - xb]); lo = np.log(FEWEST)
@@ -89,7 +89,7 @@ def atleast(x, n, cut, d, tests=True):
     return p[1], float(chi2.sf(2 * max(C[0][0] - f, 0), 1)), p[2], float(chi2.sf(2 * max(C[1][0] - f, 0), 1)), p[0], np.exp(p[3]), np.exp(p[4])
 @functools.lru_cache(None)
 def pairs_(bright=True):
-    None
+    ""
     P, A, _ = LI()['whole'](); T = table(bright); B = {}; [B.setdefault(t['run'], []).append(t) for t in T]; O = []; AF = lib('grs1915_after.py'); Q = EV()['every'](); OUT = {}; hb = RE()['quietbase']()[0]
     for q in Q:
         F = A['F'][q['at']:q['at'] + q['b'] - q['a']].copy()
@@ -134,7 +134,7 @@ if mode == 'after':
     for nm, v in (('seconds', 0 * L0), ('its slowest beats', L0), ('its release beats', X['the release beat']), ('its start beats', X['the start beat']), ('parts of the dip\'s seconds', -X['the dip\'s seconds'])): k = np.isfinite(v) & np.isfinite(X['the start beat']); z = V((y + v)[k], d[k]); looked += 1; print('   %-28s %7.2f | x%.2f from day to day, %d days' % (nm, np.exp(np.median(z)), np.exp(np.std(z, ddof=1)), len(z)))
     print('\nthings looked at: %d' % looked)
 def scattered(seed):
-    None
+    ""
     g = np.random.default_rng(seed); B = {}; [B.setdefault(t['run'], []).append(t) for t in table()]; Q = EV()['every'](); hit = kept = 0
     for r, v in B.items():
         F = [t for t in v if t['kind'] == 'deep' and t['fired'] and t['left'] > 45]; S = sorted((t['b'] - t['a'] for t in v if t['kind'] == 'silent'), reverse=True)
@@ -156,10 +156,10 @@ LAWS = (('ignores the depth', 0., 'dip'), ('depth to the -0.5, dip by dip', -.5,
 @functools.lru_cache(None)
 def ground(): O = [o for o in pairs_() if o['left'] > 45]; d = np.array([o['day'] for o in O]); x = np.log([o['low'] for o in O]); return O, d, x, dict(zip(sorted(set(d)), V(x, d))), column(O, dict(CALL)['light at the bottom'], 'light at the bottom'), np.array([o['left'] for o in O], float), np.array([bool(o['tock']) for o in O])
 def reading(x, y, d, l, cut, g, n):
-    None
+    ""
     U = np.array(sorted(set(d))); a, b, c = V(x, d), V(y, d), V(l, d); r = RE()['bymood'](a, b, U, g, n); i = RE()['shuffledin'](y, x[:, None], 0, d, g, n); k = np.isfinite(c); e = RE()['bymood'](even(a[k], c[k][:, None]), even(b[k], c[k][:, None]), U[k], g, n); h = RE()['bymood'](even(c[k], a[k][:, None]), even(b[k], a[k][:, None]), U[k], g, n); return r[0], r[1], np.polyfit(a, b, 1)[0], i[0][0], i[1], e[0], e[1], h[0], h[1], *atleast(x, np.exp(y), cut, d)[:4]
 def world(a):
-    None
+    ""
     law, seed = a; nm, b, how = LAWS[law]; g = np.random.default_rng(7000 * law + seed); O, d, x, mid, l, left, tock = ground(); u = {k: g.normal(0, DAYSD) for k in mid}; z = {'dip': x, 'day': np.array([mid[k] for k in d]), 'light': np.where(np.isfinite(l), l, np.nanmedian(l))}[how]; go = np.array([g.random() for _ in x]) < .62
     y = np.log(173.) + b * (z - np.median(z)) + np.array([u[k] for k in d]) + g.normal(0, DIPSD, len(x)); n = np.minimum(np.exp(y), left - 9); k = go & (n >= FEWEST); c = np.exp(y) > left - 9; return (law, k.sum(), (go & (np.exp(y) < FEWEST)).sum(), (k & c).sum(), *reading(x[k], np.log(n[k]), d[k], l[k], c[k], g, 200))
 if mode == 'plant':
@@ -205,7 +205,7 @@ if mode == 'next':
     for nm, v in parts.items(): v = np.maximum(np.asarray(v, float), 1); looked += 1; print('   %-26s %5.0f s on the middle day | x%.2f from day to day' % (nm, np.median(V(v, d)), np.exp(np.std(V(np.log(v), d)))))
     a, b = np.log(parts['the dip']), np.log(np.maximum(parts['the silence'], 1)); r = rank(a, b, d, g); looked += 1; print('   the dip against its silence: rank %+.2f (%.4f) on %d days' % r); print('\nthings looked at: %d' % looked)
 def nothing(a):
-    None
+    ""
     f, o, x0, x1, seed = a; AF = lib('grs1915_after.py'); G = AF['readers']()[f]['G']; F, s, x, ok, on = G['light'](o); S, fr = G['spectra'](x, ok); real = G['ridge'](S, fr, x0, x1); g = np.random.default_rng(seed); FS = AF['FS']; m = np.repeat(np.convolve(np.pad(np.nan_to_num(F * on, nan=1e3)[x0:x1], 8, mode='edge'), np.ones(17) / 17, 'valid'), FS) / FS; sh = lambda y: float(np.mean(G['ridge'](*(lambda S, fr: (S, fr))(*G['spectra'](g.poisson(np.maximum(y, 0)).astype(np.float32), np.ones(len(y), bool))), 0, x1 - x0)[1] > np.log(3)))
     t = np.arange(len(m)) / FS; out = [sh(m) for _ in range(8)]; put = []
     for rms in (.02, .03, .04, .06, .08):

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys,json,os,io,contextlib,numpy as np
 H=os.path.expanduser('~/repo/'); sys.path.insert(0,H+'checks/reads_seat/bell_witness'); O=H+'arxiv_one_readout/'; w=lambda x:(x+180)%360-180
 _c=os.getcwd(); os.chdir(H+'checks/reads_seat/bell_witness')
@@ -7,7 +7,7 @@ with contextlib.redirect_stdout(io.StringIO()): import build as BD
 os.chdir(_c)
 BITS=lambda a,n:np.unpackbits(np.asarray(a,np.uint8),axis=1)[:,::-1][:,:n]
 def table(par):
-    None
+    ""
     H_={k:(e['XX']-e['YY'])/2-1j*(e['XY']+e['YX'])/2 for k,e in par.items()}; return H_
 def headline(fo,c):
     J=json.load(open(f'{O}{fo}/job_ibm_{c}.json')); z=np.load(f'{O}{fo}/raw_ibm_{c}.npz'); P=J['pairs']; par={}
@@ -21,7 +21,7 @@ def judge(P,r,d,h0,Q,N,sd=1,nb=2000):
 def verdict(x,line): return 'NOT READABLE (under 15 pairs)' if x['n']<15 else 'HIT' if x['ci'][1]<line and x['ci'][1]<x['trap_lo'] else 'MISS' if x['ci'][0]>line or x['ci'][0]>x['trap'] else 'CANNOT_TELL'
 def show(t,x,line): print(f"{t}: {verdict(x,line)} (line {line} deg) | pairs {x['n']}, turn miss {x['miss']:.1f} deg [{x['ci'][0]:.1f}, {x['ci'][1]:.1f}], swapped partners {x['trap']:.1f} (best 2.5% {x['trap_lo']:.1f}), light does nothing {x['nolight']:.1f} | whole signal miss {x['signal']:.3f} against {x['signal_none']:.3f} | lost {x['lost']:.3f}, predicted {x['lost_pred']:.3f}")
 def keystone(c,Q21):
-    None
+    ""
     D=H+'the_show/runs/2026-10-31-keystone/'; J=json.load(open(D+f'job_keystone_ibm_{c}.json')); K=J['keys']; S=J['S']; P=J['pairs']; h={}; par={}
     for cp in 'AB':
         z=np.load(D+f'raw_keystone_ibm_{c}_{cp}.npz')

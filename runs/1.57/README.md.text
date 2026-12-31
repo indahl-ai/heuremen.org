@@ -27,13 +27,14 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.57 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, above_neighbor.py open stops early. It also reads raw files too large to post.
+We ran above_neighbor.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
 
-Raw files not posted
-- ~/repo/arxiv_one_readout/flipcheck_run: flipraw_ibm_fez.npz. Too large to post here (137 MB).
-- ~/repo/arxiv_one_readout/flipcheck_run: flipraw_ibm_kingston.npz, flipraw_ibm_marrakesh.npz. Too large to post here (138 MB).
-- ~/repo/arxiv_one_readout/flipcheck_run2: flipraw_ibm_fez.npz. Too large to post here (137 MB).
-- ~/repo/arxiv_one_readout/flipcheck_run2: flipraw_ibm_kingston.npz, flipraw_ibm_marrakesh.npz. Too large to post here (138 MB).
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/flipcheck_run: flipraw_ibm_fez.npz, flipraw_ibm_kingston.npz, flipraw_ibm_marrakesh.npz
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/flipcheck_run2: flipraw_ibm_fez.npz, flipraw_ibm_kingston.npz, flipraw_ibm_marrakesh.npz
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.57 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

@@ -30,7 +30,7 @@ def load(chip, run, arm):
     return dict(W=W, t0=p0, drops=drops, waits={t: (us(t), ruler(f'T{t}')[0]) for t in FIT}, pulses={n: ruler(f'{arm}{n}')[0] for n in NS})
 
 def ratios(runs, ids, arm, N):
-    None
+    ""
     out = {a: [] for a in alts(arm)}; pred = []
     for r in runs:
         sub = ids[np.isin(ids, r['W'])]
@@ -41,7 +41,7 @@ def ratios(runs, ids, arm, N):
     return {a: float(np.mean(v)) for a, v in out.items()}, float(np.mean(pred))
 
 def known_good(runs, ids):
-    None
+    ""
     out = {}
     for t in KG:
         v = []

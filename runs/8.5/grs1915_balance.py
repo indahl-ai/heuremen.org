@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -19,7 +19,7 @@ def votes(x, day): x, day = np.asarray(x, float), np.asarray(day); return np.arr
 def price(a, b, g, n=4000): o = np.isfinite(a) & np.isfinite(b); a, b = a[o], b[o]; c = rk(a, b); return c, float(np.mean([abs(rk(g.permutation(a), b)) >= abs(c) - 1e-9 for _ in range(n)])), int(o.sum())
 @functools.lru_cache(None)
 def stretches():
-    None
+    ""
     L = LU()['LINE'](); A = L['whole']()[1]; sm = LU()['smooth']; O = []
     for q in L['runs']():
         for s in q['stretch']:
@@ -30,18 +30,18 @@ def stretches():
             O.append(dict(day=q['day'], obs=q['obs'], new=q['fold'] == 'all/', n=n, v=sm(nu), L=np.array(f), low=s['pitch'], b=min(r['low_at'], n - 1), deep=s['deep'], fired=s['fired'], jump=r['jump'], ep=int(np.searchsorted(GAIN, q['tt']))))
     return O
 def dips(least=200):
-    None
+    ""
     return [s for s in stretches() if s['deep'] and s['fired'] and s['n'] >= least and s['n'] - s['b'] > 51 and np.isfinite(s['L']).all() and (s['L'] > 0).all() and max(np.median(s['v'][8:30]), np.median(s['v'][-25:-10])) >= 1.25 * s['low']]
 def tick(s, under=0.): return np.log(np.maximum(s['L'] - np.array([under, 0, 0, under])[:, None], 1.) / s['v'])
 def mjy(d, head=None):
-    None
+    ""
     assert any('flareK (dereddened)' in l for l in open(H + '/grs1915_fired.tsv') if l[:1] == '#'), 'the table no longer says its infrared column is dust corrected'
     y = float(d['flareK_mJy']) if d['flareK_mJy'] else float(d['smax15_mJy']) if d['smax15_mJy'] else float(d['flare15_mJy']) / .653 if d['flare15_mJy'] else np.nan
     assert not y > 700, 'a throw of %.0f mJy: more than this hole gave in any of these papers, a scale was applied twice' % y; return y
 own = lambda e: np.median(e[:, 8:30], 1)
 @functools.lru_cache(None)
 def quiet():
-    None
+    ""
     D = {}; [D.setdefault((s['day'], s['ep']), []).append(np.median(tick(s), 1)) for s in stretches() if not s['deep'] and np.isfinite(s['L']).all()]; day = {k[0]: np.median(v, 0) for k, v in D.items()}; E = {}; [E.setdefault(k[1], []).append(np.median(v, 0)) for k, v in D.items()]; return day, {k: np.median(v, 0) for k, v in E.items()}
 def lines(s): e = tick(s); d, h = quiet(); no = np.full(4, np.nan); return own(e), d.get(s['day'], no), h.get(s['ep'], no)
 END = lambda x: np.median(x[..., -25:-10], -1)
@@ -78,21 +78,21 @@ if mode == 'lift':
 NAMES = ['seconds since the start', 'seconds since the bottom', 'own beats since the bottom', 'the beat', 'beat over its lowest', 'beat over its start'] + ['%s over its start' % b for b in BAND] + ['%s a beat, back to the line' % b for b in BAND] + ['%s a beat, near the line' % b for b in BAND] + ['hardness over its start']
 FAM = ['time'] * 3 + ['beat'] * 3 + ['light'] * 4 + ['line'] * 8 + ['light']
 def columns(v, L, b):
-    None
+    ""
     n = len(v); t = np.arange(n) + 1.; e = np.log(np.maximum(L, 1.) / v); e = e - np.median(e[:, 8:30], 1)[:, None]; l = np.log(np.maximum(L, 1.)); l = l - np.median(l[:, 8:30], 1)[:, None]; s = np.sign(e[:, b])[:, None]; s[s == 0] = 1; c = np.cumsum(v); x = lambda y: np.log(np.maximum(y - y[b], 1.)); return np.vstack([np.log(t), x(t), x(c), np.log(v), np.log(v / v[b]), np.log(v / np.median(v[8:30])), l, -s * e, -np.abs(e), l[3] - l[1]])
 def steps(Z, ends):
-    None
+    ""
     R, Y, I = [], [], []
     for i, ((X, b), m) in enumerate(zip(Z, ends)):
         c = np.arange(m - 16, b + 10, -STEP)
         if len(c) >= 2: R.append(X[:, c].T); Y.append(np.arange(len(c)) == 0); I.append(np.full(len(c), i))
     return np.vstack(R), np.concatenate(Y).astype(float), np.concatenate(I)
 def worth(a):
-    None
+    ""
     Z, day, seed, true, cols = a; g = np.random.default_rng(seed); m = [X.shape[1] if true else int(g.integers(b + 45, X.shape[1] - 5)) for X, b in Z]; R, y, I = steps(Z, m); G = RATE()[1]; return [G(R, y, I, day, [0] * len(day), list(k), False).mean() for k in cols]
 ONE = [(k,) for k in range(len(NAMES))]
 def carried(s, g, day_k):
-    None
+    ""
     n, b = s['n'], s['b']; w = lambda y: (lambda l, k: np.r_[y, np.exp(l[-1] + k * np.arange(1, 3 * n))])(np.log(y), float(np.clip(np.polyfit(np.arange(min(200, n - b)), np.log(y[-min(200, n - b):]), 1)[0], 3e-4, .01))); t = np.arange(int(3 * n * day_k)) / day_k; rub = np.exp(g.normal(0, .25)); tl = np.where(t < b, t, b + (t - b) * rub); i = np.arange(4 * n - 1); v = np.interp(t, i, w(s['v'])); L = np.array([np.interp(tl, i, w(x)) for x in s['L']]); return v, L, int(b * day_k)
 def planted(a):
     law, seed = a; g = np.random.default_rng(seed); S = dips(); K = {d: np.exp(g.normal(0, .3)) for d in {s['day'] for s in S}}; Z, day = [], []
@@ -149,7 +149,7 @@ if mode == 'throw':
     print('\nthings looked at: %d' % looked)
 
 def rate(Z, day, true=True, seed=0):
-    None
+    ""
     g = np.random.default_rng(seed); m = [X.shape[1] if true else int(g.integers(b + 45, X.shape[1] - 5)) for X, b in Z]; R, y, I = steps(Z, m); low = np.array([X[3, b] for X, b in Z])[I]; st = np.array([np.median(X[3, 8:30]) for X, b in Z])[I]; return np.column_stack([R[:, 3], low, st]), y, I
 def slide(Q, y, I, day, cols, days):
     d = np.asarray(day)[I]; w = np.zeros(len(y)); rel = {u: y[d == u].sum() for u in set(d)}
@@ -160,7 +160,7 @@ def slide(Q, y, I, day, cols, days):
         if abs(s).max() < 1e-7: break
     return -B[2:] / B[1]
 def plane(V, dd, j, day_line=False):
-    None
+    ""
     st, bo, re = (votes(x, dd) for x in zip(*[(lambda e, r: (lines(s)[1][j] if day_line else np.median(e[8:30]), np.median(e[max(s['b'] - 20, 0):s['b'] + 21]), np.median(e[r - 25:r - 10])))(tick(s)[j], s['n']) for s in V])); o = np.isfinite(st); X = np.column_stack([np.ones(o.sum()), st[o], bo[o]]); re = re[o]; return np.linalg.lstsq(X, re, rcond=None)[0][1:], X, re
 def lineplant(a):
     seed, blur = a; g = np.random.default_rng(seed); V, dd = [], []

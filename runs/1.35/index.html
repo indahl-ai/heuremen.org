@@ -3,23 +3,24 @@
 <p><a href="/findings.html#f-4607e047">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 1.35</h1><pre>Run files for finding 1.35: The pair equation holds at sixteen pulses
 
-Finding 1.35: the typical miss at sixteen pulses was 6.2 degrees on fez, 4.4 on kingston and 7.5 on marrakesh, with 13.9 in a second marrakesh run, on 27 of 46, 34 of 46, 19 of 42 and 15 of 42 pairs.
+Finding 1.35: the typical miss at sixteen pulses was 5.9 degrees on fez, 4.9 on kingston and 7.5 on marrakesh, with 14.7 in a second marrakesh run. That is on the pairs still strong enough to read: 28, 35, 21 and 17 of 48.
 
 Saved output
-- held4.text: held out. Its first four lines (the ones starting 4.16) give 6.2 on 27 of 46, 4.4 on 34 of 46, 7.5 on 19 of 42 and 13.9 on 15 of 42, and next to each the number with every qubit in: 5.9 on 28 of 48, 4.9 on 35 of 48, 7.5 on 21 of 48 and 14.7 on 17 of 48. The other lines in that file belong to other findings and are left as printed. &quot;Held out&quot; means the qubits we set aside are left out: q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
+- held4.text: every qubit in, beside our first count, which left out the qubits we were holding for other tests. Its first four lines (the ones starting 4.16) give 6.2 on 27 of 46, 4.4 on 34 of 46, 7.5 on 19 of 42 and 13.9 on 15 of 42, and next to each the number with every qubit in: 5.9 on 28 of 48, 4.9 on 35 of 48, 7.5 on 21 of 48 and 14.7 on 17 of 48. The other lines in that file belong to other findings and are left as printed. The held qubits are q84, q86 and q144 on fez and kingston, and q13, q15, q84, q86, q113, q115 and q144 on marrakesh.
 - score_all_in.text: the full scoring printout with every qubit in, all calls.
 
 The calls and the scorer
 - CALLS_1.md.text: the predictions, written down with a time stamp before the scorer opened the called data. For posting, a paper&#x27;s working title and internal finding numbers were taken out. Nothing else was changed.
-- score.py: the scorer. For posting, the private folder names were replaced with a DATA setting. It reads a helper module and the 31 October run, which are not posted here, so it does not run from this site alone yet.
+- score.py: the scorer. For posting, the private folder names were replaced with a DATA setting. It does not run as it stands here. score_2.py is the same program set up for get.py, with the helper it calls, build.py. With the archive files below added, it printed every number the same on 30 December 2026.
 
 Raw data
-The job list for this finding names the 21 October single-qubit jobs in /experiments/2026-10-21-iq-run/ and the pair jobs in /experiments/2026-10-21-pairs-run/ and /experiments/2026-10-22-pairs-repeat/. The calls also name a headline run and a marrakesh entangle run, which are not yet matched to a folder here.
+The job list for this finding names the 21 October single-qubit jobs in /experiments/2026-10-21-iq-run/ and the pair jobs in /experiments/2026-10-21-pairs-run/ and /experiments/2026-10-22-pairs-repeat/. The headline run, the marrakesh entangle run and the raw shot files are in part 5 of our public archive, https://doi.org/10.5281/zenodo.25304674, under arxiv_one_readout/, in headline_run, entangle_run and control_run.
 
 The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- archive.text
 - b5.py
 - b5_out.text
 - build.py
@@ -30,5 +31,6 @@ Added 30 December 2026
 - rerun2.text
 - score_2.py
 score_2.py is the same program as score.py with its notes taken out, set up for get.py.
-To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.35 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="CALLS_1.md.text">CALLS_1.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b5.py">b5.py</a></li><li><a href="b5_out.text">b5_out.text</a></li><li><a href="build.py">build.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="held4.text">held4.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="score.py">score.py</a></li><li><a href="score_2.py">score_2.py</a></li><li><a href="score_all_in.text">score_all_in.text</a></li></ul></body></html>
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.35 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.35 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+We ran score.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="CALLS_1.md.text">CALLS_1.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="b5.py">b5.py</a></li><li><a href="b5_out.text">b5_out.text</a></li><li><a href="build.py">build.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="held4.text">held4.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="score.py">score.py</a></li><li><a href="score_2.py">score_2.py</a></li><li><a href="score_all_in.text">score_all_in.text</a></li></ul></body></html>

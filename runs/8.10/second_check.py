@@ -1,13 +1,13 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import collections, contextlib, csv, glob, hashlib, io, json, os, re, sys
 for k in ('OMP_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ.setdefault(k, '2')
 import numpy as np
 from scipy.stats import fisher_exact, spearmanr
 H = os.path.dirname(os.path.abspath(__file__))
 def load(path):
-    None
+    ""
     old = sys.argv; sys.argv = ['x']; ns = {'__file__': path, '__name__': 'x'}
     try: exec(compile(open(path).read(), path, 'exec'), ns)
     finally: sys.argv = old
@@ -18,7 +18,7 @@ def share(k, n): return '%d of %d = %.3f [%.3f, %.3f]' % (k, n, k / n, *wilson(k
 def strength(deg): z = np.exp(1j * np.radians(deg)).mean(); return abs(z), np.degrees(np.angle(z))
 ROWS = 3640
 def registry():
-    None
+    ""
     C = load(H + '/h2/coverage.py'); b = open(H + '/h2/COVERAGE.tsv', 'rb').read().split(b'\n')[:ROWS + 1]; assert len(b) == ROWS + 1 and b[-1], 'the registry holds fewer rows than were read here'
     s = lambda x: hashlib.sha256(x).hexdigest()[:16]; print('registry: the first %d rows of h2/COVERAGE.tsv, sha256 %s | rule: h2/coverage.py, sha256 %s' % (ROWS, s(b'\n'.join(b) + b'\n'), s(open(H + '/h2/coverage.py', 'rb').read())))
     return C, list(csv.DictReader(io.StringIO(b'\n'.join(b).decode()), delimiter='\t'))
@@ -361,10 +361,10 @@ def arms():
     c = np.polyfit(L[up], V[up], 1); r = V[dn] - np.polyval(c, L[dn]); print("falling days against the 26 rising days' own light line carried down: middle x%.2f, %d of %d above it; falling days inside the rising days' light: %d of %d" % (10 ** np.median(r), (r > 0).sum(), dn.sum(), (L[dn] >= L[up].min()).sum(), dn.sum()))
 
 def dipdata():
-    None
+    ""
     G = load(H + '/grs1915_dips.py'); R, T = G['data'](); return G, R, T
 def f522():
-    None
+    ""
     import itertools
     from scipy.stats import rankdata
     G, R, T = dipdata(); rank, shuffled, partial, days, SETS, COLS = (G[k] for k in ('rank', 'shuffled', 'partial', 'days', 'SETS', 'COLS')); full = SETS[0][1]; g = np.random.default_rng(1); vote = lambda v, by: np.array([np.mean(v[by == u]) for u in sorted(set(by))])
@@ -404,7 +404,7 @@ def f522():
     M = np.c_[np.ones(len(U)), np.exp(x), di]; e = lambda C, k: np.sqrt(np.mean([(np.exp(y[k][i]) - C[k][i] @ np.linalg.lstsq(np.delete(C[k], i, 0), np.exp(np.delete(y[k], i)), rcond=None)[0]) ** 2 for i in range(k.sum())]))
     for tag, k in (('14 days', lo | True), ('without the short-dip day', lo)): print('A DAY NOT SEEN, one vote a day, straight lines, %s: missed by %.1f mJy with nothing, %.1f with the bottom, %.1f with the index, %.1f with both' % (tag, *(e(M[:, c], k) for c in ([0], [0, 1], [0, 2], [0, 1, 2]))))
 def f522count():
-    None
+    ""
     from scipy.stats import rankdata
     G, R, T = dipdata(); days, SETS, COLS = G['days'], G['SETS'], G['COLS']; N = 20000; z = lambda v: (rankdata(v) - rankdata(v).mean()) / rankdata(v).std(); D0 = days(R, 'low_pitch', 'height', SETS[0][1])[0]; P = np.argsort(np.random.default_rng(7).random((N, len(D0))), 1); own = 'beats phase mean_pitch low_at climb_s climb_beats low_pitch low_pitch60 pitch_at_dark bottom_s early_pitch early_fall end_pitch'.split(); ks = [k for k, _ in COLS]
     def pv(c, t, pick):
@@ -414,7 +414,7 @@ def f522count():
     p0 = pv('low_pitch', 'height', SETS[0][1])[1]; print('lowest pitch against throw height, every full dip: %.4f' % p0)
     for tag, cs, ts, ss in (("the watch's own columns", [k for k in ks if k in own], ('height',), SETS[:1]), ('every column', ks, ('height',), SETS[:1]), ('every column, three measures of the throw', ks, ('height', 'fluence', 'width'), SETS[:1]), ('every column, three measures, four sets of dips', ks, ('height', 'fluence', 'width'), SETS)): v = [(q, c, s[0]) for s in ss for t in ts for c in cs if (q := pv(c, t, s[1])) is not None]; M = np.min([q[0][0] for q in v], 0); print('   %-50s %3d readings: one that unlikely turns up in %.2f of shuffled days' % (tag, len(v), (M <= p0 + 1e-9).mean()))
 def f522end():
-    None
+    ""
     G, R, T = dipdata(); A = json.load(open(G['X'] + 'dips.json')); W = [r for r in A if not r['cut']]; grp = lambda r: r['obs'][:11]; ep = G['epoch']; U = sorted({grp(r) for r in W}); sp = lambda f, V: np.exp(np.std([np.mean([np.log(f(r)) for r in V if grp(r) == u]) for u in sorted({grp(r) for r in V})], ddof=1)); at = lambda r, i: np.median(np.array(r['_nu'])[i - 10:i + 10])
     M = np.concatenate([np.c_[np.log(np.array(r['_L'])[::5]), np.tile([float(ep(r['obs']) == u) for u in (3, 4, 5)], (len(r['_L'][::5]), 1))] for r in W]); p = np.linalg.lstsq(M, np.concatenate([np.log(np.array(r['_nu'])[::5]) for r in W]), rcond=None)[0][0]
     print('%d whole dips, %d pointing groups | just before the spike: pitch x%.2f, light x%.2f; the pitch goes as the light to the %.2f power across the dips, so that light is a pitch spread of x%.2f' % (len(W), len(U), sp(lambda r: r['end_pitch'], W), sp(lambda r: r['end_light'], W), p, sp(lambda r: r['end_light'], W) ** p))
@@ -425,14 +425,14 @@ def f522end():
     print("CLASS ALPHA, bottoms 2.7, 2.7, 3.1 a second (astro-ph/0510061, table 4): the line says %.0f to %.0f mJy printed scale, %.0f to %.0f at the flare's own top; in print: infrared about 30 mJy after each, against 60 to 200 after their group 1 beta dips at 2.2 to 2.4 and about 30 after one beta dip at 2.2 for 60 s; radio moving between 10 and 30, 10 and 50, 5 and 35 mJy on MJD 50576, 50596, 50597" % (174.7 - 31.88 * 3.1, 174.7 - 31.88 * 2.7, (174.7 - 31.88 * 3.1) * t, (174.7 - 31.88 * 2.7) * t))
 DIPSET = {'as filed': {}, 'jumps of 1.5% a second': dict(sig=.015), 'jumps of 6%': dict(sig=.06), 'floor at 1.1 a second': dict(lo=1.1), 'windows of 8 s': dict(win=8), 'averaged over 31 s': dict(sm=31), 'averaged over 5 s': dict(sm=5)}
 def dipone(a):
-    None
+    ""
     G, (row, o, a, b, cut) = DIPG[0], a; F, s, x, ok, on = G['light'](o); W0 = G['WIN']; out = []
     for q in DIPSET.values():
         G['WIN'] = q.get('win', W0); S, f = G['spectra'](x, ok); G['WIN'] = W0; nu, sc = G['ridge'](S, f, a, b, sig=q.get('sig', .03), lo=q.get('lo', 1.5)); nu = G['fill'](np.where(np.isfinite(F[a:b]) & np.isfinite(S[a:b]).all(1), nu, np.nan)); n = q.get('sm', 15); m = np.convolve(np.pad(nu, n // 2, mode='edge'), np.ones(n) / n, 'valid'); i = int(m.argmin()); out.append((float(m.min()), float(np.mean(sc[max(i - 15, 0):i + 15] > np.log(3)))))
     return row, out
 DIPG = []
 def f522read():
-    None
+    ""
     import multiprocessing as mp
     from concurrent.futures import ProcessPoolExecutor
     G, R, T = dipdata(); DIPG.append(G); full = G['SETS'][0][1]; D = [d for d in G['DIPS'] if d[0] and ((full(R[d[0]]) and np.isfinite(R[d[0]]['height'])) or d[0] in (38, 39))]
@@ -445,7 +445,7 @@ def f522read():
 
 TB = {}
 def t1base():
-    None
+    ""
     import importlib.util, sqlite3
     sys.dont_write_bytecode = True; S = os.path.abspath(H + '/../../checks/reads_seat/three_seats') + '/'; sys.path.insert(0, S); spec = importlib.util.spec_from_file_location('own_t1_llr', S + 'own_t1_llr.py'); L = importlib.util.module_from_spec(spec); spec.loader.exec_module(L)
     O = L.O; ts = O.ts; GA = (20, 50, 100); bits, names, _, T1, dates, u0, tl0 = O.load(); P = {g: g + np.mean([ts.C_SHOT[(p, g)] for p in ('E0', 'E1')]) for g in GA}; ev = sum((v[1:] & v[:-1]).sum(0) for v in bits.values()); aside = [names.index(q) for q in (26, 126, 88) if q in names]
@@ -455,13 +455,13 @@ def t1base():
     TB.update(O=O, ts=ts, GA=GA, W=O.GAPS_FIT, P=P, names=names, K=K, by=sorted(K, key=lambda i: -ev[i]), RU=RU, bef=bef, when=when, tl={g: O.add(O.tallies(bits[('E0', g)]), O.tallies(bits[('E1', g)])) for g in GA}, u={g: (bits[('E0', g)].mean(0) + bits[('E1', g)].mean(0)) / 2 for g in GA}, S={'before the run (the page)': T1, 'after the run': aft, 'middle of the two': np.sqrt(T1 * aft)}); return TB
 def t1cur(t, idx): return {g: TB['O'].profile([a[idx] for a in t[g]], TB['P'][g]) for g in TB['W']}
 def t1score(cur, T):
-    None
+    ""
     Z = TB['O'].TAUS; o = {}
     for r, (G, f) in TB['RU'].items(): z = np.array([sum(np.interp(np.log(np.clip(1 / f(v, T[q], g), Z[0], Z[-1])), np.log(Z), cur[g][q]) for g in TB['W'] for q in range(len(T))) for v in G]); o[r] = (z.max(), G[z.argmax()])
     return o
 def t1gaps(t, idx, T): r = np.asarray(TB['ts'].fit_tau(np.stack([TB['O'].d1([a[idx] for a in t[g]]) for g in TB['GA']], axis=1)), float) / T; r = r[np.isfinite(r)]; return np.median(r), np.mean(r < 1), len(r)
 def whicht1():
-    None
+    ""
     B = t1base(); T0 = B['S']['before the run (the page)']; aft = B['S']['after the run']; names, K = B['names'], B['K']; r = np.log(aft / T0); ex = lambda i: names[i] in (22, 24)
     print('T1 after the run on file for %d of %d kept qubits, stamped %s; the page and the chip map agree on the record before (largest gap %.2f us)\none record to the next: x%.2f in the middle, middle half x%.2f to x%.2f, more than a factor 1.5 on %d' % (np.isfinite(aft).sum(), len(names), B['when'], np.nanmax(np.abs(B['bef'] - T0)), np.exp(np.nanmedian(r)), *np.exp(np.nanpercentile(r, [25, 75])), np.nansum(np.abs(r) > np.log(1.5))))
     clk = B['O'].TAUS[sum(t1cur(B['tl'], K)[g] for g in B['W']).argmax(1)]
@@ -472,7 +472,7 @@ def whicht1():
         for t, i in cols: z = t1score(t1cur(B['tl'], i), T[i]); top = max(v[0] for v in z.values()); print('   below the best rule, %-22s (%d): ' % (t, len(i)) + ' | '.join('%s %.1f%s' % (r, v[0] - top, '' if len(B['RU'][r][0]) == 1 else ' at %.2f' % v[1] if r[0] == 'c' else ' at %.0f us' % v[1] if 'every shot' not in r else ' at %.2f' % (1 - np.exp(-v[1]))) for r, v in z.items()))
 def t1testa(a): key, tag, idx, seed = a; T = TB['S'][key]; i = idx[np.isfinite(T[idx])]; return (key, tag, seed, len(i)) + tuple(TB['O'].test_a(sum(t1cur(TB['tl'], i)[g] for g in TB['W']), T[i], np.random.default_rng(seed), 2000))
 def testa():
-    None
+    ""
     import multiprocessing as mp
     from concurrent.futures import ProcessPoolExecutor
     B = t1base(); u = B['u']; ten = set(np.argsort(-(u[20] + u[50]))[:10]); al = np.arange(len(B['names'])); cuts = (('all kept', al), ('without the 10 that read 1 most', np.array([i for i in al if i not in ten])), ('the busiest %d' % len(B['K']), B['K']), ('those without q22, q24', np.array([i for i in B['K'] if B['names'][i] not in (22, 24)])))
@@ -483,7 +483,7 @@ def t1world(a):
     for g in TB['GA']: z = np.minimum(A, 1) * np.exp(-P[g] * rate[g]); one = lambda: O.tallies(O.simulate(1 / rate[g], TB['u'][g][K], z, P[g], 1500, g_)); w[g] = O.add(one(), one())
     z = t1score(t1cur(w, slice(None)), T); return [z[q][0] for q in TB['RU']] + list(t1gaps(w, slice(None), T)[:2])
 def t1plants():
-    None
+    ""
     import multiprocessing as mp
     from concurrent.futures import ProcessPoolExecutor
     B = t1base(); T = B['S']['after the run']; TB['kk'] = kk = np.array([i for i in B['K'] if np.isfinite(T[i])]); z = t1score(t1cur(B['tl'], kk), T[kk]); R = list(B['RU']); d = np.array([z[r][0] for r in R]); tr = [R[1], R[3], R[4], R[5]]
@@ -491,7 +491,7 @@ def t1plants():
     print('half of T1 less each rival, 150 worlds a truth, middle [middle 95%% of worlds]; data: %s' % ' | '.join('%s %.0f' % (R[j], d[1] - d[j]) for j in (3, 4, 5)))
     for i, t in enumerate(tr): v = V[i * 150:(i + 1) * 150]; print('   truth %-44s ' % t + ' | '.join('%s %.0f [%.0f, %.0f]' % (R[j], *np.percentile(v[:, 1] - v[:, j], [50, 2.5, 97.5])) for j in (3, 4, 5)) + ' | clock across gaps %.2f [%.2f, %.2f]' % tuple(np.percentile(v[:, 7], [50, 2.5, 97.5])))
 def starts():
-    None
+    ""
     from scipy.stats import theilslopes
     d = json.load(open(H + '/h2/sweep_pairs.json')); use = load(H + '/h2/calibrate.py')['usable']; E = {k: v for k, v in d.items() if v['row'] != 'written-off'}; g = np.random.default_rng(39)
     def mid(v): v = np.log(np.asarray(v, float)); b = np.median(v[g.integers(0, len(v), (4000, len(v)))], 1); return 'x%.2f [x%.2f, x%.2f]' % tuple(np.exp([np.median(v), *np.percentile(b, [2.5, 97.5])]))
@@ -506,13 +506,13 @@ def starts():
     for i, j, a, b in ((0, 1, 0, 5), (1, 2, 5, 10)): v = np.array([float(r['f1c%d' % j]) / float(r['f1c%d' % i]) for r in R if ok(r, i) and ok(r, j)]); print("check_l's reader, start moved from %d to %d ms, %d mergers: pitch %s (interval not proven), up by a tenth or more in %d, down in %d" % (a, b, len(v), mid(v), (v >= 1.1).sum(), (v <= 1 / 1.1).sum()))
 
 def lengths():
-    None
+    ""
     old = sys.argv; sys.argv = ['x', 'none', '']; S = load(H + '/grs1915_shape.py'); f, R = S['length_rules'](); sys.argv = old; short = ('zero free', 'zero 140 s or less', "the paper's cleanest"); out = {}
     for n, c in zip(short, R.values()):
         A, z, r = map(float, c); g = lambda s, c=c: f(np.asarray(s, float), *c); assert g(z - 1e-6) == 0 and abs(g(z + np.log(2) * r) / A - .5) < 1e-6, (n, c); out[n] = (g, A, z, r)
     return out
 def f522days():
-    None
+    ""
     from scipy.optimize import curve_fit
     old = sys.argv; sys.argv = ['x', 'none']; G = load(H + '/grs1915_days.py'); sys.argv = old; T = {r['day']: r for r in G['table']()}; W, rho, chance = G['W'], G['rho'], G['chance']; g1, R1, _ = dipdata(); trk = {r['row']: np.array(r['_nu']) for r in json.load(open(g1['X'] + 'dips.json')) if r['row']}; full = g1['SETS'][0][1]
     F5 = [r for r in R1.values() if (full(r) and np.isfinite(r['height'])) or r['row'] in (38, 39, 34, 45)]; out = lambda v, p0=5.5: float(np.maximum(p0 - np.asarray(v), 0).sum()); X = np.array([out(trk[r['row']]) for r in F5]); Y = np.array([r['height'] if np.isfinite(r['height']) else 0. for r in F5]); d = np.array([r['day'] for r in F5]); sat = lambda b, A, B: A * (1 - np.exp(-b / B)); (A, B), _ = curve_fit(sat, X, Y, p0=(90, 300), sigma=np.sqrt([(d == u).sum() for u in d]))
@@ -547,7 +547,7 @@ def f522days():
     for k in (50706, 50707, 51484): v = [q for o in T[k]['obs'] if o in P for q in P[o][1] if q['sec'] >= 50]; a, b = [q for q in v if q['sure'] >= .6], [q for q in v if q['sure'] < .6]; s = lambda x, n: np.median([q[n] for q in x]); long_ = max(b, key=lambda q: q['sec']); print('THE BEAT GATE, theta %d: kept %d (top band over bottom %.3f, %d s in the middle), dropped %d (%.3f, %d s); longest dropped %d s, %.3f, beat on %.0f%%, reader %.2f a second, tallest peak round the bottom %.2f' % (k, len(a), s(a, 'hard'), s(a, 'sec'), len(b), s(b, 'hard'), s(b, 'sec'), long_['sec'], long_['hard'], 100 * long_['sure'], long_['low_pitch'], long_['summed_top']))
     q = [r for k in (50706, 50707, 51484) for _, r in dips(k)]; g = [r for r in q if abs(np.log(r['summed_top'] / r['low_pitch'])) < .1]; print('   of %d theta dips kept, reader and tallest single peak agree within a tenth on %d (bottoms %.2f to %.2f); on the other %d the tallest peak sits at %.2f to %.2f' % (len(q), len(g), min(r['low_pitch'] for r in g), max(r['low_pitch'] for r in g), len(q) - len(g), min(r['summed_top'] for r in q if r not in g), max(r['summed_top'] for r in q if r not in g)))
 def twofades():
-    None
+    ""
     from scipy.signal import lfilter
     FS, f, Q = 128, 6., 10.; tau = Q / np.pi / f; n = FS * 6000; t = np.arange(n) / FS; L = np.arange(int(.9 * FS)); fr = np.fft.fftfreq(n, 1 / FS); w = 2 * np.exp(-.5 * ((fr - f) / 1.5) ** 2) * (fr > 0)
     print('planted beat: %.0f a second, pitch over width %.0f, 4,000 counts a second, 12%% flicker, 6,000 s; keeps step for %.1f beats. With no fade at all that is a slip of %.2f of a beat each beat' % (f, Q, tau * f, np.sqrt(2 / np.pi / Q) / 2))
@@ -563,15 +563,15 @@ def twofades():
         print('%-40s hump %.2f to %.2f wide | keeps step %.2f to %.2f s | height variation left after 0.25 s %+.2f, after 0.6 s %+.2f | number %s (planted %.2f)' % (name, q[:, 0].min(), q[:, 0].max(), 1 / q[:, 1].max(), 1 / q[:, 1].min(), q[:, 2].mean(), q[:, 3].mean(), ', '.join('%.2f' % u for u in num), s))
     print('the chip in the same form, T2 / (2 T1), idle neighbors: 0.382 kingston, 0.274 marrakesh (F490); a merger ring, one damped mode: 1 by definition; a hole beat: not read yet, the 1/128 s light on GRS 1915+105 is on disk')
 def stamp():
-    None
+    ""
     print('second check.py sha256', hashlib.sha256(open(H + '/second check.py', 'rb').read()).hexdigest()[:16])
 def fresh():
-    None
+    ""
     t = open(H + '/second check_out.txt').read(); src = open(H + '/second check.py').read(); want = re.search(r'for p in (.+?); do', src)[1].split(); h = hashlib.sha256(src.encode()).hexdigest()[:16]; have = re.findall(r'^== (\w+)$', t, re.M); bad = [p for p in want if p not in have]
     print('RECEIPT %s: script %s, saved output %s, parts missing: %s, tracebacks: %d' % ('FRESH' if h in t and not bad and 'Traceback' not in t else 'STALE, rerun the REPRODUCE loop', h, (re.search(r'sha256 (\w+)', t) or [0, 'unstamped'])[1], ', '.join(bad) or 'none', t.count('Traceback')))
 
 def tick():
-    None
+    ""
     import contextlib, io, os
     from scipy.optimize import least_squares
     old = sys.argv; sys.argv = ['x', 'tick']; N = {'__file__': H + '/grs1915_fresh.py', '__name__': 'x'}

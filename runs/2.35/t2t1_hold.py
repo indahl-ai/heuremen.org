@@ -11,7 +11,7 @@ if mode == 'open':
     me = hashlib.sha256(open(os.path.abspath(__file__), 'rb').read()).hexdigest()[:16]; ok = open(H + '/work/clock/t2t1_pass.txt').read(); assert rule in ok and me in ok, 'NOT PASSED: no look'
 db = sqlite3.connect('file:%s/repo/qubit_map/qmap.sqlite?mode=ro' % H, uri=True)
 def table(c, Q):
-    None
+    ""
     R = collections.defaultdict(dict)
     for u, v, a in db.execute("select unit,value,at from obs where chip=? and source_kind='ibm_published' and quantity=? and value>0 order by at", (c, Q)): R[int(u)][a[:10]] = v
     return R
@@ -28,7 +28,7 @@ def load(c):
 def level(X): L = np.log(X); return L - np.nanmedian(L, 0)
 def wander(r): return np.subtract(*np.quantile(r, [.75, .25], axis=-1))
 def one(x, y, t1, t2, g, step=False):
-    None
+    ""
     J = (lambda z: np.diff(z, axis=-1)) if step else (lambda z: z)
     n = len(x); s = g.choice(np.arange(GAP, n - GAP + 1), N); idx = (np.arange(n)[None] + s[:, None]) % n; X = J(x); xc = X - X.mean(); sl = lambda Y: (Y * xc).sum(-1) / (xc ** 2).sum()
     w = wander(J(y - x)); W = wander(J(y[idx] - x)); b = sl(J(y)); rest = np.maximum(1 / t2 - 1 / (2 * t1), .01 / t2); lift = np.log(t2) - y; K = -np.log(1 / (2 * t1) + rest[idx]) - lift; kb = sl(J(K))

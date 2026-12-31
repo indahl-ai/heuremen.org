@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np, io, contextlib
 with contextlib.redirect_stdout(io.StringIO()): from loss34 import ONE,weak,two
 for lab,L in (('all',{c:set() for c in weak}),('q146 and q130 out',two),('weak out',weak),('fez q148 and kingston q146 out',{'fez':{148},'kingston':{146},'marrakesh':set()})):

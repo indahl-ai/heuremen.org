@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json, glob, statistics as st, random, math
 B='~/repo/darkwave_daily'; random.seed(13)
 def med(chip, key):

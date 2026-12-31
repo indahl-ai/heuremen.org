@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import numpy as np,sys,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from updown_kingston import run,Pool,RUNS
 if __name__=='__main__':

@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,glob,os,numpy as np
 B=os.path.expanduser('~/repo/darkwave_daily'); g=np.random.default_rng(139); X={'kingston':{84,86,144},'marrakesh':{84,86,144,13,15,111,113,115,119}}
 T={};

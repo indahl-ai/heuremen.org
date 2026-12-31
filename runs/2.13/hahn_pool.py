@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, numpy as np
 sys.path.insert(0, '.'); import hahn as R
 GRID = np.exp(np.linspace(np.log(1), np.log(2000), 1200))

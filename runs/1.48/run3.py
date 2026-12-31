@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os, re, numpy as np
 import score3_lamp as L
 H = L.HERE; have = open(os.path.join(H, 'HASHES_3_LAMP.txt')).read()

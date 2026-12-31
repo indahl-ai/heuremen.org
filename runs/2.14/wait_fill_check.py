@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import hashlib, os, sys, collections, warnings
 for _k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS'): os.environ[_k] = '1'
 import numpy as np
@@ -9,7 +9,7 @@ SRC = os.path.expanduser('~/repo/checks/reads_seat/tls_spread.py'); mode = (sys.
 TAU, BET = [v.ravel() for v in np.meshgrid(np.exp(np.linspace(np.log(3), np.log(6000), 160)), np.linspace(.4, 4, 46))]
 def fade(ts, C): m = np.exp(-(ts[:, None] / TAU) ** BET); i = ((C ** 2).sum(1)[:, None] - 2 * C @ m + (m ** 2).sum(0)).argmin(1); return TAU[i], BET[i]
 def fills(t, ts, C):
-    None
+    ""
     C = np.atleast_2d(C); y = np.log(np.maximum(C, 1e-3)); hi = int(np.clip(np.searchsorted(ts, t), 1, len(ts) - 1)); lo = hi - 1; x = [lo - 1 if lo >= 1 else hi + 1, lo, hi]; a, b = fade(ts, C); f = np.clip((t - ts[lo]) / (ts[hi] - ts[lo]), 0, 1)
     return np.stack([np.exp(y[:, lo] + f * (y[:, hi] - y[:, lo])), np.exp(sum(y[:, n] * np.prod([(t - ts[m]) / (ts[n] - ts[m]) for m in x if m != n]) for n in x)), np.exp(-(t / a) ** b), C[:, lo] + f * (C[:, hi] - C[:, lo])], 1)
 def pack(r): r['k'], r['kn'] = np.array([p[0] for p in r['per']]), np.array([p[1] for p in r['per']]); r['C'], r['Cn'] = np.array([p[2] for p in r['per']]), np.array([p[3] for p in r['per']]); r['F'] = fills(r['t'], r['ts'], r['C']); return r
@@ -24,7 +24,7 @@ def load():
     s = s.split("print('runs read %d'")[0]; G = {'__name__': 'x', '__file__': SRC}; exec(compile(s, 'tls_spread.py', 'exec'), G); return [pack(r) for r in G['rows']]
 def boot(rm, g): rm = np.array(rm); return '%.3f [%.3f, %.3f]' % (np.median(rm), *np.percentile(np.median(rm[g.integers(0, len(rm), (4000, len(rm)))], 1), [2.5, 97.5]))
 def perclock(rr, cut):
-    None
+    ""
     out = [[] for _ in NAMES]
     for r in rr:
         F, k = r['F'], r['k']; u = F[:, 0] >= .15 if cut else np.full(len(k), True)
@@ -32,13 +32,13 @@ def perclock(rr, cut):
             if u.any(): out[j].append(np.median(k[u] / F[u, j]))
     return out
 def f412(rr):
-    None
+    ""
     v = []
     for r in rr: u = np.array([q != 'near' for q in r['kinds']]); v += list((r['k'] / fills(r['t'] / r['stretch'], r['ts'], r['C'])[:, 0])[u])
     return np.median(v) if v else np.nan
 def part(r, u): return dict(r, k=r['k'][u], kn=r['kn'][u], C=r['C'][u], Cn=r['Cn'][u])
 def rms(r):
-    None
+    ""
     k = np.sqrt(max(np.mean(r['k'] ** 2 - r['kn']), 1e-6)); c = np.sqrt(np.maximum(np.mean(r['C'] ** 2 - r['Cn'], 0), 1e-6)); return k / c[0], c / c[0]
 if __name__ == '__main__':
     g = np.random.default_rng(20261220)

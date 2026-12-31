@@ -24,11 +24,14 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.8 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-Run from the posted files alone, reproduce4.py 0 6 stops early. It also reads our October runs, 14 GB and too large to post. Run from the posted files alone, reproduce4.py 2 6 stops early. It also reads our October runs, 14 GB and too large to post.
+We ran reproduce4.py 0 6 and reproduce4.py 2 6 from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.
 
-Raw files not posted
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 6 files. Our October runs, 14 GB in all, too large to post here.
-- ~/repo/parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 6 files. Our October runs, 14 GB in all, too large to post here.
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_kingston: 6 files
+- Part 2, https://doi.org/10.5281/zenodo.25262742, folder parallax/out/qubit_fifth_run/data/fire/ibm_pittsburgh: 6 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 2.8 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

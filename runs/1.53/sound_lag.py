@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import json, math, os, sys, time
 from multiprocessing import Pool
 import numpy as np
@@ -18,19 +18,19 @@ def load(c):
     z = {(dd, mo): np.array([np.mean(acc[dd, mo, N, 'XX'], 0) + 1j * np.mean(acc[dd, mo, N, 'YY'], 0) for N in NS]) for dd in ('off', 'on') for mo in 'DM'}; n = J['shots'] * 2
     return dict(c=c, S=S, d=d, wired=wired, z=z, n=n, L=I['L_dt'] * I['dt'] * 1e9)
 def night(c):
-    None
+    ""
     G = load(c); P = X + '2026-10-21-control-run/'; J = json.load(open(P + 'job_ibm_%s.json' % c)); Z = np.load(P + 'raw_ibm_%s.npz' % c); acc = {}; assert list(J['S']) == list(G['S'])
     for i, m in enumerate(J['meta']):
         if m['arm'] == 'S' and m['N']: acc.setdefault((m['mode'], m['N'], m['setting']), []).append(1 - 2. * np.unpackbits(Z['fin_%d' % i], axis=1)[:, ::-1][:, :len(J['S'])].mean(0))
     n = 2 * Z['fin_%d' % [i for i, m in enumerate(J['meta']) if m['arm'] == 'S'][0]].shape[0]; z = {('off', mo): np.array([np.mean(acc[mo, N, 'XX'], 0) + 1j * np.mean(acc[mo, N, 'YY'], 0) for N in (2, 4, 8)]) for mo in 'DM'}; return dict(G, z=z, n=n)
 def noisy(z, n, r): sd = lambda v: np.sqrt(np.clip(1 - v ** 2, 1e-4, 1) / n); return z + sd(z.real) * r.normal(size=z.shape) + 1j * sd(z.imag) * r.normal(size=z.shape)
 def line(g):
-    None
+    ""
     s = np.einsum('nq,ng->qg', g, PH[:len(g)]); k = np.abs(s).argmax(1); q = np.arange(len(k)); return CG[k], -np.angle(s[q, k])
 def bits(z, n, r=None): f = (lambda v: v) if r is None else (lambda v: noisy(v, n, r)); o = {dd: line(f(z[dd, 'M']) * np.conj(f(z[dd, 'D']))) for dd in ('off', 'on')}; return o['off'][0], o['off'][1], o['on'][1], o['on'][0]
 W = lambda x: (x + np.pi) % (2 * np.pi) - np.pi
 def solve(M, B, sd):
-    None
+    ""
     dof = len(B) - M.shape[1]
     def go(x): w = 1 / (sd ** 2 + x ** 2); A = M.T * w; q = np.linalg.solve(A @ M + 1e-12 * np.eye(M.shape[1]), A @ B); return q, (w * (B - M @ q) ** 2).sum()
     if go(0.)[1] <= dof: return go(0.)[0], 0.
@@ -38,13 +38,13 @@ def solve(M, B, sd):
     for _ in range(22): m = (lo + hi) / 2; lo, hi = (m, hi) if go(m)[1] > dof else (lo, m)
     return go(hi)[0], hi
 def pieces(z, n, r, dd, shots=60):
-    None
+    ""
     def one(q=None):
         f = (lambda v: v) if q is None else (lambda v: noisy(v, n, q)); a = line(f(z['off', 'M']) * np.conj(f(z['off', 'D']))); b = a if dd == 'off' else line(f(z['on', 'M']) * np.conj(f(z['on', 'D']))); return a[0], b[1]
     a, B = one(); return a, B, np.sqrt(np.mean([W(one(r)[1] - B) ** 2 for _ in range(shots)], 0)) + 1e-3
 KEYS = ('T0 fez', 'T0 kingston', 'T0 marrakesh', 'growth', 'full trip') + tuple('full trip %s %s' % (c, w) for w in ('flips', 'no flips') for c in CH)
 def stack(Q):
-    None
+    ""
     M, B, w = [], [], []; k = len(Q); ex = []
     for i, (a, b, sd, d, L) in enumerate(Q): x = solve(np.stack([a, a * (d - 1)], 1) / L, b, sd)[1]; m = np.zeros((len(a), k + 1)); m[:, i] = a / L; m[:, k] = a * (d - 1) / L; M.append(m); B.append(b); w.append(1 / (sd ** 2 + x ** 2)); ex.append(x)
     M, B, w = np.concatenate(M), np.concatenate(B), np.concatenate(w); A = M.T * w; q = np.linalg.solve(A @ M + 1e-12 * np.eye(k + 1), A @ B); f = np.concatenate([a * d / L for a, b, sd, d, L in Q]); return np.append(q, (w * f * B).sum() / (w * f * f).sum()), ex
@@ -55,13 +55,13 @@ def ranges(on, off, r, boots):
     for _ in range(boots): J = [r.integers(0, len(x[0]), len(x[0])) for x in on]; b.append(nums(cut(on, J), cut(off, J)))
     return nums(on, off), *np.percentile(b, [2.5, 97.5], 0)
 def cost(z, n, r, dd, d, L):
-    None
+    ""
     nn = NS[:len(z[dd, 'M'])]; X_ = np.stack([-nn, np.ones(len(nn))], 1); f = lambda M, D: np.log(np.maximum(np.abs(M), 1e-3) / np.maximum(np.abs(D), 1e-3)); y = f(z[dd, 'M'], z[dd, 'D']); sd = np.sqrt(1 / (n * np.maximum(np.abs(z[dd, 'M']), 1e-2) ** 2) + 1 / (n * np.maximum(np.abs(z[dd, 'D']), 1e-2) ** 2)); g, B, e = [], [], []
     for q in range(y.shape[1]): w = 1 / sd[:, q] ** 2; A = X_.T * w; V = np.linalg.inv(A @ X_); u = V @ A @ y[:, q]; g.append(u[0]); B.append(u[1]); e.append(V[1, 1] ** .5)
     Q = (np.array(g), np.array(B), np.array(e), d, L); one = lambda x: stack([x])[0][2]; b = [one(cut([Q], [r.integers(0, len(d), len(d))])[0]) for _ in range(1000)]; return np.median(g), np.median(B), one(Q), *np.percentile(b, [2.5, 97.5])
 def tri(u): u = u % 1.; return np.where(u < .25, u, np.where(u < .75, .5 - u, u - 1.))
 def lay(G, a, c, T, extra, r):
-    None
+    ""
     z = {}; u = T / G['L']
     for dd in ('off', 'on'):
         e = r.normal(size=len(a)) * extra[dd == 'on']; ph = np.outer(NS, a) - a * u + e if dd == 'off' else np.outer(NS, c) - a * tri(u) + e

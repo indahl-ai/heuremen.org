@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,math,collections,itertools,sys
 import numpy as np
 H=os.path.expanduser('~/'); g=np.random.default_rng(1230)

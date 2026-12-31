@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os,sys,io,contextlib,re,numpy as np
 H=os.path.expanduser('~/'); two={'fez':set(),'kingston':{146},'marrakesh':{130}}; weak={'fez':{72},'kingston':{146},'marrakesh':{130,94,76,82}}; none={c:set() for c in two}
 

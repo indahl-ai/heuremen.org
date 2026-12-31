@@ -1,11 +1,11 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,numpy as np,collections
 from flips import *
 W=np.load('turns.npy',allow_pickle=True).item(); clr=lambda p:abs(p['a'])>5*p['sa']
 print('A. SHAPE OF THE PUSH. Outer quarters hold (1+f)/2 of it.')
 def shape(tau,rise,L,d1,g_,boost=1.,tb=0.,n=9,dt=.002):
-    None
+    ""
     t=np.arange(0,(n+2)*L,dt); u=np.where((t<n*L)&((t%L)<tau*L),np.where((t%L)<tb,boost,1.),0.); y=np.zeros_like(t); q=dt/rise if rise else 1
     for i in range(1,len(t)): y[i]=y[i-1]+(u[i]-y[i-1])*min(q,1)
     p=y**2; x=t%L; s=np.where((x>=d1+g_)&(x<L-d1-g_),-1.,np.where((x<d1)|(x>=L-d1),1.,0.)); s[t>=n*L]=1;
@@ -27,7 +27,7 @@ for c in CH:
 print('\nC. IMPERFECT FLIPS. Even push, every flip over by eps, real turns: fraction left, and signal kept in the wait arm at 16 (32 flips). Then what the run and IBM say.')
 def Rx(t): return np.array([[1,0,0],[0,np.cos(t),-np.sin(t)],[0,np.sin(t),np.cos(t)]])
 def sim(theta,eps,det,N,L,q,h):
-    None
+    ""
     w=np.radians(theta+det)/L; m=L-2*q-2*h
     Rz=lambda t:np.array([[np.cos(t),-np.sin(t),0],[np.sin(t),np.cos(t),0],[0,0,1]])
     n=30; X=np.linalg.matrix_power(Rz(w*h/n/2)@Rx((np.pi+eps)/n)@Rz(w*h/n/2),n); S=Rz(w*q)@X@Rz(w*m)@X@Rz(w*q); v=np.linalg.matrix_power(S,N)@np.array([0,-1.,0]); return v[0]+1j*v[1]

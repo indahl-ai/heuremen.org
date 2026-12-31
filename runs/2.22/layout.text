@@ -176,3 +176,4 @@ where the scripts look for it	where it is
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_A.npz	runs/raw/clock_days_12_m.zip > repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_A.npz
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_B.npz	runs/raw/clock_days_12_m.zip > repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_B.npz
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_C.npz	runs/daily/heuremen_daily_marrakesh.zip > heuremen_daily_marrakesh/day_20261211_1208_ibm_marrakesh/raw_C.npz
+~/repo/DISCO/paper/time_hunt/check_l/OPEN_WORD	runs/raw/open_word.text

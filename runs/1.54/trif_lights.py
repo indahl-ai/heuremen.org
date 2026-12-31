@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import sys, json, numpy as np
 B = '~/repo/parallax/darkwave_disco/pack/data/'; sys.path.insert(0, B + 'code_20261004')
 import readrigetti_time as RR, rigetti_triangle_c as C

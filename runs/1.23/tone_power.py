@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import hashlib, json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 H_ = os.path.expanduser('~/repo/DISCO/holes'); sys.path.insert(0, H_)
@@ -12,27 +12,27 @@ POW = np.round(np.arange(.2, 3.01, .1), 1); XS = np.array([.04, .06, .09, .12, .
 F = np.array([(AM / .12) ** p for p in POW] + [(AM / .12) ** 2 * (1 + (.12 / s) ** 2) / (1 + (AM / s) ** 2) for s in XS]); F[:, 0] = 0; assert abs(POW[P1] - 1) < 1e-9 and abs(POW[P2] - 2) < 1e-9
 A = np.radians(np.arange(-60, 60.01, .4)); TH = A[None, :, None] * F[:, None, :]; BAD = np.abs(TH[..., 4]) > np.pi; ROT = np.exp(-1j * TH)
 def fit(H):
-    None
+    ""
     r = np.abs(H); s = np.maximum(r, .02) ** 2 * SH / np.maximum(1 - r ** 2 / 2, .3); u = np.exp(1j * np.angle(H)); t = np.angle(H / H[0]); e = np.sqrt(1 / s + 1 / s[0])
     top = np.abs(t[3]) + 2 * e[3]; keep = np.array([np.ones(N, bool)] * 4 + [top * (a / .12) ** 2 < np.pi for a in (.25, .5)]); o = []
     for w in (s, s * keep):
         c = 2 * (w.sum(0)[None, None] - np.abs(np.einsum('lak,kn->lan', ROT, w * u))); c += 1e9 * (BAD[:, :, None] & keep[4]); o.append((c.min(1).T, np.degrees(A[c.argmin(1)]).T, 2 * (w.sum(0) - np.abs((w * u).sum(0)))))
     return o, np.degrees(t), np.degrees(e), keep
 def pooled(C, g, B=600):
-    None
+    ""
     n = len(C); C = np.minimum(C, C[:, :len(POW)].min(1)[:, None] + 25)
     W = g.multinomial(n, np.ones(n) / n, B); S = W @ C; p = POW[S[:, :len(POW)].argmin(1)]; T = C.sum(0); lev = S[:, LEV].min(1) - S[:, P1]
     return POW[T[:len(POW)].argmin()], np.percentile(p, 2.5), np.percentile(p, 97.5), np.percentile(lev, 2.5)
 def one(b): p, lo, hi, lev = b; return 'UNDER' if hi < 1 else 'OVER' if lo > 2 else 'NEITHER' if lo > 1 and hi < 2 else '1' if hi < 2 and lo <= 1 else '2' if lo > 1 and hi >= 2 else 'OPEN'
 def leak(gain, g, B=2000):
-    None
+    ""
     rk = lambda v: np.argsort(np.argsort(v)).astype(float); a, b = rk(-X0), rk(np.maximum(gain, 0)); a -= a.mean(); b -= b.mean(); D = np.array([a[deal(g)] for _ in range(B)]); return (1 + (D @ b >= a @ b).sum()) / (B + 1)
 def deal(g): i = np.arange(N); [i.__setitem__(j, g.permutation(j)) for j in NEARS]; return i
 def back(H):
-    None
+    ""
     L = np.abs(H); e = np.sqrt(1.5 / SH); return np.any([((L[0] - L[i]) > 3 * e) & ((L[j] - L[i]) > 3 * e) for i in range(1, 5) for j in range(i + 1, 6)], 0)
 def lean():
-    None
+    ""
     o = {'e': [], 'a': []}
     for f in ('read1', 'read2', 'sealA'):
         z = np.load(D4 + f + '.npz')
@@ -41,13 +41,13 @@ def lean():
             if t[0] in ('cal', 'cal_shared') and t[1] in o: o[t[1]].append(1 - 2 * z[k].mean(0)[ci])
     e, a = np.array(o['e']), np.array(o['a']); return (e.mean(0) + a.mean(0)) / 2, (e[0] + a[0]) / 2, (e[-1] + a[-1]) / 2
 def meter(H, g, B=2000):
-    None
+    ""
     u = H[0] / np.maximum(np.abs(H[0]), .02); v = (1 - 1j) / 2 ** .5 * np.conj(u); S = 0
     for k in (3, 4, 5):
         d = (H[k] - H[0]) * np.conj(u); o = np.argsort(np.abs(d.imag)); x = d.real[o]; m = np.array([np.median(x[max(0, i - 7):i + 8]) for i in range(N)]); w = np.empty(N); w[o] = x - m; w = np.clip(w / (np.median(np.abs(w)) + 1e-9), -4, 4); y = np.clip(d.imag / (np.median(np.abs(d.imag)) + 1e-9), -4, 4); S = S + np.outer(y * np.sign(v.imag * v.real) * np.minimum(np.abs(v.imag * v.real) * 2, 1), w)
     one = np.trace(S); return (1 + sum(S[np.arange(N), g.permutation(N)].sum() >= one for _ in range(B))) / (B + 1)
 def shared(H):
-    None
+    ""
     s = SH ** -.5; h0 = np.sqrt(np.maximum(np.abs(H[0]) ** 2 - s * s, 1e-4)); G = np.arange(-.45, .4501, .01); Q = np.concatenate([[0], np.geomspace(.01, 12, 60)]); D = np.abs(H[1:, :, None] - G * (1 - 1j)); best = None
     for p in (1, 1.5, 2, 2.5):
         f = (AM[1:] / .5) ** p; K = np.exp(-np.outer(f, Q)); L = np.full(5, len(G) // 2)
@@ -71,7 +71,7 @@ def word0(H, g):
     else: w = "CAN'T TELL"
     return w + (', AND LEAK-OVER FITS' if lk < .01 else '') + (', AND IT CARRIES THE METER\'S MARK' if meter(H, g) < .01 else '') + (', AND SIZES COME BACK: TIPPED, OR LEANING .2' if back(H).sum() >= 15 else ''), a, s, o, t, e, keep, ex
 def word(H, g):
-    None
+    ""
     r = word0(H, g); w = r[0]; v = word0(off(H), g)[0]; pl = [p for p in ('POWER 1', 'POWER 2') if (w == p or w.startswith(p + ', AND'))]
     if pl and not (v == pl[0] or v.startswith(pl[0] + ', AND')): w = w.replace(pl[0], pl[0] + ', OR EVERY READOUT LEANING THE SAME WAY', 1)
     return (w, *r[1:])

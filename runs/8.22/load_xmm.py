@@ -22,7 +22,7 @@ def one(X,pat):
     if len(f)!=1: raise FileNotFoundError('%s: %d files, need 1'%(pat,len(f)))
     return f[0]
 def clock_line(X,mjd):
-    None
+    ""
     from astropy.io import fits
     d=fits.getdata(one(X,'*SCX00000TCS*'),1); o=d['OBTCOARS'].astype(float)+(d['OBTFINE'].astype(int)&0xffff)/65536.
     t=(36204-50814+d['UTCDAY'].astype(float))*86400+d['UTCMILLI']/1e3+d['UTCMICRO']/1e6+tt_utc(mjd); q=np.polyfit(o-o[0],t-o,1); return q,o[0],np.abs(np.polyval(q,o-o[0])-(t-o)).max()

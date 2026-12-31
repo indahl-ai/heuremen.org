@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import os, sys, json, time, random
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.expanduser('~/repo')
@@ -7,7 +7,7 @@ TAUS = [0, 10, 20, 40, 60, 90, 120, 160, 220, 300, 400]; SHOTS = 2000; SEED = 20
 KEYFILE, INSTANCE = '.ibm_quantum_key_3', 'open-instance'
 
 def sparse_sets(n, edges):
-    None
+    ""
     adj = {q: set() for q in range(n)}
     for a, b in edges: adj[a].add(b); adj[b].add(a)
     sets = []
@@ -20,7 +20,7 @@ def sparse_sets(n, edges):
     return sets
 
 def fit_t2(t_us, p1):
-    None
+    ""
     t = np.asarray(t_us, float); y = np.asarray(p1, float) - 0.5; best = (np.nan, np.nan, np.inf)
     for T2 in np.exp(np.linspace(np.log(1), np.log(2000), 1200)):
         e = np.exp(-t / T2); A = float(e @ y / (e @ e)); r = float(np.sqrt(np.mean((y - A * e) ** 2)))
@@ -28,7 +28,7 @@ def fit_t2(t_us, p1):
     return best
 
 def readings(p1, stated, qubits):
-    None
+    ""
     rng = np.random.default_rng(1)
     def ratios(copies):
         out = {}

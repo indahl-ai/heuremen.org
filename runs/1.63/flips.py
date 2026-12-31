@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-None
+""
 import json,os,numpy as np
 B=os.path.expanduser('~/repo/heuremen.org/experiments/2026-10-22-dd-run/'); g=np.random.default_rng(11); d2=np.degrees; NS=np.array([2,4,8,16]); CH=('fez','kingston','marrakesh')
 X={'fez':{84,86,144},'kingston':{84,86,144},'marrakesh':{84,86,144,13,15,111,113,115,119}}
@@ -13,7 +13,7 @@ def load(c):
     return S,J['info'],lambda dd,mode,N,cp=(0,1),off=0: np.mean([O[dd,mode,N,k,'X'][0]-off+1j*(O[dd,mode,N,k,'Y'][0]) for k in cp],0)
 TH=np.arange(-90,90,.05)
 def turn(zM,zD,e,N):
-    None
+    ""
     ph=d2(np.angle(zM*np.conj(zD))); s=d2(np.sqrt((e/np.maximum(abs(zM),e))**2+(e/np.maximum(abs(zD),e))**2))
     C=(2*(1-np.cos(np.radians(ph[:,None,:]-TH[None,:,None]*N)))/np.radians(s)[:,None,:]**2).sum(2); k=C.argmin(1); t=TH[k]; ch=C.min(1); se=1/np.sqrt((N**2/s**2).sum(1))
     far=abs((TH[None]-t[:,None]+90)%180-90)>np.maximum(6*se,2)[:,None]; gap=np.where(far,C,1e9).min(1)-ch

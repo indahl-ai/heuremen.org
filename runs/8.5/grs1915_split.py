@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, glob, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 from concurrent.futures import ProcessPoolExecutor
@@ -13,11 +13,11 @@ ledger = lib('nodrop.py')['ledger']
 GAIN = (50163, 50188, 51259, 51677); BAND = ('soft', 'middle', 'hard'); EDGE = (2.5, 5., 13., 60.); KNOT = np.log([2.5, 3.5, 5., 7.5, 12., 20., 35., 60.]); ERG = 1.602e-9
 CUT = (0, 10, 32, 128)
 def spline(x):
-    None
+    ""
     from scipy.interpolate import CubicSpline
     return np.column_stack([CubicSpline(KNOT, e, bc_type='natural')(x) for e in np.eye(len(KNOT))])
 def spectra(o):
-    None
+    ""
     from astropy.io import fits
     f = D2 + o + '/'; r = fits.open(glob.glob(f + '*.rsp.gz')[0]); m = r['SPECRESP MATRIX'].data; eb = r['EBOUNDS'].data; R = np.zeros((len(m), 129))
     for i, x in enumerate(m):
@@ -40,7 +40,7 @@ def spectra(o):
     return o, np.array(out)
 @functools.lru_cache(None)
 def ruled():
-    None
+    ""
     import hashlib
     src = open(os.path.abspath(__file__) if '__file__' in globals() else H + '/grs1915_split.py').read(); key = hashlib.sha256((src[src.index('GAIN = '):src.index('@functools.lru_cache(None)\ndef ruled')] + open(D2 + 'SHA256SUMS').read()).encode()).hexdigest()[:16]; f = D2 + 'energy.npz'
     if os.path.exists(f):
@@ -52,7 +52,7 @@ def ruled():
 def read(): O, X, at = ruled(); k = np.isfinite(X[:, 5]); return O, X[k], at[k]
 @functools.lru_cache(None)
 def maps(what=5):
-    None
+    ""
     O, X, at = read(); ep = np.searchsorted(GAIN, X[:, 0]); M = {}
     for e in sorted(set(ep)):
         k = ep == e; A = np.column_stack([np.ones(k.sum()), X[k, 2:5]]); w0 = 1 / np.sqrt(np.array([(at[k] == j).sum() for j in at[k]])); m = []
@@ -72,15 +72,15 @@ if mode == 'ruler':
     print('\nthings looked at: %d' % (4 * 3 * len(M)))
 @functools.lru_cache(None)
 def second():
-    None
+    ""
     O, X, at = read(); ep = np.searchsorted(GAIN, X[:, 0]); r = lambda a, b: np.exp(np.median(np.log(np.maximum(a, 1e-4) / b))); z = np.array([[r(X[ep == e, 8 + b], X[ep == e, 5 + b]) for b in range(3)] + [r(X[ep == e, 8:11].sum(1), X[ep == e, 5:8].sum(1))] for e in sorted({t['ep'] for t in turns()})]); return z.min(0), z.max(0)
 def photons(E, ep):
-    None
+    ""
     m, q = maps()[int(ep)], maps(15)[int(ep)]; return q[:, 0] + np.linalg.solve(m[:, 1:], (np.asarray(E, float) - m[:, 0]).T).T @ q[:, 1:].T
 LO, HI = -120, 400
 @functools.lru_cache(None)
 def turns(shift=None):
-    None
+    ""
     S = SI(); P, A, _ = S['LI']()['whole'](); Q = S['EV']()['every'](); M = maps(); O = []; g = np.random.default_rng(shift) if shift is not None else None
     for o in S['pairs_']():
         t = o['t']; q = Q[t['run']]; a0, b0 = q['at'], q['at'] + q['b'] - q['a']; x = q['at'] + t['b'] - q['a']; m = M[t['ep']]
@@ -98,15 +98,15 @@ def turns(shift=None):
 def win(T, a, b): return np.array([np.nanmean(t['E'][:, a - LO:b - LO], 1) if np.isfinite(t['E'][:, a - LO:b - LO]).any() else np.full(3, np.nan) for t in T])
 SOFT, DIMMER = .6, 1.
 def exits(T, soft=SOFT):
-    None
+    ""
     a, b = win(T, -25, -10), win(T, 6, 20); sh = (b[:, 2] / b.sum(1)) / (a[:, 2] / a.sum(1)); L = b.sum(1) / a.sum(1); return np.where(~np.isfinite(sh), 'none', np.where(sh >= soft, 'hard', np.where(L < DIMMER, 'dark', 'lit'))), sh, L
 V = lambda x, d: SI()['V'](x, d)
 def mid(x, d): v = V(x, d); v = v[np.isfinite(v)]; return (np.median(v), *np.quantile(v, [.25, .75]), len(v)) if len(v) else (np.nan, np.nan, np.nan, 0)
 def flash(T):
-    None
+    ""
     r = win(T, -25, -10); return np.array([np.nansum(np.clip(t['E'][:, -10 - LO:6 - LO] - b[:, None], 0, None), 1) for t, b in zip(T, r)])
 def lost(T, upto=None):
-    None
+    ""
     r = win(T, -25, -10); O = np.full((len(T), 3), np.nan); n = np.full(len(T), np.nan)
     for i, t in enumerate(T):
         if upto is None:
@@ -115,15 +115,15 @@ def lost(T, upto=None):
         else: e = t['E'][:, 6 - LO:6 + upto - LO]; O[i] = np.nansum(r[i][:, None] - e, 1); n[i] = np.isfinite(e[0]).sum()
     return O, n
 def whole_turn(T, k):
-    None
+    ""
     K = [i for i in np.flatnonzero(k) if T[i]['nx'] is not None and np.isfinite(T[i]['n']) and T[i]['wild'] is not None and T[i]['wild'].shape[1] > 0]; sec, en = [], []
     for i in K: t = T[i]; dip, z, w = t['dip'], t['sil'] if t['sil'] is not None else np.zeros((3, 0)), t['wild']; parts = [dip[:, :-10], np.hstack([dip[:, -10:], t['E'][:, -LO:6 - LO]]), z, w]; sec.append([p.shape[1] for p in parts]); en.append([np.nansum(p, 1) for p in parts])
     return K, np.array(sec, float), np.array(en)
 def paid(U, D, a, b):
-    None
+    ""
     z = win(U, a, b) - win(U, -25, -10); up, hard = z[:, 0] + z[:, 1], z[:, 2]; k = np.isfinite(up); m = lambda v: float(np.mean([np.mean(v[k & (D == u)]) for u in sorted(set(D[k]))])); return up, hard, m(up), m(hard)
 def pays(U, D):
-    None
+    ""
     print('   does the hard light pay for the rise? hard change for each unit soft and middle rise, mean day: ' + ', '.join('%d to %d s %+.3f' % (a, b, (lambda q: q[3] / q[2])(paid(U, D, a, b))) for a, b in ((2, 6), (6, 20), (20, 40), (40, 60), (60, 120)))); up, hard, mu, mh = paid(U, D, 6, 20); r = win(U, -25, -10); L = 1 + (up + hard) / r.sum(1); q = SI()['rank'](up, hard, D, np.random.default_rng(5)); f = hard < 0
     print('      6 to 20 s, mean day: soft and middle %+.1f, hard %+.2f keV a second a square cm, %.0f to 1. Day to day, the hard change goes with the rise: rank %+.2f (%.4f) on %d days, so the more comes up the less hard light is lost. The light rises x%.2f where the hard light falls (%d dips) and x%.2f where it rises (%d)' % (mu, mh, abs(mu / mh), *q, mid(L[f], D[f])[0], f.sum(), mid(L[~f], D[~f])[0], (~f).sum())); return 7
 if mode == 'steps':
@@ -153,7 +153,7 @@ if mode == 'steps':
 FIRM = .8
 @functools.lru_cache(None)
 def jumps():
-    None
+    ""
     S = SI(); A = S['LI']()['whole']()[1]; Q = S['EV']()['every'](); M = maps(); O = []
     for t in S['table']():
         q = Q[t['run']]; o = dict(id='%s@%d' % (t['obs'], t['b']), t=t, day=t['day'], ep=t['ep'], low=t['low'], rel=float(t['s']['row']['end_pitch']), kind=t['kind'], firm=t['share'] >= FIRM, why='no beat stands in it' if t['kind'] == 'silent' else 'its end not seen' if not t['end'] else 'shorter than 100 s' if not t['fired'] else ''); O.append(o)
@@ -163,10 +163,10 @@ def jumps():
         if not np.isfinite(o['E'][0, 6 - LO:20 - LO]).any(): o['why'] = 'the view ends under 6 s after the jump'
     return O
 def share_of(y, d, seed=0, n=4000):
-    None
+    ""
     v = np.array([np.mean(y[d == u]) for u in sorted(set(d))]); g = np.random.default_rng(seed); b = v[g.integers(0, len(v), (n, len(v)))].mean(1); return float(v.mean()), *map(float, np.quantile(b, [.025, .975])), len(v)
 def step_at(low, soft, d, X=np.arange(3, 9.01, .1)):
-    None
+    ""
     w = 1 / np.array([(d == u).sum() for u in d]); L = lambda k: (lambda p: 0. if p <= 0 or p >= 1 else (w[k] * np.where(soft[k], np.log(p), np.log(1 - p))).sum())((w[k] * soft[k]).sum() / w[k].sum()) if k.any() else 0.; return float(X[int(np.argmax([L(low < x) + L(low >= x) for x in X]))])
 if mode == 'jumps':
     J = jumps(); why = {}; [why.setdefault(o['why'], {}).__setitem__(o['id'], 'lowest %.2f, stood %.2f, %d s' % (o['low'], o['t']['share'], o['t']['n'])) for o in J if o['why']]; ledger('stretches', [o['id'] for o in J], [o['id'] for o in J if not o['why']], why, show=False); J = [o for o in J if not o['why']]; looked = 0
@@ -184,7 +184,7 @@ if mode == 'jumps':
     print('      seconds from the jump  ' + ' '.join('%5d' % p for p, _ in W)); [print('      %-22s ' % (n + ' over release') + ' '.join('%5.2f' % mid(win(K, p, q)[:, j] / r[k][:, j], d[k])[0] for p, q in W)) for j, n in enumerate(BAND)]; looked += 3 * len(W)
     c = [(int(u), int((soft & k & (d == u)).sum()), int((k & (d == u)).sum())) for u in sorted(set(d[k & soft]))]; print('   the %d soft exits that never sank sit on %d days (soft of that day\'s jumps that never sank): %s' % ((k & soft).sum(), len(c), ', '.join('%d %d of %d' % v for v in sorted(c, key=lambda v: -v[1])))); print('\nthings looked at: %d' % looked)
 def odds(X, y, d):
-    None
+    ""
     from scipy.optimize import minimize; from scipy.stats import chi2
     G = [i for i in (np.flatnonzero(d == u) for u in sorted(set(d))) if 0 < y[i].sum() < len(i)]; n = max(map(len, G)); P = np.zeros((len(G), n), int); on = np.zeros((len(G), n), bool)
     for r, i in enumerate(G): P[r, :len(i)] = i; on[r, :len(i)] = True
@@ -197,7 +197,7 @@ def odds(X, y, d):
     return [(float(f.x[j]), float(chi2.sf(max(2 * ((o[j].fun if o[j] else none) - f.fun), 0), 1))) for j in J], len(G), int(on.sum())
 LINE = 5.6
 def sorted_by(x, y, d):
-    None
+    ""
     E, P = [], []
     for u in np.unique(d): i = np.flatnonzero(d == u); i = i[np.argsort(x[i], kind='stable')]; v, s = x[i], y[i]; c = np.r_[0, np.flatnonzero(np.diff(v) > 0) + 1, len(v)]; e = np.array([(~s[:k]).sum() + s[k:].sum() for k in c]); k = c[np.flatnonzero(e == e.min())]; E.append(e.min()); P.append(np.median([v[0] - .1 if j == 0 else v[-1] + .1 if j == len(v) else (v[j - 1] + v[j]) / 2 for j in k]))
     return np.array(E), np.array(P)
@@ -206,14 +206,14 @@ def handed(y, d, g):
     for u in np.unique(d): i = np.flatnonzero(d == u); z[i] = y[g.permutation(i)]
     return z
 def ageworld(a):
-    None
+    ""
     kind, seed, low, n, d = a; g = np.random.default_rng(seed); U, i = np.unique(d, return_inverse=True); day = g.normal(0, 1, len(U))[i]; under = (low < LINE).astype(float); age = np.log(n); z = (age - np.average(age)) / age.std(); e = {'depth': -2. + 2.4 * under, 'age': -1. + 1.2 * z, 'both': -2. + 2.4 * under + .6 * z}[kind] + day; return kind, odds(np.column_stack([under, z]), g.random(len(d)) < 1 / (1 + np.exp(-e)), d)[0]
 def moves(x, r, y, d):
-    None
+    ""
     from scipy.optimize import minimize
     U, i = np.unique(d, return_inverse=True); w = 1 / np.bincount(i)[i]; r = np.reshape(r, (len(x), -1)); Z = np.column_stack([np.ones(len(x)), x - np.log(LINE), r - np.median(r, 0)]); s = np.where(y, 1., -1.); f = minimize(lambda b: ((w * np.logaddexp(0, -s * (Z @ b))).sum() + 1e-3 * (b[1:] ** 2).sum(), Z.T @ (-w * s / (1 + np.exp(s * (Z @ b)))) + 2e-3 * np.r_[0, b[1:]]), np.r_[0, -3., np.zeros(r.shape[1])], jac=True, method='BFGS'); b = f.x; return float(-b[2] / b[1]), float(-b[1]), float(-2 * f.fun)
 def ownworld(a):
-    None
+    ""
     kind, seed, x, r, d, b = a; g = np.random.default_rng(seed); U, i = np.unique(d, return_inverse=True); l = np.log(LINE) + kind * (r - np.median(r)) + g.normal(0, .15, len(U))[i]; y = g.random(len(x)) < 1 / (1 + np.exp(b * (x - l))); return kind, moves(x, r, y, d)[0], (y != (x < np.log(LINE))).sum()
 if mode == 'age':
     J = [o for o in jumps() if not o['why']]; X, sh, L = exits(J); soft = np.isin(X, ('dark', 'lit')); d = np.array([o['day'] for o in J]); low = np.array([o['low'] for o in J]); n = np.array([o['t']['n'] for o in J], float); whole = np.array([bool(o['t']['start']) for o in J]); bt = n * np.array([o['rel'] for o in J]); looked = 0
@@ -267,15 +267,15 @@ if mode == 'age':
     for k, nm in (('depth', 'only the line decides'), ('age', 'only the seconds decide'), ('both', 'the line decides, the seconds help half as much')): v = [r for q, r in W if q == k]; print('   %-50s the line in %3.0f of 100, log odds %+.2f | the seconds in %3.0f of 100, log odds %+.2f' % (nm, 100 * np.mean([x[0][1] < .05 for x in v]), np.median([x[0][0] for x in v]), 100 * np.mean([x[1][1] < .05 for x in v]), np.median([x[1][0] for x in v])))
     print('\nthings looked at: %d' % looked)
 def setting(v, T, d):
-    None
+    ""
     v = np.array(v, float); e = np.array([t['ep'] for t in T])
     for k in sorted(set(e)): m = e == k; v[m] -= np.nanmedian(V(v[m], d[m]))
     return v
 def both(y, x, d, g):
-    None
+    ""
     k = np.isfinite(x) & np.isfinite(y); a = SI()['rank'](x[k], y[k], d[k], g, 2000); b = SI()['RE']()['shuffledin'](y[k], x[k][:, None], 0, d[k], g, 1000); return (*a, b[0][0], b[1], b[2], int(k.sum()))
 def measures(T, d):
-    None
+    ""
     r, a, f = win(T, -25, -10), win(T, 6, 20), flash(T); z, n = lost(T); lg = lambda v: np.log(np.maximum(v, 1e-3)); L = lambda v: setting(lg(v), T, d); low = np.log([t['low'] for t in T]); st = np.log([t['start'] for t in T])
     return dict(X={'lowest beat': low, 'stretch, start over lowest': st - low, 'release beat': np.log([t['rel'] for t in T])},
                 Y={'all light at the release': L(r.sum(1)), 'hard light at the release': L(r[:, 2]), 'all light it falls or rises to': L(a.sum(1)), 'soft it falls or rises to': L(a[:, 0]), 'middle it falls or rises to': L(a[:, 1]), 'hard it falls to': L(a[:, 2]), 'hard light gone, a second': L(np.maximum(r[:, 2] - a[:, 2], .05)), 'part of the hard light gone': 1 - a[:, 2] / r[:, 2], 'hard light gone in the whole silence': L(np.where(np.isfinite(n), np.maximum(z[:, 2], 1), np.nan)), 'all light in the whole silence': L([np.nansum(t['sil']) if t['sil'] is not None else np.nan for t in T]), 'the flash over the release level': L(np.maximum(f.sum(1), .5))})
@@ -306,7 +306,7 @@ if mode == 'plant':
 
 @functools.lru_cache(None)
 def shots():
-    None
+    ""
     S = SI(); BA = S['RE']()['BA'](); Q = S['EV']()['every'](); P, A, _ = S['LI']()['whole'](); M = maps(); T = {(t['o']['t']['obs'], t['o']['t']['b']): t for t in turns()}; F = [l.rstrip('\n').split('\t') for l in open(H + '/grs1915_fired.tsv') if l[:1] != '#']; h = F[0]; O = []; own = {}
     for t in turns():
         if np.isfinite(t['start']): own.setdefault(t['day'], []).append(t['start'])
@@ -318,7 +318,7 @@ def shots():
         t = T.get((q['obs'], s['t1'])); O.append(dict(id='%s@%d' % (q['obs'], s['t0']), obs=q['obs'], day=q['day'], y=y, band='2.2 um' if f['flareK_mJy'] else '15 GHz', n=float(s['length']), start=st, ownstart=st if np.isfinite(st) else float(np.median(own[q['day']])) if q['day'] in own else np.nan, low=float(s['pitch']), rel=float(w['end_pitch']), end=bool(s['end']), begun=bool(s['start']), deep=bool(s['deep']), x='cut' if not s['end'] else 'none' if not np.isfinite(sh) else 'hard' if sh >= SOFT else 'dark' if after.sum() < before.sum() else 'lit', sh=sh, gone=before[2] - after[2], before=before, after=after, t=t, silence=(t['tock']['n'] if t['tock'] else 0.) if t else np.nan))
     return O
 def handed(x, y, d, g, n=4000):
-    None
+    ""
     from scipy.stats import rankdata
     k = np.isfinite(x) & np.isfinite(y); a, b = V(x[k], d[k]), V(y[k], d[k]); c = lambda u: float(np.corrcoef(rankdata(u), rankdata(b))[0, 1]); r = c(a) if len(a) > 4 and np.ptp(a) > 0 else np.nan; return (r, np.mean([abs(c(g.permutation(a))) >= abs(r) - 1e-9 for _ in range(n)]) if np.isfinite(r) else np.nan, len(a))
 if mode == 'shot':
@@ -349,10 +349,10 @@ if mode == 'shot':
     print('\nthings looked at: %d' % looked)
 
 def power(y, add, own, d):
-    None
+    ""
     x, z = V(np.log(own), d), V(np.log(np.maximum(y, .1) / add), d); c = np.linalg.lstsq(np.c_[x - x.mean(), np.ones(len(x))], z, rcond=None)[0]; return float(c[0]), float(c[1] - c[0] * x.mean())
 def law(y, low, own, d, g, n=600, err=.024):
-    None
+    ""
     from scipy.stats import rankdata
     rk = lambda a, b: float(np.corrcoef(rankdata(a), rankdata(b))[0, 1]); add = 1 / low - 1 / own; U = np.array(sorted(set(d))); p, lk = power(y, add, own, d); left = np.log(np.maximum(y, .1) / add) - lk - p * np.log(own); day = {u: np.median(left[d == u]) for u in U}; ins = np.array([a - day[u] for a, u in zip(left, d)]); read = lambda yy: (power(yy, add, own, d)[0], rk(V(yy / (own * add), d), V(own, d)), rk(V(yy / add, d), V(own, d))); L = np.mean(np.log(own)); W = {}
     for true in (0., .5, 1.):
@@ -376,13 +376,13 @@ def FL():
     N = {'__file__': H + '/grs1915_flares.py', '__name__': 'x'}; exec(open(H + '/grs1915_flares.py').read(), N); return N
 @functools.lru_cache(None)
 def colors():
-    None
+    ""
     o = {}
     for n in ('infrared_50674', 'infrared_50675', 'infrared_50700', 'infrared_52482', 'infrared_52483', 'radio15_50381', 'radio15_50583', 'radio15_50698', 'radio15_50706', 'radio15_51343', 'radio8_50583', 'radio8_50700'): o[n] = FL()['curve'](n) * np.array([1, FL()['RED'].get(n, 1.)])
     v = np.loadtxt(H + '/raw/grs1915/curves/radio5_50583.tsv'); o['radio5_50583'] = v[~(((v[:, 0] > 50583.6) & (v[:, 1] > 75)) | (v[:, 0] > 50583.67))]
     return {n: v[np.argsort(v[:, 0])] for n, v in o.items()}
 def rise(v, t0, band, more=0):
-    None
+    ""
     w, a, b, c, d = FL()['RULE']['infrared' if band == 'infrared' else 'radio15']; s = (v[:, 0] - t0) * 86400; G = np.arange(a, 3601, 15.); k = np.abs(s[None] - G[:, None]) <= w / 2; m = np.array([np.median(v[q, 1]) if q.sum() >= (3 if band == 'infrared' and len(v) > 200 else 1) else np.nan for q in k]); ok = np.isfinite(m); p, q = (G >= c) & (G <= d) & ok, (G <= b) & ok
     if p.sum() < 10 or q.sum() < 3: return None
     i = np.where(p)[0][np.nanargmax(m[p])]; q &= G < G[i]
@@ -392,7 +392,7 @@ def rise(v, t0, band, more=0):
     g = np.arange(j, e + 1); return dict(size=z, top=G[i], valley=G[j], half=(G[u] + G[y]) / 2, hole=G[y] - G[u] - 15, down=G[f] if f else np.nan, end=G[e], sum=float(np.sum(np.interp(g, K, m[K]) - m[j]) * 15), seen=float(ok[g].mean()))
 @functools.lru_cache(None)
 def flights():
-    None
+    ""
     S = SI(); Q = S['EV']()['every'](); A = S['LI']()['whole']()[1]; M = maps(); T = {(t['o']['t']['obs'], t['o']['t']['b']): t for t in turns()}; O = []
     for n, v in colors().items():
         J = []
@@ -408,7 +408,7 @@ def flights():
 NIGHTS = ('infrared_52482', 'infrared_52483')
 @functools.lru_cache(None)
 def night():
-    None
+    ""
     S = SI(); Q = S['EV']()['every'](); A = S['LI']()['whole']()[1]; O = []
     for n in NIGHTS:
         v = colors()[n]; J = sorted(((q['tt'] - 64.184 / 86400 + (s['t1'] - q['a']) / 86400, i, j) for i, q in enumerate(Q) for j, s in enumerate(q['stretch']) if s['end'] and v[0, 0] <= q['tt'] - 64.184 / 86400 + (s['t1'] - q['a']) / 86400 <= v[-1, 0]))
@@ -420,7 +420,7 @@ def night():
     return O
 lowest = lambda nu, n: float(np.min(np.convolve(nu[-int(n):], np.ones(15) / 15, 'valid')))
 def leans(x, y, group):
-    None
+    ""
     x, y, group = np.log(np.asarray(x, float)), np.log(np.asarray(y, float)), np.asarray(group); f = lambda v: v - np.array([v[group == g].mean() for g in group]); a, b = f(x), f(y); p = float((a * b).sum() / (a * a).sum()); return p, float(np.sqrt(((b - p * a) ** 2).sum() / (len(x) - len(set(group)) - 1) / (a * a).sum()))
 if mode == 'size':
     O = night(); W = [o for o in O if o['whole'] and o['low'] < 5.5 and o['r']]; X = [o for o in O if not o['whole'] and o['low'] < 5.5 and o['r']]; Y = [o for o in O if o['low'] >= 5.5]; ledger('stretches of 100 s or more on the two nights of July 2002', [o['id'] for o in O], [o['id'] for o in W], {'under way when the view opened: its start, its seconds and its lowest beat are not known, read below': {o['id']: '%d s seen, %.2f' % (o['n'], o['low']) for o in X}, 'never sank under 5.5 a second, read below': {o['id']: '%d s, %.2f' % (o['n'], o['low']) for o in Y}}, show=False); looked = 0
@@ -432,13 +432,13 @@ if mode == 'size':
     for o in X: z = [lowest(w['nu'], o['n']) for w in W if len(w['nu']) >= o['n']]; looked += 1; print('   ' + say(o) + ' | this one %.2f, the whole ones %.2f to %.2f' % (lowest(o['nu'], o['n']), min(z), max(z)))
     print('\nstretches that never sank under 5.5 a second:'); k = np.median(np.array(y) / np.array(st)); [print('   ' + say(o) + ('; one shot for each unit of stretch would give %.1f' % (k * (o['start'] / o['low'] - 1)) if np.isfinite(o['start']) else '') + ('; %d s after a deep dip let go, whose shot is still on the curve: the reader\'s size is that one\'s' % o['since'] if o['since'] < 1000 else '')) for o in Y]; looked += len(Y); print('   nothing on these nights lies between a stretch of %.2f and one of %.2f, so a ramp and a switch are not told apart here' % (max([o['start'] / o['low'] - 1 for o in Y if np.isfinite(o['start'])]), min(st))); print('\nthings looked at: %d' % looked)
 def unseen(o):
-    None
+    ""
     j = o['when']; t = (colors()[o['night']][:, 0] - j) * 86400; a = np.r_[t[t <= 0][-1:], t[(t > 0) & (t < o['r']['half'])], t[t >= o['r']['half']][:1]]; k = int(np.argmax(np.diff(a))) if len(a) > 1 else 0; return (float(a[k + 1] - a[k]), float(a[k]), float(a[k + 1])) if len(a) > 1 else (0., 0., 0.)
 def owed(o):
-    None
+    ""
     A = SI()['LI']()['whole']()[1]; j, a0, b0, m = o['jump'], o['a0'], o['b0'], o['map']; c = lambda u, w: (m[:, :1] + m[:, 1:] @ np.array([A[k][max(u, a0):min(w, b0)] for k in ('b0', 'b1', 'b2')], float))[2]; r = c(j - 25, j - 10).mean(); z = c(j + 6, j + 400); y = np.convolve(z, np.ones(15) / 15, 'valid') if len(z) > 30 else np.array([0.]); ok = bool((y >= r).any()); n = int(np.argmax(y >= r)) if ok else len(z); return float((r - z[:n]).sum()), n + 6, ok
 def later(a, b, w=300, L=np.arange(-600, 2401, 10)):
-    None
+    ""
     ta, tb = (a[:, 0] - a[0, 0]) * 86400, (b[:, 0] - a[0, 0]) * 86400; best = (9.,)
     for l in L:
         x = tb - l; j = np.searchsorted(ta, x); k = (j > 0) & (j < len(ta)); k[k] &= (ta[j[k]] - ta[j[k] - 1]) < w

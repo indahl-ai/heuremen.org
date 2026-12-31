@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import functools, os, sys, warnings; warnings.filterwarnings('ignore')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
 import multiprocessing as mp
@@ -26,7 +26,7 @@ def mid(v, d): x = daily(np.asarray(v, float), d); return tuple(np.quantile(x, (
 def share(f, d): return 100 * float(np.mean([f[d == u].mean() for u in np.unique(d)])) if len(d) else np.nan
 @functools.lru_cache(None)
 def data():
-    None
+    ""
     T, N = CD()['rows'](); T = dict(T); n = T['n'].astype(int); EV = CD()['RE']()['EV'](); A = EV['LI']()['whole']()[1]; M = SP()['maps'](); K = SP()['KEV'] * 1e11; J = len(n); E = {b: np.full((J, 3), np.nan) for b in BEFORE + tuple(AFTER) + MIRROR}; back, hush, hushed = (np.full(J, np.nan) for _ in range(3)); left = np.zeros(J); key = []; st = T['stand'].astype(bool); nu = np.asarray(A['nu'], float); j = -1
     med = lambda Y, a, b, L: np.median(Y[:, max(a, 0):min(b, L)], 1) if min(b, L) - max(a, 0) >= 8 else np.full(3, np.nan)
     for q in EV['every']():
@@ -43,10 +43,10 @@ def data():
     h = {k: 100 * v[:, 2] / v.sum(1) for k, v in E.items()}; T.update(E=E, h=h, back=back, left=left, hush=hush, hushed=hushed, key=key, x=T['low'] / T['R'], own=T['low'] / T['sta'], slow=T['R'] < SLOW)
     T['fall'] = change(T, BEFORE[0], '20 to 60 s'); T['seen'] = (T['end'] == 1) & T['stand'].astype(bool) & np.isfinite(T['x']) & np.isfinite(T['fall']); return T
 def change(T, b, a):
-    None
+    ""
     y = T['h'][a] - T['h'][b]; return np.where(np.isfinite(y), y, T['h']['6 to 20 s'] - T['h'][b])
 def one_step(x, f, w):
-    None
+    ""
     o = np.argsort(x, kind='stable'); x, f, w = x[o], f[o] * 1., w[o]; W, Y = np.cumsum(w), np.cumsum(w * f); k = np.flatnonzero(x[1:] > x[:-1]); W1, Y1, W2, Y2 = W[k], Y[k], W[-1] - W[k], Y[-1] - Y[k]
     def l(y, v): p = np.clip(y / v, 1e-3, 1 - 1e-3); return -2 * (y * np.log(p) + (v - y) * np.log(1 - p))
     s = l(Y1, W1) + l(Y2, W2); j = int(s.argmin()); a, b = Y1[j] / W1[j], Y2[j] / W2[j]; bad = (W1[j] - Y1[j] + Y2[j]) if a > b else (Y1[j] + W2[j] - Y2[j]); return float(s[j]), float(x[k[j]] + x[k[j] + 1]) / 2, a, b, float(bad / W[-1])
@@ -56,7 +56,7 @@ def columns(x, kind, k, s=0):
     return np.column_stack({'straight line': (o, x), 'slope from a knee': (o, u), 'step': (o, x < k), 'step, then a slope': (o, x < k, u), 'soft step': (o, 1 / (1 + np.exp(np.clip((x - k) / s, -50, 50))))}[kind])
 FORMS = {'straight line': [(0, 0)], 'slope from a knee': [(k, 0) for k in KNEE], 'soft step': [(k, s) for s in WIDE for k in KNEE], 'step': [(k, 0) for k in KNEE], 'step, then a slope': [(k, 0) for k in KNEE]}
 def fits(x, y, w, fold=None):
-    None
+    ""
     O = {}; V = np.average((y - np.average(y, weights=w)) ** 2, weights=w); r = np.sqrt(w); N = int(fold.max()) + 1 if fold is not None else 0
     for f, G in FORMS.items():
         B = []; C = []
@@ -67,7 +67,7 @@ def fits(x, y, w, fold=None):
     return O
 def folds(d, n=8): m = moods(d); size = {}; [size.__setitem__(v, size.get(v, 0) + 1) for v in m.values()]; load = np.zeros(n); at = {}; [(at.__setitem__(k, int(load.argmin())), load.__setitem__(int(load.argmin()), load.min() + size[k])) for k in sorted(size, key=lambda k: (-size[k], k))]; return np.array([at[m[u]] for u in d])
 def redraw(d, f, n=400, seed=0):
-    None
+    ""
     m = moods(d); U = sorted(set(m.values())); g = np.random.default_rng(seed); I = {k: np.flatnonzero(np.array([m[u] == k for u in d])) for k in U}; O = []
     for _ in range(n): p = g.integers(0, len(U), len(U)); i = np.concatenate([I[U[k]] for k in p]); dd = np.concatenate([d[I[U[k]]] + 1e6 * j for j, k in enumerate(p)]); O.append(f(i, dd))
     return np.array(O)
@@ -100,7 +100,7 @@ if mode == 'line':
         for i in range(len(d)): f.write('\t'.join(['%s@%d' % T['key'][i], '%.0f' % d[i], date(d[i]), '%d' % T['n'][i]] + ['' if not np.isfinite(v) else '%.3f' % v for v in (T['low'][i], T['own'][i], T['x'][i], *[T['h'][b][i] for b in BEFORE], *[T['h'][a][i] for a in ('6 to 20 s', '20 to 60 s', '60 to 120 s')], T['E'][BEFORE[0]][i].sum(), T['E']['20 to 60 s'][i].sum(), T['back'][i])] + ['yes' if s[i] else why[i]]) + '\n')
     print('\nthings looked at: %d' % looked)
 def world_shape(a):
-    None
+    ""
     kind, seed = a; x, y, w, fo, F = SHAPE; g = np.random.default_rng([seed, sorted(MAKERS).index(kind)]); f, p, c = MAKERS[kind]; z = columns(x, f, *p) @ c; b = F['step, then a slope']; e = y - columns(x, 'step, then a slope', *b[1]) @ b[2]; k = x < b[1][0]
     for side in (k, ~k): i = np.flatnonzero(side); z[i] += e[g.permutation(i)]
     O = fits(x, z, w); return kind, np.log(O['slope from a knee'][0] / O['step'][0]), np.log(O['straight line'][0] / O['step'][0]), O['soft step'][1][1], O['step'][1][0]
@@ -118,7 +118,7 @@ if mode == 'shape':
 def table(T, k):
     return {'lowest beat over the day\'s release beat': T['x'][k], 'lowest beat over its own start beat': T['own'][k], 'the lowest beat itself': T['low'][k], 'beats under the day\'s release beat': (T['low'] - T['R'])[k], 'its own start beat': T['sta'][k], 'the day\'s release beat': T['R'][k], 'seconds it lasted': -T['n'][k], 'its light': T['E'][BEFORE[0]][k].sum(1), 'its hard share': -T['h'][BEFORE[0]][k], 'hard share at its lowest beat': -T['h'][BEFORE[1]][k], 'hard share at its end': -T['h'][BEFORE[2]][k]}
 def world_ruler(a):
-    None
+    ""
     r, seed = a; g = np.random.default_rng([seed, r]); names, X, w, slow, S = RULE; st = S[names[r]]; f = g.random(len(w)) < np.where(X[names[r]] < st[1], st[2], st[3]); L = lambda k: [one_step(X[n][k], f[k], w[k] if k.all() else votes(DAYS[k]))[0] for n in names[:3]]; a, b = L(np.ones(len(w), bool)), L(~slow); return r, a[2] - a[0], a[1] - a[0], b[2] - b[0], b[1] - b[0]
 if mode == 'rulers':
     T = data(); s = T['seen'] & np.isfinite(T['own']) & np.isfinite(T['h'][BEFORE[2]]); d = T['day']; turn = T['fall'] < -FALL; looked = 0
@@ -134,11 +134,11 @@ if mode == 'rulers':
     print('\nthings looked at: %d' % looked)
 def cell(k, v, d): return '%3.0f in 100 (%d of %d, %d days)' % (share(v[k], d[k]), v[k].sum(), k.sum(), len(np.unique(d[k]))) if k.any() else 'none'
 def four(f, a, b, w):
-    None
+    ""
     def l(c): return -2 * sum((lambda y, v: (lambda p: y * np.log(p) + (v - y) * np.log(1 - p))(np.clip(y / v, 1e-3, 1 - 1e-3)))((w[c == u] * f[c == u]).sum(), w[c == u].sum()) for u in np.unique(c))
     return l(np.zeros(len(f), int)), l(a.astype(int)), l(b.astype(int)), l(a.astype(int) + 2 * b)
 def world_back(a):
-    None
+    ""
     kind, seed = a; x, z, w, f, s, b = MIR; g = np.random.default_rng([seed, kind]); v, E = ((x, STEPS[::-1]), (z, (-20, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 28, 60)))[kind]; c = np.digitize(v, E); p = np.zeros(len(f)); [p.__setitem__(c == u, np.average(f[c == u], weights=w[c == u])) for u in np.unique(c)]; o = four(g.random(len(f)) < p, s, b, w); return kind, o[2] - o[3], o[1] - o[3]
 if mode == 'back':
     T = data(); d, x, own, h = T['day'], T['x'], T['own'], T['h']; b4, one, two = (h[m] for m in MIRROR); af = np.where(np.isfinite(h['20 to 60 s']), h['20 to 60 s'], h['6 to 20 s']); s = T['seen'] & np.isfinite(b4) & np.isfinite(af); out, way = af - two < -FALL, one - b4 > FALL; soft, was, sil = af < GREY, b4 < GREY, s & np.isfinite(T['hush']) & np.isfinite(T['hushed']); looked = 0

@@ -23,7 +23,7 @@ def frames():
     dev = AwsDevice(RT.DEVICE)
     return dev, {q: dev.frames[f'Transmon_{q}_readout_tx'] for q in EM}, {q: dev.frames[f'Transmon_{q}_charge_tx_f12'] for q in QS}, {q: dev.frames[f'Transmon_{q}_charge_tx'] for q in CL}
 def look(c, ro, fr, ch, a):
-    None
+    ""
     from braket.pulse import PulseSequence, ConstantWaveform
     allf = list(ro.values()) + list(fr.values()) + list(ch.values()); ps = PulseSequence().barrier(allf)
     for q in EM: ps = ps.play(ro[q], ConstantWaveform(LT.TONE * 1e-6, a)) if a > 0 else ps.delay(ro[q], LT.TONE * 1e-6)

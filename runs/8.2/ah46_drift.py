@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 
-None
+""
 import os, re, shutil, subprocess, sys, tempfile
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.argv = ['x', 'none']
