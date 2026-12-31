@@ -1,0 +1,34 @@
+Finding 8.12: is GX 339-4's radio the same at the same X-ray light on the way up and on the way down? Every row of table 1 in arXiv:1211.1600. Defined after the data was seen; the authors had already reported the difference.
+Line: straight in the logs, distance measured to the line in both directions, extra scatter added until the misfit is 1 a degree.
+Height: each row's radio over a line of fixed slope through all rows. The middle row is given. Three slopes are tried.
+Ranges: whole outbursts redrawn 2,000 times, middle 95%, two seeds. Few outbursts, so these ranges are not proven.
+Usage: python3 updown.py updown_points.txt      (needs numpy and scipy; under a minute)
+
+84 rows, 30 on the way up, 35 on the way down, 19 in neither
+
+1. BY NAME: middle radio on the way down over the way up, same outburst, slope .62 (the authors' own), and how the X-ray ranges sit
+   2002/03    up  4, down  1 | x2.15 | slope .52 x1.31, .72 x3.48 | X-ray up 18.62 to 53.9, down 0.19 to 0.2
+   2004/05    up  7, down  9 | x1.68 | slope .52 x1.54, .72 x1.84 | X-ray up 0.14 to 10.1, down 0.73 to 3.8
+   2006/07    up  3, down  3 | x1.32 | slope .52 x0.99, .72 x1.58 | X-ray up 0.22 to 56.8, down 1.28 to 2.1
+   2010/11    up 16, down 13 | x1.20 | slope .52 x0.83, .72 x1.73 | X-ray up 6.02 to 48.9, down 0.01 to 3.2
+
+2. ALL ROWS: down over up, middle rows
+   slope 0.52: x1.12
+   slope 0.62: x1.34
+   slope 0.72: x1.64
+
+3. OWN SLOPES
+   all 0.59 | way up 0.69 | way down 0.58
+   seed 1: way up 4 outbursts, 2000 redraws kept, 0.53 to 0.92 | way down 5 outbursts, 1998 kept, 0.56 to 0.83
+   seed 2: way up 4 outbursts, 2000 redraws kept, 0.53 to 0.92 | way down 5 outbursts, 2000 kept, 0.56 to 0.83
+
+4. ONE LINE THAT BENDS, OR TWO LINES? Rows where both legs were seen
+   shared X-ray range 0.14 to 4.4: 4 up, 29 down
+   up row 2004/05 day 53039.87 X-ray 0.14 radio 0.70 | way-down rows within 1.3 times in X-ray: 2002/03 0.19/0.77, 2010/11 0.16/0.76
+        down over up, slope .62: middle x0.98, from x0.94 to x1.02
+   up row 2004/05 day 53048.89 X-ray 0.75 radio 1.13 | way-down rows within 1.3 times in X-ray: 1998/99 0.72/1.44, 2004/05 0.96/1.69, 2004/05 0.73/1.00, 2010/11 0.97/2.95, 2010/11 0.76/2.42, 2010/11 0.61/1.64
+        down over up, slope .62: middle x1.48, from x0.90 to x2.23
+   up row 2004/05 day 53059.09 X-ray 2.36 radio 1.84 | way-down rows within 1.3 times in X-ray: 1998/99 2.05/3.20, 2004/05 2.77/4.23, 2004/05 1.85/3.46, 2006/07 2.10/4.37, 2010/11 2.59/3.87, 2010/11 2.03/3.98
+        down over up, slope .62: middle x2.13, from x1.90 to x2.55
+   up row 2006/07 day 54044.17 X-ray 0.22 radio 0.60 | way-down rows within 1.3 times in X-ray: 2002/03 0.19/0.77, 2010/11 0.24/0.74
+        down over up, slope .62: middle x1.30, from x1.17 to x1.42

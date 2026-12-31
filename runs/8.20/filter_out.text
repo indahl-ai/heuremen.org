@@ -41,10 +41,10 @@ B. BAND BY BAND, keV^2/(cm2 s keV). extra = above the smooth curve.
    650-850 keV: curve 11.2 | no filter 31.6, extra 20.5 (err 7.8, 2.6 errors) | filter: extra -1.85 (err 7.7, -0.2 errors) [read]
    850-1000 keV: curve 8.11 | no filter 47.9, extra 39.8 (err 11, 3.5 errors) | filter: extra 0.454 (err 11, 0.0 errors) [no point drawn, error borrowed from the unfiltered one]
   FIG 3, 26 June 2015 16:29-17:19
-   436-540 keV: curve 132 | no filter 354, extra 222 (err 66, 3.4 errors) | filter: extra 0 (err 65, 0.0 errors) [read]
-   540-650 keV: curve 90.7 | no filter 324, extra 233 (err 87, 2.7 errors) | filter: extra 12 (err 86, 0.1 errors) [read]
-   650-850 keV: curve 53.5 | no filter 507, extra 454 (err 1.1e+02, 4.0 errors) | filter: extra 217 (err 1.1e+02, 1.9 errors) [read]
-   850-1000 keV: curve 24.9 | no filter 678, extra 653 (err 1.7e+02, 3.9 errors) | filter: extra 164 (err 1.7e+02, 1.0 errors) [read]
+   436-540 keV: curve 13.2 | no filter 35.4, extra 22.2 (err 6.6, 3.4 errors) | filter: extra 0 (err 6.5, 0.0 errors) [read]
+   540-650 keV: curve 9.07 | no filter 32.4, extra 23.3 (err 8.7, 2.7 errors) | filter: extra 1.2 (err 8.6, 0.1 errors) [read]
+   650-850 keV: curve 5.35 | no filter 50.7, extra 45.4 (err 11, 4.0 errors) | filter: extra 21.7 (err 11, 1.9 errors) [read]
+   850-1000 keV: curve 2.49 | no filter 67.8, extra 65.3 (err 17, 3.9 errors) | filter: extra 16.4 (err 17, 1.0 errors) [read]
   FIG 4, 17 June-3 July 2015, all
    436-540 keV: curve 1.3 | no filter 2.05, extra 0.748 (err 0.37, 2.0 errors) | filter: extra -0.667 (err 0.36, -1.8 errors) [read]
    540-650 keV: curve 0.919 | no filter 2.09, extra 1.17 (err 0.5, 2.3 errors) | filter: extra -0.198 (err 0.49, -0.4 errors) [read]
@@ -62,7 +62,7 @@ C. THE BAND THAT HOLDS 511 AND 600, 540 to 650 keV
       if the two errors are 0.0 shared: -1.53 to 0.65 (dropped 80); -1.44 to 0.62 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.5 shared: -2.30 to 0.41 (dropped 80); -2.19 to 0.41 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.9 shared: -3.02 to 0.31 (dropped 80); -2.98 to 0.31 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
-   fig 3 26 June 2015 16:29-17:19: extra 233 (87) then 12 (86)
+   fig 3 26 June 2015 16:29-17:19: extra 23.3 (8.7) then 1.2 (8.6)
      share that stays 0.05
       if the two errors are 0.0 shared: -0.91 to 1.15 (dropped 77); -0.89 to 1.10 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.5 shared: -1.47 to 0.69 (dropped 77); -1.39 to 0.69 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
@@ -84,7 +84,7 @@ D. ALL FOUR BANDS TOGETHER, 436 to 1000 keV: extra energy per cm2 per s = sum of
       if the two errors are 0.0 shared: -0.67 to 0.18 (dropped 0); -0.67 to 0.18 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.5 shared: -0.81 to 0.15 (dropped 0); -0.80 to 0.15 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.9 shared: -0.94 to 0.13 (dropped 0); -0.92 to 0.13 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
-   fig 3 26 June 2015 16:29-17:19: no filter 319 (46, 6.9 errors) | filter 87 (46, 1.9 errors)
+   fig 3 26 June 2015 16:29-17:19: no filter 31.9 (4.6, 6.9 errors) | filter 8.7 (4.6, 1.9 errors)
      share that stays 0.27
       if the two errors are 0.0 shared: -0.00 to 0.61 (dropped 0); -0.01 to 0.60 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
       if the two errors are 0.5 shared: -0.00 to 0.52 (dropped 0); -0.01 to 0.52 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
@@ -108,5 +108,5 @@ F. EVERY FILTERED BAND, errors over the curve:
 G. WHAT THE FILTER TOOK OUT (section D, no filter minus filter), beside the X-rays at 98 keV in the same look
    fig 1: taken out 22.3, X-rays 98.28 at 97 keV, ratio 0.227
    fig 2: taken out 19.4, X-rays 92.44 at 97 keV, ratio 0.210
-   fig 3: taken out 232, X-rays 916.4 at 97 keV, ratio 0.253
+   fig 3: taken out 23.2, X-rays 91.64 at 97 keV, ratio 0.253
    fig 4: taken out 1.55, X-rays 9.971 at 97 keV, ratio 0.155

@@ -48,6 +48,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.1/radio_waits_points.txt	55b282a0dd3b2ff749f8512b9dd0157c72d38807a747e3cb52df4cad9124a3b2	
 ~/repo/papers/findings/recount_8.1/came_back.py	b307697937fb04e56742c4a13845207be9a98e20788d37a5320a321248ada776	
 ~/repo/papers/findings/recount_8.1/came_back_out.txt	4af412a2435a201badfc118757ad5ef495555acb51c080f1eb277482e1a7f836	
+~/repo/papers/findings/recount_quotes_8/quotes.py	924a0d297a0159c7b62523cc70f4e0fd3d1259a6ccd9b5711bc1c92da28120f9	
+~/repo/papers/findings/recount_quotes_8/quotes_out.txt	5bb904ce3460ebab64630e0ba2a2793bb3c6dc5a4f0d0a1f5507c3d57a8e4db7	
+~/repo/papers/findings/recount_8.1/radio_16jan_out.txt	71085167c247149e59de00f10d74be05b755323fb677e3c8aa739133214473ed	
 ~/repo/DISCO/holes/ah55_joules_out.txt	58df6cccb34bb3867e2d2b9ca3b42d66d6fa100904201015792b8b1dbc91cc74	
 ~/repo/DISCO/holes/ah55_dark.py	cedf3f2f5a8227366ef7b8bcc050a4ea200bc8610397ff6da5f12fde38e32fe3	
 ~/repo/DISCO/holes/ah46_ledger_rest.py	13043498fc7668302fd926f08771ea6ce9a7a1ddcc7ecec391c66fcafa75fd2f	

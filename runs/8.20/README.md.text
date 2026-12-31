@@ -1,6 +1,6 @@
-Run files for finding 8.20: In V404 Cygni, light from matter and antimatter mostly rises with the radio light.
+Run files for finding 8.20: In V404 Cygni, excess gamma-ray emission near 511 keV correlates with radio emission.
 
-Source: arXiv:1603.01169, pages 8 and 9, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6 and figure 6 on page 12; its filter, arXiv:1601.05289, figures 1 to 4 on pages 4 to 7; our comparison. Run files.
+Source: arXiv:1603.01169, pages 2, 3 and 7 to 9, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6 and figure 6 on page 12; its filter, arXiv:1601.05289, figures 1 to 4 on pages 4 to 7; our comparison. Run files.
 
 Scripts
 - v404_clock.py

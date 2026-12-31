@@ -1,9 +1,11 @@
-Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light at a steady rate.
+Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light, but by less.
 
-Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. The five-year campaign: arXiv:2601.13360. Run files.
+Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. Up and down: the same paper, pages 1 and 10, and arXiv:1807.06984, page 6. The five-year campaign: arXiv:2601.13360, page 12 for what it left out. Run files.
 
 Scripts
 - ah35.py
+- updown.py
+- quotes.py
 - their_slope.py
 
 What they printed
@@ -11,7 +13,12 @@ What they printed
 - rerun2.text
 - their_slope_out.text
 - second_check.text
+- updown_out.text
+- quotes_out.text
 - ah35_out.text
+
+Data the reading uses
+- updown_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -25,6 +32,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 8.12 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
 For a stranger, ah35.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+
+What to type after a script's name
+- quotes.py FOLDER        (needs pymupdf)
 
 Raw files not posted
 - ~/repo/DISCO/holes: 14 files. A plan or note of ours that the script checks before it starts.

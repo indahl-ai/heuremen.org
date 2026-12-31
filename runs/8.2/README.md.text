@@ -1,10 +1,12 @@
 Run files for finding 8.2: GX 339-4 gives up its infrared light at one flicker rate and takes it back at a slower one.
 
-Source: Our analysis of public RXTE X-ray data and published infrared dates (arXiv:1310.5482; the faded disk, page 5), outbursts of 2002 to 2011. XTE J1550-564: arXiv:astro-ph/0405398, arXiv:astro-ph/0105395 and arXiv:astro-ph/0105115, tables 2, 2 and 1. Run files.
+Source: Our analysis of public RXTE X-ray data and published infrared dates (arXiv:1310.5482; the faded disk, page 5), outbursts of 2002 to 2011. XTE J1550-564: arXiv:astro-ph/0405398, arXiv:astro-ph/0105395 and arXiv:astro-ph/0105115, tables 2, 2 and 1. 4U 1543-47: arXiv:2002.08399, pages 5 and 7. MAXI J1348-630: arXiv:2509.06487, pages 3 and 6. Run files.
 
 Scripts
 - ah46_drift.py
 - outside_beats.py
+- quotes.py
+- ah46_x1543.py
 - ah46_both_marks.py
 
 What they printed
@@ -15,6 +17,8 @@ What they printed
 - ah46_turned_back_told_out.text
 - both_ways_check_told_out.text
 - outside_beats_out.text
+- quotes_out.text
+- ah46_x1543_out.text
 - second_check.text
 - ah46_drift_out.text
 
@@ -32,6 +36,7 @@ For a stranger, ah46_drift.py stops early. It also reads public data from others
 
 What to type after a script's name
 - outside_beats.py astro-ph_0405398.pdf astro-ph_0105395.pdf astro-ph_0105115.pdf      (needs pymupdf)
+- quotes.py FOLDER        (needs pymupdf)
 
 Raw files not posted
 - ~/repo/DISCO/holes/raw/ah37/1912.07625: 1912.07625.src. Public data from others, named in the finding's source line.

@@ -25,6 +25,7 @@ Scripts
 - gx_2011_waits.py
 - radio_waits.py
 - came_back.py
+- quotes.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -54,6 +55,8 @@ What they printed
 - radio_waits_out.text
 - gx_2011_waits_out.text
 - came_back_out.text
+- quotes_out.text
+- radio_16jan_out.text
 - ah55_joules_out.text
 
 Data the reading uses
@@ -99,6 +102,7 @@ What to type after a script's name
 - plain_waits.py FOLDER      (FOLDER as for delay_nir.py; needs numpy; about a minute)
 - gx_2011_waits.py FOLDER      (needs numpy; a few minutes)
 - came_back.py 0909.3283.pdf 1002.3729.pdf
+- quotes.py FOLDER        (needs pymupdf)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted

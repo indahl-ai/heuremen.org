@@ -1,0 +1,33 @@
+Prints the lines findings 8.1, 8.2, 8.5 and 8.12 lean on, from other teams' papers. Give it a folder holding the PDFs from arXiv, named by their number, and the unpacked source of 1303.2551, whose table 2 is not in the PDF.
+Usage: python3 quotes.py FOLDER        (needs pymupdf)
+FOR 8.12
+arXiv:1211.1600 page 1:  "The jet luminosity could appear brighter (up to a factor 2) during the decay compared to the rise for a given X-ray luminosity"
+arXiv:1211.1600 page 10:  "The difference between the rise and decay tends to lower at fainter X-ray fluxes"
+arXiv:1211.1600 page 10:  "in normalisation if we fix the slope to the value obtained for the full sample"
+arXiv:2601.13360 page 12:  "we exclude from the correlation plot (Figure 12) both 2020 (April - October 2020) and 2021 (May - December 2021) decays"
+FOR 8.12 AND 8.1
+arXiv:1807.06984 page 6:  "we cannot be sure if we indeed see a hysteresis"
+arXiv:1807.06984 page 6:  "or just a change in the shape of the correlation"
+FOR 8.5
+arXiv:2307.04622 page 2:  "25 Apr 2016 (MJD 57503)"
+arXiv:2307.04622 page 2:  "27 Apr 2016 (MJD 57505)"
+arXiv:2307.04622 page 2:  "21 Mar 2019 (MJD 58563)"
+arXiv:2307.04622 page 3:  "we picked out the ones that showed the presence of QPOs in their power density spectrum"
+arXiv:2307.04622 page 4:  "It shows HFQPO at ~70 Hz, while no QPO is seen in the lower frequency region"
+arXiv:2307.04622 page 4:  "in the frequency range 10-110 Hz"
+arXiv:2307.04622 page 6, table 3, 21 March 2019: 9 stretches, beats a second 2.42 2.41 2.42 2.14 2.01 2.14 2.04 2.07 2.14 | lowest 2.01 highest 2.42
+FOR 8.1 AND 8.2
+arXiv:2002.08399 page 5:  "MJD 52458- 52463"
+arXiv:2002.08399 page 5:  "limiting the duration of the flare to < 5 days"
+arXiv:2002.08399 page 5:  "7-8 Hz"
+arXiv:2002.08399 page 5:  "yielding a radio upper limit of < 3 mJy at 843 MHz"
+arXiv:2002.08399 page 5:  "consistent with a compact jet"
+arXiv:2002.08399 page 7:  "it is plausible that the compact jet switched on when the source crossed the jet line"
+arXiv:2509.06487 page 3:  "sometimes with an intermittent weak, unclassified QPO around 18 Hz"
+arXiv:2509.06487 page 6:  "the only other example"
+FOR 8.1: arXiv:1303.2551, table 2, in the source file only. Radio in mJy, 5.5 and 9 GHz
+   2011 Jan. 16 & 55577.92 & 0.10 +/- 0.03 & 0.13 +/- 0.04 & +0.53 +/- 0.87 & \\
+   2011 Jan. 23 & 55584.74 & < 0.081 & < 0.012 & N.A. & \\
+   2011 Feb. 6 & 55598.86 & 0.36 +/- 0.03 & 0.39 +/- 0.04 & +0.16 +/- 0.27 & \\
+   2011 Feb. 9 & 55601.77 & 0.79 +/- 0.03 & 0.59 +/- 0.04 & --0.59 +/- 0.16 & \\
+   2011 Feb. 13 & 55605.81 & 4.45 +/- 0.04 & 4.17 +/- 0.05 & --0.13 +/- 0.03 & C13\\

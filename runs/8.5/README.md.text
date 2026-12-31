@@ -1,6 +1,6 @@
 Run files for finding 8.5: The X-ray oscillation of GRS 1915+105 continues through quiet stretches where its X-rays stay hard.
 
-Source: Our analysis of public RXTE data, 1996 to 2012. Soft stretches: arXiv:astro-ph/0103062, pages 1 and 2; arXiv:astro-ph/9904087, pages 1, 12 and 15. The long fade: arXiv:2501.03804, pages 4 and 5, rates read off figure 4; arXiv:2510.10017, pages 1, 4, 5, 10 and 11. AstroSat: arXiv:2408.02875, pages 3, 4, 8 and 9. Run files.
+Source: Our analysis of public RXTE data, 1996 to 2012. Soft stretches: arXiv:astro-ph/0103062, pages 1 and 2; arXiv:astro-ph/9904087, pages 1, 12 and 15. The long fade: arXiv:2501.03804, pages 4 and 5, rates read off figure 4; arXiv:2510.10017, pages 1, 4, 5, 10 and 11. AstroSat: arXiv:2408.02875, pages 3, 4, 8 and 9; arXiv:2307.04622, pages 2 to 4 and table 3 on page 6. Run files.
 
 Scripts
 - grs1915_hump.py
@@ -11,6 +11,7 @@ Scripts
 - astrosat_lines.py
 - astrosat_limit.py
 - hxmt_faint_beats.py
+- quotes.py
 
 What they printed
 - grs1915_quiet_by_day_out.text
@@ -21,6 +22,7 @@ What they printed
 - astrosat_lines_out.text
 - astrosat_limit_out.text
 - hxmt_faint_beats_out.text
+- quotes_out.text
 - bh_hump_pitch.text
 - grs1915_hump_make_out.text
 - grs1915_hump_pitch_out.text
@@ -65,6 +67,7 @@ What to type after a script's name
 - soft_papers.py astro-ph_0103062.pdf astro-ph_9904087.pdf grs1915_hump.tsv      (needs pymupdf)
 - astrosat_lines.py 2408.02875.pdf      (needs pymupdf)
 - hxmt_faint_beats.py 2510.10017.pdf      (needs pymupdf)
+- quotes.py FOLDER        (needs pymupdf)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted

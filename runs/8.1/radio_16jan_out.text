@@ -1,0 +1,17 @@
+widening used: dark share x1.3, given back x1.1
+radio days on file 33 | way up to MJD 55296 | handed over by fall(): MJD 55582.0 to 55660
+  not handed over: MJD 55577.92, 0.13 mJy, day -16.1 of the return
+  not handed over: MJD 55666.89, 0.4 mJy, day 72.9 of the return
+  not handed over: MJD 55678.84, 0.39 mJy, day 84.8 of the return
+as filed: 16 Jan out, 23 Jan limit .012            seed 5, 14 days: dark share 0.840 [0.773, 0.937] | given back over held 0.81 [0.38, 1.41] | dark for 10.8 d
+as filed: 16 Jan out, 23 Jan limit .012            seed 6, 14 days: dark share 0.841 [0.771, 0.935] | given back over held 0.81 [0.34, 1.49] | dark for 10.7 d
+16 Jan in, 23 Jan limit .012                       seed 5, 15 days: dark share 0.842 [0.771, 0.937] | given back over held 0.82 [0.38, 1.41] | dark for 10.8 d
+16 Jan in, 23 Jan limit .012                       seed 6, 15 days: dark share 0.838 [0.773, 0.937] | given back over held 0.81 [0.36, 1.50] | dark for 10.8 d
+16 Jan in, 23 Jan limit read as .12                seed 5, 15 days: dark share 0.830 [0.757, 0.924] | given back over held 0.83 [0.39, 1.44] | dark for 10.8 d
+16 Jan in, 23 Jan limit read as .12                seed 6, 15 days: dark share 0.829 [0.759, 0.923] | given back over held 0.82 [0.36, 1.53] | dark for 10.8 d
+16 Jan in, 23 Jan limit .081 (their 5.5 GHz one)   seed 5, 15 days: dark share 0.833 [0.760, 0.927] | given back over held 0.83 [0.39, 1.43] | dark for 10.8 d
+16 Jan in, 23 Jan limit .081 (their 5.5 GHz one)   seed 6, 15 days: dark share 0.831 [0.761, 0.925] | given back over held 0.82 [0.36, 1.53] | dark for 10.8 d
+16 Jan in, 23 Jan left out                         seed 5, 14 days: dark share 0.827 [0.756, 0.921] | given back over held 0.83 [0.39, 1.45] | dark for 10.8 d
+16 Jan in, 23 Jan left out                         seed 6, 14 days: dark share 0.827 [0.754, 0.920] | given back over held 0.82 [0.35, 1.51] | dark for 10.7 d
+16 Jan out, 23 Jan limit read as .12               seed 5, 14 days: dark share 0.829 [0.760, 0.924] | given back over held 0.83 [0.39, 1.44] | dark for 10.8 d
+16 Jan out, 23 Jan limit read as .12               seed 6, 14 days: dark share 0.830 [0.758, 0.922] | given back over held 0.82 [0.35, 1.51] | dark for 10.7 d

@@ -1,5 +1,8 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah35.py	ah35.py
+~/repo/papers/findings/recount_8.12_up_down/updown.py	updown.py
+~/repo/papers/findings/recount_8.12_up_down/updown_points.txt	updown_points.text
+~/repo/papers/findings/recount_quotes_8/quotes.py	quotes.py
 ~/repo/papers/findings/holes_butwhat/their_slope.py	their_slope.py
 ~/repo/DISCO/holes/ah33.py	ah33.py
 ~/repo/DISCO/holes/h2/coverage.py	coverage.py

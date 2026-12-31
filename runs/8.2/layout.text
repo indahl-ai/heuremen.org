@@ -1,6 +1,8 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah46_drift.py	ah46_drift.py
 ~/repo/papers/findings/recount_8.2/outside_beats.py	outside_beats.py
+~/repo/papers/findings/recount_quotes_8/quotes.py	quotes.py
+~/repo/DISCO/holes/ah46_x1543.py	ah46_x1543.py
 ~/repo/DISCO/holes/ah46_both_marks.py	ah46_both_marks.py
 ~/repo/DISCO/holes/ah37_pitch.py	ah37_pitch.py
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv

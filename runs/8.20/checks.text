@@ -14,10 +14,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/holes_butwhat/v404_plain_read_out.txt	0c6dc9cfc89fc90d1726a14589a48d9935e97a76990df9ee2e0c8b0f9d1acaea	
 ~/repo/papers/findings/holes_butwhat/v404_plain_match.py	a1904130d640a5407541bdeca536633de96fdff62295f9839c5a07fa17a2cf2d	
 ~/repo/papers/findings/recount_8.20/filter.py	f20f3304efefd2e9f4a94a0b3a9714ff85b62a95a85d069b0a7804d40c7536bb	
-~/repo/papers/findings/recount_8.20/filter_points.txt	77d66bf5c736a974750c50330b6b72ad30e9e4aa535854029654e6c9f54a2673	
-~/repo/papers/findings/recount_8.20/filter_out.txt	21ff6b2cc228c9b20425840313259cc0f909f98f6f9057d67cbb4ffe38c47360	
+~/repo/papers/findings/recount_8.20/filter_points.txt	1360cc8907b59eacbd31e50ed045bdb23bca45885141880af163e734238d96bb	
+~/repo/papers/findings/recount_8.20/filter_out.txt	fc822ef321437024a43a43037e1d889bdb3a9652c8f6ed24522d5d1a9ccb009b	
 ~/repo/papers/findings/recount_8.20/filter_drop.py	0336475a14875c728997020571212d113a41b2bb8f0887b1dae64c2c4131309d	
-~/repo/papers/findings/recount_8.20/filter_drop_out.txt	27e008cb547deee965fee2619320577342b4c3fd7c10982eb29b8d5f0a801655	
+~/repo/papers/findings/recount_8.20/filter_drop_out.txt	99ec52a35339ad0fa9ffc6e9a59bf44225f0139453af16dcd680ef7a64546433	
 ~/repo/papers/findings/recount_8.20/by_stretch.py	1268d89804f588b2d70e49d5f15205e4265b7abfd6ddd18ad523f6fb4d73dd51	
 ~/repo/papers/findings/recount_8.20/by_stretch_out.txt	950f4362ee46ce05cc3320d369d365fdeb5b1c59d7325f8a86a05d0ba9527eb4	
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	85ca00e1d3315e98bca8fa8ff38ca60d1e3d525fd21da30a51df52905d712217	
