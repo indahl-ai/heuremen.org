@@ -9,5 +9,6 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.20/filter_points.txt	filter_points.text
 ~/repo/papers/findings/recount_8.20/filter_drop.py	filter_drop.py
 ~/repo/papers/findings/recount_8.20/by_stretch.py	by_stretch.py
+~/repo/papers/findings/recount_8.20/filter_sizes.py	filter_sizes.py
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	v404_slide.py
 ~/work/seat/slow/rr_v4/near.py	near.py

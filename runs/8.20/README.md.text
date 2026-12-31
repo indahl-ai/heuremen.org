@@ -12,6 +12,7 @@ Scripts
 - filter.py
 - filter_drop.py
 - by_stretch.py
+- filter_sizes.py
 - v404_slide.py
 - near.py
 
@@ -27,6 +28,7 @@ What they printed
 - filter_out.text
 - filter_drop_out.text
 - by_stretch_out.text
+- filter_sizes_out.text
 
 Data the reading uses
 - filter_points.text
@@ -42,6 +44,7 @@ Run from the posted files alone, near.py stops. It reads the picture of a publis
 
 What to type after a script's name
 - by_stretch.py near_out.txt
+- filter_sizes.py filter_out.txt
 
 Added 31 December 2026: the second team's plain light
 v404_plain_read.py reads the light from 500 to 1000 keV off the lines drawn in figure 6 of arXiv:1811.06391, page 12. Save that paper as 1811.06391.pdf in the folder you run it from. It needs the Python packages pypdf and numpy. v404_plain_match.py has all those readings written in it, beside the first team's readings and the radio, and works out the matches on the page. It needs no other file, only the packages numpy and scipy.

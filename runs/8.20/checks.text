@@ -20,5 +20,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.20/filter_drop_out.txt	99ec52a35339ad0fa9ffc6e9a59bf44225f0139453af16dcd680ef7a64546433	
 ~/repo/papers/findings/recount_8.20/by_stretch.py	1268d89804f588b2d70e49d5f15205e4265b7abfd6ddd18ad523f6fb4d73dd51	
 ~/repo/papers/findings/recount_8.20/by_stretch_out.txt	950f4362ee46ce05cc3320d369d365fdeb5b1c59d7325f8a86a05d0ba9527eb4	
+~/repo/papers/findings/recount_8.20/filter_sizes.py	e4c05bd205e4634a97a74fb48d92467fa6221fd0e48a2baae32c928806d9da5a	
+~/repo/papers/findings/recount_8.20/filter_sizes_out.txt	5d94ec94ee18e5f5ee72b76e2118cd34133ec28714192aa8052905253138f6b0	
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	85ca00e1d3315e98bca8fa8ff38ca60d1e3d525fd21da30a51df52905d712217	
 ~/work/seat/slow/rr_v4/near.py	6ca81686d7836fc8a6698b5ae3f0c8154cb3afb6ac08aed8da026a1220f3da5d	

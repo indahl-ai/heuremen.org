@@ -1,0 +1,7 @@
+How much light the false-count filter took out in each of the four spectra of arXiv:1601.05289, beside the X-rays near 98 keV in the same spectrum.
+Reads section G of filter_out.txt, which filter.py prints. Figure 4 is the whole outburst, so it holds the three short looks too. Defined after the data.
+Usage: python3 filter_sizes.py filter_out.txt
+figure 1: taken out 22.3, X-rays 98.3. Against the whole outburst: 14.4 times the light taken out (14), 9.9 times the X-rays (10)
+figure 2: taken out 19.4, X-rays 92.4. Against the whole outburst: 12.5 times the light taken out (13), 9.3 times the X-rays (9)
+figure 3: taken out 23.2, X-rays 91.6. Against the whole outburst: 15.0 times the light taken out (15), 9.2 times the X-rays (9)
+figure 4, whole outburst: taken out 1.55, X-rays 9.97
