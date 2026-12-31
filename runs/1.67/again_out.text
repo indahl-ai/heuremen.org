@@ -1,0 +1,25 @@
+
+kingston: 30 days, 117 neighbors, pulse 2.18 us
+   turn 2 to 14 a pulse (eight pulses can be read without a wrap) 60 neighbors: turn a pulse at 8 over at 4, middle 1.002 (95% 0.997 to 1.007), over 1.2: ['q146 3.17']
+   over 14 (wrap picked from four pulses, so weaker) 16 neighbors: turn a pulse at 8 over at 4, middle 0.995 (95% 0.990 to 0.999), over 1.2: []
+   under 2 (too small for a ratio) 41 middle change 4 to 8, degrees a pulse 0.02
+   days joined first: 2 to 14 a pulse 60, middle 1.001; all 117 in, middle 1.001
+     q9 turn a pulse at 4, 8: -8.6, -7.9 | signal wait4 0.609 pulses4 0.622 wait8 0.320 pulses8 0.307, error about 0.004
+     q115 turn a pulse at 4, 8: -15.6, -15.3 | signal wait4 0.195 pulses4 0.188 wait8 0.019 pulses8 0.019, error about 0.004  CANNOT READ: signal under 5 errors
+     q125 turn a pulse at 4, 8: -27.9, -27.6 | signal wait4 0.737 pulses4 0.735 wait8 0.567 pulses8 0.565, error about 0.004
+     q130 turn a pulse at 4, 8: -0.3, -2.1 | signal wait4 0.448 pulses4 0.459 wait8 0.137 pulses8 0.102, error about 0.004
+     q131 turn a pulse at 4, 8: -26.4, -47.0 | signal wait4 0.161 pulses4 0.233 wait8 0.016 pulses8 0.021, error about 0.004  CANNOT READ: signal under 5 errors
+     q146 turn a pulse at 4, 8: -13.5, 1.2 | signal wait4 0.012 pulses4 0.012 wait8 0.007 pulses8 0.005, error about 0.004  CANNOT READ: signal under 5 errors
+   a lingering cause predicts: {0.1: 1.01, 0.5: 1.03, 1: 1.06, 2: 1.14, 5: 1.37, 10: 1.58, 100: 1.94}
+
+marrakesh: 30 days, 117 neighbors, pulse 2.68 us
+   turn 2 to 14 a pulse (eight pulses can be read without a wrap) 46 neighbors: turn a pulse at 8 over at 4, middle 0.983 (95% 0.974 to 1.002), over 1.2: []
+   over 14 (wrap picked from four pulses, so weaker) 9 neighbors: turn a pulse at 8 over at 4, middle 0.992 (95% 0.983 to 1.003), over 1.2: []
+   under 2 (too small for a ratio) 62 middle change 4 to 8, degrees a pulse -0.03
+   days joined first: 2 to 14 a pulse 47, middle 0.998; all 117 in, middle 0.996
+     q17 turn a pulse at 4, 8: -2.3, 0.7 | signal wait4 0.061 pulses4 0.060 wait8 0.010 pulses8 0.011, error about 0.004  CANNOT READ: signal under 5 errors
+     q41 turn a pulse at 4, 8: -1.4, -8.1 | signal wait4 0.065 pulses4 0.039 wait8 0.109 pulses8 0.052, error about 0.004
+     q81 turn a pulse at 4, 8: 5.4, -7.9 | signal wait4 0.010 pulses4 0.011 wait8 0.004 pulses8 0.010, error about 0.004  CANNOT READ: signal under 5 errors
+     q113 turn a pulse at 4, 8: -21.7, -0.3 | signal wait4 0.639 pulses4 0.008 wait8 0.506 pulses8 0.032, error about 0.004  CANNOT READ: signal under 5 errors
+     q130 turn a pulse at 4, 8: 18.0, 1.5 | signal wait4 0.008 pulses4 0.006 wait8 0.006 pulses8 0.013, error about 0.004  CANNOT READ: signal under 5 errors
+   a lingering cause predicts: {0.1: 1.0, 0.5: 1.02, 1: 1.05, 2: 1.11, 5: 1.31, 10: 1.52, 100: 1.93}

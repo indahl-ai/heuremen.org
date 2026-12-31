@@ -1,0 +1,23 @@
+Run files for finding 1.67: What turns a neighbor does not linger after the pulse.
+
+Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, and IBM fez, kingston and marrakesh, 21 October 2026. Run files.
+
+Scripts
+- linger.py
+- again.py
+
+What they printed
+- linger_out.text
+- again_out.text
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.67 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-5dc4648b
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

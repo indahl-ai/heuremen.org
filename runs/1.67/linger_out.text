@@ -1,0 +1,37 @@
+THIRTY DAILY RUNS, 31 October to 11 December: turn per pulse at 8 pulses divided by turn per pulse at 4
+
+kingston: 30 days, 117 neighbors, pulse 2.18 microseconds
+  neighbors that turn 2 to 14 degrees a pulse: 1.001 (0.988 to 1.004), 60 neighbors
+  every neighbor:                              1.001 (0.995 to 1.005), 117 neighbors
+  chosen on odd days, read on even days:       0.997 (0.981 to 1.008), 59 neighbors
+  chosen on even days, read on odd days:       0.998 (0.989 to 1.008), 60 neighbors
+  day by day, middle of the same neighbors: 0.97 to 1.03
+  a cause that lingers would give: light on for the whole pulse 0.5 us 1.03, 1 us 1.06, 2 us 1.14, 5 us 1.37, 10 us 1.58 | light on for half of it 0.5 us 1.01, 1 us 1.03, 2 us 1.10, 5 us 1.30, 10 us 1.50
+  by name, more turn a pulse at 8 by three errors: none
+  by name, less turn a pulse at 8 by three errors: q121 -4.9 to 0.5 (change -4.2 errors, signal left 0.167 after the wait, 0.167 after the pulses); q147 -22.8 to -20.4 (change -9.8 errors, signal left 0.496 after the wait, 0.697 after the pulses)
+  by name, the five largest rises, whatever their error: q12 -20.9 to -21.8 (change 1.3 errors, signal left 0.145 after the wait, 0.149 after the pulses); q113 -2.7 to -3.7 (change 0.8 errors, signal left 0.117 after the wait, 0.056 after the pulses); q114 -5.8 to -6.6 (change 1.8 errors, signal left 0.147 after the wait, 0.154 after the pulses); q130 -0.3 to -2.1 (change 2.6 errors, signal left 0.137 after the wait, 0.102 after the pulses); q131 -26.4 to -47.0 (change 1.1 errors, signal left 0.016 after the wait, 0.021 after the pulses)
+  test: a cause lasting 0 us put in, the reader gives 0.999 (0.990 to 1.008 in 200 tries)
+  test: a cause lasting 0.5 us put in, the reader gives 1.029 (1.021 to 1.038 in 200 tries)
+  test: a cause lasting 1 us put in, the reader gives 1.064 (1.053 to 1.071 in 200 tries)
+  test: a cause lasting 2 us put in, the reader gives 1.143 (1.133 to 1.152 in 200 tries)
+  q146 cannot be read: signal left after the wait alone 0.012, after four pulses 0.012, after eight 0.005, error about .004
+
+marrakesh: 30 days, 117 neighbors, pulse 2.68 microseconds
+  neighbors that turn 2 to 14 degrees a pulse: 0.998 (0.981 to 1.007), 47 neighbors
+  every neighbor:                              0.996 (0.981 to 1.001), 117 neighbors
+  chosen on odd days, read on even days:       0.994 (0.978 to 1.007), 50 neighbors
+  chosen on even days, read on odd days:       0.993 (0.972 to 1.010), 47 neighbors
+  day by day, middle of the same neighbors: 0.95 to 1.02
+  a cause that lingers would give: light on for the whole pulse 0.5 us 1.02, 1 us 1.05, 2 us 1.11, 5 us 1.31, 10 us 1.52 | light on for half of it 0.5 us 1.00, 1 us 1.02, 2 us 1.07, 5 us 1.24, 10 us 1.44
+  by name, more turn a pulse at 8 by three errors: none
+  by name, less turn a pulse at 8 by three errors: q96 39.0 to 26.8 (change -10.3 errors, signal left 0.231 after the wait, 0.031 after the pulses); q130 18.0 to 1.5 (change -3.7 errors, signal left 0.006 after the wait, 0.013 after the pulses)
+  by name, the five largest rises, whatever their error: q24 -0.5 to -1.1 (change 1.3 errors, signal left 0.283 after the wait, 0.280 after the pulses); q28 -2.2 to -3.0 (change 1.2 errors, signal left 0.204 after the wait, 0.194 after the pulses); q41 -1.4 to -8.1 (change 1.7 errors, signal left 0.109 after the wait, 0.052 after the pulses); q81 5.4 to -7.9 (change 0.8 errors, signal left 0.004 after the wait, 0.010 after the pulses); q94 -1.2 to -1.8 (change 1.7 errors, signal left 0.084 after the wait, 0.082 after the pulses)
+  test: a cause lasting 0 us put in, the reader gives 0.999 (0.985 to 1.010 in 200 tries)
+  test: a cause lasting 0.5 us put in, the reader gives 1.021 (1.007 to 1.034 in 200 tries)
+  test: a cause lasting 1 us put in, the reader gives 1.050 (1.035 to 1.064 in 200 tries)
+  test: a cause lasting 2 us put in, the reader gives 1.111 (1.095 to 1.125 in 200 tries)
+
+21 OCTOBER RUN: turn per pulse at 8 pulses divided by turn per pulse at 2. Neighbors chosen by their turn at 4 pulses, a separate reading
+  fez       0.956 (0.889 to 1.076), 50 neighbors | every neighbor 0.842 (0.724 to 0.939), 117 neighbors | a cause lasting 2 us would give 1.66, with the light on for half the pulse 1.44
+  kingston  1.072 (1.001 to 1.191), 57 neighbors | every neighbor 0.992 (0.966 to 1.025), 117 neighbors | a cause lasting 2 us would give 1.49, with the light on for half the pulse 1.31
+  marrakesh 1.066 (0.875 to 1.107), 59 neighbors | every neighbor 0.963 (0.859 to 1.013), 117 neighbors | a cause lasting 2 us would give 1.39, with the light on for half the pulse 1.22
