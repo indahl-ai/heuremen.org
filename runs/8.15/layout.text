@@ -4,6 +4,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.15/dark_dip.py	dark_dip.py
 ~/repo/papers/findings/recount_8.15/iron_fit.py	iron_fit.py
 ~/repo/papers/findings/recount_8.15/neighbor_team.py	neighbor_team.py
+~/repo/papers/findings/recount_8.9/flare_starts.py	flare_starts.py
 ~/work/check_l/light3/iron/refit_hold.py	refit_hold.py
 ~/work/check_l/light3/iron/j1550_iron.py	j1550_iron.py
 ~/work/check_l/light3/iron/j1550_read.py	j1550_read.py
