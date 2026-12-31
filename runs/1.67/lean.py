@@ -26,7 +26,8 @@ for c in('kingston','marrakesh'):
             z=np.where(t)[0]; z=z[np.argsort(-abs(s[z]))]; print(f'    {w} turn a pulse at 8 by three errors: {len(z)}. '+('; '.join('q%d %.1f to %.1f%s'%(S[i],a[i],b[i],' [cannot be]' if odd[i] else ' [almost no signal]' if low[i] else '') for i in z) or 'none'))
             y=z[~odd[z]&~low[z]]
             if len(y): print(f'      of these {len(y)} have a good signal; their change is {min(100*(r[y]-1)):.1f}% to {max(100*(r[y]-1)):.1f}%')
-        for q in((121,147,130,131,125,127) if c=='kingston' else(96,41,130)): i=list(S).index(q); print('      q%d: %.1f to %.1f, %.1f errors | wait %.3f, %.3f | pulses %.3f, %.3f | IBM lean %.3f, 21 October %.3f'%(q,a[i],b[i],s[i],sg[0,0,i],sg[1,0,i],sg[0,1,i],sg[1,1,i],I.mean(0)[i],o[i]))
+        for i in np.where(abs(s)>3)[0]: print('      signal of q%d, which turns %s: wait %.3f, %.3f | pulses %.3f, %.3f%s'%(S[i],'more' if s[i]>0 else 'less',sg[0,0,i],sg[1,0,i],sg[0,1,i],sg[1,1,i],' [cannot be]' if odd[i] else ' [almost no signal]' if low[i] else ''))
+        for q in((121,147,130,131,125,127,112,116) if c=='kingston' else(96,41,130,113,61,65)): i=list(S).index(q); print('      q%d: %.1f to %.1f, %.1f errors | wait %.3f, %.3f | pulses %.3f, %.3f | IBM lean %.3f, 21 October %.3f'%(q,a[i],b[i],s[i],sg[0,0,i],sg[1,0,i],sg[0,1,i],sg[1,1,i],I.mean(0)[i],o[i]))
     v=list(up.values()); both=sorted(v[1]&v[2])
     for q in both: i=list(S).index(q); print('  rises by three errors with either lean out: q%d by %.1f%% and %.1f%%'%(q,*(100*(x[i]-1) for x in RT[1:])))
     print('\n  more by three errors in all three:',sorted(set.intersection(*v)) or 'none','| in both corrected readings:',sorted(v[1]&v[2]) or 'none'); v=list(lo.values()); print('  less by three errors in all three:',sorted(set.intersection(*v)) or 'none','| in both corrected readings:',sorted(v[1]&v[2]) or 'none')

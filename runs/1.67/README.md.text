@@ -21,7 +21,7 @@ Data the reading uses
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.67 SOME_EMPTY_FOLDER
-We ran linger.py and again.py from the posted files alone on 30 December 2026. Both printouts are identical to ours.
+We ran linger.py, again.py, lean.py and plant.py from the posted files alone on 30 December 2026. All four printouts are identical to ours.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

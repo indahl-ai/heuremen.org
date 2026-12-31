@@ -6,12 +6,16 @@ kingston: 30 days, 117 neighbors. Lean on 21 October known for 96. Middle size o
     signal that cannot be (above 1, or more after pulses than after the wait): 3 neighbors; a signal under 0.05 somewhere: 4
     more turn a pulse at 8 by three errors: 0. none
     less turn a pulse at 8 by three errors: 2. q147 -22.8 to -20.4 [cannot be]; q121 -4.9 to 0.5 [cannot be]
+      signal of q121, which turns less: wait 0.170, 0.167 | pulses 0.212, 0.167 [cannot be]
+      signal of q147, which turns less: wait 0.607, 0.496 | pulses 0.579, 0.697 [cannot be]
       q121: -4.9 to 0.5, -4.6 errors | wait 0.170, 0.167 | pulses 0.212, 0.167 | IBM lean 0.088, 21 October 0.074
       q147: -22.8 to -20.4, -9.4 errors | wait 0.607, 0.496 | pulses 0.579, 0.697 | IBM lean 0.006, 21 October 0.238
       q130: -0.3 to -2.1, 2.6 errors | wait 0.448, 0.137 | pulses 0.459, 0.102 | IBM lean 0.025, 21 October 0.093
       q131: -26.4 to -47.0, 1.1 errors | wait 0.161, 0.016 | pulses 0.233, 0.021 | IBM lean 0.019, 21 October -0.127
       q125: -27.9 to -27.6, -2.4 errors | wait 0.737, 0.567 | pulses 0.735, 0.565 | IBM lean -0.002, 21 October 0.248
       q127: -9.9 to -9.3, -2.2 errors | wait 0.717, 0.412 | pulses 0.720, 0.414 | IBM lean -0.006, 21 October 0.654
+      q112: -6.2 to 3.2, -1.0 errors | wait 0.687, 0.050 | pulses 0.620, 0.034 | IBM lean 0.098, 21 October 0.005
+      q116: -4.3 to -4.4, 0.4 errors | wait 0.695, 0.549 | pulses 0.642, 0.492 | IBM lean 0.000, 21 October 0.135
 
   IBM record out: 59 neighbors at 2 to 14 degrees, middle 0.994 (0.984 to 1.000); all 117: 1.000
     signal that cannot be (above 1, or more after pulses than after the wait): 2 neighbors; a signal under 0.05 somewhere: 4
@@ -19,12 +23,19 @@ kingston: 30 days, 117 neighbors. Lean on 21 October known for 96. Middle size o
       of these 3 have a good signal; their change is 0.9% to 2.8%
     less turn a pulse at 8 by three errors: 2. q147 -22.5 to -20.3 [cannot be]; q112 -5.8 to 0.9
       of these 1 have a good signal; their change is -115.6% to -115.6%
+      signal of q5, which turns more: wait 0.803, 0.633 | pulses 0.790, 0.613
+      signal of q105, which turns more: wait 0.755, 0.467 | pulses 0.739, 0.446
+      signal of q112, which turns less: wait 0.730, 0.181 | pulses 0.713, 0.172
+      signal of q147, which turns less: wait 0.613, 0.503 | pulses 0.586, 0.692 [cannot be]
+      signal of q151, which turns more: wait 0.748, 0.582 | pulses 0.752, 0.583
       q121: -14.4 to 2.1, -1.2 errors | wait 0.067, 0.043 | pulses 0.087, 0.042 | IBM lean 0.088, 21 October 0.074
       q147: -22.5 to -20.3, -9.6 errors | wait 0.613, 0.503 | pulses 0.586, 0.692 | IBM lean 0.006, 21 October 0.238
       q130: -0.3 to -1.3, 1.5 errors | wait 0.479, 0.156 | pulses 0.489, 0.114 | IBM lean 0.025, 21 October 0.093
       q131: -24.9 to -46.7, 1.0 errors | wait 0.187, 0.031 | pulses 0.227, 0.029 | IBM lean 0.019, 21 October -0.127
       q125: -28.0 to -27.6, -1.7 errors | wait 0.734, 0.565 | pulses 0.735, 0.568 | IBM lean -0.002, 21 October 0.248
       q127: -10.0 to -9.2, -2.6 errors | wait 0.711, 0.415 | pulses 0.718, 0.422 | IBM lean -0.006, 21 October 0.654
+      q112: -5.8 to 0.9, -6.2 errors | wait 0.730, 0.181 | pulses 0.713, 0.172 | IBM lean 0.098, 21 October 0.005
+      q116: -4.3 to -4.3, 0.4 errors | wait 0.696, 0.549 | pulses 0.642, 0.492 | IBM lean 0.000, 21 October 0.135
 
   21 October lean out: 59 neighbors at 2 to 14 degrees, middle 0.995 (0.984 to 1.002); all 117: 1.003
     signal that cannot be (above 1, or more after pulses than after the wait): 5 neighbors; a signal under 0.05 somewhere: 5
@@ -32,12 +43,22 @@ kingston: 30 days, 117 neighbors. Lean on 21 October known for 96. Middle size o
       of these 5 have a good signal; their change is 2.4% to 5.8%
     less turn a pulse at 8 by three errors: 2. q121 -11.3 to 1.4; q116 -3.4 to -3.2
       of these 2 have a good signal; their change is -112.6% to -8.1%
+      signal of q5, which turns more: wait 0.822, 0.651 | pulses 0.784, 0.612
+      signal of q27, which turns more: wait 0.845, 0.657 | pulses 0.827, 0.569
+      signal of q91, which turns more: wait 0.825, 0.664 | pulses 0.792, 0.595
+      signal of q105, which turns more: wait 0.767, 0.479 | pulses 0.735, 0.448
+      signal of q116, which turns less: wait 0.869, 0.739 | pulses 0.830, 0.666
+      signal of q121, which turns less: wait 0.079, 0.063 | pulses 0.108, 0.062
+      signal of q125, which turns more: wait 1.048, 0.888 | pulses 0.875, 0.229 [cannot be]
+      signal of q151, which turns more: wait 0.758, 0.584 | pulses 0.760, 0.576
       q121: -11.3 to 1.4, -4.0 errors | wait 0.079, 0.063 | pulses 0.108, 0.062 | IBM lean 0.088, 21 October 0.074
       q147: -14.7 to -14.8, 0.8 errors | wait 0.868, 0.786 | pulses 0.858, 0.581 | IBM lean 0.006, 21 October 0.238
       q130: -0.2 to -0.2, -0.1 errors | wait 0.568, 0.229 | pulses 0.577, 0.180 | IBM lean 0.025, 21 October 0.093
       q131: 6.6 to 0.1, -0.5 errors | wait 0.020, 0.181 | pulses 0.335, 0.187 | IBM lean 0.019, 21 October -0.127
       q125: -19.5 to -28.1, 6.5 errors | wait 1.048, 0.888 | pulses 0.875, 0.229 | IBM lean -0.002, 21 October 0.248
       q127: -4.2 to 3.7, -0.4 errors | wait 1.571, 0.880 | pulses 1.320, 0.513 | IBM lean -0.006, 21 October 0.654
+      q112: -6.2 to 2.9, -1.4 errors | wait 0.689, 0.056 | pulses 0.625, 0.041 | IBM lean 0.098, 21 October 0.005
+      q116: -3.4 to -3.2, -3.4 errors | wait 0.869, 0.739 | pulses 0.830, 0.666 | IBM lean 0.000, 21 October 0.135
   rises by three errors with either lean out: q5 by 0.9% and 3.2%
   rises by three errors with either lean out: q105 by 1.1% and 2.8%
   rises by three errors with either lean out: q151 by 2.8% and 4.5%
@@ -52,18 +73,29 @@ marrakesh: 30 days, 117 neighbors. Lean on 21 October known for 96. Middle size 
     signal that cannot be (above 1, or more after pulses than after the wait): 0 neighbors; a signal under 0.05 somewhere: 8
     more turn a pulse at 8 by three errors: 0. none
     less turn a pulse at 8 by three errors: 2. q96 39.0 to 26.8 [almost no signal]; q130 18.0 to 1.5 [almost no signal]
+      signal of q96, which turns less: wait 0.459, 0.231 | pulses 0.047, 0.031 [almost no signal]
+      signal of q130, which turns less: wait 0.008, 0.006 | pulses 0.006, 0.013 [almost no signal]
       q96: 39.0 to 26.8, -9.5 errors | wait 0.459, 0.231 | pulses 0.047, 0.031 | IBM lean 0.011, 21 October nan
       q41: -1.4 to -8.1, 1.7 errors | wait 0.065, 0.109 | pulses 0.039, 0.052 | IBM lean 0.008, 21 October 0.030
       q130: 18.0 to 1.5, -3.4 errors | wait 0.008, 0.006 | pulses 0.006, 0.013 | IBM lean 0.004, 21 October 0.260
+      q113: -21.7 to -0.3, -1.6 errors | wait 0.639, 0.506 | pulses 0.008, 0.032 | IBM lean 0.230, 21 October -0.075
+      q61: -15.2 to -15.2, -0.2 errors | wait 0.651, 0.397 | pulses 0.643, 0.384 | IBM lean 0.026, 21 October 0.049
+      q65: -1.8 to -1.7, -1.0 errors | wait 0.556, 0.406 | pulses 0.555, 0.397 | IBM lean -0.003, 21 October -0.260
 
   IBM record out: 49 neighbors at 2 to 14 degrees, middle 0.995 (0.982 to 1.005); all 117: 0.998
     signal that cannot be (above 1, or more after pulses than after the wait): 1 neighbors; a signal under 0.05 somewhere: 7
     more turn a pulse at 8 by three errors: 2. q125 -5.8 to -6.2; q131 -29.5 to -29.9
       of these 2 have a good signal; their change is 1.4% to 7.6%
     less turn a pulse at 8 by three errors: 1. q96 36.7 to 25.9 [almost no signal]
+      signal of q96, which turns less: wait 0.475, 0.243 | pulses 0.033, 0.015 [almost no signal]
+      signal of q125, which turns more: wait 0.680, 0.451 | pulses 0.669, 0.409
+      signal of q131, which turns more: wait 0.788, 0.635 | pulses 0.662, 0.448
       q96: 36.7 to 25.9, -5.0 errors | wait 0.475, 0.243 | pulses 0.033, 0.015 | IBM lean 0.011, 21 October nan
       q41: -3.2 to -8.5, 1.6 errors | wait 0.058, 0.104 | pulses 0.035, 0.059 | IBM lean 0.008, 21 October 0.030
       q130: -39.2 to -39.9, 0.2 errors | wait 0.006, 0.006 | pulses 0.002, 0.011 | IBM lean 0.004, 21 October 0.260
+      q113: -2.6 to 0.9, -1.5 errors | wait 0.957, 0.825 | pulses 0.327, 0.356 | IBM lean 0.230, 21 October -0.075
+      q61: -14.4 to -14.1, -1.5 errors | wait 0.676, 0.422 | pulses 0.678, 0.396 | IBM lean 0.026, 21 October 0.049
+      q65: -1.8 to -1.7, -1.1 errors | wait 0.552, 0.406 | pulses 0.552, 0.398 | IBM lean -0.003, 21 October -0.260
 
   21 October lean out: 48 neighbors at 2 to 14 degrees, middle 0.997 (0.979 to 1.008); all 117: 0.996
     signal that cannot be (above 1, or more after pulses than after the wait): 1 neighbors; a signal under 0.05 somewhere: 7
@@ -71,9 +103,21 @@ marrakesh: 30 days, 117 neighbors. Lean on 21 October known for 96. Middle size 
       of these 5 have a good signal; their change is 1.3% to 10.7%
     less turn a pulse at 8 by three errors: 4. q96 39.0 to 26.8 [almost no signal]; q113 41.9 to 25.6; q65 -2.5 to -1.0 [cannot be]; q61 -13.8 to -13.2
       of these 2 have a good signal; their change is -39.0% to -4.7%
+      signal of q5, which turns more: wait 0.847, 0.696 | pulses 0.824, 0.643
+      signal of q61, which turns less: wait 0.699, 0.446 | pulses 0.710, 0.409
+      signal of q65, which turns less: wait 0.290, 0.538 | pulses 0.334, 0.592 [cannot be]
+      signal of q76, which turns more: wait 0.411, 0.220 | pulses 0.402, 0.248
+      signal of q87, which turns more: wait 0.853, 0.706 | pulses 0.841, 0.647
+      signal of q96, which turns less: wait 0.459, 0.231 | pulses 0.047, 0.031 [almost no signal]
+      signal of q113, which turns less: wait 0.536, 0.404 | pulses 0.104, 0.076
+      signal of q121, which turns more: wait 0.800, 0.696 | pulses 0.782, 0.646
+      signal of q131, which turns more: wait 0.820, 0.669 | pulses 0.662, 0.424
       q96: 39.0 to 26.8, -9.5 errors | wait 0.459, 0.231 | pulses 0.047, 0.031 | IBM lean 0.011, 21 October nan
       q41: -7.5 to -8.1, 0.3 errors | wait 0.050, 0.097 | pulses 0.039, 0.085 | IBM lean 0.008, 21 October 0.030
       q130: -0.3 to 0.1, -1.3 errors | wait 0.363, 0.366 | pulses 0.363, 0.361 | IBM lean 0.004, 21 October 0.260
+      q113: 41.9 to 25.6, -6.0 errors | wait 0.536, 0.404 | pulses 0.104, 0.076 | IBM lean 0.230, 21 October -0.075
+      q61: -13.8 to -13.2, -4.3 errors | wait 0.699, 0.446 | pulses 0.710, 0.409 | IBM lean 0.026, 21 October 0.049
+      q65: -2.5 to -1.0, -5.1 errors | wait 0.290, 0.538 | pulses 0.334, 0.592 | IBM lean -0.003, 21 October -0.260
   rises by three errors with either lean out: q131 by 1.4% and 6.2%
 
   more by three errors in all three: none | in both corrected readings: [131]
