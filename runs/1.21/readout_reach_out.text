@@ -1,0 +1,20 @@
+arXiv:1311.5530, page 2:
+   "No effect on D2 is observed"
+arXiv:1311.5530, page 3:
+   "On D1, whose readout resonator is closest in frequency to that of A, we observe powerdependent qubit detuning consistent with the AC Stark shift"
+   "For D1 (D2), only 2.4 ± 0.6% (2.1 ± 1%) of contrast is lost"
+arXiv:2410.16706, page 3:
+   "Prior to this experiment, it was believed that the large physical separation between each gate zone and auxiliary zone would prevent MCM-induced crosstalk errors on the distant ions in the auxiliary zones"
+   "However, our QIRB experiments showed this assumption to be false"
+arXiv:2410.16706, page 4:
+   "The discrepancy between the observed and predicted εMCM increases with n (number of qubits), and for n = 15, εMCM is 26× larger than predicted"
+   "the majority of MCM-induced crosstalk errors are not mitigatable in this way, and remain unexplained"
+   figure 2(c), page 3, 15 qubits, error of a readout in 100: seen 26.1, with echoes 16.19, worked out from the calibration figures 1.0
+arXiv:1411.7403, page 14:
+   "We observed that a neighboring data qubit in a |1⟩state is essentially randomized, whereas a neighboring data qubit |0⟩is mostly undisturbed"
+arXiv:2412.14853, page 6:
+   "the maximum measurement-induced dephasing observed is less than 0.15 kHz"
+figure 2, D1, the far one: turn in degrees at 450 ns, weakest pulse to strongest: -1 -1 -1 -1 +1 +1 +1 +1 +1 +1 +1 -0 +0 -1 -2 -3 -5 -8 -11 -14 -20 -25 -33 -42 -54 -54 -67 -85
+figure 2, D2, the near one: turn in degrees at 450 ns, weakest pulse to strongest: +0 -0 +0 -0 +0 +0 -0 +1 +0 +1 +1 +1 -0 +0 -1 -0 +1 +1 +0 -0 +1 +0 -1 -1 -1 -1 -1 +1
+figure 1(a), our ruler on the photo, millimeters: read qubit to D1 3.8, read qubit to D2 0.5
+table S1, page 6, readout pitch in GHz: read qubit 7.364, D1 7.421, D2 7.469

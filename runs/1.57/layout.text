@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/above_neighbor.py	above_neighbor.py
+~/repo/papers/findings/recount_1.21/readout_reach.py	readout_reach.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/repo/DISCO/holes/above_lights.py	above_lights.py
 ~/repo/DISCO/holes/above_piles.py	above_piles.py

@@ -2,6 +2,7 @@ where the scripts look for it	where it is
 ~/work/seat/slow/bulb/raw_seats.py	raw_seats.py
 ~/repo/papers/findings/section1_second_read/far_by_wire.py	far_by_wire.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/papers/findings/recount_1.21/readout_reach.py	readout_reach.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/seat/ladder/shut_seats.py	shut_seats.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json

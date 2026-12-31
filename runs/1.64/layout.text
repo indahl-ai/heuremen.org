@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/papers/findings/named_loss/names.py	names.py
 ~/repo/papers/findings/section1_second_read/echo112.py	echo112.py
+~/repo/papers/findings/recount_1.64/berkeley.py	berkeley.py
 ~/repo/papers/findings/named_loss/second/mine.py	mine.py
 ~/repo/papers/findings/named_loss/second/mine2.py	mine2.py
 ~/repo/papers/findings/named_loss/second/mine3.py	mine3.py

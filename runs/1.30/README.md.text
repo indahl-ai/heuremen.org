@@ -1,16 +1,18 @@
 Run files for finding 1.30: The shift can be corrected.
 
-Source: A Readout's Kick Is a Turn. Silicon: arXiv:2512.12648, pages 2 and 3. Atoms: arXiv:2606.24869, page 3. Run files.
+Source: A Readout's Kick Is a Turn. Silicon: arXiv:2512.12648, pages 2 and 3. Atoms: arXiv:2606.24869, page 3. Zurich: arXiv:1902.06946, pages 4 and 8. Run files.
 
 Scripts
 - give_back.py
 - second_reader.py
 - atoms.py
+- zurich_2019.py
 
 What they printed
 - key_marrakesh_0.text
 - give_back_out.text
 - atoms_out.text
+- zurich_2019_out.text
 - key_kingston_0.text
 
 Where the numbers come from

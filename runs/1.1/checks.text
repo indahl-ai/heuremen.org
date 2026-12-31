@@ -8,4 +8,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.1/ibm_2022_out.txt	67785268950c68a203256b92b17e479f584090f8207d9229762382415657f5e4	
 ~/repo/papers/findings/recount_1.25/atoms.py	89e2de10c45fa355381ec2443c5e72fe719dc67063152b3ac47457cf14a0e7ee	
 ~/repo/papers/findings/recount_1.25/atoms_out.txt	cd8bb3419b381cc2b242355353a6cd63f17333054969ee1039365954c80ee330	
+~/repo/papers/findings/recount_1.1/zurich_gap.py	063083521a32456b51d22157a717c006eed0267aa2d3f35e7ad486ab01f108d9	
+~/repo/papers/findings/recount_1.1/zurich_gap_out.txt	c8164134fa1decaa7dc198c5b66f54ac6aeffe7981544524491b824b0c320201	
+~/repo/papers/findings/recount_1.30/zurich_2019.py	ed1716cac388cd9582c2c8de90f1b98322763909e877838bec081fdc40a13e55	
+~/repo/papers/findings/recount_1.30/zurich_2019_out.txt	1563f292b96110fd4ff704c22b52dfbe2c05db80a13f34137eb73cec1f3f64d1	
 ~/work/clock/last_ride/r1/idle.txt	836bbe20e9750d760c0a124921eb08c2ca1a4f3023008c615cf665793535ca07	

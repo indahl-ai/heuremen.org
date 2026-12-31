@@ -27,6 +27,8 @@ Added 30 December 2026
 - second_check.text
 - second_reader.py
 - where.text
+- zurich_links.py
+- zurich_links_out.text
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.20 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
 We ran far_by_wire.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 

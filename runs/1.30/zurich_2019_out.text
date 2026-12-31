@@ -1,0 +1,10 @@
+arXiv:1902.06946
+page 8: The readout pulses are 200 ns long square pulses
+page 8: the readout of qubit A induces a deterministic phase shift on qubits D1 and D2 of 33.4
+page 8: and 33.2
+page 8: readout pulse is below 0.3%
+page 8: shifts from off-resonantly driving the coupling resonators
+page 8: we compensate for these phase shifts using virtual Z gates
+page 4: However, we possibly over-correct this source of error
+200 ns is 0.2 microseconds
+not printed in the paper: an error on either turn, its direction, or how much was left after turning back
