@@ -1,6 +1,6 @@
 Run files for finding 8.6: The spectrum of GRS 1915+105 hardens as its oscillation slows.
 
-Source: Our analysis of public RXTE data, 1996 to 2012. AstroSat: arXiv:2007.05273, pages 5 to 7 and tables 1 and 2. No link: arXiv:astro-ph/9904087, page 11. Close link: arXiv:0910.4099, pages 13 and 47. NuSTAR: arXiv:1506.04859, table 1 and figure 3. Run files.
+Source: Our analysis of public RXTE data, 1996 to 2012. AstroSat: arXiv:2007.05273, pages 5 to 7 and tables 1 and 2. No link: arXiv:astro-ph/9904087, page 11. Close link: arXiv:0910.4099, pages 13 and 47. Beats with dates: arXiv:1306.0640, figure 1 on page 14 and table 1 on pages 18 to 21. NuSTAR: arXiv:1506.04859, table 1 and figure 3. Run files.
 
 Scripts
 - grs1915_flip.py
@@ -9,6 +9,8 @@ Scripts
 - color_inside_a_day.py
 - other_teams.py
 - nustar_hardness.py
+- tracks.py
+- shake.py
 - light_line_check.py
 
 What they printed
@@ -17,6 +19,8 @@ What they printed
 - color_inside_a_day_out.text
 - other_teams_out.text
 - nustar_hardness_out.text
+- tracks_out.text
+- shake_out.text
 - light_line_check_out.text
 - grs1915_flip_back_out.text
 - grs1915_flip_line_out.text
@@ -24,6 +28,10 @@ What they printed
 - grs1915_flip_rulers_out.text
 - grs1915_flip_shape_out.text
 - grs1915_flip_split_out.text
+
+Data the reading uses
+- tracks_points.text
+- shake_points.text
 
 Helper scripts these call
 - fits_lite.py

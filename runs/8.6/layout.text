@@ -5,6 +5,10 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.6/color_inside_a_day.py	color_inside_a_day.py
 ~/repo/papers/findings/recount_8.6/other_teams.py	other_teams.py
 ~/repo/papers/findings/recount_8.6/nustar_hardness.py	nustar_hardness.py
+~/repo/papers/findings/recount_8.6_two_tracks/tracks.py	tracks.py
+~/repo/papers/findings/recount_8.6_two_tracks/tracks_points.txt	tracks_points.text
+~/repo/papers/findings/recount_8.6_two_tracks/shake.py	shake.py
+~/repo/papers/findings/recount_8.6_two_tracks/shake_points.txt	shake_points.text
 ~/repo/DISCO/holes/light_line_check.py	light_line_check.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_countdown.py	grs1915_countdown.py

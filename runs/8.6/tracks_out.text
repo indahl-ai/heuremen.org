@@ -1,0 +1,32 @@
+THEIRS: 168 watches on 89 dates; 24 dots could be swapped with a neighbor by more than .01
+two or more watches                            days  33  harder when slower  26  other way  2  level  5
+three or more                                  days  20  harder when slower  19  other way  0  level  1
+track1                                         days  20  harder when slower  15  other way  1  level  4
+track2                                         days  13  harder when slower  11  other way  1  level  1
+no beat at 5.0 or over                         days  22  harder when slower  20  other way  0  level  2
+a beat at 5.0 or over                          days  11  harder when slower   6  other way  2  level  3
+no beat at 5.5 or over                         days  25  harder when slower  22  other way  1  level  2
+a beat at 5.5 or over                          days   8  harder when slower   4  other way  1  level  3
+no beat at 6.0 or over                         days  28  harder when slower  24  other way  1  level  3
+a beat at 6.0 or over                          days   5  harder when slower   2  other way  1  level  2
+other way: [('1997-09-29', 'track1', [(7.589, 0.39), (4.712, 0.38)]), ('1998-07-10', 'track2', [(5.097, 0.47), (5.166, 0.48)])]
+level: [('2002-02-28', 'track1', [(0.377, 0.66), (0.395, 0.66)]), ('1996-08-20', 'track1', [(6.37, 0.37), (6.359, 0.37)]), ('1996-08-31', 'track1', [(6.654, 0.38), (5.965, 0.38), (5.674, 0.38)]), ('1996-12-24', 'track2', [(3.859, 0.52), (3.934, 0.52)]), ('1998-04-20', 'track1', [(5.401, 0.37), (5.827, 0.37)])]
+colors dealt again inside each day, 4,000 times, seed 1 : middle 13 most 23
+colors dealt again inside each day, 4,000 times, seed 2 : middle 13 most 22
+OURS
+two or more stretches                          days 314  harder when slower 275  other way 38  level  1
+five or more                                   days 207  harder when slower 188  other way 19  level  0
+five or more, beats under 5.0 only             days  28  harder when slower  22  other way  6  level  0
+five or more, beats at or over 5.0 only        days 179  harder when slower 157  other way 22  level  0
+five or more, beats under 5.5 only             days  40  harder when slower  35  other way  5  level  0
+five or more, beats at or over 5.5 only        days 168  harder when slower 145  other way 23  level  0
+five or more, beats under 6.0 only             days  61  harder when slower  54  other way  7  level  0
+five or more, beats at or over 6.0 only        days 151  harder when slower 131  other way 20  level  0
+five or more, beats under 7.0 only             days 131  harder when slower 101  other way 30  level  0
+five or more, beats at or over 7.0 only        days 110  harder when slower 101  other way  9  level  0
+their days that are also ours: 5 of 33
+   1997-04-25 theirs [-1] ours -1 from 2
+   1997-09-17 theirs [-1] ours -1 from 4
+   1998-07-10 theirs [1] ours -1 from 4
+   2001-08-05 theirs [-1] ours -1 from 7
+   2001-08-06 theirs [-1] ours -1 from 4

@@ -1,0 +1,21 @@
+8.20: does the match with the radio hold without the third bright stretch (orbit 1557)? The first team filtered only above 530 keV (arXiv:1603.01169, page 7), and in that stretch its narrow bump sits below 530 (figure 1c, page 2). With the filter from 400 keV the first two stretches keep the shape and the third keeps extra light but loses the bump (page 18). Readings are the ones near.py printed. Defined after the data.
+Run: python3 by_stretch.py near_out.txt
+30 readings
+by orbit (split at the gaps between readings): {'1554': 7, '1555': 7, '1556': 3, '1557': 8, '1558': 5}
+17.6 GHz
+  all                                17 readings  +0.62 (redraws 0.07 to 0.93; seed 2 0.08 to 0.93)  dealt at random this high 0.005
+  without orbit 1557                 13 readings  +0.49 (redraws -0.21 to 0.94; seed 2 -0.22 to 0.93)  dealt at random this high 0.045
+  orbit 1554 alone: 4 readings +0.60 3.04:0.04/0.10 3.32:0.72/0.06 3.87:1.52/0.10 4.19:1.33/0.19
+  orbit 1555 alone: 4 readings +0.80 6.03:9.04/0.61 6.29:2.70/0.54 6.85:0.99/0.42 7.09:0.91/0.43
+  orbit 1556 alone: 3 readings too few 8.97:0.18/0.10 9.30:-0.53/0.59 10.01:1.07/0.05
+  orbit 1557 alone: 4 readings +0.80 11.13:5.73/0.68 11.35:3.17/0.44 12.04:2.08/0.17 12.28:2.30/0.14
+  orbit 1558 alone: 2 readings too few 13.81:-0.34/0.04 14.21:-0.83/0.04
+5 GHz
+  all                                20 readings  +0.57 (redraws 0.11 to 0.84; seed 2 0.12 to 0.84)  dealt at random this high 0.007
+  without orbit 1557                 16 readings  +0.49 (redraws -0.05 to 0.86; seed 2 -0.06 to 0.86)  dealt at random this high 0.028
+  orbit 1554 alone: 6 readings +0.26 3.04:0.04/0.04 3.32:0.72/0.06 3.87:1.52/0.11 4.19:1.33/0.17 4.48:1.41/0.24 4.74:0.24/0.29
+  orbit 1555 alone: 7 readings +0.11 5.76:2.48/0.29 6.03:9.04/0.28 6.29:2.70/0.68 6.55:8.09/1.03 6.85:0.99/0.48 7.09:0.91/0.43 7.46:6.83/0.60
+  orbit 1556 alone: 2 readings too few 8.97:0.18/0.28 9.30:-0.53/0.44
+  orbit 1557 alone: 4 readings +0.80 11.79:10.71/0.53 12.04:2.08/0.47 12.28:2.30/0.40 12.79:1.49/0.10
+  orbit 1558 alone: 1 readings too few 14.21:-0.83/0.02
+Redraw ranges are the middle 95 in 100 and are not proven at these sizes. Neighbors in time are not independent, so the random-deal numbers are too small.

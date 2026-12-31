@@ -1,0 +1,8 @@
+marks {'1': 86, '2': 82} table rows {'1': 86, '2': 82}
+not shaken: harder when slower 26, other way 2, level 5
+beats shaken by 0.004 a second, seed 1: harder when slower 23 to 28, middle 26 | other way 2 to 6, middle 2 | level 3 to 5, middle 5
+beats shaken by 0.004 a second, seed 2: harder when slower 23 to 28, middle 26 | other way 2 to 5, middle 2 | level 3 to 5, middle 5
+beats shaken by 0.020 a second, seed 1: harder when slower 20 to 29, middle 24 | other way 1 to 9, middle 4.5 | level 2 to 7, middle 4
+beats shaken by 0.020 a second, seed 2: harder when slower 20 to 28, middle 24 | other way 0 to 9, middle 4 | level 2 to 8, middle 4
+beats shaken by 0.100 a second, seed 1: harder when slower 17 to 27, middle 22 | other way 1 to 11, middle 6 | level 2 to 10, middle 5
+beats shaken by 0.100 a second, seed 2: harder when slower 16 to 28, middle 22 | other way 1 to 12, middle 6 | level 1 to 9, middle 5

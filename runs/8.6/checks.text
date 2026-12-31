@@ -10,6 +10,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.6/other_teams_out.txt	4d7f479caf0c8d347187694f09ed65087a90614b68bd2035d38131b733053e82	
 ~/repo/papers/findings/recount_8.6/nustar_hardness.py	415ff282be0b50762a1287141d5aa3303a4af0cbcdba8908128c962d6f8263a0	
 ~/repo/papers/findings/recount_8.6/nustar_hardness_out.txt	513e53cc7d25102fe41393afd09e6dfb12dfdfdf25da5ae1e0fbdc8645c0ffdd	
+~/repo/papers/findings/recount_8.6_two_tracks/tracks.py	9500fa5317cc5f3bd71fe2d2793ea2bad0a8e9499a9c970be14fd4a14011bff5	
+~/repo/papers/findings/recount_8.6_two_tracks/tracks_points.txt	46bacb19c03716ea78112abee5116725ce6649dff70a1c722492de49cc02902d	
+~/repo/papers/findings/recount_8.6_two_tracks/tracks_out.txt	17fa1d6ba92b8aa664f1bdf309878cb30722ff3adbaee471c1d1be3451c3d0b1	
+~/repo/papers/findings/recount_8.6_two_tracks/shake.py	0b6728aa6dc6628b800e7e8bbea1407f68b5418a8c9cc5d634aebd1d3596ff29	
+~/repo/papers/findings/recount_8.6_two_tracks/shake_points.txt	faae8fef380e7b76898c91db5935aca1d1dbc4def37e253725c565c2a1a71c46	
+~/repo/papers/findings/recount_8.6_two_tracks/shake_out.txt	b414880e12325ec97a738b940d205cc860f0b13e5022ad2661c687e88d30720e	
 ~/repo/DISCO/holes/light_line_check_out.txt	41895b90012d32f9b09f08d5be72ffc7024dfb03cba4cbfb6170c0c064eda306	
 ~/repo/DISCO/holes/grs1915_flip_back_out.txt	f8b7faac7432f4c4a05a755e79f9ded4f93e6fa0cb1d62eb1ba838e62fcc102f	
 ~/repo/DISCO/holes/grs1915_flip_line_out.txt	dd6e89f2cc10d55ac31086ea5752d17de410c674c232e4de8e4712555de303e2	

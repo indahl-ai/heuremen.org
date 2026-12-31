@@ -11,6 +11,7 @@ Scripts
 - v404_plain_match.py
 - filter.py
 - filter_drop.py
+- by_stretch.py
 - v404_slide.py
 - near.py
 
@@ -25,6 +26,7 @@ What they printed
 - v404_plain_read_out.text
 - filter_out.text
 - filter_drop_out.text
+- by_stretch_out.text
 
 Data the reading uses
 - filter_points.text
@@ -37,6 +39,9 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.20 SOME_EMPTY_FOLDER
 Run from the posted files alone, near.py stops. It reads the picture of a published figure, which is in the paper and not ours to post. v404_xray.py stops for the same reason. Its picture is figure 3 of arXiv:1603.01169. The second reading, v404_second_figure.py and v404_second_match.py, needs the same pictures. Save figure 3 of arXiv:1603.01169 as p4_x147.jpeg (946 by 686 pixels) and figure 2 of arXiv:2206.09831 as rad.png (576 by 781). Put both in work/night_20261230/shipping/v404_second inside the folder get.py made. Run v404_second_figure.py first, because the other script reads what it writes.
+
+What to type after a script's name
+- by_stretch.py near_out.txt
 
 Added 31 December 2026: the second team's plain light
 v404_plain_read.py reads the light from 500 to 1000 keV off the lines drawn in figure 6 of arXiv:1811.06391, page 12. Save that paper as 1811.06391.pdf in the folder you run it from. It needs the Python packages pypdf and numpy. v404_plain_match.py has all those readings written in it, beside the first team's readings and the radio, and works out the matches on the page. It needs no other file, only the packages numpy and scipy.
