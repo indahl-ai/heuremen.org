@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 92	share_two_ways_all.text	1	5.3 ibm_kingston 24 days | MIDDLES 0.85 (0.83 to 0.90) | NAMES 0.92 (0.91 to 0.94) | days 0.87 to 1.01
 91	share_two_ways_all.text	1	5.3 ibm_kingston 24 days | MIDDLES 0.85 (0.83 to 0.90) | NAMES 0.92 (0.91 to 0.94) | days 0.87 to 1.01
 94	share_two_ways_all.text	1	5.3 ibm_kingston 24 days | MIDDLES 0.85 (0.83 to 0.90) | NAMES 0.92 (0.91 to 0.94) | days 0.87 to 1.01
@@ -8,3 +8,4 @@ number on the page	file	line	what the line says (the page may round it, or give 
 85	share_two_ways_all.text	1	5.3 ibm_kingston 24 days | MIDDLES 0.85 (0.83 to 0.90) | NAMES 0.92 (0.91 to 0.94) | days 0.87 to 1.01
 90	share_two_ways_all.text	3	5.3 ibm_marrakesh 24 days | MIDDLES 0.90 (0.87 to 0.94) | NAMES 0.95 (0.94 to 0.96) | days 0.91 to 1.00
 0.999	rerun.text	2	ibm_marrakesh fires 24 (20261102 to 20261202), targets/fire [117] | median coherence kept 0.9930 [0.9916, 0.9937] | fires range 0.9871-0.9985
+0.7			1 less 0.992 and 0.993

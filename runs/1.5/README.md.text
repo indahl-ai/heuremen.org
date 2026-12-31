@@ -20,7 +20,8 @@ What they printed
 - suspects_out.text
 - lineup_out.text
 
-Numbers on the page that these files do not print as such: 8. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
 
 Counts with qubits left out
 - held.py

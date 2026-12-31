@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 10	b3_out.text	2	10 us runs 152: seen 8.3 [6.7, 9.6] IBM 8.0 | seen less IBM in squared angle zero inside | share nothing 1.2 [0.7, 1.6] | pair by pair on IBM 0.92 [0.68, 1.15], dealt 0.20
 20	b3_out.text	3	20 us runs 152: seen 16.7 [15.4, 17.9] IBM 15.6 | seen less IBM in squared angle zero inside | share nothing 1.6 [1.0, 2.0] | pair by pair on IBM 0.99 [0.87, 1.11], dealt 0.41
 30	b3_out.text	4	30 us runs 152: seen 24.6 [22.9, 26.3] IBM 23.9 | seen less IBM in squared angle zero inside | share nothing 2.3 [1.8, 2.8] | pair by pair on IBM 0.85 [0.75, 0.95], dealt 0.22

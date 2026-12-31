@@ -40,5 +40,7 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+The page counts all 15 pulsed qubits in the printout. Until 30 December 2026 it counted 13 and left out kingston q85 and q145, because we were holding their neighbors q84, q86 and q144 back for other tests. That hold is over.
+
 The finding: https://heuremen.org/findings.html#f-b087016a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

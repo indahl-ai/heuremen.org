@@ -1,3 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 4.0	r3_3_out.text	2	(13, 14) kHz from each end 3.903 4.121, middle 4.012 | jobs 8
 4.7	r3_3_out.text	5	(149, 150) kHz from each end 4.677 4.675, middle 4.676 | jobs 14
+0.1			largest gap to the author: 0.07 kHz

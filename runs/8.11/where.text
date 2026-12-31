@@ -1,3 +1,5 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 13.3	gx_read_out.text	11	GX 339-4 as loaded two for one +13.29 | in step -4.95 | 4496 s shared | bar 2.48 | TWO FOR ONE
 2.5	gx_read_out.text	11	GX 339-4 as loaded two for one +13.29 | in step -4.95 | 4496 s shared | bar 2.48 | TWO FOR ONE
+75			4496 s shared
+2			the ratio itself, two X-ray swings for one of infrared

@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 93	three_held.text	4	ibm_kingston RVI_ibm_kingston all in 109 of 117 = 0.932 | held out 107 of 114 = 0.939
 81	three_held.text	5	ibm_marrakesh RVI_ibm_marrakesh all in 95 of 117 = 0.812 | held out 90 of 110 = 0.818
 91	three_held.text	6	ibm_pittsburgh RVI_ibm_pittsburgh all in 106 of 117 = 0.906 | held out 103 of 114 = 0.904

@@ -3,3 +3,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/disco_901/fall.py	fall.py
 ~/repo/papers/findings/recount_1.59/recount.py	recount.py
 ~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	layout_156_family.json
+~/repo/papers/findings/recount_1.59/reviewer/recount_1_59.py	recount_1_59.py
+~/repo/papers/findings/recount_1.59/reviewer/recount_1_59_fez128.py	recount_1_59_fez128.py
+~/repo/papers/findings/recount_1.59/reviewer/t1_common.py	t1_common.py
+~/repo/papers/findings/section1_second_read/names159.py	names159.py
+~/repo/papers/findings/section1_second_read/wired159.py	wired159.py

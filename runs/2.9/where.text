@@ -1,5 +1,6 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.945	rerun.text	10	marrakesh 621 80 | +1.73 +0.73 | 0.945 0.944
 0.944	rerun.text	10	marrakesh 621 80 | +1.73 +0.73 | 0.945 0.944
 1.024	rerun.text	11	marrakesh 622 80 | +0.90 +0.45 | 1.024 0.988
 1.020	rerun.text	2	aachen 1091 73 | -0.32 -0.49 | 1.006 1.020
+15			on marrakesh the pulses last 2.684 and 1.884 microseconds, so nine of them differ by 7.2. Waiting costs 5.9% per 2.684 there, which makes about 15%

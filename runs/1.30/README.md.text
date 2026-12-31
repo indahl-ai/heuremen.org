@@ -2,13 +2,24 @@ Run files for finding 1.30: The shift can be corrected.
 
 Source: A Readout's Kick Is a Turn. Run files.
 
+Scripts
+- give_back.py
+- second_reader.py
+
 What they printed
 - key_marrakesh_0.text
-- live_read.text
+- give_back_out.text
+- key_kingston_0.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.30 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
 The finding: https://heuremen.org/findings.html#f-4bf1605f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,22 @@
+
+1.30, 31 October 2026, kingston. Eight pulses on 117 single qubits, four on 48 pairs
+  table from minutes before  single qubits, shift taken back 93% (88 to 95) | pairs 96% (93 to 97) | middle left over, signed, 0.09 degrees a pulse | most left over: q146 -146 of -140, error 36, q130 -68 of 112, error 21, q112 -44 of -36, error 13, q147 39 of -168, error 2
+  table 10 days old          single qubits, shift taken back 92% (89 to 94) | pairs 93% (85 to 96) | middle left over, signed, -0.01 degrees a pulse | most left over: q146 -122 of -140, error 36, q23 -107 of 108, error 2, q127 -69 of -77, error 2, q147 59 of -168, error 2
+
+1.30, 31 October 2026, marrakesh. Eight pulses on 117 single qubits, four on 48 pairs
+  table from minutes before  single qubits, shift taken back 80% (69 to 86) | pairs 92% (85 to 95) | middle left over, signed, 0.04 degrees a pulse | most left over: q113 -137 of -133, error 5, q130 -62 of 10, error 24, q96 -51 of 144, error 39, q126 -36 of 2, error 9
+  table 10 days old          single qubits, shift taken back 24% (-3 to 40) | pairs 40% (25 to 61) | middle left over, signed, 0.85 degrees a pulse | most left over: q131 -178 of 123, error 2, q113 -137 of -133, error 5, q121 136 of 156, error 2, q96 -113 of 144, error 39
+  q113: signal 0.35 after the wait, 0.22 after the pulses, where 1 is full
+
+1.31, 17 November 2026, fez. Eight pulses on 117 single qubits, four on 48 pairs
+  table from minutes before  single qubits, shift taken back 90% (85 to 92) | pairs 91% (84 to 95) | middle left over, signed, 0.00 degrees a pulse | most left over: q155 -18 of 1, error 25, q150 9 of -24, error 13, q114 -9 of -40, error 2, q106 9 of -16, error 3
+  table 27 days old          single qubits, shift taken back 82% (73 to 86) | pairs 85% (72 to 91) | middle left over, signed, -0.08 degrees a pulse | most left over: q146 -21 of -35, error 18, q27 -18 of -47, error 4, q5 -15 of -50, error 4, q98 -14 of -8, error 5
+
+1.31, 17 November 2026, kingston. Eight pulses on 117 single qubits, four on 48 pairs
+  table from minutes before  single qubits, shift taken back 93% (89 to 95) | pairs 96% (93 to 98) | middle left over, signed, 0.05 degrees a pulse | most left over: q131 -76 of 175, error 16, q86 59 of -8, error 10, q39 46 of 5, error 18, q130 39 of -43, error 7
+  table 27 days old          single qubits, shift taken back 90% (85 to 93) | pairs 93% (89 to 96) | middle left over, signed, 0.03 degrees a pulse | most left over: q127 -60 of -70, error 3, q147 55 of -167, error 2, q131 -46 of 175, error 16, q9 44 of -72, error 2
+
+1.31, 17 November 2026, marrakesh. Eight pulses on 117 single qubits, four on 48 pairs
+  table from minutes before  single qubits, shift taken back 86% (78 to 90) | pairs 89% (83 to 94) | middle left over, signed, 0.10 degrees a pulse | most left over: q81 -175 of 11, error 33, q96 -172 of 134, error 33, q113 -135 of 124, error 62, q130 -121 of -66, error 129
+  table 27 days old          single qubits, shift taken back 32% (13 to 46) | pairs 47% (27 to 64) | middle left over, signed, 0.94 degrees a pulse | most left over: q131 175 of 116, error 2, q113 175 of 124, error 62, q96 173 of 134, error 33, q121 132 of 149, error 2
+  q113: signal 0.57 after the wait, 0.01 after the pulses, where 1 is full

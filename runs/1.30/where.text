@@ -1,4 +1,10 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 80	key_marrakesh_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.7952 [+0.6656, +0.8764] A ABOVE B ABOVE FINAL ABOVE
 67	key_marrakesh_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.7952 [+0.6656, +0.8764] A ABOVE B ABOVE FINAL ABOVE
 88	key_marrakesh_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.7952 [+0.6656, +0.8764] A ABOVE B ABOVE FINAL ABOVE
+93	key_kingston_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.9281 [+0.8738, +0.9538] A ABOVE B ABOVE FINAL ABOVE
+87	key_kingston_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.9281 [+0.8738, +0.9538] A ABOVE B ABOVE FINAL ABOVE
+95	key_kingston_0.text	30	S7 share given back MF vs 0.5 (ABOVE = more than half) +0.9281 [+0.8738, +0.9538] A ABOVE B ABOVE FINAL ABOVE
+96	give_back_out.text	3	table from minutes before single qubits, shift taken back 93% (88 to 95) | pairs 96% (93 to 97) | middle left over, signed, 0.09 degrees a pulse | most left over: q146 -146 of -140, error 36, q130 -68 of 112, error 21, q112 -44 of -36, error 13, q147 39 of -168, error 2
+92	give_back_out.text	4	table 10 days old single qubits, shift taken back 92% (89 to 94) | pairs 93% (85 to 96) | middle left over, signed, -0.01 degrees a pulse | most left over: q146 -122 of -140, error 36, q23 -107 of 108, error 2, q127 -69 of -77, error 2, q147 59 of -168, error 2
+24	give_back_out.text	8	table 10 days old single qubits, shift taken back 24% (-3 to 40) | pairs 40% (25 to 61) | middle left over, signed, 0.85 degrees a pulse | most left over: q131 -178 of 123, error 2, q113 -137 of -133, error 5, q121 136 of 156, error 2, q96 -113 of 144, error 39

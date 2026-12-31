@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 32	t81_everyone.text	5	81 pulses: readable 35 of 117 | on the line 32 | if no more turn after 9: 13 | if no turn: 13 | names shuffled: 9 || foretold over 30 deg: 27, on the line 24, no turn 5
 35	t81_everyone.text	5	81 pulses: readable 35 of 117 | on the line 32 | if no more turn after 9: 13 | if no turn: 13 | names shuffled: 9 || foretold over 30 deg: 27, on the line 24, no turn 5
 45	t81_everyone.text	11	81 pulses: readable 50 of 117 | on the line 45 | if no more turn after 9: 9 | if no turn: 9 | names shuffled: 12 || foretold over 30 deg: 47, on the line 42, no turn 6
@@ -9,3 +9,10 @@ number on the page	file	line	what the line says (the page may round it, or give 
 12	t81_everyone.text	17	81 pulses: readable 20 of 117 | on the line 16 | if no more turn after 9: 10 | if no turn: 9 | names shuffled: 6 || foretold over 30 deg: 12, on the line 8, no turn 2
 81	t81_everyone.text	5	81 pulses: readable 35 of 117 | on the line 32 | if no more turn after 9: 13 | if no turn: 13 | names shuffled: 9 || foretold over 30 deg: 27, on the line 24, no turn 5
 27	t81_everyone.text	5	81 pulses: readable 35 of 117 | on the line 32 | if no more turn after 9: 13 | if no turn: 13 | names shuffled: 9 || foretold over 30 deg: 27, on the line 24, no turn 5
+93			added over the three chips
+105			added over the three chips
+32			added over the three chips
+246			added over the three chips
+86			added over the three chips
+74			added over the three chips
+13			added over the three chips

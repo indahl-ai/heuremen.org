@@ -1,8 +1,7 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 319	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
 729	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
 3	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
-1221	own87_held0.text	2	all lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
 30	own87_held0.text	27	cols+3 rows+0 lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
 152	own87_held0.text	30	cols+2 rows+1 lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
 36	b7_out.text	22	resampled by run (18): lit [0.36 0.521] dark [0. 0.0066]

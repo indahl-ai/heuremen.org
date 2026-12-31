@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
+210			the visible light's angle in tie_2010_out.text less the infrared's own in gx_two_lights_out.text, by start time: 211 to 359 degrees
+360			the visible light's angle in tie_2010_out.text less the infrared's own in gx_two_lights_out.text, by start time: 211 to 359 degrees
+87			gx_second_ruler_out.text line 31: chance 0.8665

@@ -1,6 +1,6 @@
 Run files for finding 2.21: A third author's run shows readout errors building with the number of pulses.
 
-Source: Ondrej Chvala, Zenodo 24408969, IBM kingston; our analysis.
+Source: Ondrej Chvala, Zenodo 24408969, IBM kingston; our analysis. Run files.
 
 Scripts
 - link_growth.py

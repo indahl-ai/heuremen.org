@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.32	zz_0.text	10	R3a unconditional coherence at the dip / Z +0.3223 [+0.213, +0.3961] n=28 -> ABOVE (copy gap -0.09751 [-0.1716, +0.08421])
 0.80	zz_0.text	11	R3b coherence split by B1 final bit at the dip / same statistic on Z +0.8029 [+0.6667, +0.8962] n=28 -> ABOVE (copy gap -0.1241 [-0.2766, +0.07013])
 0.16	zz_0.text	25	R3a unconditional coherence at the dip / Z +0.1612 [+0.103, +0.2106] n=20 -> ABOVE (copy gap +0.01235 [-0.06192, +0.04081])

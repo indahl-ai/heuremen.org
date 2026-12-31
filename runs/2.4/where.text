@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.989	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
 0.991	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:
 0.993	rerun2.text	2	ibm_kingston | every seat in | seats 117 | runs 30 | kept 0.991 [0.989, 0.993] | within 2 in 100: 30 | 0.981 to 0.997 | outside:

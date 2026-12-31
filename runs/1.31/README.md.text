@@ -26,10 +26,14 @@ Added 30 December 2026
 - analyze_keystone.py
 - checks.text
 - commands.text
+- give_back.py
+- give_back_out.text
 - keystone.py
 - layout.text
 - numbers.text
 - pooters.py
 - rerun2.text
+- second_reader.py
+- where.text
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.31 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
 We ran analyze_keystone.py --real ibm_fez from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.

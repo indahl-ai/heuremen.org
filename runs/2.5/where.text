@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 86	2.5_0.text	1	VERDICT A pittsburgh 1271-1273 N=4: HIT | spectators 86 | known-good PASS D1=0.984 D2=0.988 D4=1.003 S01=0.984 S02=0.988 S04=1.003 S11=0.984 S12=0.988 S14=1.003
 0.995	2.5_0.text	2	call (pulse = wait) seen/predicted 0.995 [0.986, 1.004] seed2 [0.986, 1.004] inside
 0.986	2.5_0.text	2	call (pulse = wait) seen/predicted 0.995 [0.986, 1.004] seed2 [0.986, 1.004] inside

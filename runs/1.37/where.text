@@ -1,2 +1,2 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.8	2.32.text	12	('pairs_repeat', 'marrakesh', 1) pairs 42 known-good coherence 0.91 | LIGHT turn: 2 pulses +20.4, 4 predicted +40.9, seen +38.8 [30.898, 52.364]; pair by pair corr 0.99, slope 0.99, typical miss 2.0; one far qubit lit +0.8 | TIME ln beyond clock: 2 -0.0203, 4 -0.0298 [-0.036, -0.019], one lit +0.000

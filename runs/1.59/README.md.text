@@ -6,11 +6,18 @@ Scripts
 - dark.py
 - fall.py
 - recount.py
+- recount_1_59.py
+- recount_1_59_fez128.py
+- t1_common.py
+- names159.py
+- wired159.py
 
 What they printed
 - out_all.text
 - out_fez128.text
 - dark_out.text
+- names159_out.text
+- wired159_out.text
 - fall_out.text
 
 Data the reading uses
@@ -38,6 +45,10 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The numbers on the page come from recount_1_59.py, which sets each run of readouts beside a wait of the same length in the same job. The 128-readout count comes from recount_1_59_fez128.py. names159.py and wired159.py count the same neighbors one by one.
+
+recount.py is a second count that draws a line through the waits instead. It prints different numbers, up to 20.4% on kingston, where one neighbor, q146, adds 16 of those points. Plain waits set against the same kind of line in recount_1_59.py also come out off zero, so the line itself is off and the page uses the matched waits.
 
 The finding: https://heuremen.org/findings.html#f-b69c94a0
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

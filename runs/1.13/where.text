@@ -1,2 +1,2 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.18	my_placebo.text	3	tone missed n 83 turn beyond 0.03: [(0.045, 0.353, [[-0.113, 0.543], [-0.113, 0.543]]), (0.06, -0.183, [[-0.735, 0.575], [-0.735, 0.575]])]

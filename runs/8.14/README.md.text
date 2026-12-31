@@ -6,13 +6,13 @@ Scripts
 - ah73_braid.py
 
 What they printed
+- ah73_braid_501_out.text
 - ah73_braid_421_out.text
 - braid_421.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
-
-Numbers on the page that these files do not print as such: 501, 479. Some are sums, rounded sizes or settings.
+- where.text: each number on the page, the file it is in and the line
 
 Helper scripts these call
 - ah73_phase.py

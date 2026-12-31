@@ -10,6 +10,7 @@ Scripts
 - updown_names.py
 - fall.py
 - recount.py
+- updown_names_pittsburgh.py
 - updown_names_kingston.py
 - updown_names_marrakesh.py
 
@@ -22,6 +23,7 @@ What they printed
 - updown_kingston_out.text
 - updown_pittsburgh_out.text
 - updown_marrakesh_out.text
+- updown_names_pittsburgh_out.text
 - fall_out.text
 
 Data the reading uses
@@ -30,7 +32,7 @@ Data the reading uses
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
-Numbers on the page that these files do not print as such: 35, 79. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 35, 79, 47. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

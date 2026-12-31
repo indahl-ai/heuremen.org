@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 8	b1_out.text	11	fez: 18 pairs {'minus': 8, 'unclear': 10}, clear ones from 7 pulsed qubits; unclear ones lean {'q25>q26': '-0.52 (-2.0 err)', 'q42>q44': '-0.32 (-2.5 err)', 'q53>q51': '+0.33 (+1.4 err)', 'q70>q71': '-0.43 (-1.7 err)', 'q74>q75': '-0.42 (-2.4 err)', 'q82>q81': '-0.58 (-2.3 err)', 'q92>q93': '-0.61 (
 18	b1_out.text	11	fez: 18 pairs {'minus': 8, 'unclear': 10}, clear ones from 7 pulsed qubits; unclear ones lean {'q25>q26': '-0.52 (-2.0 err)', 'q42>q44': '-0.32 (-2.5 err)', 'q53>q51': '+0.33 (+1.4 err)', 'q70>q71': '-0.43 (-1.7 err)', 'q74>q75': '-0.42 (-2.4 err)', 'q82>q81': '-0.58 (-2.3 err)', 'q92>q93': '-0.61 (
 11	b1_out.text	12	kingston: 18 pairs {'minus': 17, 'unclear': 1}, clear ones from 11 pulsed qubits; unclear ones lean {'q111>q110': '-0.33 (-2.6 err)'}

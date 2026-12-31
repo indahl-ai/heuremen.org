@@ -12,8 +12,7 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
-
-Numbers on the page that these files do not print as such: 30. Some are sums, rounded sizes or settings.
+- where.text: each number on the page, the file it is in and the line
 
 Counts with qubits left out
 - 1.25h.text

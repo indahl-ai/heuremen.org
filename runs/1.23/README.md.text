@@ -11,7 +11,8 @@ What they printed
 - second_check.text
 - tone_power_out.text
 
-Numbers on the page that these files do not print as such: 35.6. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
 
 Helper scripts these call
 - per_unit.py

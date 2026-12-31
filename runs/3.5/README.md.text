@@ -6,7 +6,8 @@ What they printed
 - 8.5_polls.text
 - polls_rerun.text
 
-Numbers on the page that these files do not print as such: 71. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

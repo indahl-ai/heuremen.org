@@ -4,6 +4,7 @@ Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, wi
 
 Scripts
 - names.py
+- echo112.py
 - mine.py
 - mine2.py
 - mine3.py
@@ -13,11 +14,11 @@ What they printed
 - mine_out.text
 - mine2_out.text
 - mine3_out.text
+- echo112_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
-
-Numbers on the page that these files do not print as such: 78, 99.6, 90, 62, 74. Some are sums, rounded sizes or settings.
+- where.text: each number on the page, the file it is in and the line
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

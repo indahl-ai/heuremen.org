@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 54	pair_everyone.text	120	off dark 16 35 | +0.0622, 54 / 0 of 89 | +0.0008, 2 / 1 | 1.09 (0.02), 0.8
 89	pair_everyone.text	120	off dark 16 35 | +0.0622, 54 / 0 of 89 | +0.0008, 2 / 1 | 1.09 (0.02), 0.8
 34	pair_everyone.text	5	off dark 16 27 | +0.0325, 34 / 0 of 90 | +0.0017, 0 / 0 | 1.01 (0.02), 0.0
@@ -7,3 +7,6 @@ number on the page	file	line	what the line says (the page may round it, or give 
 87	pair_everyone.text	235	off dark 16 43 | +0.0276, 22 / 0 of 87 | +0.0038, 0 / 0 | 1.09 (0.04), 0.1
 27	rerun.text	5	off dark 16 27 | +0.0320, 32 / 0 of 88 | +0.0031, 0 / 0 | 1.01 (0.02), 0.0
 43	rerun.text	231	off dark 16 43 | +0.0276, 21 / 0 of 83 | +0.0026, 1 / 1 | 1.10 (0.04), 0.1
+10			slope on the record 1.01 to 1.09
+3			2 one way and 1 the other, of 1,000
+1,000			2 one way and 1 the other, of 1,000

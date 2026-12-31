@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 1.30	dist_0.text	26	R1.2 kick size, ball layout, d=3-4 +1.298 [+0.539, +3.542] deg n=15 -> ABOVE (copy gap +0.09889 [-0.1159, +0.2883])
 35	reach_count_out.text	1	four links everyone past three errors: 35 of 112 readable, 35 of 114 with all in
 114	reach_count_out.text	1	four links everyone past three errors: 35 of 112 readable, 35 of 114 with all in

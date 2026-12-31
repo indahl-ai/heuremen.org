@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.2	out_all.text	25	matched waits, stated length 37 neighbors -0.2% [-1.6, +1.2] lifetime waiting 197 us
 1.6	out_all.text	25	matched waits, stated length 37 neighbors -0.2% [-1.6, +1.2] lifetime waiting 197 us
 1.2	out_all.text	25	matched waits, stated length 37 neighbors -0.2% [-1.6, +1.2] lifetime waiting 197 us

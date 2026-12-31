@@ -1,0 +1,47 @@
+
+kingston: 37 neighbors, up 18, down 19; over 2 errors up 2, down 2; over 3 up 0, down 1; spread over error 1.30
+  q32   extra   +9.0% of its own plain loss, error 4.0 (+2.2 errors), links to nearest read qubit 2, runs 15, even and odd runs [12, 8], lifetime 245 us
+  q38   extra   +8.0% of its own plain loss, error 3.7 (+2.2 errors), links to nearest read qubit 1, runs 15, even and odd runs [8, 8], lifetime 277 us
+  q103  extra   +5.2% of its own plain loss, error 3.5 (+1.5 errors), links to nearest read qubit 1, runs 15, even and odd runs [7, 4], lifetime 243 us
+  q117  extra   +3.2% of its own plain loss, error 2.8 (+1.2 errors), links to nearest read qubit 1, runs 15, even and odd runs [0, 5], lifetime 192 us
+  q66   extra   +2.0% of its own plain loss, error 1.9 (+1.0 errors), links to nearest read qubit 1, runs 15, even and odd runs [1, 2], lifetime 97 us
+  q70   extra   +3.0% of its own plain loss, error 3.1 (+1.0 errors), links to nearest read qubit 1, runs 15, even and odd runs [8, 1], lifetime 186 us
+  q82   extra   +9.1% of its own plain loss, error 10.5 (+0.9 errors), links to nearest read qubit 1, runs 6, even and odd runs [12, 8], lifetime 280 us
+  q22   extra   -0.6% of its own plain loss, error 1.9 (-0.3 errors), links to nearest read qubit 1, runs 15, even and odd runs [0, -1], lifetime 88 us
+  q137  extra   -1.2% of its own plain loss, error 4.0 (-0.3 errors), links to nearest read qubit 1, runs 15, even and odd runs [-2, -1], lifetime 312 us
+  q119  extra   -1.4% of its own plain loss, error 3.8 (-0.4 errors), links to nearest read qubit 1, runs 15, even and odd runs [7, -5], lifetime 246 us
+  q138  extra   -1.8% of its own plain loss, error 4.4 (-0.4 errors), links to nearest read qubit 1, runs 15, even and odd runs [10, -7], lifetime 285 us
+  q123  extra   -1.6% of its own plain loss, error 3.8 (-0.4 errors), links to nearest read qubit 1, runs 15, even and odd runs [8, -6], lifetime 249 us
+  q42   extra   -1.8% of its own plain loss, error 3.8 (-0.5 errors), links to nearest read qubit 1, runs 15, even and odd runs [1, -3], lifetime 339 us
+  q0    extra   -8.2% of its own plain loss, error 3.9 (-2.1 errors), links to nearest read qubit 5, runs 15, even and odd runs [-13, -6], lifetime 279 us
+  q47   extra   -7.9% of its own plain loss, error 1.5 (-5.2 errors), links to nearest read qubit 1, runs 15, even and odd runs [-13, -5], lifetime 108 us
+  q47, runs 1191 to 1193 (finding 1.66): extra -11.6%, error 2.2
+  q47, its other runs, one to four readouts: extra -4.7%, error 2.1
+  q47, 1 readouts: extra -3.5%, error 8.2
+  q47, 2 readouts: extra +1.4%, error 3.6
+  q47, 3 readouts: extra +0.3%, error 6.8
+  q47, 4 readouts: extra -6.2%, error 2.3
+  q47, 6 readouts: extra -11.8%, error 4.4
+  q47, 9 readouts: extra -22.0%, error 3.7
+  all but q47: +0.4% [-0.7, +1.5]
+
+pittsburgh: 39 neighbors, up 21, down 18; over 2 errors up 1, down 1; over 3 up 0, down 0; spread over error 0.97
+  q119  extra  +13.7% of its own plain loss, error 6.3 (+2.2 errors), links to nearest read qubit 1, runs 9, even and odd runs [12, 14], lifetime 298 us
+  q38   extra  +10.0% of its own plain loss, error 5.8 (+1.7 errors), links to nearest read qubit 1, runs 9, even and odd runs [12, 9], lifetime 178 us
+  q42   extra   +9.3% of its own plain loss, error 5.6 (+1.7 errors), links to nearest read qubit 1, runs 9, even and odd runs [3, 12], lifetime 228 us
+  q25   extra   +5.0% of its own plain loss, error 6.2 (+0.8 errors), links to nearest read qubit 1, runs 9, even and odd runs [19, -3], lifetime 258 us
+  q66   extra   +2.9% of its own plain loss, error 5.1 (+0.6 errors), links to nearest read qubit 1, runs 9, even and odd runs [7, 1], lifetime 237 us
+  q138  extra   +1.8% of its own plain loss, error 6.3 (+0.3 errors), links to nearest read qubit 1, runs 9, even and odd runs [6, 0], lifetime 309 us
+  q103  extra   +2.2% of its own plain loss, error 8.4 (+0.3 errors), links to nearest read qubit 1, runs 9, even and odd runs [-7, 6], lifetime 276 us
+  q123  extra   -0.5% of its own plain loss, error 6.1 (-0.1 errors), links to nearest read qubit 1, runs 9, even and odd runs [-11, 5], lifetime 299 us
+  q22   extra   -1.9% of its own plain loss, error 6.4 (-0.3 errors), links to nearest read qubit 1, runs 6, even and odd runs [-1, -2], lifetime 197 us
+  q70   extra   -6.3% of its own plain loss, error 4.9 (-1.3 errors), links to nearest read qubit 1, runs 9, even and odd runs [-17, -1], lifetime 209 us
+  q135  extra  -11.2% of its own plain loss, error 5.6 (-2.0 errors), links to nearest read qubit 2, runs 9, even and odd runs [-11, -11], lifetime 225 us
+
+fez: 36 neighbors, up 18, down 18; over 2 errors up 0, down 1; over 3 up 0, down 0; spread over error 1.03
+  q25   extra  +10.5% of its own plain loss, error 6.3 (+1.7 errors), links to nearest read qubit 1, runs 3, even and odd runs [7, 13], lifetime 117 us
+  q7    extra  -13.0% of its own plain loss, error 6.0 (-2.2 errors), links to nearest read qubit 3, runs 3, even and odd runs [1, -23], lifetime 101 us
+
+aachen: 33 neighbors, up 18, down 15; over 2 errors up 0, down 1; over 3 up 0, down 0; spread over error 1.03
+  q25   extra  +14.9% of its own plain loss, error 10.1 (+1.5 errors), links to nearest read qubit 1, runs 2, even and odd runs [28, 5], lifetime 272 us
+  q97   extra  -17.6% of its own plain loss, error 8.0 (-2.2 errors), links to nearest read qubit 12, runs 2, even and odd runs [-17, -18], lifetime 211 us

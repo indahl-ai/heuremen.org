@@ -1,4 +1,6 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.218	2.7_zeno_out.text	3	point h0: {'Z0': np.float64(0.2123), 'Z1': np.float64(0.3211), 'Z2': np.float64(0.3393), 'Z3': np.float64(0.3671), 'Z4': np.float64(0.3676), 'Z5': np.float64(0.3932), 'Z6': np.float64(0.3929), 'F2': np.float64(0.205), 'F4': np.float64(0.2036), 'F6': np.float64(0.2182), 'D6': np.float64(0.2574)}
 0.212	2.7_zeno_out.text	3	point h0: {'Z0': np.float64(0.2123), 'Z1': np.float64(0.3211), 'Z2': np.float64(0.3393), 'Z3': np.float64(0.3671), 'Z4': np.float64(0.3676), 'Z5': np.float64(0.3932), 'Z6': np.float64(0.3929), 'F2': np.float64(0.205), 'F4': np.float64(0.2036), 'F6': np.float64(0.2182), 'D6': np.float64(0.2574)}
 0.393	2.7_zeno_out.text	3	point h0: {'Z0': np.float64(0.2123), 'Z1': np.float64(0.3211), 'Z2': np.float64(0.3393), 'Z3': np.float64(0.3671), 'Z4': np.float64(0.3676), 'Z5': np.float64(0.3932), 'Z6': np.float64(0.3929), 'F2': np.float64(0.205), 'F4': np.float64(0.2036), 'F6': np.float64(0.2182), 'D6': np.float64(0.2574)}
+0.05			half the range on F6 less Z0
+19			the author's own figure, in RESULTS_zeno3.md (Zenodo 24680554): errors in the middle measurements could make at most about a tenth of the change, 19% at the top of the 95% range

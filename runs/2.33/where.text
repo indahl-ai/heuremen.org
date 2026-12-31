@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 33.9	5.34_witness.text	13	the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock): +33.9 +28.1 +23.9 deg quarter points: [+27 +46] [+16 +39] [+17 +32]
 28.1	5.34_witness.text	13	the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock): +33.9 +28.1 +23.9 deg quarter points: [+27 +46] [+16 +39] [+17 +32]
 23.9	5.34_witness.text	13	the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock): +33.9 +28.1 +23.9 deg quarter points: [+27 +46] [+16 +39] [+17 +32]
@@ -7,3 +7,5 @@ number on the page	file	line	what the line says (the page may round it, or give 
 28.1	rerun.text	13	the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock): +33.9 +28.1 +23.9 deg quarter points: [+27 +46] [+16 +39] [+17 +32]
 23.9	rerun.text	13	the turn added by the FIRST / SECOND / THIRD 20 us of emitter-ON (middle clock): +33.9 +28.1 +23.9 deg quarter points: [+27 +46] [+16 +39] [+17 +32]
 12	rerun.text	27	witness clocks with no readable hand even with the emitter OFF: 12 of 86: [6, 31, 37, 48, 73, 81, 83, 90, 113, 121, 141, 151]
+10	5.34_witness.text	11	far clocks ON 20: 20.2 ON 40: 18.7 ON 60: 9.7 one clock's own shot width (middle): 15.7 / 16.6 / 16.5
+20	5.34_witness.text	11	far clocks ON 20: 20.2 ON 40: 18.7 ON 60: 9.7 one clock's own shot width (middle): 15.7 / 16.6 / 16.5

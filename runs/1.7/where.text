@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 23	three_held.text	8	ibm_kingston turn over 10 deg a pulse: all in 23 of 117 | held out 23 of 114 | largest it can read is 22.5, largest seen 21.2 | within 1 deg of the line, held out 6
 15	three_held.text	9	ibm_marrakesh turn over 10 deg a pulse: all in 15 of 117 | held out 14 of 110 | largest it can read is 22.5, largest seen 20.9 | within 1 deg of the line, held out 5
 117	three_held.text	8	ibm_kingston turn over 10 deg a pulse: all in 23 of 117 | held out 23 of 114 | largest it can read is 22.5, largest seen 21.2 | within 1 deg of the line, held out 6

@@ -20,6 +20,7 @@ What they printed
 - answer_out.text
 - flicker_after_out.text
 - plant3_both_out.text
+- tie_2010_out.text
 - gx_tie_out.text
 
 Data the reading uses
@@ -28,8 +29,7 @@ Data the reading uses
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
-
-Numbers on the page that these files do not print as such: 210, 360, 87. Some are sums, rounded sizes or settings.
+- where.text: each number on the page, the file it is in and the line
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

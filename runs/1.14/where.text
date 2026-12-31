@@ -1,5 +1,6 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 6.5	rerun.text	33	the rest steps 2 n 12 | middle size a pulse [2.25 2.17 6.5 ] | signed [1.23 1.02 5.56] | down [4 4 4] | grows every step 3
 3	rerun.text	3	steps 1 n 22 | middle size [ 2.1 3.4 17.9 37.6 38.6] | middle signed [ 0.6 -1.9 -15.4 -33.4 -38.6] | down [ 8 15 18 20 21] | error 2.9 | quiet at .03 and .06: 14, of those swing by .25: 14 | arrow kept [1. 0.98 0.99 1.12 1.23]
 18	rerun.text	3	steps 1 n 22 | middle size [ 2.1 3.4 17.9 37.6 38.6] | middle signed [ 0.6 -1.9 -15.4 -33.4 -38.6] | down [ 8 15 18 20 21] | error 2.9 | quiet at .03 and .06: 14, of those swing by .25: 14 | arrow kept [1. 0.98 0.99 1.12 1.23]
 38	rerun.text	3	steps 1 n 22 | middle size [ 2.1 3.4 17.9 37.6 38.6] | middle signed [ 0.6 -1.9 -15.4 -33.4 -38.6] | down [ 8 15 18 20 21] | error 2.9 | quiet at .03 and .06: 14, of those swing by .25: 14 | arrow kept [1. 0.98 0.99 1.12 1.23]
+13			all but q95 pass three errors at .12

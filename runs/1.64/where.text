@@ -1,0 +1,6 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
+78	mine_out.text	12	all 117 under 0.95: 14 of 117 | share of net loss 1.04, gross 0.78 | in signal net 0.85, gross 0.78 | the rest keep 0.9982
+99.6	mine_out.text	62	readable under 0.95: 11 of 115 | share of net loss 0.85, gross 0.82 | in signal net 0.85, gross 0.82 | the rest keep 0.9960
+62	mine_out.text	11	all 117 under 0.90: 8 of 117 | share of net loss 0.82, gross 0.62 | in signal net 0.66, gross 0.60 | the rest keep 0.9976
+74	mine_out.text	61	readable under 0.90: 6 of 115 | share of net loss 0.76, gross 0.74 | in signal net 0.77, gross 0.74 | the rest keep 0.9958
+90			a setting: the line we drew, 90% of the wait

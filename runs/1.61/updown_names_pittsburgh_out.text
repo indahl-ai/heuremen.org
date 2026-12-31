@@ -1,0 +1,12 @@
+two links, none wired: 48 names, b -0.345, 95% [[-0.79, 0.29], [-0.79, 0.26]]
+  share of the weight: q58 31% (own b -1.12, turn [13.6, 13.54, 13.72], up-less-down [-12.7, -10.2, -25.4]), q106 20% (own b -0.27, turn [13.14, 12.25, 8.42], up-less-down [-3.6, 1.7, -10.7]), q118 14% (own b +0.08, turn [8.07, 8.29, 8.24], up-less-down [-1.2, 6.5, -3.5]), q86 14% (own b -0.22, turn [11.58, 11.74, 13.39], up-less-down [-14.9, 7.6, -9.7]), q30 10% (own b +0.04, turn [2.78, 2.52, 3.12], up-less-down [1.8, -1.9, 0.0]), q130 7% (own b +0.67, turn [7.47, 7.3, 7.45], up-less-down [6.2, 4.1, 4.6]), q59 1% (own b +1.46, turn [3.97], up-less-down [5.8]), q38 1% (own b -1.78, turn [2.18, 3.35, 1.28], up-less-down [6.0, -15.2, -3.7])
+  without the 1 heaviest: b +0.007, width 0.18
+  without the 3 heaviest: b +0.131, width 0.26
+  without the 5 heaviest: b +0.667, width 0.46
+  without the 10 heaviest: b +0.443, width 1.21
+one link or two: 88 names, b +0.059, 95% [[-0.39, 0.43], [-0.36, 0.43]]
+  share of the weight: q35 23% (own b +0.30, turn [5.88, 6.53, 6.12], up-less-down [3.8, 4.6, -1.8]), q58 15% (own b -1.12, turn [13.6, 13.54, 13.72], up-less-down [-12.7, -10.2, -25.4]), q98 13% (own b +0.34, turn [17.16, 17.7, 16.9], up-less-down [-5.5, 10.9, 20.4]), q106 9% (own b -0.27, turn [13.14, 12.25, 8.42], up-less-down [-3.6, 1.7, -10.7]), q118 7% (own b +0.08, turn [8.07, 8.29, 8.24], up-less-down [-1.2, 6.5, -3.5]), q86 7% (own b -0.22, turn [11.58, 11.74, 13.39], up-less-down [-14.9, 7.6, -9.7]), q30 5% (own b +0.04, turn [2.78, 2.52, 3.12], up-less-down [1.8, -1.9, 0.0]), q103 5% (own b +0.97, turn [4.89, 3.98, 5.05], up-less-down [3.5, 2.1, 6.3])
+  without the 1 heaviest: b -0.013, width 0.12
+  without the 3 heaviest: b +0.225, width 0.15
+  without the 5 heaviest: b +0.393, width 0.18
+  without the 10 heaviest: b +0.479, width 0.31

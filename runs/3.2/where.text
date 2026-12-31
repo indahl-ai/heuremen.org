@@ -1,5 +1,6 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 311	r3_2_out.text	6	together 311 of 312
 312	r3_2_out.text	6	together 311 of 312
 24	r3_2_out.text	3	whole counts at 1,000 shots: True | their shots a state 4000 | ours less theirs -23.8 minutes
 16	8.1_e18.text	8	Chvala fez: in 16 of 16 our check 2026-11-19T23:41:07Z
+7			their job started at 23:34 universal time on 19 November (their job.json, Zenodo 24408969) and our check at 23:41

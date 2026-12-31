@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 1.001	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside
 0.984	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside
 1.017	2.8_kingston.text	2	call (all elapsed time counts) seen/predicted 1.001 [0.984, 1.017] seed2 [0.984, 1.017] inside

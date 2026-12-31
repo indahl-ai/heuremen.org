@@ -15,6 +15,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/disco_901/fall.py	a7489d47a09506ed21456b8bb188ef7aa6d0cc6513ed74092525da404d337a11	
 ~/repo/papers/findings/recount_1.59/recount.py	97c74df9100fc58e6259e90ad1dfa876009bb6366e2d642208adcb75878919bd	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	c8b859e6dedeb829bb0e8e8bb9f759d0f8626a84a3d7de1ea691ab7d13b1504b	
+~/repo/papers/findings/disco_901/updown_names_pittsburgh.py	41071ef91ae71ca1d7cd901c6ed77a1dcc803bd01aae44e4d39da771d0188001	
+~/repo/papers/findings/disco_901/updown_names_pittsburgh_out.txt	993119e60cd22a07a1cd686b5b8ba033c783bdd055733b17450f0954c15fe7ba	
 ~/repo/papers/findings/disco_901/updown_names_kingston.py	9885fc035e5c8806d28f4f6a198762d47d132094727f21c4267f1f52a2cb304a	
 ~/repo/papers/findings/disco_901/updown_names_marrakesh.py	200372cd633ddcb926fb7b2249fe2659d52536a89b50f326a1287ae79a1793a9	
 ~/repo/papers/findings/disco_901/fall_out.txt	13fd73cde0515d2a2129a51ff74536da4b0e7c1c363bdbfdce08db838f6304e8	

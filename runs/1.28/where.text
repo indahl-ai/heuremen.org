@@ -1,3 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.12	fresh_0.text	12	RF.2 size after 72 readouts minus after none (BELOW: fades) +0.01532 [-0.07602, +0.1185] deg n=117 -> CONSISTENT (copy gap -0.05064 [-0.137, +0.08834])
 2.57	fresh_0.text	36	RF.1 kick size per readout, fresh clock, no preload +2.569 [+2.078, +3.27] deg n=117 -> ABOVE (copy gap +0.06209 [-0.06725, +0.1921])
+5			0.13 of 2.57 degrees is 5%

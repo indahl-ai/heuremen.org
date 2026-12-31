@@ -14,8 +14,7 @@ What they printed
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
-
-Numbers on the page that these files do not print as such: 511. Some are sums, rounded sizes or settings.
+- where.text: each number on the page, the file it is in and the line
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

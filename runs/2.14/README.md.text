@@ -7,7 +7,6 @@ Scripts
 - no_stretch.py
 - by_name.py
 - by_name_long.py
-- k32.py
 
 What they printed
 - rerun.text
@@ -15,7 +14,6 @@ What they printed
 - by_name_out.text
 - no_stretch_out.text
 - stated_length_out.text
-- k32_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

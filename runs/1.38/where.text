@@ -1,0 +1,4 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
+1			the 12 runs in second_check.text lose 0.0096 to 0.0298 beyond the wait after 4 pulses, so 1% to 3%
+3			the 12 runs in second_check.text lose 0.0096 to 0.0298 beyond the wait after 4 pulses, so 1% to 3%
+12			the 12 pair runs: four copies on each of three processors

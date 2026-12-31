@@ -1,0 +1,10 @@
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
+61	energy_pool.text	3	POOLED n 39 average 0.68 (0.61 to 0.75) | middle 0.64 (0.49 to 0.79) | each run, average ['0.75 (0.65 to 0.88)', '0.62 (0.54 to 0.70)']
+75	energy_pool.text	3	POOLED n 39 average 0.68 (0.61 to 0.75) | middle 0.64 (0.49 to 0.79) | each run, average ['0.75 (0.65 to 0.88)', '0.62 (0.54 to 0.70)']
+56	energy_pool.text	7	POOLED n 39 average 0.56 (0.48 to 0.64) | middle 0.46 (0.37 to 0.76) | each run, average ['0.60 (0.52 to 0.70)', '0.54 (0.46 to 0.64)', '0.53 (0.42 to 0.66)']
+48	energy_pool.text	7	POOLED n 39 average 0.56 (0.48 to 0.64) | middle 0.46 (0.37 to 0.76) | each run, average ['0.60 (0.52 to 0.70)', '0.54 (0.46 to 0.64)', '0.53 (0.42 to 0.66)']
+64	energy_pool.text	7	POOLED n 39 average 0.56 (0.48 to 0.64) | middle 0.46 (0.37 to 0.76) | each run, average ['0.60 (0.52 to 0.70)', '0.54 (0.46 to 0.64)', '0.53 (0.42 to 0.66)']
+62	tshare_pool_everyone.text	19	marrakesh both, 1 runs, 39 qubits, middle: 0.62 [0.49, 0.77], over half in 0.963
+49	tshare_pool_everyone.text	19	marrakesh both, 1 runs, 39 qubits, middle: 0.62 [0.49, 0.77], over half in 0.963
+77	tshare_pool_everyone.text	19	marrakesh both, 1 runs, 39 qubits, middle: 0.62 [0.49, 0.77], over half in 0.963
+4			a setting: the readings after 4 and after 8 pulses

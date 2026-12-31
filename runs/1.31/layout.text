@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/yo_school/research/kick_today/code/analyze_keystone.py	analyze_keystone.py
+~/repo/papers/findings/section1_second_read/give_back.py	give_back.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/yo_school/research/kick_today/source_20261031_keystone/control_run_20261021/analyze.py	analyze.py
 ~/repo/yo_school/research/kick_today/code/keystone.py	keystone.py
 ~/repo/yo_school/research/kick_today/code/pooters.py	pooters.py
@@ -7,3 +9,4 @@ where the scripts look for it	where it is
 ~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_A.npz	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_A.npz
 ~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_B.npz	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_B.npz
 ~/repo/yo_school/research/kick_today/table_a/committed_kicks_ibm_fez.json	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/table_a/committed_kicks_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json

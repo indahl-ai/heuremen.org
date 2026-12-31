@@ -1,4 +1,4 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 0.44	len_0.text	33	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732] (per readout 1, proportional 0.702) -> PROPORTIONAL-TO-LENGTH
 0.73	len_0.text	33	R2 ratio k(L2)/k(L1) N=4: 0.576 [0.435, 0.732] (per readout 1, proportional 0.702) -> PROPORTIONAL-TO-LENGTH
 0.51	len_0.text	37	R2 ratio k(L2)/k(L1) N=8: 0.508 [0.364, 0.650] (per readout 1, proportional 0.702) -> NEITHER: outside both

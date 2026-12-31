@@ -1,4 +1,5 @@
-number on the page	file	line	what the line says (the page may round it, or give a share as a percent)
+number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 1.07	rowend_0.text	2	ibm_pittsburgh CLAIM records 538 unread 0 qubits end 16 interior 112 dropped 0 | R 1.316 | seed 20261212 [1.074,1.525] ABOVE | seed 7 [1.078,1.515] ABOVE
 1.53	rowend_0.text	2	ibm_pittsburgh CLAIM records 538 unread 0 qubits end 16 interior 112 dropped 0 | R 1.316 | seed 20261212 [1.074,1.525] ABOVE | seed 7 [1.078,1.515] ABOVE
 1.30	rowend_0.text	3	ibm_boston CLAIM records 555 unread 0 qubits end 16 interior 112 dropped 0 | R 1.303 | seed 20261212 [1.128,1.508] ABOVE | seed 7 [1.128,1.501] ABOVE
+30			the two ratios, 1.32 and 1.30, in percent
