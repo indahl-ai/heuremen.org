@@ -7,6 +7,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/repo/papers/findings/recount_1.40/two_labs.py	ef5642a3618469fc1f81edafc80f9bcc6ec772d8715c42fa8e06a8a0e9a81323	
 ~/repo/papers/findings/recount_1.40/two_labs_out.txt	3608624fb7ba0f3679594d83c3949cfddab3fe1c4f79f33a02644a2576ea910a	
+~/repo/papers/findings/recount_1.50/light_costs.py	d0f4ec978f9b450c069324e31fd96ca051bdb631000f28e0c3e4fb2a81716581	
+~/repo/papers/findings/recount_1.50/light_costs_out.txt	30262211799cad58bba9de5624c34bc45459f731f1b586cba0e1a2f21736afb4	
 ~/work/check_c/last_ride/r/held_out.txt	c17d200cedf4b34f20b80e64e309dd6100168cbfd9f18f2ef54953f812527441	
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
 ~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	

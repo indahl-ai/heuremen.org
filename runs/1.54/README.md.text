@@ -1,15 +1,17 @@
 Run files for finding 1.54: A qubit held above its normal two states turns its neighbors with no readout pulse.
 
-Source: Our data, Rigetti Cepheus. Run files.
+Source: Our data, Rigetti Cepheus. Berkeley, arXiv:2003.03307, pages 5 and 12. Run files.
 
 Scripts
 - trif_length.py
 - held_turns.py
+- light_costs.py
 
 What they printed
 - rerun2.text
 - second_check.text
 - held_turns_out.text
+- light_costs_out.text
 - trif_out.text
 - trif_length_out.text
 

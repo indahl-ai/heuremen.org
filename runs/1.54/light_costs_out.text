@@ -1,0 +1,21 @@
+Sydney and IBM 2026, arXiv:2607.12118, page 11:
+   "every four gate timesteps, it is returned to the computational basis and measured"
+   "XY4 dynamic decoupling [51, 52] is performed on the other qubits"
+   "the quality of mid-circuit measurements is limited"
+   figure 6, page 14: average fidelity of all the other qubits when this one is read over and over
+   digits add to an even number, 12 qubits, 0.971 to 0.973: q13 0.972, q15 0.972, q22 0.971, q24 0.973, q26 0.972, q33 0.972, q35 0.972, q42 0.972, q44 0.971, q46 0.971, q53 0.972, q55 0.972
+   digits add to an odd number, 13 qubits, 0.833 to 0.970: q12 0.860, q14 0.936, q16 0.907, q23 0.954, q25 0.961, q32 0.833, q34 0.963, q36 0.848, q43 0.951, q45 0.970, q52 0.841, q54 0.953, q56 0.927
+   qubits in the block: 25; below 0.965: 12
+IBM 2023, arXiv:2305.10508, page 3:
+   "increasing with readout power: the antiZeno regime"
+   "the decay rate decreasing with increasing readout strength"
+   figure 2, averages of the points drawn in the file, losses a millisecond: panel d 25.6 under 0.1 photon (9 points) to 39.5 above 3 photons (6 points); panel f, qubit tuned to another pitch, 40.6 to 29.2
+Amazon 2026, arXiv:2603.13857, page 6:
+   "we apply a continuous-wave readout drive"
+   figure 3c, read by eye by two readers: at the pitch for state 1, lifetime about 21 microseconds at the weakest tone and about 12 at the strongest; at the pitch for state 0, about 20 to 22 throughout
+Berkeley 2021, arXiv:2003.03307, page 12:
+   "performing a Ramsey measurement with neighboring qutrits in the |1⟩or |2⟩states"
+   table I, page 5, kHz, and degrees a microsecond (times 0.36):
+   α12 [160, 158, -631, -495] [58, 57, -227, -178]
+   α21 [-528, -335, 243, -528] [-190, -121, 87, -190]
+   smallest and largest size: 57 and 227 degrees a microsecond

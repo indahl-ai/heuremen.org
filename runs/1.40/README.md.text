@@ -1,23 +1,27 @@
 Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing one does not.
 
-Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Run files.
 
 Scripts
 - check_f_dose_coherence.py
 - by_name_loss.py
 - second_reader.py
 - two_labs.py
+- light_costs.py
 
 What they printed
 - rerun.text
 - by_name_loss_out.text
 - dose140.text
 - two_labs_out.text
+- light_costs_out.text
 - held_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 120. Some are sums, rounded sizes or settings.
 
 Counts with qubits left out
 - held_out.text
