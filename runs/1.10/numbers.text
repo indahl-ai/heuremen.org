@@ -5,3 +5,6 @@ on kingston, 63 of 117 on	c110_out.txt	1.10 fez everyone 63 of 117 | left out 62
 fez and 72 of 117 on	c110_out.txt	1.10 marrakesh everyone 72 of 117 | left out 67 of 110 | limit 2.0 | q1
 89 of 116		sum: 90-1==89
 89 of 116		sum: 117-1==116
+on 0.23 pulses in 100	energy_limit_out.txt	which changes on 0.14 pulses in 100 and is off its lowest state on 0.23. That allows 0.13 degrees
+allows it 3.53°	energy_limit_out.txt	is off its lowest state on 5.80. That allows 3.53 degrees
+27 of 117 neighbors on kingston	energy_limit_out.txt	32 of 117 turn past it, 27 of them by more than three errors

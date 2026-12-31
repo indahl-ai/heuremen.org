@@ -1,9 +1,11 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/checks/reads_seat/rigetti_energy_currency.py	74a016babb760edf8be36f3c83d60f486dbb1c05e3886d915cce0a504222a984	
 ~/repo/papers/findings/reruns/1.16.txt	37b92f0a7bcb397e6a25d5f4b609afd082a24678ae10128d367594dd2dfbf889	
-~/repo/arxiv_one_readout/deciding_runs/results_excitation.txt	3e1083a1864e4e633222db4fa280176e096ea300492cc1eb3a1c71ce3f74b4a1	
+~/repo/papers/findings/section1_second_read/start_low_out.txt	7c9117e6d4c5ded5a35cd0e8e02d541b5c15d2aadbf0a05b356ac1de3a18f654	
 ~/work/second check/butwhat_second/a_more_out.txt	bc13b775504195c610433d47946019735a3633af05171bea3707d487240edfe1	
 ~/work/check_m/last_ride/run3/rig2_out.txt	7e04a39ff8b6eeddec3e14fe47990bb4198fd6c409a0cb30951bcd93b3ed6f05	
+~/repo/papers/findings/section1_second_read/start_low.py	2ece57f64753ef085dd50941f54449f3cb663bed7e9403781224191ff2131ece	
+~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/work/check_f/last_ride/receipts/07e2cbef.txt	aae26e7b89949495ffbc417f375555a1f808f528e475ca8fe5ae3106a3d6b496	
 ~/repo/checks/reads_seat/rigetti_energy_currency_out.txt	37b92f0a7bcb397e6a25d5f4b609afd082a24678ae10128d367594dd2dfbf889	
 ~/work/check_m/last_ride/run3/rig2.py	c2684c353870214185e6f695a017fe1aa234f0c64147d62ccd47bcb036f9aea4	
@@ -16,3 +18,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/cepheus_edges.json	01a60d95d2c2f592457c3eb8aa1544892a48a780e9296359346c582a8ffe14d2	
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/tune_fit.json	b1f50554ec97739197202355123330925e1baba92d10f6ea71d3b2c013ed05a0	
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/wit_roles.json	23fa28017f6f281a99816da07ccbab7bc4be158cb3777078491467448510654f	
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_fez.json	89c3a3fa1ef69c1badfce437bd1d0225f26a4abf3e330030eca54f583fa5f124	
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_kingston.json	b71e1a001b57b94d030929b6a164c066793b045a1dfff5d01d22aea3a422f527	
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_marrakesh.json	2498cafe7679db4f4415cafe55ea889455c87205c8ea701694f04b26510d9c23	
+~/repo/arxiv_one_readout/excitation_kingston/job_excitation_ibm_kingston.json	8d4f6ab12a20130a5a429799d514b677676fa3ceb6b05365064d11a4e6ae5389	

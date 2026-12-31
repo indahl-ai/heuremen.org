@@ -5,4 +5,7 @@ where the scripts look for it	where it is
 ~/work/second check/j1820_2019/scripts/step2.py	step2.py
 ~/work/second check/j1820_2019/scripts/step3.py	step3.py
 ~/work/second check/j1820_2019/scripts/after.py	after.py
+~/repo/papers/findings/disco_holes/j1820/second/compare.py	compare.py
+~/repo/papers/findings/disco_holes/j1820/second/j_beat.py	j_beat.py
+~/repo/papers/findings/disco_holes/j1820/second/j_foretell.py	j_foretell.py
 ~/repo/papers/findings/disco_holes/j1820/particles.py	particles.py

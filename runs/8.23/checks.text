@@ -12,4 +12,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/second check/j1820_2019/scripts/after.py	0dac32a03aa22e0ba4cc24791ebd1126e64f1aa4a76c1c979b6107e37bbf7d6a	
 ~/work/second check/j1820_2019/run/step4_out.txt	c5cc3ddebda6303d652c34d75181962464b5ab567315eafbb4c75bd722aeda94	
 ~/work/second check/j1820_2019/run/step5_out.txt	054e463d9e23d5c739f7e6fc2ea8cfa198f6635668fcdac9b1575a9a01e64c7e	
+~/repo/papers/findings/disco_holes/j1820/second/compare.py	b5b5495a3c0a33b4bc09c997c4c4113ecd2ad98cb7ecc5bc79b5c6aac1945a6a	
+~/repo/papers/findings/disco_holes/j1820/second/compare_out.txt	3d30e5ef38e2bec115fc1476298c8ca172be22f137b3647daaedaa1a717e7c28	
+~/repo/papers/findings/disco_holes/j1820/second/j_beat.py	c4de5dbbe3df91b14104d423b3a495f286e44116f70c671e07d9abf53d18cbeb	
+~/repo/papers/findings/disco_holes/j1820/second/j_beat_128_out.txt	26e7e6521efb521a7e260c5eb262769b28141744f0d1ccaece1302439b4a9889	
+~/repo/papers/findings/disco_holes/j1820/second/j_foretell.py	e5b65ed91db39661d9ee79c6e301ab2ad20fc254744cc4716b624b167e3e1ee3	
+~/repo/papers/findings/disco_holes/j1820/second/j_foretell_out.txt	ef8f16f18d0ac30222d7a8ac1d75358d0618414725396b098645b27d81769df1	
 ~/repo/papers/findings/disco_holes/j1820/particles.py	31d6d44e7a3d5023c7eb1bbcbeb71fec609074c08cf61c49a42209714bc2fe08	

@@ -1,2 +1,15 @@
 words on the page	where they come from	words in the printout, or the sum
-0.94 (0.90 to 0.97)	91214f7a.txt	32 pulses 0.941 [0.901, 0.965]
+0.985 of the wait (0.982 to 0.989), below it in 70 of 77 runs	stated_length_out.txt	NO FILL: nine pulses, 19.62 microseconds, over the longer 20 microsecond wait: 0.985 (0.982 to 0.989) seed 2 (0.982 to 0.989), below in 70 of 77 runs
+below it in 111 of 115 runs	stated_length_out.txt	9 pulses. Runs below the wait on six processors: straight in the log 111 of 115, curve 111 of 115, stretched 103 of 115, straight 111 of 115
+106 of 115	no_stretch_out.txt	all six: 106 of 115 runs below the wait on the curve
+40 of 52 lost again	by_name_out.txt	52 named, 40 of them kept less again in the other half
+47 of 87 readings	by_name_out.txt	87 readings, 47 over 1 again
+q114 kept 0.54	by_name_out.txt	q114 0.54 (6 of 6 runs)
+q110 0.67	by_name_out.txt	q110 0.67 (15 of 16 runs)
+q34 0.80	by_name_out.txt	q34 0.80 (26 of 31 runs)
+a different q122 kept 0.74	by_name_out.txt	q122 0.74 (9 of 9 runs)
+q86 kept 0.76	by_name_out.txt	q86 0.76 (17 of 19 runs)
+0.963 of the wait after 24 pulses (0.943 to 0.985)	by_name_long_out.txt	middle neighbor 0.963 (0.943 to 0.985)
+0.936 after 32 (0.885 to 0.985)	by_name_long_out.txt	middle neighbor 0.936 (0.885 to 0.985)
+q122 0.62	by_name_out.txt	q122 0.62 (22 of 25 runs)
+the middle neighbor still read 1.01 after 32	by_name_long_out.txt	boston       3 runs | middle neighbor 1.006

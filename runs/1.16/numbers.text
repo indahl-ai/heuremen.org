@@ -4,5 +4,5 @@ neighbors kept 0.997 to 1.013 of	1.16.txt	0.50    | 0.997 [0.992,1.004] / 0.999 
 (0.978 to 0.990) and 0.981	a_more_out.txt	fez all steps 8 wired n 81 0.985 (0.978 to 0.990)
 neighbors kept 0.88 at 4 microseconds	rig2_out.txt	two 4 one link away: n 21 middle 0.880 [0.813, 0.928] down on 19
 (0.81 to 0.93), and 19 of 21	rig2_out.txt	two 4 one link away: n 21 middle 0.880 [0.813, 0.928] down on 19
-2.5° to 3.4° a step	results_excitation.txt	fez -2.531 [-3.228, -2.12]
-2.5° to 3.4° a step	results_excitation.txt	marrakesh -3.362 [-3.552, -3.036]
+3.5° to 3.8° a step	start_low_out.txt	wired to one, middle turn to one decimal: 3.7 after 4 steps, 3.5 after 8
+3.5° to 3.8° a step	start_low_out.txt	wired to one, middle turn to one decimal: 3.8 after 4 steps, 3.6 after 8

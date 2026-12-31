@@ -1,0 +1,32 @@
+by_name_long.py: finding 2.14, the middle neighbor after 9, 24 and 32 pulses over the same wait, at IBM's stated pulse length, on six processors.
+The group number weighs strong signals and moves with a few neighbors. The middle neighbor does not. Both are printed. The matching wait is filled with a curve through three measured waits; clear neighbors as in by_name.py.
+Time alone: what the 0.38 microsecond gap between nine pulses and the 20 microsecond wait is worth, from the same neighbors' measured waits at 10, 20 and 30. Range = middle run, 4,000 redraws of whole runs, 95 in 100, seeds 1 and 2.
+
+Time alone over 0.38 microseconds: the middle neighbor would read 1.0041 beside the 20 microsecond wait (134 runs)
+
+9 pulses
+  fez         13 runs | middle neighbor 1.000 (0.994 to 1.010) seed 2 (0.994 to 1.010), below 1 in 7 | whole group 0.986, below 1 in 10
+  kingston    19 runs | middle neighbor 0.987 (0.981 to 0.997) seed 2 (0.981 to 0.997), below 1 in 17 | whole group 0.984, below 1 in 18
+  pittsburgh  40 runs | middle neighbor 0.995 (0.991 to 0.999) seed 2 (0.991 to 0.999), below 1 in 28 | whole group 0.981, below 1 in 34
+  boston       6 runs | middle neighbor 0.998 (0.990 to 1.002) seed 2 (0.990 to 1.002), below 1 in 4 | whole group 0.997, below 1 in 6
+  marrakesh   22 runs | middle neighbor 0.985 (0.975 to 1.006) seed 2 (0.975 to 1.006), below 1 in 14 | whole group 0.963, below 1 in 19
+  aachen      15 runs | middle neighbor 0.999 (0.990 to 1.031) seed 2 (0.992 to 1.031), below 1 in 8 | whole group 0.990, below 1 in 10
+  all six: middle neighbor 0.995 (0.992 to 0.998) seed 2 (0.992 to 0.998), below 1 in 78 of 115 runs
+
+24 pulses
+  fez          3 runs | middle neighbor 0.913 (0.830 to 0.914) seed 2 (0.830 to 0.914), below 1 in 3 | whole group 0.983, below 1 in 3
+  kingston    15 runs | middle neighbor 0.964 (0.944 to 1.017) seed 2 (0.944 to 1.017), below 1 in 11 | whole group 0.971, below 1 in 13
+  pittsburgh   6 runs | middle neighbor 0.988 (0.938 to 1.001) seed 2 (0.938 to 1.001), below 1 in 5 | whole group 0.985, below 1 in 5
+  boston       3 runs | middle neighbor 0.989 (0.985 to 0.990) seed 2 (0.985 to 0.990), below 1 in 3 | whole group 0.987, below 1 in 2
+  marrakesh    4 runs | middle neighbor 0.824 (0.804 to 0.931) seed 2 (0.804 to 0.931), below 1 in 4 | whole group 0.907, below 1 in 4
+  aachen       3 runs | middle neighbor 0.982 (0.951 to 1.022) seed 2 (0.951 to 1.022), below 1 in 2 | whole group 0.970, below 1 in 3
+  all six: middle neighbor 0.963 (0.943 to 0.985) seed 2 (0.944 to 0.984), below 1 in 28 of 34 runs
+
+32 pulses
+  fez          3 runs | middle neighbor 0.834 (0.826 to 0.877) seed 2 (0.826 to 0.877), below 1 in 3 | whole group 0.906, below 1 in 3
+  kingston    15 runs | middle neighbor 0.927 (0.882 to 1.000) seed 2 (0.887 to 1.000), below 1 in 10 | whole group 0.919, below 1 in 15
+  pittsburgh   6 runs | middle neighbor 0.986 (0.919 to 0.999) seed 2 (0.919 to 0.999), below 1 in 5 | whole group 0.950, below 1 in 5
+  boston       3 runs | middle neighbor 1.006 (1.005 to 1.123) seed 2 (1.005 to 1.123), below 1 in 0 | whole group 0.962, below 1 in 2
+  marrakesh    4 runs | middle neighbor 0.764 (0.629 to 0.766) seed 2 (0.629 to 0.766), below 1 in 4 | whole group 0.879, below 1 in 4
+  aachen       3 runs | middle neighbor 0.971 (0.965 to 0.980) seed 2 (0.965 to 0.980), below 1 in 3 | whole group 0.914, below 1 in 3
+  all six: middle neighbor 0.936 (0.885 to 0.985) seed 2 (0.882 to 0.985), below 1 in 25 of 34 runs

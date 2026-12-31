@@ -1,0 +1,107 @@
+
+fez, 21 October
+  none within 4 sites: share of the turn left 0.11 on 10, every qubit in | -0.02 on 9 without the faint ones | typical qubit -0.01
+      q5     40.7 with 39 pulsed,   -3.0 with ten, error 3.2
+      q10     8.5 with 39 pulsed,    5.5 with ten, error 6.1
+      q12    30.3 with 39 pulsed,   -0.2 with ten, error 3.5
+      q15    17.5 with 39 pulsed,   -1.5 with ten, error 5.5
+      q27    31.7 with 39 pulsed,   -3.5 with ten, error 6.9
+      q28    19.5 with 39 pulsed,   -6.0 with ten, error 3.7
+      q94    37.6 with 39 pulsed,   -0.3 with ten, error 4.0
+      q114   38.2 with 39 pulsed,    2.9 with ten, error 3.3
+      q115   20.8 with 39 pulsed,    0.0 with ten, error 2.9
+      q155   13.3 with 39 pulsed,   33.8 with ten, error 21.5
+  more than two thirds within 2 sites: share of the turn left 0.84 on 4, every qubit in | 0.98 on 3 without the faint ones | typical qubit 0.94
+      q101   31.4 with 39 pulsed,   28.9 with ten, error 7.8
+      q130   25.6 with 39 pulsed,   24.5 with ten, error 3.0
+      q150   14.0 with 39 pulsed,   -0.5 with ten, error 28.9
+      q151   32.1 with 39 pulsed,   34.2 with ten, error 4.0
+  exactly two thirds within 2 sites: share of the turn left 0.60 on 3, every qubit in | 0.60 on 3 without the faint ones | typical qubit 0.47
+      q102   17.0 with 39 pulsed,    7.9 with ten, error 5.1
+      q109   41.9 with 39 pulsed,   18.2 with ten, error 3.5
+      q131   34.4 with 39 pulsed,   30.0 with ten, error 3.7
+
+kingston, 21 October
+  none within 4 sites: share of the turn left -0.04 on 16, every qubit in | -0.02 on 15 without the faint ones | typical qubit -0.02
+      q5    115.1 with 39 pulsed,    1.1 with ten, error 3.3
+      q9    114.4 with 39 pulsed,   -5.0 with ten, error 5.4
+      q12   162.4 with 39 pulsed,   -0.2 with ten, error 3.1
+      q15    41.1 with 39 pulsed,    4.6 with ten, error 2.9
+      q17     7.6 with 39 pulsed,    0.0 with ten, error 4.8
+      q24    21.4 with 39 pulsed,   -1.8 with ten, error 3.4
+      q26     6.6 with 39 pulsed,   -0.4 with ten, error 3.2
+      q27   108.2 with 39 pulsed,   -3.3 with ten, error 3.8
+      q28    34.7 with 39 pulsed,   -9.8 with ten, error 8.9
+      q29    13.6 with 39 pulsed,    4.7 with ten, error 5.8
+      q48     9.4 with 39 pulsed,    1.9 with ten, error 9.2
+      q94    21.4 with 39 pulsed,    0.5 with ten, error 3.0
+      q95    17.2 with 39 pulsed,   -3.2 with ten, error 3.5
+      q114   47.3 with 39 pulsed,    1.1 with ten, error 4.2
+      q115  113.4 with 39 pulsed,  -19.1 with ten, error 37.9
+      q155   11.8 with 39 pulsed,   -1.4 with ten, error 3.5
+  more than two thirds within 2 sites: share of the turn left 0.89 on 4, every qubit in | 0.89 on 4 without the faint ones | typical qubit 0.99
+      q1     31.9 with 39 pulsed,   29.9 with ten, error 3.0
+      q101   71.6 with 39 pulsed,   78.1 with ten, error 3.7
+      q150   43.6 with 39 pulsed,   14.9 with ten, error 4.1
+      q151   55.2 with 39 pulsed,   58.1 with ten, error 3.0
+  exactly two thirds within 2 sites: share of the turn left 0.87 on 3, every qubit in | 0.51 on 2 without the faint ones | typical qubit 0.80
+      q102   22.9 with 39 pulsed,   18.4 with ten, error 3.1
+      q109   95.2 with 39 pulsed,   41.7 with ten, error 3.4
+      q131  166.3 with 39 pulsed,  186.4 with ten, error 19.6  past half a circle, read on the nearest side
+
+marrakesh, 21 October
+  none within 4 sites: share of the turn left 0.06 on 17, every qubit in | -0.02 on 14 without the faint ones | typical qubit -0.03
+      q5    175.8 with 39 pulsed,   -1.6 with ten, error 3.3
+      q8     18.8 with 39 pulsed,   -8.4 with ten, error 8.9
+      q9    150.9 with 39 pulsed,   -4.5 with ten, error 9.8
+      q10    19.3 with 39 pulsed,   -1.7 with ten, error 3.5
+      q12   100.6 with 39 pulsed,   -2.6 with ten, error 3.6
+      q15    42.1 with 39 pulsed,    1.4 with ten, error 7.4
+      q17    29.0 with 39 pulsed,  100.9 with ten, error 106.5
+      q24     8.8 with 39 pulsed,  -12.9 with ten, error 11.2
+      q26    20.2 with 39 pulsed,  -17.7 with ten, error 35.3
+      q27   171.1 with 39 pulsed,    0.3 with ten, error 3.6
+      q28    33.6 with 39 pulsed,    5.6 with ten, error 7.0
+      q29    24.0 with 39 pulsed,    2.0 with ten, error 5.0
+      q48    12.9 with 39 pulsed,   -4.1 with ten, error 39.1
+      q95    13.7 with 39 pulsed,    0.6 with ten, error 3.1
+      q114   60.8 with 39 pulsed,   -1.8 with ten, error 4.4
+      q115   94.1 with 39 pulsed,    1.5 with ten, error 4.2
+      q155   19.1 with 39 pulsed,   -1.1 with ten, error 3.3
+  more than two thirds within 2 sites: share of the turn left 0.87 on 5, every qubit in | 0.87 on 5 without the faint ones | typical qubit 0.87
+      q1     29.2 with 39 pulsed,   25.4 with ten, error 3.4
+      q101   52.5 with 39 pulsed,   45.5 with ten, error 6.8
+      q118   19.3 with 39 pulsed,    2.6 with ten, error 4.5
+      q150   14.7 with 39 pulsed,   12.5 with ten, error 6.3
+      q151  123.8 with 39 pulsed,  122.2 with ten, error 4.3
+  exactly two thirds within 2 sites: share of the turn left 0.47 on 2, every qubit in | 0.47 on 2 without the faint ones | typical qubit 0.48
+      q109   69.3 with 39 pulsed,   20.9 with ten, error 3.9
+      q131   62.0 with 39 pulsed,   41.3 with ten, error 4.1
+
+fez, 22 October
+  none within 4 sites: share of the turn left -0.01 on 11, every qubit in | -0.01 on 11 without the faint ones | typical qubit -0.02
+      q5     39.2 with 39 pulsed,    3.4 with ten, error 3.4
+      q10     7.8 with 39 pulsed,   -2.1 with ten, error 6.5
+      q12    32.3 with 39 pulsed,    3.8 with ten, error 5.1
+      q15    17.4 with 39 pulsed,   -1.8 with ten, error 5.4
+      q24     6.4 with 39 pulsed,    2.6 with ten, error 2.9
+      q27    40.2 with 39 pulsed,   -0.9 with ten, error 8.2
+      q28    19.2 with 39 pulsed,   -2.9 with ten, error 4.2
+      q29     6.4 with 39 pulsed,   -1.5 with ten, error 4.4
+      q94    34.4 with 39 pulsed,   -2.0 with ten, error 4.1
+      q114   39.6 with 39 pulsed,   -0.4 with ten, error 3.4
+      q115   26.1 with 39 pulsed,    0.2 with ten, error 2.9
+  more than two thirds within 2 sites: share of the turn left 0.80 on 4, every qubit in | 0.99 on 3 without the faint ones | typical qubit 0.93
+      q101   36.3 with 39 pulsed,   38.4 with ten, error 5.5
+      q130   26.4 with 39 pulsed,   21.7 with ten, error 3.0
+      q150   66.5 with 39 pulsed,   35.2 with ten, error 21.2
+      q151   31.2 with 39 pulsed,   32.4 with ten, error 3.8
+  exactly two thirds within 2 sites: share of the turn left 0.66 on 3, every qubit in | 0.66 on 3 without the faint ones | typical qubit 0.48
+      q102   18.6 with 39 pulsed,    8.6 with ten, error 5.3
+      q109   39.4 with 39 pulsed,   18.9 with ten, error 3.6
+      q131   35.1 with 39 pulsed,   34.0 with ten, error 3.9
+
+Over the four runs
+  none within 4 sites: -0.04 to 0.11 on 10 to 17 qubits, every qubit in | -0.02 to -0.01 on 9 to 15 without the faint ones | typical qubit -0.03 to -0.01
+  more than two thirds within 2 sites: 0.80 to 0.89 on 4 to 5 qubits, every qubit in | 0.87 to 0.99 on 3 to 5 without the faint ones | typical qubit 0.87 to 0.99
+  exactly two thirds within 2 sites: 0.47 to 0.87 on 2 to 3 qubits, every qubit in | 0.47 to 0.66 on 2 to 3 without the faint ones | typical qubit 0.47 to 0.80

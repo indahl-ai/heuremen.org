@@ -1,0 +1,32 @@
+A0 every 1.444 microseconds: 438 settings x 400 shots x 6 qubits x 64 readouts
+A1 every 5.444 microseconds: 251 settings x 400 shots x 6 qubits x 64 readouts
+
+ALL SIX QUBITS TOGETHER
+  link near readout 50, fast run                     0.00609 (0.00551 to 0.00668)  second seed (0.00554 to 0.00668)
+  link near readout 50, slow run                     0.00564 (0.00492 to 0.00636)  second seed (0.00490 to 0.00639)
+  link near 65 microseconds, fast run (readout 45)   0.00556 (0.00499 to 0.00613)  second seed (0.00503 to 0.00611)
+  link near 65 microseconds, slow run (readout 12)   0.00337 (0.00254 to 0.00415)  second seed (0.00254 to 0.00420)
+  growth per readout, fast                           0.00009 (0.00008 to 0.00010)  second seed (0.00008 to 0.00010)
+  growth per readout, slow                           0.00006 (0.00004 to 0.00008)  second seed (0.00004 to 0.00008)
+  growth per readout, slow over fast                 0.63885 (0.41630 to 0.89447)  second seed (0.41660 to 0.88421)
+  growth per readout, slow less fast                 -0.00003 (-0.00006 to -0.00001)  second seed (-0.00006 to -0.00001)
+  if only the count of readouts mattered, slow over fast would be 1. If only the clock mattered, 3.77
+
+BY NAME, growth per readout x 10,000
+  q21   fast 0.07 (-0.24 to 0.39)     slow -0.22 (-0.65 to 0.21)    | near readout 50: fast 0.0032 slow 0.0033 | near 65 microseconds: fast 0.0030 slow 0.0048
+  q154  fast 1.29 (0.97 to 1.60)      slow 0.80 (0.36 to 1.22)      | near readout 50: fast 0.0062 slow 0.0054 | near 65 microseconds: fast 0.0062 slow 0.0028
+  q11   fast 0.52 (0.18 to 0.87)      slow 0.60 (0.15 to 1.06)      | near readout 50: fast -0.0040 slow -0.0006 | near 65 microseconds: fast -0.0044 slow -0.0046
+  q149  fast 1.86 (1.52 to 2.18)      slow 0.71 (0.28 to 1.17)      | near readout 50: fast 0.0110 slow 0.0080 | near 65 microseconds: fast 0.0104 slow 0.0058
+  q109  fast 0.45 (0.11 to 0.79)      slow 0.77 (0.34 to 1.19)      | near readout 50: fast 0.0105 slow 0.0115 | near 65 microseconds: fast 0.0097 slow 0.0089
+  q89   fast 1.22 (0.87 to 1.56)      slow 0.80 (0.39 to 1.22)      | near readout 50: fast 0.0096 slow 0.0062 | near 65 microseconds: fast 0.0084 slow 0.0024
+
+THE LINK BY PLACE IN THE RUN, all six together, x 10,000
+  readouts  1 to  9: fast  18.6  slow  25.7
+  readouts 10 to 18: fast  28.4  slow  32.4
+  readouts 19 to 27: fast  36.0  slow  37.9
+  readouts 28 to 36: fast  49.6  slow  44.6
+  readouts 37 to 45: fast  51.9  slow  39.5
+  readouts 46 to 54: fast  59.9  slow  61.6
+  readouts 55 to 63: fast  67.5  slow  53.2
+
+the range for slow over fast held the planted value in 283 of 300 redrawn runs

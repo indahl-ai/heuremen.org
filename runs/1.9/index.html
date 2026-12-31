@@ -7,9 +7,12 @@ Source: Our data, IBM fez, kingston and marrakesh, 21 to 23 October 2026. Run fi
 
 Scripts
 - add.py
+- late.py
+- second_reader.py
 
 What they printed
 - rerun.text
+- late_out.text
 
 Helper scripts these call
 - qubit_columns.py
@@ -21,7 +24,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.9 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran add.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran add.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran late.py from the posted files alone on 30 December 2026. Without the archive file it prints 13 of the 15 readings, and those are the same as in our own run. The other two, on marrakesh, need that file.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -33,6 +36,9 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+Added 30 December 2026: all 15 readings from one script
+add.py prints 12 of the 15 readings. late.py works out all 15 from the raw files, first with the qubits we can read and then with every qubit in, and late_out.text is what it printed. None is late either way. Four come in slightly the other way both times, one of them only just. Half a microsecond would show in 14 of the 15 and a tenth in 2, both ways.
+
 The finding: https://heuremen.org/findings.html#f-97df8ae8
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="add.py">add.py</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="four.py">four.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="map.py">map.py</a></li><li><a href="qubit_columns.py">qubit_columns.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="shut_runs.py">shut_runs.py</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="add.py">add.py</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="four.py">four.py</a></li><li><a href="late.py">late.py</a></li><li><a href="late_out.text">late_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="map.py">map.py</a></li><li><a href="qubit_columns.py">qubit_columns.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="shut_runs.py">shut_runs.py</a></li></ul></body></html>

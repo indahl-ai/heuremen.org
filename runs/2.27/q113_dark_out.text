@@ -1,0 +1,17 @@
+q113, 8 pulses' worth of wait, by setting and by what the 39 pulsed qubits were set to
+ N 4 XX D0 -0.377 (0.015) from 4000 shots, by circuit -0.400 -0.353
+ N 4 XX D1 +0.504 (0.014) from 4000 shots, by circuit +0.487 +0.521
+ N 4 XX M0 -0.130 (0.016) from 4000 shots, by circuit -0.118 -0.141
+ N 4 XX M1 +0.203 (0.015) from 4000 shots, by circuit +0.193 +0.213
+ N 4 YY D0 -0.515 (0.014) from 4000 shots, by circuit -0.532 -0.499
+ N 4 YY D1 +0.480 (0.014) from 4000 shots, by circuit +0.473 +0.488
+ N 4 YY M0 -0.113 (0.016) from 4000 shots, by circuit -0.084 -0.141
+ N 4 YY M1 +0.231 (0.015) from 4000 shots, by circuit +0.247 +0.214
+ N 8 XX D0 -0.363 (0.015) from 4000 shots, by circuit -0.353 -0.374
+ N 8 XX D1 +0.219 (0.015) from 4000 shots, by circuit +0.204 +0.234
+ N 8 XX M0 -0.134 (0.016) from 4000 shots, by circuit -0.161 -0.106
+ N 8 XX M1 +0.180 (0.016) from 4000 shots, by circuit +0.198 +0.163
+ N 8 YY D0 -0.252 (0.015) from 4000 shots, by circuit -0.257 -0.246
+ N 8 YY D1 +0.368 (0.015) from 4000 shots, by circuit +0.360 +0.377
+ N 8 YY M0 -0.148 (0.016) from 4000 shots, by circuit -0.148 -0.149
+ N 8 YY M1 +0.198 (0.015) from 4000 shots, by circuit +0.187 +0.208

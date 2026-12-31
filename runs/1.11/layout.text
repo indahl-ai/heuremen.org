@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/work/second check/left_out_s1/empty_all.py	empty_all.py
+~/repo/papers/findings/section1_second_read/start_low.py	start_low.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/checks/reads_seat/look_up_jumps/full_empty.py	full_empty.py
 ~/repo/checks/reads_seat/look_up_jumps/attack.py	attack.py
 ~/repo/checks/reads_seat/look_up_jumps/equation.py	equation.py
@@ -8,3 +10,12 @@ where the scripts look for it	where it is
 ~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json
 ~/repo/checks/reads_seat/look_up_jumps/turn_equation_rows.json	runs/1.26/turn_equation_rows.json
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_ibm_fez.json	experiments/2026-10-04-three-positions/data/reads/countwide_roles_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_fez.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_kingston.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_fez.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_kingston.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_marrakesh.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/excitation_kingston/job_excitation_ibm_kingston.json	experiments/2026-10-22-kingston-claim4-repeat/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/excitation_kingston/raw_excitation_ibm_kingston.npz	runs/raw/excitation_kingston.zip > repo/arxiv_one_readout/excitation_kingston/raw_excitation_ibm_kingston.npz

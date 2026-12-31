@@ -1,0 +1,21 @@
+Run files for finding 2.21: A third author's run shows readout errors building with the number of pulses.
+
+Source: Ondrej Chvala, Zenodo 24408969, IBM kingston; our analysis.
+
+Scripts
+- link_growth.py
+
+What they printed
+- link_growth_out.text
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.21 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The finding: https://heuremen.org/findings.html#f-aa84cdf0
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

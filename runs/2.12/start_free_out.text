@@ -1,0 +1,82 @@
+1 and 2. Share of copies under the line at 30 microseconds, in 100
+ chip             job  qubits  measured | steady  start 1% low  2% low  5% low
+ ibm_aachen       871   146      63.9 |   49.0      65.5      77.8     94.6
+ ibm_aachen       872   145      65.1 |   49.6      65.5      77.9     94.2
+ ibm_aachen       878   146      65.1 |   49.0      65.8      77.0     93.8
+ ibm_boston       461   153      69.9 |   50.5      68.5      80.4     96.0
+ ibm_boston       462   152      63.4 |   49.6      68.4      80.0     95.7
+ ibm_boston       463   153      71.5 |   50.1      69.2      80.8     96.2
+ ibm_boston       471   153      64.7 |   50.2      68.5      80.9     96.2
+ ibm_boston       472   153      63.2 |   50.1      69.4      81.3     96.2
+ ibm_boston       473   153      70.8 |   50.2      69.0      81.0     96.5
+ ibm_boston       481   153      68.4 |   50.2      69.2      81.3     95.6
+ ibm_boston       482   153      68.2 |   49.9      68.6      80.4     96.2
+ ibm_boston       483   153      68.4 |   50.1      68.7      80.3     95.8
+ ibm_boston       484   153      63.8 |   50.1      67.9      79.0     95.1
+ ibm_boston       485   153      69.9 |   49.7      69.2      82.4     96.5
+ ibm_fez          401   134      84.6 |   49.6      61.7      71.4     89.2
+ ibm_fez          402   136      85.3 |   49.9      62.0      72.6     90.2
+ ibm_fez          403   134      83.6 |   49.6      62.3      73.0     90.0
+ ibm_kingston     301   142      77.9 |   50.0      67.4      79.0     95.4
+ ibm_kingston     302   146      72.4 |   49.5      65.8      76.8     94.0
+ ibm_kingston     303   147      74.8 |   49.8      66.5      77.2     94.4
+ ibm_marrakesh    301   136      84.1 |   50.3      64.6      76.6     92.7
+ ibm_marrakesh    302   138      80.2 |   49.3      64.8      75.7     92.5
+ ibm_marrakesh    303   137      83.0 |   50.3      64.6      75.0     91.9
+ ibm_pittsburgh   361   149      62.4 |   50.3      68.9      80.7     96.0
+ ibm_pittsburgh   362   149      64.7 |   50.3      70.4      82.1     96.8
+ ibm_pittsburgh   363   148      63.1 |   49.8      69.4      81.2     96.0
+ all 26 jobs: measured 62.4 to 85.3, steady decay 49.0 to 50.5, start 1% low 61.7 to 70.4, 2% low 71.4 to 82.4, 5% low 89.2 to 96.8
+
+3. Loss rate per 1000 microseconds, jobs averaged for each qubit; no starting reading in the last three columns
+ chip            qubits  0-30 (uses the start) | 30-100   100-300   300-600 | 30-100 over 100-300 (95%, two seeds)      over 300-600
+ ibm_aachen       148     4.78              |   4.54     4.22     4.03 | 1.07 (1.05 to 1.09; 1.05 to 1.09)  faster early 114, slower 34 | 1.13 (1.11 to 1.17) floor 0.004 off, 2 too faint at 600
+ ibm_aachen       148     4.76              |   4.51     4.18     3.93 | 1.08 (1.05 to 1.10; 1.05 to 1.10)  faster early 118, slower 30 | 1.16 (1.14 to 1.19) floor left in
+ ibm_boston       153     4.03              |   3.70     3.53     3.29 | 1.05 (1.03 to 1.06; 1.03 to 1.06)  faster early 122, slower 28 | 1.09 (1.08 to 1.12) floor 0.004 off, 5 too faint at 600
+ ibm_boston       153     4.02              |   3.68     3.50     3.21 | 1.05 (1.04 to 1.06; 1.04 to 1.06)  faster early 129, slower 22 | 1.12 (1.10 to 1.14) floor left in
+ ibm_fez          138     8.22              |   7.04     5.92     5.20 | 1.13 (1.11 to 1.16; 1.11 to 1.16)  faster early 119, slower 18 | 1.30 (1.24 to 1.35) floor 0.003 off, 11 too faint at 600
+ ibm_fez          138     8.20              |   7.00     5.86     4.90 | 1.15 (1.12 to 1.17; 1.12 to 1.17)  faster early 123, slower 15 | 1.35 (1.30 to 1.42) floor left in
+ ibm_kingston     148     4.67              |   4.06     3.61     3.24 | 1.09 (1.07 to 1.12; 1.07 to 1.12)  faster early 110, slower 38 | 1.18 (1.14 to 1.23) floor 0.003 off, 3 too faint at 600
+ ibm_kingston     148     4.66              |   4.05     3.58     3.17 | 1.10 (1.08 to 1.12; 1.08 to 1.12)  faster early 113, slower 35 | 1.21 (1.15 to 1.26) floor left in
+ ibm_marrakesh    139     6.88              |   5.93     5.22     3.96 | 1.10 (1.08 to 1.14; 1.08 to 1.14)  faster early 106, slower 30 | 1.30 (1.22 to 1.38) floor 0.001 off, 9 too faint at 600
+ ibm_marrakesh    139     6.88              |   5.92     5.20     3.94 | 1.10 (1.08 to 1.14; 1.08 to 1.14)  faster early 107, slower 29 | 1.30 (1.23 to 1.39) floor left in
+ ibm_pittsburgh   153     3.66              |   3.41     3.24     3.10 | 1.04 (1.02 to 1.05; 1.02 to 1.05)  faster early 98, slower 52 | 1.09 (1.06 to 1.11) floor 0.002 off, 5 too faint at 600
+ ibm_pittsburgh   153     3.65              |   3.40     3.22     3.06 | 1.04 (1.02 to 1.06; 1.02 to 1.06)  faster early 98, slower 52 | 1.10 (1.08 to 1.13) floor left in
+ all six chips: 669 of 879 qubits lost faster from 30 to 100 than from 100 to 300; middle ratio 1.08
+ first 30 (uses the start) over 100-300: middle 1.18, 783 of 879 faster
+ ibm_aachen      most: q56 1.63, q45 1.42, q138 1.35, q51 1.28, q125 1.26 | least: q3 0.90, q113 0.89, q67 0.84, q16 0.80, q7 0.79
+ ibm_boston      most: q54 1.75, q48 1.43, q91 1.27, q35 1.26, q3 1.22 | least: q0 0.97, q128 0.96, q22 0.96, q81 0.93, q9 0.84
+ ibm_fez         most: q68 1.65, q88 1.50, q66 1.46, q5 1.45, q129 1.45 | least: q0 0.91, q81 0.91, q4 0.90, q33 0.89, q3 0.86
+ ibm_kingston    most: q103 3.21, q90 2.27, q14 1.47, q51 1.42, q17 1.40 | least: q82 0.89, q16 0.89, q39 0.89, q79 0.88, q76 0.85
+ ibm_marrakesh   most: q93 2.25, q80 1.84, q103 1.69, q128 1.66, q59 1.62 | least: q133 0.87, q131 0.87, q37 0.86, q22 0.86, q53 0.86
+ ibm_pittsburgh  most: q11 1.64, q52 1.58, q34 1.33, q132 1.33, q56 1.32 | least: q90 0.85, q122 0.83, q9 0.83, q100 0.80, q72 0.78
+
+4. The same rates with no averaging: every copy of every job on its own (floor off), beside a steady decay with the same noise put through the same steps
+ chip             job  copies  faster early, in 100  middle ratio | steady decay: faster early, in 100  middle ratio
+ ibm_aachen       871    438         58.0               1.06     |         48.1               0.99
+ ibm_aachen       872    435         56.8               1.06     |         49.1               1.00
+ ibm_aachen       878    436         58.3               1.06     |         49.5               1.00
+ ibm_boston       461    451         57.0               1.04     |         49.4               1.00
+ ibm_boston       462    447         57.0               1.05     |         49.7               1.00
+ ibm_boston       463    452         59.5               1.06     |         49.2               1.00
+ ibm_boston       471    453         54.1               1.02     |         48.9               0.99
+ ibm_boston       472    451         56.5               1.03     |         49.6               1.00
+ ibm_boston       473    449         59.0               1.06     |         50.3               1.00
+ ibm_boston       481    453         57.2               1.05     |         50.7               1.00
+ ibm_boston       482    453         58.5               1.06     |         48.9               1.00
+ ibm_boston       483    448         57.4               1.05     |         51.0               1.00
+ ibm_boston       484    449         56.3               1.04     |         48.9               0.99
+ ibm_boston       485    451         54.8               1.03     |         48.9               0.99
+ ibm_fez          401    398         69.6               1.15     |         48.3               0.99
+ ibm_fez          402    407         65.4               1.12     |         49.6               1.00
+ ibm_fez          403    399         67.2               1.13     |         50.5               1.00
+ ibm_kingston     301    425         60.7               1.09     |         49.1               1.00
+ ibm_kingston     302    434         62.9               1.10     |         49.6               1.00
+ ibm_kingston     303    436         59.2               1.07     |         50.3               1.00
+ ibm_marrakesh    301    396         67.4               1.14     |         50.7               1.00
+ ibm_marrakesh    302    405         63.0               1.09     |         48.5               0.99
+ ibm_marrakesh    303    403         63.5               1.09     |         49.8               1.00
+ ibm_pittsburgh   361    435         55.2               1.04     |         48.1               0.99
+ ibm_pittsburgh   362    439         59.5               1.06     |         49.2               1.00
+ ibm_pittsburgh   363    434         59.2               1.06     |         50.1               1.00
+ all 26 jobs: faster early in 54.1 to 69.6 of 100, ratio 1.02 to 1.15; steady decay 48.1 to 51.0, ratio 0.99 to 1.00

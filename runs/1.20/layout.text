@@ -1,2 +1,17 @@
 where the scripts look for it	where it is
+~/repo/papers/findings/section1_second_read/far_by_wire.py	far_by_wire.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/work/second check/held_back_in/reach_count.py	reach_count.py
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_fez.json	experiments/2026-10-22-reach-run/job_reach_ibm_fez.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_kingston.json	experiments/2026-10-22-reach-run/job_reach_ibm_kingston.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz

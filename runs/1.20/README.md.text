@@ -18,11 +18,18 @@ Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
 - checks.text
+- far_by_wire.py
+- far_by_wire_out.text
 - layout.text
 - live_read.text
 - numbers.text
 - reach_count.py
 - reach_count_out.text
 - second_check.text
+- second_reader.py
 - where.text
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.20 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+We ran far_by_wire.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+The list of the largest
+far_by_wire.py reads the three layouts around one qubit from the raw files and prints the ten largest at four links, and far_by_wire_out.text is what it printed. Marrakesh q56 reads 15.8 degrees a pulse with an error of 7.3, so it is not past three errors and is not on the page.

@@ -5,3 +5,4 @@ marrakesh and 91% on pittsburgh	three_held.txt	ibm_pittsburgh RVI_ibm_pittsburgh
 out of 117 qubits on each	three_held.txt	ibm_fez RVI_ibm_fez all in 108 of 117 = 0.923 | held out 105 of 114 = 0.921
 two pulses, 196 of the 198	two_pulses_out.txt	all four: everyone 196 of 198, left out 189 of 190
 of the 198 turns past three	two_pulses_out.txt	all four: everyone 196 of 198, left out 189 of 190
+238 of the 239 clear turns	joint_fit_out.txt	all three: 238 of the 239 clear turns go the same way

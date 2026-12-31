@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/work/check_l/ride/add.py	add.py
+~/repo/papers/findings/section1_second_read/late.py	late.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/work/check_l/ride/four.py	four.py
 ~/work/check_l/ride/map.py	map.py
@@ -46,3 +48,4 @@ where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz
 ~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
 ~/repo/checks/tools/columns_tested.tsv	runs/raw/working_files.zip > repo/checks/tools/columns_tested.tsv
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json

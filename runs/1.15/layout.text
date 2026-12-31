@@ -1,0 +1,22 @@
+where the scripts look for it	where it is
+~/repo/papers/findings/section1_second_read/pulse_length.py	pulse_length.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/papers/findings/section1_second_read/joint_fit.py	joint_fit.py
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/length_run/job_ibm_fez.json	experiments/2026-10-22-length-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/length_run/raw_ibm_fez.npz	runs/raw/length_run.zip > repo/arxiv_one_readout/length_run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/length_run/job_ibm_kingston.json	experiments/2026-10-22-length-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/length_run/raw_ibm_kingston.npz	runs/raw/length_run.zip > repo/arxiv_one_readout/length_run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/length_run/job_ibm_marrakesh.json	experiments/2026-10-22-length-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/length_repeat/job_ibm_kingston.json	experiments/2026-10-22-length-repeat/job_ibm_kingston.json
+~/repo/arxiv_one_readout/length_repeat/raw_ibm_kingston.npz	experiments/2026-10-22-length-repeat/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/length_repeat/r2/kingston/job_ibm_kingston.json	experiments/2026-10-22-length-repeat/job_ibm_kingston_r2.json
+~/repo/arxiv_one_readout/length_repeat/r2/kingston/raw_ibm_kingston.npz	experiments/2026-10-22-length-repeat/raw_ibm_kingston_r2.npz
+~/repo/arxiv_one_readout/length_repeat/r2/fez/job_ibm_fez.json	experiments/2026-10-22-length-repeat/job_ibm_fez_r2.json
+~/repo/arxiv_one_readout/length_repeat/r2/fez/raw_ibm_fez.npz	experiments/2026-10-22-length-repeat/raw_ibm_fez_r2.npz

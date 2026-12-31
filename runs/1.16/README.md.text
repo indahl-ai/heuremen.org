@@ -4,11 +4,13 @@ Source: Our data, Rigetti Cepheus, 4 October 2026. Run files.
 
 Scripts
 - rigetti_energy_currency.py
+- start_low.py
+- second_reader.py
 - rig2.py
 
 What they printed
 - rerun.text
-- results_excitation.text
+- start_low_out.text
 - a_more_out.text
 - rig2_out.text
 - second_check.text
@@ -29,7 +31,10 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.16 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran rigetti_energy_currency.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran rigetti_energy_currency.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran start_low.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Added 30 December 2026: with a wire and without
+start_low.py splits the neighbors into the 86 with a wire to a held qubit and the 31 with none, and start_low_out.text is what it printed. The rows named RJ.4 in results_excitation.text, 2.5 on fez and 3.4 on marrakesh, are the middle of all 117 together.
 
 The finding: https://heuremen.org/findings.html#f-07e2cbef
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

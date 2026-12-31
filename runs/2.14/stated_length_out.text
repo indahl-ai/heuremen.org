@@ -1,0 +1,58 @@
+
+CLEAR NEIGHBORS
+ 9 pulses. Runs below the wait on six processors: straight in the log 111 of 115, curve 111 of 115, stretched 103 of 115, straight 111 of 115
+   fez        13 runs, 76 neighbors a run | curve 0.986 (0.973 to 0.990) seed 2 (0.973 to 0.990) below in 13 | other fills 0.981 0.993 0.975
+   kingston   19 runs, 63 neighbors a run | curve 0.984 (0.976 to 0.992) seed 2 (0.976 to 0.992) below in 18 | other fills 0.983 0.989 0.983
+   pittsburgh 40 runs, 82 neighbors a run | curve 0.979 (0.975 to 0.982) seed 2 (0.975 to 0.982) below in 39 | other fills 0.979 0.976 0.977
+   boston      6 runs, 83 neighbors a run | curve 0.997 (0.989 to 0.999) seed 2 (0.989 to 0.999) below in 6 | other fills 0.996 0.991 0.996
+   marrakesh  22 runs, 74 neighbors a run | curve 0.959 (0.953 to 0.976) seed 2 (0.953 to 0.976) below in 22 | other fills 0.958 0.969 0.955
+   aachen     15 runs, 73 neighbors a run | curve 0.986 (0.979 to 0.994) seed 2 (0.979 to 0.994) below in 13 | other fills 0.985 0.975 0.985
+   phoenix     6 runs, 71 neighbors a run | curve 0.983 (0.971 to 0.999) seed 2 (0.971 to 0.999) below in 5 | other fills 1.001 0.992 0.978
+ 24 pulses. Runs below the wait on six processors: straight in the log 25 of 34, curve 30 of 34, stretched 30 of 34, straight 34 of 34
+   fez         3 runs, 84 neighbors a run | curve 0.983 (0.941 to 0.987) seed 2 (0.941 to 0.987) below in 3 | other fills 0.938 0.863 0.890
+   kingston   15 runs, 64 neighbors a run | curve 0.971 (0.953 to 0.981) seed 2 (0.950 to 0.981) below in 13 | other fills 0.979 0.942 0.944
+   pittsburgh  6 runs, 85 neighbors a run | curve 0.985 (0.953 to 0.999) seed 2 (0.953 to 0.999) below in 5 | other fills 0.997 0.988 0.968
+   boston      3 runs, 82 neighbors a run | curve 0.987 (0.975 to 1.000) seed 2 (0.975 to 1.000) below in 2 | other fills 1.007 1.003 0.980
+   marrakesh   4 runs, 77 neighbors a run | curve 0.907 (0.867 to 0.946) seed 2 (0.867 to 0.946) below in 4 | other fills 0.907 0.893 0.868
+   aachen      3 runs, 79 neighbors a run | curve 0.970 (0.925 to 0.985) seed 2 (0.925 to 0.985) below in 3 | other fills 0.985 0.959 0.959
+   phoenix     8 runs, 71 neighbors a run | curve 1.143 (0.993 to 1.268) seed 2 (0.993 to 1.268) below in 2 | other fills 0.668 0.983 0.657
+ 32 pulses. Runs below the wait on six processors: straight in the log 33 of 34, curve 32 of 34, stretched 34 of 34, straight 34 of 34
+   fez         3 runs, 84 neighbors a run | curve 0.906 (0.871 to 0.942) seed 2 (0.871 to 0.942) below in 3 | other fills 0.901 0.791 0.845
+   kingston   15 runs, 64 neighbors a run | curve 0.919 (0.893 to 0.943) seed 2 (0.883 to 0.943) below in 15 | other fills 0.874 0.856 0.839
+   pittsburgh  6 runs, 85 neighbors a run | curve 0.950 (0.922 to 0.992) seed 2 (0.922 to 0.992) below in 5 | other fills 0.952 0.952 0.897
+   boston      3 runs, 82 neighbors a run | curve 0.962 (0.929 to 1.005) seed 2 (0.929 to 1.005) below in 2 | other fills 0.986 0.965 0.911
+   marrakesh   4 runs, 77 neighbors a run | curve 0.879 (0.800 to 0.971) seed 2 (0.800 to 0.971) below in 4 | other fills 0.874 0.847 0.744
+   aachen      3 runs, 79 neighbors a run | curve 0.914 (0.895 to 0.946) seed 2 (0.895 to 0.946) below in 3 | other fills 0.946 0.909 0.864
+   phoenix    10 runs, 71 neighbors a run | curve 0.990 (0.934 to 1.059) seed 2 (0.928 to 1.059) below in 5 | other fills 1.023 2.700 1.013
+ NO FILL: nine pulses, 19.62 microseconds, over the longer 20 microsecond wait: 0.985 (0.982 to 0.989) seed 2 (0.982 to 0.989), below in 70 of 77 runs; by processor {'kingston': '0.987, 17 of 19', 'pittsburgh': '0.982, 36 of 37', 'boston': '0.999, 4 of 6', 'aachen': '0.988, 13 of 15'}
+ PLANT: the 20 microsecond wait left out and read as if it were pulses, 146 runs (1 is right): straight in the log 1.004, curve 1.016, stretched 0.999, straight 0.995 | curve by processor {'fez': '1.000', 'kingston': '1.021', 'pittsburgh': '1.011', 'boston': '1.018', 'marrakesh': '1.036', 'aachen': '1.009'}
+ PLANT: the 30 microsecond wait left out and read as if it were pulses, 149 runs (1 is right): straight in the log 1.017, curve 1.002, stretched 1.025, straight 0.986 | curve by processor {'fez': '1.004', 'kingston': '0.993', 'pittsburgh': '1.007', 'boston': '0.989', 'marrakesh': '1.007', 'aachen': '1.001'}
+
+EVERY NEIGHBOR, FAINT ONES TOO
+ 9 pulses. Runs below the wait on six processors: straight in the log 100 of 115, curve 99 of 115, stretched 95 of 115, straight 100 of 115
+   fez        13 runs, 80 neighbors a run | curve 0.984 (0.973 to 0.989) seed 2 (0.973 to 0.989) below in 13 | other fills 0.983 0.989 0.976
+   kingston   19 runs, 67 neighbors a run | curve 0.977 (0.941 to 1.005) seed 2 (0.941 to 1.005) below in 13 | other fills 0.975 0.991 0.975
+   pittsburgh 40 runs, 85 neighbors a run | curve 0.979 (0.974 to 0.984) seed 2 (0.974 to 0.984) below in 38 | other fills 0.978 0.979 0.977
+   boston      6 runs, 86 neighbors a run | curve 0.997 (0.989 to 1.000) seed 2 (0.989 to 1.000) below in 5 | other fills 0.996 0.991 0.996
+   marrakesh  22 runs, 85 neighbors a run | curve 0.951 (0.931 to 0.976) seed 2 (0.934 to 0.978) below in 17 | other fills 0.950 0.954 0.945
+   aachen     15 runs, 80 neighbors a run | curve 0.986 (0.979 to 0.997) seed 2 (0.979 to 0.997) below in 13 | other fills 0.986 0.980 0.986
+   phoenix     6 runs, 72 neighbors a run | curve 1.084 (0.960 to 1.183) seed 2 (0.960 to 1.183) below in 1 | other fills 1.107 0.995 1.079
+ 24 pulses. Runs below the wait on six processors: straight in the log 21 of 34, curve 24 of 34, stretched 20 of 34, straight 29 of 34
+   fez         3 runs, 86 neighbors a run | curve 0.990 (0.942 to 0.997) seed 2 (0.942 to 0.997) below in 3 | other fills 0.946 0.872 0.897
+   kingston   15 runs, 67 neighbors a run | curve 0.912 (0.866 to 1.051) seed 2 (0.866 to 1.051) below in 9 | other fills 0.945 1.005 0.897
+   pittsburgh  6 runs, 86 neighbors a run | curve 0.982 (0.956 to 0.998) seed 2 (0.956 to 0.998) below in 5 | other fills 0.995 0.984 0.966
+   boston      3 runs, 86 neighbors a run | curve 0.988 (0.977 to 1.002) seed 2 (0.977 to 1.002) below in 2 | other fills 1.009 1.057 0.983
+   marrakesh   4 runs, 86 neighbors a run | curve 0.966 (0.912 to 888.134) seed 2 (0.912 to 888.134) below in 3 | other fills 0.937 0.839 0.927
+   aachen      3 runs, 86 neighbors a run | curve 0.976 (0.921 to 1.013) seed 2 (0.921 to 1.013) below in 2 | other fills 0.984 0.974 0.959
+   phoenix     8 runs, 72 neighbors a run | curve 1.566 (0.418 to 504.133) seed 2 (0.418 to 504.133) below in 2 | other fills 4.273 2.279 1.097
+ 32 pulses. Runs below the wait on six processors: straight in the log 28 of 34, curve 22 of 34, stretched 26 of 34, straight 28 of 34
+   fez         3 runs, 86 neighbors a run | curve 0.903 (0.878 to 0.957) seed 2 (0.878 to 0.957) below in 3 | other fills 0.897 0.794 0.842
+   kingston   15 runs, 67 neighbors a run | curve 0.836 (0.642 to 1.924) seed 2 (0.709 to 1.924) below in 8 | other fills 0.855 0.842 0.748
+   pittsburgh  6 runs, 86 neighbors a run | curve 0.950 (0.924 to 0.993) seed 2 (0.924 to 0.993) below in 5 | other fills 0.949 0.950 0.895
+   boston      3 runs, 86 neighbors a run | curve 0.958 (0.938 to 1.022) seed 2 (0.938 to 1.022) below in 2 | other fills 0.981 1.002 0.909
+   marrakesh   4 runs, 86 neighbors a run | curve 1.254 (0.156 to 8.574) seed 2 (0.156 to 8.574) below in 1 | other fills 0.939 0.489 0.939
+   aachen      3 runs, 86 neighbors a run | curve 0.924 (0.875 to 0.926) seed 2 (0.875 to 0.926) below in 3 | other fills 0.932 0.919 0.873
+   phoenix    10 runs, 72 neighbors a run | curve 0.961 (0.448 to 1.849) seed 2 (0.448 to 1.849) below in 6 | other fills 0.983 1.517 0.916
+ NO FILL: nine pulses, 19.62 microseconds, over the longer 20 microsecond wait: 0.984 (0.981 to 0.990) seed 2 (0.980 to 0.990), below in 64 of 77 runs; by processor {'kingston': '0.978, 13 of 19', 'pittsburgh': '0.982, 35 of 37', 'boston': '0.999, 4 of 6', 'aachen': '0.988, 12 of 15'}
+ PLANT: the 20 microsecond wait left out and read as if it were pulses, 146 runs (1 is right): straight in the log 1.002, curve 1.011, stretched 1.000, straight 0.994 | curve by processor {'fez': '1.000', 'kingston': '1.026', 'pittsburgh': '1.011', 'boston': '1.022', 'marrakesh': '1.030', 'aachen': '1.009'}
+ PLANT: the 30 microsecond wait left out and read as if it were pulses, 149 runs (1 is right): straight in the log 1.017, curve 1.004, stretched 1.020, straight 0.990 | curve by processor {'fez': '1.003', 'kingston': '0.997', 'pittsburgh': '1.009', 'boston': '0.989', 'marrakesh': '1.017', 'aachen': '1.001'}

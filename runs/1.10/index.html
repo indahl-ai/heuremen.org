@@ -3,14 +3,17 @@
 <p><a href="/findings.html#f-8991e24b">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 1.10</h1><pre>Run files for finding 1.10: Energy loss in the pulsed qubit cannot account for the shift.
 
-Source: Our data, IBM kingston, October 2026. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, October 2026. Run files.
 
 Scripts
 - solve_chain.py
+- energy_limit.py
+- second_reader.py
 - c110.py
 
 What they printed
 - rerun.text
+- energy_limit_out.text
 - c110_out.text
 - second_check.text
 - solve_chain_out.text
@@ -26,12 +29,15 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran solve_chain.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran solve_chain.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran energy_limit.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+Added 30 December 2026: the pulsed qubits, read at every pulse
+energy_limit.py takes every reading of the pulsed qubits during the 21 October run and works out how often each one was off its lowest state. If that share is p, the largest turn it allows is the angle whose sine is p divided by 1 minus p. energy_limit_out.text is what it printed. The rates of 2.55, 2.19 and 3.41 in 100 on fez, kingston and marrakesh are for pulsed qubits that start excited, from the 22 October run. With ten pulsed, a few pulsed qubits read badly, so the added-up total is larger there and the count of neighbors past it by three errors is 0 on fez, 16 on kingston and 18 on marrakesh.
+
 The finding: https://heuremen.org/findings.html#f-8991e24b
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="c110.py">c110.py</a></li><li><a href="c110_out.text">c110_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="shut_seats.py">shut_seats.py</a></li><li><a href="solve_chain.py">solve_chain.py</a></li><li><a href="solve_chain_out.text">solve_chain_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="c110.py">c110.py</a></li><li><a href="c110_out.text">c110_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="energy_limit.py">energy_limit.py</a></li><li><a href="energy_limit_out.text">energy_limit_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="shut_seats.py">shut_seats.py</a></li><li><a href="solve_chain.py">solve_chain.py</a></li><li><a href="solve_chain_out.text">solve_chain_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

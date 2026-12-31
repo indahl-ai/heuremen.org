@@ -17,8 +17,20 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- archive.text
+- checks.text
+- joint_fit.py
+- joint_fit_out.text
+- layout.text
 - lenrep_0.text
 - numbers.text
+- pulse_length.py
+- pulse_length_out.text
 - second_check.text
+- second_reader.py
 - where.text
+To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.15 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.15 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+We ran pulse_length.py from the posted files alone on 30 December 2026. Every number it printed for kingston and fez is the same as in our own run. The marrakesh part needs the file in our public archive.
 
+The count neighbor by neighbor
+pulse_length.py compares the two pulses on the same qubits in the same job, and pulse_length_out.text is what it printed. The qubits are picked from the 21 October control run, not from these runs: a turn past three errors after two pulses. It leaves out readings with an error over 12 degrees and turns expected past 150 degrees, and prints every qubit in beside it. On marrakesh the typical qubit went 0.39 and 0.38 times as far with the shorter pulse. The marrakesh raw file is the one in our public archive; without it the script says so and does the rest.

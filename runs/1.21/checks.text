@@ -2,8 +2,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/seat/slow/bulb/raw_seats.py	315ddd6f2a6036b70380fd35973741f14532d46b9f95303f2f44294d326ccdc0	
 ~/repo/papers/findings/reruns/1.21.txt	c91d64c449fdcff361829b0d54a81eb9eb52476f797410f41d756a205ed13d07	
 ~/repo/heuremen.org/runs/1.21/new_one_light.text	4b5d5186ebcd5cd34240e4f4b94ad759b9cc7cfbd764e439358813bd487ae966	
+~/repo/papers/findings/section1_second_read/far_by_wire_out.txt	b0b579b586fac5fddec72f80b3eb3eceaf6aaffba4616112fe1efd46235f9c25	
 ~/work/second check/butwhat/b7_out.txt	e80a36b8266c3f9434886c6951335284b33072e6f3766d6592356db5cf6eed97	
 ~/work/second check/held_back_in/twelve/q0far_everyone.txt	980532cde4fb8995ca7656bda4e8fcda276eabedfea68cf84c6caef89d6e973b	
+~/repo/papers/findings/section1_second_read/far_by_wire.py	1c2491c87481223429e33940d4a6c8b1d9e74c7bc9a6177cfc6ee361f35351f6	
+~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/work/check_c/last_ride/r/new_one_light.txt	4b5d5186ebcd5cd34240e4f4b94ad759b9cc7cfbd764e439358813bd487ae966	
 ~/work/check_c/last_ride/r/held_out.txt	c17d200cedf4b34f20b80e64e309dd6100168cbfd9f18f2ef54953f812527441	
 ~/work/seat/slow/bulb/raw_seats_out.txt	c91d64c449fdcff361829b0d54a81eb9eb52476f797410f41d756a205ed13d07	
@@ -16,3 +19,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json	1ef8618ad5ccd221e76f3cd0e274c3c62c21f076edee1d62ed72795d14420e12	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json	b97f33429b1718f8748a0302ba2ee5834592cf24ef7f93805b6b68700dd5e129	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	42a824854eb28f6984da0805bb1a6e132c82558733999da8aa1d9030d1e39968	
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_fez.json	e91134521127269f655df503835df622a1fd6d150ff60f9c83d3854d34b49aab	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_kingston.json	dc6f0012ab9eb0df32edf8fdd92a232fbe2b86420babfe0be6289954c6ec0fa7	
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	07cd5ec37c19b05218c85d94288777e30a5bc78eb4617e26294639302cbfa543	

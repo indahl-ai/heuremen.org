@@ -1,0 +1,19 @@
+Run files for finding 2.12: Waiting qubits lose energy fastest at the start.
+
+Source: Our readout paper.
+
+Scripts
+- start_free.py
+
+What they printed
+- start_free_out.text
+
+Numbers on the page that these files do not print as such: 62, 85, 49, 54. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.12 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone. It may stop on a file we do not post; the ones we know of are listed below.
+
+The finding: https://heuremen.org/findings.html#f-bf70f84d
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

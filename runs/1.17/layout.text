@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/bell_witness/beam.py	beam.py
+~/repo/papers/findings/section1_second_read/share_left.py	share_left.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/work/second check/butwhat/b10.py	b10.py
 ~/repo/checks/reads_seat/bell_witness/roof.py	roof.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
@@ -13,3 +15,4 @@ where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	runs/raw/working_files.zip > repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json

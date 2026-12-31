@@ -9,6 +9,9 @@ Scripts
 - step2.py
 - step3.py
 - after.py
+- compare.py
+- j_beat.py
+- j_foretell.py
 - particles.py
 
 What they printed
@@ -19,6 +22,9 @@ What they printed
 - after_color_out.text
 - step4_out.text
 - step5_out.text
+- compare_out.text
+- j_beat_128_out.text
+- j_foretell_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

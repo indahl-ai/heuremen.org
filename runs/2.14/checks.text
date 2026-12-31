@@ -1,11 +1,16 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
-~/repo/DISCO/holes/wait_fill_check.py	6a2c0804bd948ad36c676d0918f5114355c2a973b89babb87fc1dae9a8372ad2	
 ~/repo/papers/findings/reruns/2.14.txt	1756d8c3265705f5d8d01c87dfefd05e1045719d4935efda5e017480546d4e3a	
-~/work/second check/second/91214f7a.txt	c57755d40c4f1853a832b3e63a7e5da3f880144851e07c1c4a676540356a9f07	
+~/repo/papers/findings/section2_second_read/by_name_long_out.txt	64e9e5ef751ee6587584f8b116ffe6bf206daf1feddb7f99adf331b2a90de5f8	
+~/repo/papers/findings/section2_second_read/by_name_out.txt	292a470b18d7886137cf40b02b2062518f3d5592a2fe82e4b08eec3520c8f60b	
+~/repo/papers/findings/section2_second_read/no_stretch_out.txt	f1cc2b743dec2e278dc33357b48fd5a046f406dc75a8a9a8ba889aa52c573581	
+~/repo/papers/findings/section2_stated_length/stated_length_out.txt	eaaa5b7c7e02888e059def23569f978d117aa0297c3970d461fcad2b6dede42b	
+~/repo/papers/findings/section2_stated_length/stated_length.py	73db97ba47acbf39b2b7bf92ae42c902580d4039f084fe13e82e4a83d58b4b9a	
+~/repo/papers/findings/section2_second_read/no_stretch.py	263afc4f00c5f66f0dc97946c5ae4bbf54dcb5ac9bf9f24816c0aa849269ecc8	
+~/repo/papers/findings/section2_second_read/by_name.py	0b353ed11e44e0e02486e197a3679cbc107225b3810be1c268604a57c4f23307	
+~/repo/papers/findings/section2_second_read/by_name_long.py	fa32148f4b69d998b6404f485ccfb019a77f353755822b3037d6146a228a3e7d	
 ~/work/second check/held_back_in/k32_out.txt	d9a45f28e089aba56e17618bbcd31febd8a4604fe0344b9f541304968933e0f2	
-~/work/clock/last_ride/r3/fill_out.txt	a84ce54dfafece49674f8eb6272eb43cfcf687e011865fd405ea0a92fe9777f7	
-~/repo/DISCO/holes/wait_fill_check_out.txt	ed3b73e9e708cc4184919cd6e624f398e00f127dc5c5ce48ead06ab82989c8bc	
 ~/work/second check/held_back_in/k32.py	2cdccfb850dcc2b7788cd163ef3fb0d0d1515cd00049b7ff17ee0c13f6e83be7	
+~/repo/DISCO/holes/wait_fill_check.py	6a2c0804bd948ad36c676d0918f5114355c2a973b89babb87fc1dae9a8372ad2	
 ~/repo/checks/reads_seat/tls_spread.py	238495bea00968cd0c4b6d765552494657415cc5ce5175709decbf4eeff91c85	
 ~/repo/DISCO/holes/nodrop.py	44a0732f210ac69d5847e1649ef5cc037ca3ca45f1c5964aca2ac3986a17a8b5	
 ~/repo/checks/tools/true_looks.py	42ff06da2be450635517030f5b383e4499a7159b1a469cfda235e702ec41d84b	

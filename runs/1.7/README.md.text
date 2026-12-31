@@ -2,12 +2,29 @@ Run files for finding 1.7: Some qubits shift by more than 10° per pulse.
 
 Source: A Readout's Kick Is a Turn. Run files.
 
+Scripts
+- over_ten.py
+- second_reader.py
+
 What they printed
+- over_ten_out.text
 - three_held.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Counts with qubits left out
+- three_held.text
+We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.7 SOME_EMPTY_FOLDER
+We ran over_ten.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Added 30 December 2026: the script and the raw data
+over_ten.py counts the qubits from the raw files of the 31 October run and names them, and over_ten_out.text is what it printed. The raw files are in https://heuremen.org/runs/raw/clock_run.zip. The first job alone gives 23 and 13, the second 24 and 16, both together 23 and 15.
 
 The finding: https://heuremen.org/findings.html#f-a60d39d6
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

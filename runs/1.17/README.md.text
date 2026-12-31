@@ -4,14 +4,20 @@ Source: Our data, IBM fez, kingston and marrakesh, October 2026. Run files.
 
 Scripts
 - beam.py
+- share_left.py
+- second_reader.py
 - b10.py
 
 What they printed
 - rerun.text
+- share_left_out.text
 - b10_out.text
 - beam_out.text
 
-Numbers on the page that these files do not print as such: 5, 759. Some are sums, rounded sizes or settings.
+Where the numbers come from
+- numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 759. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - roof.py
@@ -20,11 +26,14 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.17 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran beam.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran beam.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran share_left.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Added 30 December 2026: every qubit by name
+share_left.py counts the shares again from the raw files, and share_left_out.text is what it printed, with each qubit named. The first count had no group for exactly two thirds, because its line was .67. Faint here means an error over 12 degrees in either layout. Two faint qubits carry most of the far-away 0.11 and 0.06: fez q155, error 21 degrees, and marrakesh q17, error 107. On kingston q131 goes from 166 degrees to 186, past half a circle, and is read on the nearest side.
 
 The finding: https://heuremen.org/findings.html#f-718164fb
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

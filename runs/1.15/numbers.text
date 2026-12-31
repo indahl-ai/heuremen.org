@@ -7,3 +7,6 @@ long gave 0.98 of the shift	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 
 shift (0.77 to 1.28) after	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284]  (per readout 1, proportional 0.633)
 (0.77 to 1.28) after eight	lenr2_0.txt	R2 ratio k(L2)/k(L1) N=8: 0.981 [0.773, 1.284]  (per readout 1, proportional 0.633) -> PER
 0.99 and 1.01 in two more	lenrep_0.txt	R2 ratio k(L2)/k(L1) N=8: 1.008 [0.799, 1.372]  (per readout 1, proportional
+three runs (0.78 to 0.82).	pulse_length_out.txt	kingston, shorter against longer: 0.78 to 0.82 in 6 readings from three runs
+40 of 55 turned less and 15 turned farther	pulse_length_out.txt	on the 55 picked, less with the shorter pulse on 40 of them and more on 15
+agree to within 0.03	pulse_length_out.txt	so never more than 0.03 from equal

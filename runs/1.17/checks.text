@@ -1,6 +1,9 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/checks/reads_seat/bell_witness/beam.py	59769112bb05690858d38f6d9ef96c3a2eedef2d5cf75e0165da6d80617659f3	
 ~/repo/papers/findings/reruns/1.17.txt	ee95be08127674d4050637d041dee2bca6cc84ac8ed9ee439ab5db7b3aad1d6d	
+~/repo/papers/findings/section1_second_read/share_left_out.txt	6633593c53a7443317326023cfa14ffac0d3083f5fed474974ac65d96646ea6d	
+~/repo/papers/findings/section1_second_read/share_left.py	dfb5052bca60ed6255f2d67a3e47e3e316073b4e3616681d06387ca9cac583a0	
+~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/work/second check/butwhat/b10_out.txt	bfe7bec0f2bc7554741571c7f2809130a83213963684f4eb4e07ee22460921e6	
 ~/work/clock/last_ride/s2/beam_out.txt	ee95be08127674d4050637d041dee2bca6cc84ac8ed9ee439ab5db7b3aad1d6d	
 ~/repo/checks/reads_seat/bell_witness/beam_out.txt	ee95be08127674d4050637d041dee2bca6cc84ac8ed9ee439ab5db7b3aad1d6d	
@@ -13,3 +16,4 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json	1ef8618ad5ccd221e76f3cd0e274c3c62c21f076edee1d62ed72795d14420e12	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json	b97f33429b1718f8748a0302ba2ee5834592cf24ef7f93805b6b68700dd5e129	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	42a824854eb28f6984da0805bb1a6e132c82558733999da8aa1d9030d1e39968	
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	

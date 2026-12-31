@@ -1,7 +1,10 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/work/seat/slow/bulb/solve_chain.py	1c334af9f3522024a48f251297d958568e292217e74f54f8cf0852fa12092ff2	
 ~/repo/papers/findings/reruns/1.10.txt	a2d79bed4febc74da1bc56c5e4f118f05c88b4926d69012068e48a3c1afc5512	
+~/repo/papers/findings/section1_second_read/energy_limit_out.txt	8b8b37f9e176d7430e37f00676107ce85e874f65ddb92998d8e36a51aeabf9c9	
 ~/work/second check/held_back_in/c110_out.txt	7db8841c19fe3df4447ad6e081b8e3ca9512c793544d19d3d638a876afd87216	
+~/repo/papers/findings/section1_second_read/energy_limit.py	1f8e900479bd8bba5a4be527db5453154f834701545e5e4c5a1bda474d8707ea	
+~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/work/second check/second/8991e24b.txt	5b360499ebc425c907c5399548d646bc462e12d7fad03f9cd4363e247bf7899c	
 ~/work/seat/slow/bulb/solve_chain_out.txt	a2d79bed4febc74da1bc56c5e4f118f05c88b4926d69012068e48a3c1afc5512	
 ~/work/second check/held_back_in/c110.py	5a02584896f8164c94c32d885ef68228f4526b78aebe667739f9faa765a91cb3	
@@ -13,3 +16,4 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_fez.json	1ef8618ad5ccd221e76f3cd0e274c3c62c21f076edee1d62ed72795d14420e12	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_kingston.json	b97f33429b1718f8748a0302ba2ee5834592cf24ef7f93805b6b68700dd5e129	
 ~/repo/arxiv_one_readout/pairs_repeat/pairs_backend_properties_ibm_marrakesh.json	42a824854eb28f6984da0805bb1a6e132c82558733999da8aa1d9030d1e39968	
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	

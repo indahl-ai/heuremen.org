@@ -1,0 +1,72 @@
+
+fez
+  started low, reads excited at each of eight pulses, in 100
+    middle of the 39:   0.66 0.73 0.71 0.76 0.75 0.74 0.78 0.84
+    average of the 39:  1.54 1.56 1.52 1.51 1.50 1.53 1.50 1.54
+    over 5 in 100 on average, 3: q63 9, q38 9, q149 5
+    average of the other 36: 0.99 1.00 0.99 1.00 0.99 1.03 1.01 1.03
+    first to eighth pulse, to one decimal: middle 0.7 to 0.8, lowest 0.7, highest 0.8 | average 1.5 to 1.5
+  neighbors wired only to pulsed qubits that read excited under 1 in 100 at every one of the eight pulses: 47, middle turn -1.46 degrees a pulse (-1.99 to -0.88). 32 turn by more than three errors, 32 of them the usual way. Largest q141 -6.3 (error 0.2), q112 -5.0 (error 0.2), q96 -4.5 (error 0.2)
+  neighbors wired only to pulsed qubits that read excited under 2 in 100 at every one of the eight pulses: 62, middle turn -1.36 degrees a pulse (-1.76 to -0.86). 40 turn by more than three errors, 40 of them the usual way. Largest q125 -6.8 (error 0.3), q139 -6.6 (error 0.6), q141 -6.3 (error 0.2)
+  no pulse, started excited against started low
+    wired to one, middle turn to one decimal: 3.7 after 4 steps, 3.6 after 8
+    wired to one 4 steps, 86 neighbors: turn -3.68 degrees a step (-4.19 to -3.20), coherence kept 0.998 (0.990 to 1.005)
+    wired to one 8 steps, 86 neighbors: turn -3.59 degrees a step (-4.05 to -2.79), coherence kept 0.985 (0.980 to 0.991)
+    no wire, middle turn to one decimal: 0.0 after 4 steps, 0.1 after 8
+    no wire      4 steps, 31 neighbors: turn 0.03 degrees a step (-0.07 to 0.11), coherence kept 1.002 (0.995 to 1.007)
+    no wire      8 steps, 31 neighbors: turn 0.06 degrees a step (-0.08 to 0.09), coherence kept 0.996 (0.988 to 1.008)
+    all 117 together, 8 steps: -2.68 degrees a step
+
+kingston
+  started low, reads excited at each of eight pulses, in 100
+    middle of the 39:   0.61 0.67 0.64 0.64 0.69 0.61 0.62 0.65
+    average of the 39:  3.01 3.03 3.05 3.10 3.18 3.16 3.21 3.23
+    over 5 in 100 on average, 3: q0 76, q99 6, q14 6
+    average of the other 36: 0.85 0.89 0.89 0.92 1.00 0.98 1.02 1.05
+    first to eighth pulse, to one decimal: middle 0.6 to 0.7, lowest 0.6, highest 0.7 | average 3.0 to 3.2
+  neighbors wired only to pulsed qubits that read excited under 1 in 100 at every one of the eight pulses: 53, middle turn -2.31 degrees a pulse (-3.69 to -1.77). 45 turn by more than three errors, 45 of them the usual way. Largest q105 -32.2 (error 0.2), q5 -30.3 (error 0.2), q125 -28.2 (error 0.3)
+  neighbors wired only to pulsed qubits that read excited under 2 in 100 at every one of the eight pulses: 67, middle turn -2.98 degrees a pulse (-3.94 to -1.87). 57 turn by more than three errors, 57 of them the usual way. Largest q105 -32.2 (error 0.2), q133 -32.1 (error 0.2), q5 -30.3 (error 0.2)
+  no pulse, started excited against started low
+    wired to one, middle turn to one decimal: 3.7 after 4 steps, 3.6 after 8
+    wired to one 4 steps, 86 neighbors: turn -3.65 degrees a step (-3.75 to -3.50), coherence kept 0.998 (0.993 to 1.005)
+    wired to one 8 steps, 86 neighbors: turn -3.56 degrees a step (-3.69 to -3.39), coherence kept 0.995 (0.990 to 1.003)
+    no wire, middle turn to one decimal: 0.0 after 4 steps, 0.0 after 8
+    no wire      4 steps, 31 neighbors: turn -0.02 degrees a step (-0.11 to 0.13), coherence kept 0.997 (0.990 to 1.008)
+    no wire      8 steps, 31 neighbors: turn 0.04 degrees a step (-0.05 to 0.09), coherence kept 0.996 (0.989 to 1.010)
+    all 117 together, 8 steps: -3.27 degrees a step
+
+kingston, repeat with more shots
+  started low, reads excited at each of eight pulses, in 100
+    middle of the 39:   0.75 0.74 0.77 0.71 0.66 0.73 0.71 0.76
+    average of the 39:  2.68 2.69 2.74 2.74 2.78 2.81 2.84 2.87
+    over 5 in 100 on average, 2: q0 69, q99 6
+    average of the other 37: 0.83 0.84 0.86 0.86 0.89 0.91 0.94 0.95
+    first to eighth pulse, to one decimal: middle 0.8 to 0.8, lowest 0.7, highest 0.8 | average 2.7 to 2.9
+  neighbors wired only to pulsed qubits that read excited under 1 in 100 at every one of the eight pulses: 54, middle turn -2.64 degrees a pulse (-4.48 to -1.78). 50 turn by more than three errors, 49 of them the usual way. Largest q121 -44.3 (error 2.1), q105 -31.3 (error 0.8), q5 -30.5 (error 0.2)
+  neighbors wired only to pulsed qubits that read excited under 2 in 100 at every one of the eight pulses: 74, middle turn -2.98 degrees a pulse (-4.35 to -1.98). 68 turn by more than three errors, 67 of them the usual way. Largest q121 -44.3 (error 2.1), q133 -31.9 (error 0.1), q105 -31.3 (error 0.8)
+  no pulse, started excited against started low
+    wired to one, middle turn to one decimal: 3.7 after 4 steps, 3.5 after 8
+    wired to one 4 steps, 86 neighbors: turn -3.65 degrees a step (-3.83 to -3.53), coherence kept 0.999 (0.996 to 1.004)
+    wired to one 8 steps, 86 neighbors: turn -3.49 degrees a step (-3.65 to -3.41), coherence kept 0.999 (0.992 to 1.006)
+    no wire, middle turn to one decimal: 0.0 after 4 steps, 0.0 after 8
+    no wire      4 steps, 31 neighbors: turn 0.01 degrees a step (-0.06 to 0.09), coherence kept 0.995 (0.990 to 1.003)
+    no wire      8 steps, 31 neighbors: turn -0.00 degrees a step (-0.06 to 0.05), coherence kept 1.003 (0.996 to 1.009)
+    all 117 together, 8 steps: -3.30 degrees a step
+
+marrakesh
+  started low, reads excited at each of eight pulses, in 100
+    middle of the 39:   0.90 0.94 1.03 0.96 0.95 0.95 0.97 0.89
+    average of the 39:  3.46 3.57 3.70 3.76 3.82 3.93 3.97 4.03
+    over 5 in 100 on average, 5: q82 66, q11 16, q119 12, q22 11, q138 6
+    average of the other 34: 1.00 1.05 1.12 1.12 1.14 1.14 1.15 1.18
+    first to eighth pulse, to one decimal: middle 0.9 to 0.9, lowest 0.9, highest 1.0 | average 3.5 to 4.0
+  neighbors wired only to pulsed qubits that read excited under 1 in 100 at every one of the eight pulses: 37, middle turn -3.10 degrees a pulse (-4.24 to -1.55). 26 turn by more than three errors, 26 of them the usual way. Largest q87 -18.4 (error 0.2), q61 -16.5 (error 0.4), q33 -15.9 (error 0.2)
+  neighbors wired only to pulsed qubits that read excited under 2 in 100 at every one of the eight pulses: 60, middle turn -3.01 degrees a pulse (-3.98 to -1.98). 41 turn by more than three errors, 40 of them the usual way. Largest q121 -43.1 (error 0.2), q5 23.7 (error 0.2), q87 -18.4 (error 0.2)
+  no pulse, started excited against started low
+    wired to one, middle turn to one decimal: 3.8 after 4 steps, 3.6 after 8
+    wired to one 4 steps, 86 neighbors: turn -3.77 degrees a step (-3.90 to -3.50), coherence kept 0.996 (0.990 to 1.001)
+    wired to one 8 steps, 86 neighbors: turn -3.59 degrees a step (-3.80 to -3.45), coherence kept 0.980 (0.971 to 0.991)
+    no wire, middle turn to one decimal: 0.0 after 4 steps, 0.1 after 8
+    no wire      4 steps, 31 neighbors: turn 0.04 degrees a step (-0.11 to 0.17), coherence kept 0.991 (0.987 to 1.003)
+    no wire      8 steps, 31 neighbors: turn 0.07 degrees a step (-0.07 to 0.20), coherence kept 0.990 (0.974 to 1.008)
+    all 117 together, 8 steps: -3.33 degrees a step

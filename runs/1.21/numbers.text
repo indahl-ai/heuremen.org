@@ -2,10 +2,11 @@ words on the page	where they come from	words in the printout, or the sum
 links out, 3 of 111 qubits	q0far_everyone.txt	everyone {'fez': (np.int64(0), 111, []), 'kingston': (np.int64(3), 111, [(20, np.float64(-3.6), np.float64(0.
 3 of 111 qubits shifted on	q0far_everyone.txt	everyone {'fez': (np.int64(0), 111, []), 'kingston': (np.int64(3), 111, [(20, np
 errors are 2° to 5°.	q0far_everyone.txt	)), (36, np.float64(-4.2), np.float64(0.8))]), 'marrakesh': (np.int64(2), 111, [(20, np.float64(-4.6), np.float64(0.
-turned in 8 of 15 readings	b7_out.txt	('other layouts', '6+', 'plan <=2.3') 8 of 15
+a pulse or more in 8 of 15 readings	b7_out.txt	('other layouts', '6+', 'plan <=2.3') 8 of 15
 8 of 15 readings when they	b7_out.txt	('other layouts', '6+', 'plan <=2.3') 8 of 15
 none of 537 when they sat	b7_out.txt	('other layouts', '6+', 'plan >2.3') 0 of 537
 q21 at seven links shifted 34° on kingston and 28° on marrakesh	new_one_light.text	q21, 7 links: 8 pulses turn -33.9, error 2.2
 q21 at seven links shifted 34° on kingston and 28° on marrakesh	new_one_light.text	q21, 7 links: 8 pulses turn -28.1, error 3.1
 q20 at eight links shifted 29° and 37°	new_one_light.text	q20, 8 links: 8 pulses turn -29.1, error 5.4
 q20 at eight links shifted 29° and 37°	new_one_light.text	q20, 8 links: 8 pulses turn -37.1, error 3.5
+the largest 2.1° a pulse	far_by_wire_out.txt	marrakesh q135, around q71: 2.1 degrees a pulse

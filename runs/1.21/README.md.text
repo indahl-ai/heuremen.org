@@ -4,11 +4,14 @@ Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Run f
 
 Scripts
 - raw_seats.py
+- far_by_wire.py
+- second_reader.py
 - b7.py
 
 What they printed
 - rerun.text
 - new_one_light.text
+- far_by_wire_out.text
 - b7_out.text
 - q0far_everyone.text
 - held_out.text
@@ -29,11 +32,14 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.21 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran raw_seats.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran raw_seats.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran far_by_wire.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Added 30 December 2026: both lines
+far_by_wire.py counts the readings six links or more away from the raw files, and far_by_wire_out.text is what it printed. It gives the count at 3 degrees a pulse, which the page uses, and the count past three errors at any size, and names every one of them.
 
 The finding: https://heuremen.org/findings.html#f-7fcf19ff
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -4,11 +4,13 @@ Source: Our data, IBM fez, kingston and marrakesh, 21 October 2026. Run files.
 
 Scripts
 - count81_repro.py
+- fez_early.py
 - count_held_out.py
 - cost81.py
 
 What they printed
 - rerun.text
+- fez_early_out.text
 - count_held_out_out.text
 - cost81_everyone.text
 - cost81_out.text

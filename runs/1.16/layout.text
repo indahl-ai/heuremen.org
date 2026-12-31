@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/rigetti_energy_currency.py	rigetti_energy_currency.py
+~/repo/papers/findings/section1_second_read/start_low.py	start_low.py
+~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/work/check_m/last_ride/run3/rig2.py	rig2.py
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_look_triangle.py	rigetti_look_triangle.py
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/rigetti_look_tune.py	rigetti_look_tune.py
@@ -11,3 +13,12 @@ where the scripts look for it	where it is
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/triF.npz	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/triF.npz
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/tune_fit.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/tune_fit.json
 ~/repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/wit_roles.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/code_20261004/time20261004/wit_roles.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_fez.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_kingston.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_fez.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_kingston.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_marrakesh.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/excitation_kingston/job_excitation_ibm_kingston.json	experiments/2026-10-22-kingston-claim4-repeat/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/excitation_kingston/raw_excitation_ibm_kingston.npz	runs/raw/excitation_kingston.zip > repo/arxiv_one_readout/excitation_kingston/raw_excitation_ibm_kingston.npz

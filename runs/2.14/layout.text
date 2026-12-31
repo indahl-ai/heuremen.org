@@ -1,6 +1,10 @@
 where the scripts look for it	where it is
-~/repo/DISCO/holes/wait_fill_check.py	wait_fill_check.py
+~/repo/papers/findings/section2_stated_length/stated_length.py	stated_length.py
+~/repo/papers/findings/section2_second_read/no_stretch.py	no_stretch.py
+~/repo/papers/findings/section2_second_read/by_name.py	by_name.py
+~/repo/papers/findings/section2_second_read/by_name_long.py	by_name_long.py
 ~/work/second check/held_back_in/k32.py	k32.py
+~/repo/DISCO/holes/wait_fill_check.py	wait_fill_check.py
 ~/repo/checks/reads_seat/tls_spread.py	tls_spread.py
 ~/repo/DISCO/holes/nodrop.py	nodrop.py
 ~/repo/checks/tools/true_looks.py	true_looks.py
