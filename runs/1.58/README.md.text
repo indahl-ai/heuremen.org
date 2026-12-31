@@ -1,14 +1,25 @@
 Run files for finding 1.58: Energy placed in one Google qubit spreads to the others.
 
-Source: Google, Zenodo 7302032; our analysis. Run files.
+Source: Google, Zenodo 7302032; our analysis. Run files. Zurich, arXiv:2309.07060, page 4 and figure 4.
+
+Scripts
+- outside_labs.py
 
 What they printed
 - gl_out.text
+- outside_labs_out.text
 - second_check.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 50. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 1.58 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
 The finding: https://heuremen.org/findings.html#f-a2a02b8c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

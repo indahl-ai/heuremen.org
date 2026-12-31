@@ -1,0 +1,10 @@
+ETH Zurich, arXiv:2309.07060, page 4:
+   "we find that the application of the LRU to the auxiliary qubit also reduces leakage accumulation on data qubits"
+   "We attribute this effect to a decrease in leakage transport"
+   "The differences in leakage between the two data qubits are currently not understood"
+   "the lifetime is on the order of 6 cycles when no LRU is used"
+   "approximately 24.6 cycles"
+Google, arXiv:2211.04728, page 3:
+   "shows the relative phase for 20 pairs of qubits"
+   "when a leakage state is prepared on the higherenergy qubit, we see a phase shift near φ ≈0.65π"
+0.65 of 180 degrees = 117 degrees
