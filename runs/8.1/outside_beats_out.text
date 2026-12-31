@@ -1,0 +1,29 @@
+XTE J1118+480 in 2000, arXiv:astro-ph/0306626, table 4 on page 11. Beat in cycles per second:
+   8 April   UV       0.075
+   8 April   X-ray    0.076
+   8 April   Optical  0.080
+   18 April  UV       0.086
+   18 April  X-ray    0.087
+   19 April  Optical  0.087
+   29 April  UV       0.099
+   29 April  X-ray    0.098
+   1 May     Optical  0.101
+   15 May    Optical  0.114
+   26 May    Optical  0.127
+   28 May    UV       0.124
+   28 May    X-ray    0.128
+The same paper, page 8:
+   "We have two epochs of observations after this (June 24–25, July 8), but find no detectable QPO in these visits"
+GX 339-4, arXiv:1510.08907, page 4:
+   "the IR and optical QPO are at half the X-ray QPO frequency"
+   "Similar behaviour has also been reported before in optical and X-ray bands during a rising hard state along an outburst (Motch et al. 1983)"
+   "QPOs detected in another BHB XTE J1118+480 simultaneously in optical, UV and X-ray bands were at the same frequency"
+MAXI J1535-571, arXiv:2102.06710, page 1:
+   "at 2.07±0.09 Hz simultaneously with an X-ray QPO at approximately the same frequency"
+MAXI J1820+070, arXiv:2111.13642, page 2:
+   "track the X-ray QPO frequencies from Stiele & Kong (2020) almost perfectly"
+MAXI J1836-194 in 2011, arXiv:1304.3510, page 3:
+   "While the X-rays brightened, softened, then hardened and faded towards quiescence, the UV flux remained rema"
+   "The amplitude of the flux drop/rise over the period of X-ray softening was a factor of > 10 in the mid-IR filters, ∼10 in K-band, ∼2.5 in the optical i′-band and < 2 in B and the UV bands"
+The same paper, page 1:
+   "neither of which are instantaneous but occur on timescales of weeks"

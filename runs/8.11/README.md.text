@@ -1,11 +1,13 @@
 Run files for finding 8.11: Infrared and X-ray light from GX 339-4 oscillate at a ratio of 2 to 1.
 
-Source: Our analysis of public infrared data from ISAAC on the Very Large Telescope and X-rays from XMM-Newton, observation 0654130401. The two beats were first reported in arXiv:1510.08907; the weaker beat, page 4; the jet, page 8. Run files.
+Source: Our analysis of public infrared data from ISAAC on the Very Large Telescope and X-rays from XMM-Newton, observation 0654130401. The two beats were first reported in arXiv:1510.08907; the weaker beat and the 1983 report, page 4; the jet, page 8. The other black holes, page 4 of the same paper, arXiv:2102.06710 and arXiv:2111.13642. Run files.
 
 Scripts
+- outside_beats.py
 - gx_read.py
 
 What they printed
+- outside_beats_out.text
 - gx_read_out.text
 
 Where the numbers come from

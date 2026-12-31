@@ -1,15 +1,17 @@
 Run files for finding 8.1: After an outburst, near-infrared and radio light stays missing, then comes back.
 
-Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. Run files.
+Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. Run files.
 
 Scripts
 - ah55_joules.py
+- outside_beats.py
 - ah55_dark.py
 
 What they printed
 - rerun.text
 - rerun2.text
 - ah55_dark_out.text
+- outside_beats_out.text
 - ah55_joules_out.text
 
 Where the numbers come from

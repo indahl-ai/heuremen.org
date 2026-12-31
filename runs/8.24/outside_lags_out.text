@@ -1,0 +1,35 @@
+8.3 MAXI J1820+070, arXiv:2309.00200, page 5:
+   "finding a radio lag of8.06+0.88 −0.56 days"
+   in days, that range is 7.50 to 8.94
+8.3 the same paper, page 4:
+   "We analyze archival observations by the Insight-Hard X-ray Modulation Telescope"
+   "We use the radio data from Arcminute Mi- crokelvin Imager Large Array"
+8.3 its way up, arXiv:2605.19473, page 2:
+   "in the rising hard state, no time delay was observed in the radio and X-ray Compton emission"
+8.24 Cygnus X-1, arXiv:1812.09907, page 3:
+   "Marginalizing the posterior yields PF=(0.0+5.6-0.0)%"
+   "containing 68.3% probability content"
+   "The 90% upper limit on the marginalized PF is 8.6%"
+8.24 the same balloon, energies, page 2:
+   "hard X-ray (19-181 keV)"
+8.24 the second balloon, table 1: share lined up, direction, and the least it could be 99% sure of, page 6:
+   "∼19 – 64 0.033±0.026−0.046±0.026 5.0 +2.7 −3.0 −28±17 7.8"
+8.24 Cygnus X-1, arXiv:2507.23126, page 6:
+   "PD of (5.0 +2.7 −3.0)% at a PA of−28 ◦±17◦, similar to the 2 – 8 keV PD of (4.01±0.20)%"
+6.35 brightest X-ray, arXiv:1809.10480, table I on page 9, keV, and the step in square root of electron volts per unit of charge:
+   29 Cu    8.1 
+   37 Rb  13.45 3.25
+   42 Mo  17.46 3.23
+   47 Ag  22.14 3.33
+   56 Ba   32.2 3.41
+   65 Tb   44.4 3.47
+   73 Ta   57.5 3.63
+   74 W    59.3 3.72
+   78 Pt   66.7 3.69
+   79 Au   68.6 3.65
+   82 Pb   74.9 3.92
+   92 U   98.26 3.98
+   elements in the table: 12  energy rises every time: True
+   the step slips into Mo by 0.014; 0.06 keV on each energy allows 0.087
+   the step slips into Pt by 0.037; 0.06 keV on each energy allows 0.181
+   the step slips into Au by 0.034; 0.06 keV on each energy allows 0.169

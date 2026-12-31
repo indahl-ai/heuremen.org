@@ -1,0 +1,19 @@
+Run files for finding 2.52: Solar neutrinos show the shape of Earth's orbit.
+
+Source: Super-Kamiokande, arXiv:2311.01159; Borexino, arXiv:2204.07029, pages 7 and 8, and its posted counts. Run files.
+
+Scripts
+- year.py
+
+What they printed
+- year_out.text
+
+Numbers on the page that these files do not print as such: 22, 1.53, 0.35, 1.67, 1.84, 0.32, 5.9, 3.6, 365.26, 9, 8. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.52 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-e9b3b90c
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

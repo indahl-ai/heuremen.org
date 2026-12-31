@@ -1,0 +1,19 @@
+Run files for finding 5.13: A weak magnetic field steadies a qubit's lifetime.
+
+Source: arXiv:2506.02187; Columbia, arXiv:1609.06352, pages 3 and 4; Yale, arXiv:1406.7300, pages 1 and 4 to 6; the wander is our reading of figure 4. Run files.
+
+Scripts
+- yale_fig4.py
+
+What they printed
+- yale_fig4_out.text
+
+Numbers on the page that these files do not print as such: 208.7, 23.2, 400, 205.4, 10.7, 600, 300, 200, 30, 4, 3. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 5.13 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-72e80ea5
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,7 @@
+rows read: 117
+all          no   level | 117 rows | period 363.1 days (359.7 to 366.6) | wave 0.94 counts a day per 100 tonnes | misfit per row 0.94
+all          with level | 117 rows | period 363.1 days (359.7 to 366.6) | wave 0.94 counts a day per 100 tonnes | misfit per row 0.94
+first half   no   level |  54 rows | period 364.5 days (355.7 to 373.7) | wave 1.09 counts a day per 100 tonnes | misfit per row 0.82
+first half   with level |  54 rows | period 364.2 days (355.4 to 373.4) | wave 1.09 counts a day per 100 tonnes | misfit per row 0.81
+second half  no   level |  63 rows | period 355.1 days (347.5 to 362.9) | wave 0.85 counts a day per 100 tonnes | misfit per row 1.01
+second half  with level |  63 rows | period 355.1 days (347.5 to 363.1) | wave 0.85 counts a day per 100 tonnes | misfit per row 1.01

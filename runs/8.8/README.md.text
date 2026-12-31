@@ -1,12 +1,14 @@
 Run files for finding 8.8: The oscillation of XTE J1118+480 keeps speeding up while its light rises and falls.
 
-Source: Our analysis of public RXTE data from 2000. The rise was first reported in arXiv:astro-ph/0006234. Run files.
+Source: Our analysis of public RXTE data from 2000. The rise was first reported in arXiv:astro-ph/0006234. Hubble and visible light, arXiv:astro-ph/0306626, pages 8 and 11. Run files.
 
 Scripts
 - shape1118.py
+- outside_beats.py
 
 What they printed
 - rerun.text
+- outside_beats_out.text
 - shape1118_out.text
 
 Where the numbers come from
