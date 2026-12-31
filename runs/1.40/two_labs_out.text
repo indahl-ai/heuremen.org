@@ -1,0 +1,12 @@
+Chalmers, arXiv:2208.05879, figure 5: chance in 100 of a phase error in a qubit that was not the target
+pulse on 1, qubit 2: 9.92 with one tone, 9.47 in the two-tone run, no second tone on this one
+pulse on 1, qubit 3: 3.95 with one tone, 4.03 in the two-tone run, no second tone on this one
+pulse on 2, qubit 1: 0.69 with one tone, 1.94 in the two-tone run
+pulse on 2, qubit 3: 4.67 with one tone, 8.03 in the two-tone run
+pulse on 3, qubit 1: 0.08 with one tone, 0.26 in the two-tone run
+pulse on 3, qubit 2: 0.93 with one tone, 3.83 in the two-tone run
+the four with a second tone went up 2.8, 1.7, 3.2, 4.1 times, 2.97 on average
+lowest and highest with one tone: 0.08 and 9.92
+Zurich, arXiv:1801.07904, page 6, in their words:
+   measurement-induced dephasing of Pφ = [1 −exp(−¯Γijτp)]/2 ≈11% while for other qubit pairs the corresponding phase-error probability is below 0.1 %. To calculate 
+  Q2 is most strongly dephased by the measurement tones in R5 and R6 as these are the readout resonators closest in frequency to R2. The readout pulse for R5 dephases Q2 more strongly compared to the pulse for R6, since a much stronger tone was used for R5 due to its small dispersive shift χ5. In addition, Q2 shows the largest measurement-induced de

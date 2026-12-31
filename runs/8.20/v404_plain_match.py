@@ -60,6 +60,6 @@ show('two edge readings moved', x, z)
 D = B[:, 6] == 1; show('drawn heights only', x[D], y[D])
 i = np.argmax(y); print('highest plain light: day %.2f, height %.2f. First team there: %.2f, number %d from the top' % (B[i, 0], y[i], x[i], (x >= x[i]).sum()))
 print('with the radio, by rank, range from the usual formula for a rank match:')
-for c, n in ((4, '16 GHz'), (5, '5 GHz')):
+for c, n in ((4, '17.6 GHz'), (5, '5 GHz')):
     k = np.isfinite(A[:, c]); r = spearmanr(A[k, 1], A[k, c])[0]; h = 1.96*(1.06/(k.sum()-3))**.5
     print('  %-6s %d bins  %+.2f (%.2f to %.2f)' % (n, k.sum(), r, np.tanh(np.arctanh(r)-h), np.tanh(np.arctanh(r)+h)))

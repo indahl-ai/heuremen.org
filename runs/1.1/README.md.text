@@ -23,8 +23,16 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- checks.text
+- ibm_2022.py
+- ibm_2022_out.text
 - idle.text
+- layout_2.text
 - meds.text
 - numbers.text
+- phoenix_fig18.py
+- phoenix_fig18_out.text
 - where.text
+- zurich_fig12.py
+- zurich_fig12_out.text
 

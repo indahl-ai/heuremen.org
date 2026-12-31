@@ -21,16 +21,16 @@ def curve(m):
         if len(r): o[t]=10**np.mean([Y(k) for k in r])
     return np.array(sorted(o.items()))
 B,O=curve(blue),curve(org)
-print('16 GHz columns',len(B),'peak %.2f Jy at day %.2f'%(B[B[:,1].argmax(),1],B[B[:,1].argmax(),0]),'| 5 GHz columns',len(O))
+print('17.6 GHz columns',len(B),'peak %.2f Jy at day %.2f'%(B[B[:,1].argmax(),1],B[B[:,1].argmax(),0]),'| 5 GHz columns',len(O))
 t=open('~/work/seat/slow/star/v404_out.txt').read().split('every gamma dot')[1]
 G=np.array([[float(v) for v in l.split()] for l in t.split('\n')[1:] if l.strip()])
 def at(C,g,h): k=abs(C[:,0]-g)<=h; return (C[k,1].mean(),k.sum()) if k.sum()>=2 else (np.nan,k.sum())
-print('\nday   extra  error | 16 GHz Jy within 3 h | 5 GHz Jy within 3 h')
+print('\nday   extra  error | 17.6 GHz Jy within 3 h | 5 GHz Jy within 3 h')
 T=[]
 for g in G:
     b,o=at(B,g[0],.125),at(O,g[0],.125); T.append((*g,b[0],o[0])); print('%6.2f %6.2f %5.2f | %6.3f (%d) | %6.3f (%d)'%(*g,*b,*o))
 T=np.array(T); np.save('T.npy',T)
-for j,k in ((3,'16 GHz'),(4,'5 GHz')):
+for j,k in ((3,'17.6 GHz'),(4,'5 GHz')):
     for lab,sel in (('3 h',T),):
         P=sel[np.isfinite(sel[:,j])]; s=spearmanr(P[:,1],P[:,j])[0]; rg=np.random.default_rng(1)
         d=np.floor(P[:,0]+.5).astype(int);
@@ -39,7 +39,7 @@ for j,k in ((3,'16 GHz'),(4,'5 GHz')):
 
 E=[l.split() for l in open('~/work/seat/slow/star/v404_out.txt') if re.match(r' +\d+ +\d+ +-?\d+\.\d\d +\d\.\d\d \|',l)]
 D=np.array([[float(e[0]),float(e[2]),float(e[5]),float(e[6])] for e in E])
-for j,k in ((2,'16 GHz'),(3,'5 GHz')):
+for j,k in ((2,'17.6 GHz'),(3,'5 GHz')):
     P=D[np.isfinite(D[:,j])]; s=spearmanr(P[:,1],P[:,j])[0]; n=len(P)
     rot=[spearmanr(np.roll(P[:,1],i),P[:,j])[0] for i in range(1,n)]
     rg=np.random.default_rng(3); out={}
@@ -50,7 +50,7 @@ for j,k in ((2,'16 GHz'),(3,'5 GHz')):
         out[b]=c/4000
     print('%s by day: link %+.2f | slides as strong %d of %d | blocks of 2, 3, 4 days: %s'%(k,s,sum(abs(r)>=abs(s)-1e-9 for r in rot),n-1,out))
 print('\nOnly the bright stretch, days 5.5 to 12.9 (is it just the rise and the fall?)')
-for j,k in ((3,'16 GHz'),(4,'5 GHz')):
+for j,k in ((3,'17.6 GHz'),(4,'5 GHz')):
     P=T[np.isfinite(T[:,j])&(T[:,0]>5.5)&(T[:,0]<12.9)]; s=spearmanr(P[:,1],P[:,j])[0]; n=len(P); rot=[spearmanr(np.roll(P[:,1],i),P[:,j])[0] for i in range(1,n)]
     print('%s: %d dots link %+.2f, slides as strong %d of %d, without 9.30 %+.2f'%(k,n,s,sum(abs(r)>=abs(s)-1e-9 for r in rot),n-1,spearmanr(*P[abs(P[:,0]-9.30)>.02][:,[1,j]].T)[0]))
-print('radio seen at 16 GHz between days 10.1 and 11.4:'); print(' '.join('%.2f:%.2f'%tuple(b) for b in B if 10.1<b[0]<11.4))
+print('radio seen at 17.6 GHz between days 10.1 and 11.4:'); print(' '.join('%.2f:%.2f'%tuple(b) for b in B if 10.1<b[0]<11.4))

@@ -2,6 +2,7 @@ where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/control_run/check_f_dose_coherence.py	check_f_dose_coherence.py
 ~/repo/papers/findings/section1_second_read/by_name_loss.py	by_name_loss.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/papers/findings/recount_1.40/two_labs.py	two_labs.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
