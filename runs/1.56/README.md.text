@@ -1,17 +1,21 @@
 Run files for finding 1.56: On kingston, a neighbor's phase shows when the pulsed qubit loses its energy.
 
-Source: Our data, IBM kingston, one processor. IBM: arXiv:2204.03104, pages 2 to 4. Run files.
+Source: Our data, IBM kingston, one processor. IBM: arXiv:2204.03104, pages 2 to 4. Chalmers: arXiv:2612.34673, page 3, and its public shots. Run files.
 
 Scripts
 - arrow.py
 - ibm_neighbor_drops.py
+- phoenix_drops.py
 
 What they printed
 - rerun2.text
 - ibm_neighbor_drops_out.text
+- phoenix_drops_out.text
 - second_check_2.text
 - f652_out.text
 - arrow_out.text
+
+Numbers on the page that these files do not print as such: 17, 13. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - per_unit.py

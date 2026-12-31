@@ -1,0 +1,7 @@
+Berkeley, arXiv:2107.11398, page 4: "(β01 = 0.49 MHz)" and "between Q1 and Q2 (β12 = 1.05 MHz)"
+page 5: "we observe oscillations with frequency corresponding to the eﬀects of ZZ coupling"
+time marks at [428.4, 449.1, 469.9, 490.6, 511.3] so one microsecond is 20.70 points
+Q0 flipped: 70 points, 70 with bars, swing under light 0.45 MHz (0.45 to 0.45, 95%, redrawing blocks of five points), 0.45 with every point counted alike; link measured 0.49; share 0.92
+Q1 flipped: 70 points, 70 with bars, swing under light 1.53 MHz (1.45 to 1.63, 95%, redrawing blocks of five points), 1.50 with every point counted alike; link measured 1.54; share 1.00
+Q2 flipped: 70 points, 70 with bars, swing under light 1.03 MHz (1.02 to 1.04, 95%, redrawing blocks of five points), 1.03 with every point counted alike; link measured 1.05; share 0.98
+1.54 is 0.49 and 1.05 added, because Q1 sits between the other two

@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/work/check_m/build45/arrow.py	arrow.py
 ~/repo/papers/findings/recount_1.56/ibm_neighbor_drops.py	ibm_neighbor_drops.py
+~/repo/papers/findings/recount_1.56/phoenix_drops.py	phoenix_drops.py
 ~/repo/DISCO/holes/per_unit.py	per_unit.py
 ~/repo/DISCO/holes/shut_runs.py	shut_runs.py
 ~/repo/checks/tools/true_looks.py	true_looks.py

@@ -1,0 +1,9 @@
+Shots from the paper arXiv:2612.34673, IBM Phoenix, 10 microseconds of waiting
+put in 1: 6144 shots, 305 found in 0 at the end
+check circuits, put in 1 and read at once: 20 of 6144 came back 0, so about 20 of the 305 could be misreads or failed flips
+Q76 read 1 in 60.5 of 100 shots when Q86 stayed in 1, 42.3 when it dropped, 25.8 when it was put in 0; stayed less dropped 18.2 (12.5 to 23.9, 95%, redrawing shots)
+Q85 read 1 in 67.8 of 100 shots when Q86 stayed in 1, 50.8 when it dropped, 22.5 when it was put in 0; stayed less dropped 16.9 (11.0 to 22.8, 95%, redrawing shots)
+Q87 read 1 in 49.5 of 100 shots when Q86 stayed in 1, 43.9 when it dropped, 30.9 when it was put in 0; stayed less dropped 5.6 (-0.2 to 11.4, 95%, redrawing shots)
+Q96 read 1 in 45.2 of 100 shots when Q86 stayed in 1, 32.5 when it dropped, 16.6 when it was put in 0; stayed less dropped 12.8 (7.3 to 18.1, 95%, redrawing shots)
+circuits where the dropped shots moved that way, all four neighbors together: 16 of 16
+all four together, in ones out of 4: 0.535; the largest of 20,000 shuffles of the dropped tag gave 0.248

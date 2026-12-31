@@ -1,11 +1,12 @@
 Run files for finding 1.51: Pulsed qubits lose more energy than waiting takes, with either pulse length.
 
-Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Run files.
+Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
 
 Scripts
 - both_lengths.py
 - second_reader.py
 - riken_train.py
+- sydney_reads.py
 - 1.51_both.py
 
 What they printed
@@ -14,10 +15,13 @@ What they printed
 - lenE_0.text
 - both_lengths_out.text
 - riken_train_out.text
+- sydney_reads_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 61, 38, 56, 5. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

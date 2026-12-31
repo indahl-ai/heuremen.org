@@ -1,6 +1,6 @@
 Run files for finding 1.62: Light pulses leave the link between most wired neighbors as it was.
 
-Source: Our data, IBM kingston and pittsburgh, 7 October 2026. Run files.
+Source: Our data, IBM kingston and pittsburgh, 7 October 2026. Berkeley: arXiv:2107.11398, pages 4 and 5. Run files.
 
 Scripts
 - link.py
@@ -9,11 +9,13 @@ Scripts
 - fall.py
 - recount.py
 - dark.py
+- berkeley_link.py
 
 What they printed
 - link_out.text
 - links_daily_out.text
 - together_out.text
+- berkeley_link_out.text
 - fall_out.text
 - dark_out.text
 
