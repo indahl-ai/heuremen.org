@@ -1,7 +1,11 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah55_joules.py	ah55_joules.py
 ~/repo/papers/findings/recount_8.8/outside_beats.py	outside_beats.py
+~/repo/papers/findings/recount_8.1/one_band.py	one_band.py
+~/repo/papers/findings/recount_8.1/radio_back.py	radio_back.py
+~/repo/papers/findings/recount_8.1/delay.py	delay.py
 ~/repo/DISCO/holes/ah55_dark.py	ah55_dark.py
+~/repo/DISCO/holes/ah46_ledger_rest.py	ah46_ledger_rest.py
 ~/repo/DISCO/holes/ah33.py	ah33.py
 ~/repo/DISCO/holes/ah33_time.py	ah33_time.py
 ~/repo/DISCO/holes/ah46_data.py	ah46_data.py

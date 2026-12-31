@@ -527,6 +527,7 @@ def f522days():
         c0 = 0; ev = []
         for o in [o for o in T[k]['obs'] if o in P]: c = np.cumsum(np.isfinite(light(o))); ev += [(c0 + c[min(q['b'], len(c) - 1)], rule(q)) for p, q in dips(k) if p == o]; c0 += int(c[-1])
         t = np.arange(0, c0, 20.); y = sum((s * shape((t - a + n * c0) / t0) * (t - a + n * c0 > 0) for a, s in ev for n in range(1 + int(np.ceil(12 * t0 / c0)))), np.zeros(len(t))); return np.ptp(y), y.mean()
+    print('NOTE 31 Dec 2026: this day list was typed by hand and leaves out 50401 and 51306 with no reason found; all 19 days are in papers/findings/recount_8.10/nineteen_days.py')
     D = [k for k in (50371, 50381, 50576, 50596, 50698, 50706, 50707, 50751, 51027, 51342, 51352, 51379, 51388, 51394, 51399, 51476, 51484) if dips(k)]; M = {n: {k: model(k, f) for k in D} for n, f in RULE.items()}; y = {k: T[k]['swing'] for k in D}; Z = {}
     for k in D:
         lv, al = {}, []

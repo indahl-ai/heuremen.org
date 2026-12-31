@@ -1,4 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_dips.py	grs1915_dips.py
+~/repo/papers/findings/recount_8.10/dip_length.py	dip_length.py
+~/repo/papers/findings/recount_8.10/nineteen_days.py	nineteen_days.py
+~/repo/papers/findings/recount_8.10/radio_hours.py	radio_hours.py
 ~/repo/DISCO/holes/second check.py	second_check.py
 ~/repo/DISCO/holes/grs1915_more.py	grs1915_more.py

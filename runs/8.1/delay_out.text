@@ -1,0 +1,133 @@
+loaded ah55_dark.py cedf3f2f5a82
+loaded ah55_joules.py 9ca0b186f44f
+loaded ah46_ledger.py 189a6d7c45fc
+loaded ah46_data.py fa2ffdad79bb
+
+MAXI J1820+070 2018 radio 1.93 cm
+  delay  0.0 d | FILED, no shift    | missing while dark 0.85 [0.73, 1.01] | given back over held 0.57 [0.00, 1.03] (another seed 0.56 [-0.01, 1.02]) | dark for 7.05 [4.65, 8.60] d | after, x2.01 of the line | last day 53, 47 radio days
+  delay  4.5 d | WAY A, end open    | missing while dark 0.88 [0.77, 0.99] | given back over held 0.10 [-0.20, 0.27] (another seed 0.09 [-0.20, 0.27]) | dark for 9.15 [6.85, 11.00] d | after, x1.58 of the line | last day 58, 50 radio days
+  delay  4.5 d | WAY A, end same    | missing while dark 0.88 [0.77, 0.99] | given back over held 0.09 [-0.21, 0.26] (another seed 0.08 [-0.21, 0.27]) | dark for 9.15 [6.85, 11.00] d | after, x1.51 of the line | last day 53, 47 radio days
+  delay  4.5 d | WAY B, end open    | missing while dark 0.75 [0.57, 0.97] | given back over held 0.30 [-0.65, 0.95] (another seed 0.29 [-0.66, 0.95]) | dark for 4.65 [2.35, 6.50] d | after, x1.58 of the line | last day 58, 50 radio days
+  delay  4.5 d | WAY B, end same    | missing while dark 0.75 [0.57, 0.97] | given back over held 0.27 [-0.65, 0.90] (another seed 0.26 [-0.65, 0.90]) | dark for 4.65 [2.35, 6.50] d | after, x1.51 of the line | last day 53, 47 radio days
+  delay  7.4 d | WAY A, end open    | missing while dark 0.87 [0.77, 0.96] | given back over held -0.03 [-0.28, 0.10] (another seed -0.03 [-0.27, 0.10]) | dark for 10.65 [8.80, 12.85] d | after, x1.32 of the line | last day 61, 52 radio days
+  delay  7.4 d | WAY A, end same    | missing while dark 0.87 [0.77, 0.96] | given back over held -0.04 [-0.28, 0.09] (another seed -0.04 [-0.26, 0.09]) | dark for 10.65 [8.80, 12.85] d | after, x1.24 of the line | last day 53, 47 radio days
+  delay  7.4 d | WAY B, end open    | missing while dark 0.69 [0.45, 0.94] | given back over held -0.18 [-1.92, 0.67] (another seed -0.19 [-1.76, 0.64]) | dark for 3.25 [1.45, 5.45] d | after, x1.32 of the line | last day 61, 52 radio days
+  delay  7.4 d | WAY B, end same    | missing while dark 0.69 [0.45, 0.94] | given back over held -0.23 [-1.89, 0.59] (another seed -0.24 [-1.74, 0.58]) | dark for 3.25 [1.45, 5.45] d | after, x1.24 of the line | last day 53, 47 radio days
+  delay 12.2 d | WAY A, end open    | missing while dark 0.83 [0.74, 0.98] | given back over held 0.01 [-0.50, 0.06] (another seed 0.01 [-0.50, 0.05]) | dark for 23.27 [10.10, 27.60] d | after, x1.18 of the line | last day 66, 53 radio days
+  delay 12.2 d | WAY A, end same    | missing while dark 0.83 [0.74, 0.98] | given back over held 0.00 [-0.50, 0.05] (another seed 0.00 [-0.49, 0.05]) | dark for 23.27 [10.10, 27.60] d | after, x1.14 of the line | last day 53, 47 radio days
+  delay 12.2 d | WAY B, end open    | missing while dark 0.68 [0.44, 0.86] | given back over held 0.05 [-7.57, 0.30] (another seed 0.04 [-2.27, 0.30]) | dark for 11.35 [0.85, 15.75] d | after, x1.21 of the line | last day 66, 53 radio days
+  delay 12.2 d | WAY B, end same    | missing while dark 0.68 [0.44, 0.86] | given back over held 0.03 [-7.50, 0.25] (another seed 0.02 [-2.36, 0.24]) | dark for 11.35 [0.85, 15.75] d | after, x1.18 of the line | last day 53, 47 radio days
+  READING BY READING, times the line, day after the flicker's return (* = dimmer than any light on the way up)
+    day     0.0 d   4.5 d   7.4 d  12.2 d
+     -1.1    0.01    0.01       -       -
+     -0.9    0.01    0.01       -       -
+      3.0    0.13    0.07    0.06       -
+      3.8    0.18    0.08    0.07       -
+      4.1    0.20    0.08    0.07       -
+      4.9    0.35    0.15    0.12    0.10
+      5.1    0.37    0.16    0.13    0.11
+      5.8    0.32    0.15    0.11    0.09
+      6.0    0.32    0.15    0.11    0.09
+      6.8    0.43    0.22    0.14    0.12
+      7.0    0.61    0.32    0.19    0.16
+      7.7    0.82    0.45    0.25    0.18
+      8.0    0.70    0.40    0.21    0.15
+      8.8    0.75    0.47    0.25    0.16
+     10.0    1.40    0.77    0.48    0.26
+     11.0    2.17    1.03    0.82    0.36
+     11.9    1.97    0.97    0.71    0.29
+     13.0    1.96    0.87    0.62    0.27
+     13.9    1.88    0.85    0.55    0.27
+     15.0    1.86    0.91    0.61    0.30
+     16.0    1.77    0.95    0.55    0.34
+     17.9    1.52    0.99    0.59    0.29
+     21.0    1.50    1.10    0.82    0.35
+     21.9    1.56    1.15    0.90    0.40
+     23.0    1.78    1.34    1.08    0.52
+     23.9    1.62    1.24    0.99    0.53
+     25.0    1.89    1.43    1.15    0.70
+     26.0    1.76    1.32    1.11    0.72
+     27.0    1.90    1.45    1.24    0.83
+     28.9    2.08    1.65    1.36    0.98
+     29.9    1.95    1.57    1.30    0.95
+     30.8    1.88    1.51    1.27    0.94
+     31.8    2.08    1.67    1.43    1.08
+     33.0    2.07    1.65    1.43    1.06
+     33.8    2.49    2.04    1.77    1.31
+     34.8    2.05    1.62    1.41    1.07
+     35.9    2.39    1.91    1.65    1.28
+     36.8    2.07    1.66    1.43    1.12
+     37.9    2.36    1.88    1.63    1.29
+     38.8    2.18    1.70    1.45    1.15
+     39.8    2.41    1.96    1.69    1.33
+     40.6    2.54    2.03    1.76    1.38
+     42.6    2.77    2.18    1.88    1.47
+     43.7    2.66    2.08    1.78    1.40
+     45.6    2.39    1.83    1.60    1.23
+     46.6   2.86*    2.21    1.91    1.50
+     47.9   3.29*    2.53    2.11    1.67
+     49.9   3.19*    2.27    1.91    1.47
+     51.7   3.67*   2.54*    2.17    1.65
+     53.7       -   2.49*   1.99*    1.50
+     55.7       -   2.98*   2.34*    1.74
+     56.7       -   2.15*   1.75*    1.25
+     57.9       -       -   1.77*    1.24
+     59.8       -       -   2.05*   1.39*
+     63.7       -       -       -   1.07*
+     66.7       -       -       -       -
+     68.7       -       -       -       -
+     71.7       -       -       -       -
+     75.6       -       -       -       -
+     78.6       -       -       -       -
+     80.6       -       -       -       -
+     83.6       -       -       -       -
+     85.6       -       -       -       -
+     87.7       -       -       -       -
+     89.7       -       -       -       -
+     95.6       -       -       -       -
+     97.6       -       -       -       -
+     99.6       -       -       -       -
+    103.6       -       -       -       -
+    106.6       -       -       -       -
+    108.6       -       -       -       -
+    111.6       -       -       -       -
+  X-RAY READINGS around the return, day:light -24.0:0.433 -7.9:0.348 -3.7:0.306 -0.5:0.246 0.8:0.197 2.1:0.146 3.5:0.0825 4.6:0.0653 5.7:0.0611 6.4:0.0592 8.0:0.0362 8.6:0.0377 10.3:0.0238 13.2:0.0105 15.4:0.00687 17.4:0.00552 19.9:0.00396 21.4:0.00362 23.5:0.00288
+  A PLAIN DELAY PLANTED (dark until the return plus the delay, then exactly on the line of the earlier X-rays), read with no shift:
+    delay 4.5 d: missing while dark 0.97, given back over held 1.00, back on the line after 4.5 d, then x1.46 of the line
+    delay 7.4 d: missing while dark 0.97, given back over held 1.00, back on the line after 7.5 d, then x1.83 of the line
+    delay 12.2 d: missing while dark 0.97, given back over held 0.99, back on the line after 12.2 d, then x2.63 of the line
+
+GX 339-4 2010/11 radio 3.33 cm
+  delay  0.0 d | FILED, no shift    | missing while dark 0.84 [0.77, 0.94] | given back over held 0.81 [0.38, 1.41] (another seed 0.81 [0.34, 1.49]) | dark for 10.80 [7.80, 11.95] d | after, x1.29 of the line | last day 48, 13 radio days
+  delay  3.1 d | WAY A, end open    | missing while dark 0.84 [0.76, 0.94] | given back over held 0.57 [0.17, 1.11] (another seed 0.56 [0.14, 1.16]) | dark for 11.00 [7.80, 12.10] d | after, x1.17 of the line | last day 48, 13 radio days
+  delay  3.1 d | WAY A, end same    | missing while dark 0.84 [0.76, 0.94] | given back over held 0.57 [0.17, 1.11] (another seed 0.56 [0.14, 1.16]) | dark for 11.00 [7.80, 12.10] d | after, x1.17 of the line | last day 48, 13 radio days
+  delay  3.1 d | WAY B, end open    | missing while dark 0.79 [0.69, 0.93] | given back over held 0.84 [0.24, 1.74] (another seed 0.84 [0.19, 1.89]) | dark for 7.90 [4.70, 9.00] d | after, x1.17 of the line | last day 48, 13 radio days
+  delay  3.1 d | WAY B, end same    | missing while dark 0.79 [0.69, 0.93] | given back over held 0.84 [0.24, 1.74] (another seed 0.84 [0.19, 1.89]) | dark for 7.90 [4.70, 9.00] d | after, x1.17 of the line | last day 48, 13 radio days
+  delay  8.7 d | WAY A, end open    | missing while dark 0.82 [0.74, 0.95] | given back over held 0.12 [-0.23, 0.57] (another seed 0.12 [-0.27, 0.59]) | dark for 11.15 [7.80, 12.35] d | after, x0.97 of the line | last day 48, 13 radio days
+  delay  8.7 d | WAY A, end same    | missing while dark 0.82 [0.74, 0.95] | given back over held 0.12 [-0.23, 0.57] (another seed 0.12 [-0.27, 0.59]) | dark for 11.15 [7.80, 12.35] d | after, x0.97 of the line | last day 48, 13 radio days
+  delay  8.7 d | WAY B, end open    | missing while dark 0.49 [-0.15, 0.98] | given back over held 0.91 [-12.99, 119.97] (another seed 0.91 [-5.24, 139.64]) | dark for 2.45 [0.00, 3.65] d | after, x0.97 of the line | last day 48, 13 radio days
+  delay  8.7 d | WAY B, end same    | missing while dark 0.49 [-0.15, 0.98] | given back over held 0.91 [-12.99, 119.97] (another seed 0.91 [-5.24, 139.64]) | dark for 2.45 [0.00, 3.65] d | after, x0.97 of the line | last day 48, 13 radio days
+  delay 13.3 d | WAY A, end open    | missing while dark 0.84 [0.77, 0.95] | given back over held -0.20 [-0.53, 0.19] (another seed -0.20 [-0.55, 0.20]) | dark for 11.05 [7.80, 12.20] d | after, x0.85 of the line | last day 48, 13 radio days
+  delay 13.3 d | WAY A, end same    | missing while dark 0.84 [0.77, 0.95] | given back over held -0.20 [-0.53, 0.19] (another seed -0.20 [-0.55, 0.20]) | dark for 11.05 [7.80, 12.20] d | after, x0.85 of the line | last day 48, 13 radio days
+  delay 13.3 d | WAY B, end open    | missing while dark 0.00 [-0.39, 0.10] | given back over held -104.93 [-232.85, 44.94] (another seed -105.38 [-241.83, 39.51]) | dark for 0.00 [0.00, 0.95] d | after, x0.82 of the line | last day 48, 13 radio days
+  delay 13.3 d | WAY B, end same    | missing while dark 0.00 [-0.39, 0.10] | given back over held -104.93 [-232.85, 44.94] (another seed -105.38 [-241.83, 39.51]) | dark for 0.00 [0.00, 0.95] d | after, x0.82 of the line | last day 48, 13 radio days
+  READING BY READING, times the line, day after the flicker's return (* = dimmer than any light on the way up)
+    day     0.0 d   3.1 d   8.7 d  13.3 d
+      4.9    0.11    0.10    0.11    0.09
+      7.8    0.17    0.16    0.17    0.18
+     11.8    1.44    1.25    1.10    1.18
+     14.0    1.54    1.28    1.08    1.06
+     16.1    1.80    1.45    1.15    1.05
+     19.0    2.11    1.71    1.23    1.08
+     22.7    1.88    1.68    1.17    0.91
+     25.7    1.68    1.54    1.18    0.86
+     29.7    1.24    1.16    0.99    0.76
+     33.1    1.02    0.96    0.85    0.73
+     35.7    1.15    1.11    0.99    0.87
+     46.0    0.74    0.70    0.64    0.60
+     47.9    0.78    0.74    0.67    0.63
+  X-RAY READINGS around the return, day:light -28.2:44.1 -26.1:67.9 -24.3:48.1 -22.4:42.9 -20.5:54.7 -19.1:39.6 -17.1:47 -15.1:42.3 -13.4:48 -11.3:43 -9.6:39 -8.0:44.4 -7.5:43.5 -7.1:41.8 -6.8:34.6 -6.5:35.7 -6.2:37.7 -5.4:29.3 -4.8:32.9 -3.6:32.9 -2.4:35.3 -1.2:32.5 -0.5:32.3 0.9:34.9 3.3:37 4.7:34.1 7.9:31.7 10.0:27.7 10.9:25.7 12.9:22.2 13.8:19.4 15.8:15.5 17.6:12.1 19.7:9.38 21.5:7.97 22.6:7.55 23.6:6.93
+  A PLAIN DELAY PLANTED (dark until the return plus the delay, then exactly on the line of the earlier X-rays), read with no shift:
+    delay 3.1 d: missing while dark 0.73, given back over held 0.75, back on the line after 4.2 d, then x1.10 of the line
+    delay 8.7 d: missing while dark 0.97, given back over held 0.73, back on the line after 8.8 d, then x1.32 of the line
+    delay 13.3 d: missing while dark 0.97, given back over held 0.70, back on the line after 13.4 d, then x1.55 of the line

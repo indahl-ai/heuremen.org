@@ -1,0 +1,51 @@
+day 50371 | radio swing 0 (none: Weak (2.8 pm 0.3 mJy)) | lowest rate 6.27 | longest dip 152 s | in the first count: no
+day 50381 | radio swing 60 (throws: Oscillations (P sim 17 min, Delta S sim 60 mJy)) | lowest rate 2.88 | longest dip 1958 s | in the first count: yes
+day 50401 | radio swing 25 (drift: Weak rise 5 rightarrow 30 mJy) | lowest rate 4.05 | longest dip 1415 s | in the first count: no
+day 50576 | radio swing 20 (range: Slow modulation 10--30 mJy) | lowest rate 2.81 | longest dip 1944 s | in the first count: no
+day 50596 | radio swing 40 (range: Slow modulation 10--50 mJy) | lowest rate 2.76 | longest dip 1368 s | in the first count: no
+day 50698 | radio swing 70 (throws: Erratic oscillations (P sim 40, Delta S sim 70 mJy)) | lowest rate 2.91 | longest dip 579 s | in the first count: yes
+day 50706 | radio swing 25 (range: Weakly variable 5--30 mJy) | lowest rate 4.11 | longest dip 1021 s | in the first count: no
+day 50707 | radio swing 10 (drift: Weak decay 15 rightarrow 5 mJy) | lowest rate 4.59 | longest dip 647 s | in the first count: no
+day 50751 | radio swing 90 (throws: Oscillations (P sim 22,  Delta S sim 90 mJy)) | lowest rate 2.54 | longest dip 762 s | in the first count: yes
+day 51027 | radio swing 0 (none: Weak (3.0 pm 0.3 mJy)) | lowest rate 6.85 | longest dip 70 s | in the first count: no
+day 51306 | radio swing 0 (none: Weak (2.6 pm 0.3 mJy)) | lowest rate 9.97 | longest dip 65 s | in the first count: no
+day 51342 | radio swing 100 (throws: Oscillations (P sim 29, Delta S sim 100 mJy)) | lowest rate 2.24 | longest dip 996 s | in the first count: yes
+day 51352 | radio swing 70 (range: Irregular oscillations 0--70 mJy) | lowest rate 2.90 | longest dip 1468 s | in the first count: yes
+day 51379 | radio swing 70 (range: Irregular oscillations 0--70 mJy) | lowest rate 3.16 | longest dip 1343 s | in the first count: no
+day 51388 | radio swing 0 (none: Weak (5.1 pm 0.3 mJy)) | lowest rate 5.95 | longest dip 145 s | in the first count: no
+day 51394 | radio swing 0 (none: Weak (3.3 pm 0.4 mJy)) | lowest rate 4.28 | longest dip 89 s | in the first count: no
+day 51399 | radio swing 0 (none: Weak (3.3 pm 0.7 mJy)) | lowest rate 4.33 | longest dip 87 s | in the first count: no
+day 51476 | radio swing 60 (throws: Oscillations (P sim 22, Delta S sim 60 mJy)) | lowest rate 2.84 | longest dip 870 s | in the first count: yes
+day 51484 | radio swing 25 (range: Variable 15-40 mJy) | lowest rate 3.77 | longest dip 647 s | in the first count: no
+days in the list with no dip to read: 19
+all: 19 days | slowdown 0.84, shuffled as strong 0.0001 | length 0.63, shuffled as strong 0.0048
+outside the first count: 13 days | slowdown 0.83, shuffled as strong 0.0008 | length 0.82, shuffled as strong 0.0012
+days with a swing: 13 days | slowdown 0.59, shuffled as strong 0.0364 | length -0.10, shuffled as strong 0.7529
+longest dip under 500 s: 6 days | the radio is 0 on every one, so nothing can be ranked
+longest dip 500 to 1,100 s: 7 days | slowdown 0.95, shuffled as strong 0.0032 | length 0.19, shuffled as strong 0.6839
+longest dip over 1,100 s: 6 days | slowdown -0.29, shuffled as strong 0.5751 | length -0.29, shuffled as strong 0.5779
+without the two one-way drifts, all: 17 days | slowdown 0.82, shuffled as strong 0.0002 | length 0.63, shuffled as strong 0.0086
+without the two one-way drifts, outside the first count: 11 days | slowdown 0.84, shuffled as strong 0.0027 | length 0.81, shuffled as strong 0.0053
+without the two one-way drifts, days with a swing: 11 days | slowdown 0.41, shuffled as strong 0.2165 | length -0.28, shuffled as strong 0.3976
+without the two one-way drifts, longest dip under 500 s: 6 days | the radio is 0 on every one, so nothing can be ranked
+without the two one-way drifts, longest dip 500 to 1,100 s: 6 days | slowdown 0.93, shuffled as strong 0.0215 | length -0.03, shuffled as strong 0.9826
+without the two one-way drifts, longest dip over 1,100 s: 5 days | slowdown -0.87, shuffled as strong 0.1007 | length -0.41, shuffled as strong 0.5015
+with day 50597 (5 to 35 mJy, lowest 2.40, 498 s, end not seen): 20 days | slowdown 0.81, shuffled as strong 0.0000 | length 0.63, shuffled as strong 0.0038
+with the 15 October 1996 dip counted, all: 19 days | slowdown 0.78, shuffled as strong 0.0001 | length 0.59, shuffled as strong 0.0087
+with the 15 October 1996 dip counted, outside the first count: 13 days | slowdown 0.65, shuffled as strong 0.0203 | length 0.76, shuffled as strong 0.0042
+with the 15 October 1996 dip counted, days with a swing: 13 days | slowdown 0.59, shuffled as strong 0.0363 | length -0.10, shuffled as strong 0.7537
+with the 15 October 1996 dip counted, longest dip under 500 s: 5 days | the radio is 0 on every one, so nothing can be ranked
+with the 15 October 1996 dip counted, longest dip 500 to 1,100 s: 8 days | slowdown 0.83, shuffled as strong 0.0160 | length 0.26, shuffled as strong 0.5322
+with the 15 October 1996 dip counted, longest dip over 1,100 s: 6 days | slowdown -0.29, shuffled as strong 0.5751 | length -0.29, shuffled as strong 0.5767
+with 15 September 1997 read inside the plotted radio hours, all: 19 days | slowdown 0.82, shuffled as strong 0.0001 | length 0.63, shuffled as strong 0.0047
+with 15 September 1997 read inside the plotted radio hours, outside the first count: 13 days | slowdown 0.76, shuffled as strong 0.0042 | length 0.82, shuffled as strong 0.0014
+with 15 September 1997 read inside the plotted radio hours, days with a swing: 13 days | slowdown 0.59, shuffled as strong 0.0354 | length -0.10, shuffled as strong 0.7530
+with 15 September 1997 read inside the plotted radio hours, longest dip under 500 s: 6 days | the radio is 0 on every one, so nothing can be ranked
+with 15 September 1997 read inside the plotted radio hours, longest dip 500 to 1,100 s: 7 days | slowdown 0.95, shuffled as strong 0.0038 | length 0.19, shuffled as strong 0.6866
+with 15 September 1997 read inside the plotted radio hours, longest dip over 1,100 s: 6 days | slowdown -0.29, shuffled as strong 0.5785 | length -0.29, shuffled as strong 0.5739
+with both of those days changed, all: 19 days | slowdown 0.75, shuffled as strong 0.0002 | length 0.59, shuffled as strong 0.0093
+with both of those days changed, outside the first count: 13 days | slowdown 0.57, shuffled as strong 0.0456 | length 0.76, shuffled as strong 0.0044
+with both of those days changed, days with a swing: 13 days | slowdown 0.59, shuffled as strong 0.0373 | length -0.10, shuffled as strong 0.7530
+with both of those days changed, longest dip under 500 s: 5 days | the radio is 0 on every one, so nothing can be ranked
+with both of those days changed, longest dip 500 to 1,100 s: 8 days | slowdown 0.83, shuffled as strong 0.0167 | length 0.26, shuffled as strong 0.5297
+with both of those days changed, longest dip over 1,100 s: 6 days | slowdown -0.29, shuffled as strong 0.5772 | length -0.29, shuffled as strong 0.5771

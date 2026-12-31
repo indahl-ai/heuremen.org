@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_hump.py	grs1915_hump.py
 ~/repo/DISCO/holes/grs1915_quiet_by_day.py	grs1915_quiet_by_day.py
+~/repo/papers/findings/recount_8.5/fade.py	fade.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_after.py	grs1915_after.py
 ~/repo/DISCO/holes/grs1915_balance.py	grs1915_balance.py
