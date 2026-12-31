@@ -1,0 +1,68 @@
+grid lines at [127, 194, 262, 329, 397, 464, 532]
+px a day 33.75, day 0 at 59.5
+columns read: 5.1 GHz 205 17.6 GHz 196 INTEGRAL 25 to 200 keV 206
+
+X-rays alone, all 30 dots: rank match 0.51, plain match 0.58
+5.1 GHz within 3.0 h: 17 dots | plain ranks: radio 0.50, X-rays 0.58 | radio, X-rays held 0.25 (-0.26 to 0.71) | X-rays, radio held 0.41 (-0.15 to 0.75) | alike pairs: more radio more extra 22 of 35, more X-rays more extra 26 of 40
+5.1 GHz within 4.5 h: 21 dots | plain ranks: radio 0.56, X-rays 0.42 | radio, X-rays held 0.45 (-0.03 to 0.79) | X-rays, radio held 0.21 (-0.28 to 0.62) | alike pairs: more radio more extra 38 of 58, more X-rays more extra 25 of 48
+5.1 GHz within 6.0 h: 22 dots | plain ranks: radio 0.60, X-rays 0.48 | radio, X-rays held 0.46 (0.03 to 0.77) | X-rays, radio held 0.24 (-0.25 to 0.65) | alike pairs: more radio more extra 40 of 59, more X-rays more extra 32 of 55
+5.1 GHz within 9.0 h: 25 dots | plain ranks: radio 0.62, X-rays 0.43 | radio, X-rays held 0.50 (0.14 to 0.76) | X-rays, radio held 0.08 (-0.32 to 0.50) | alike pairs: more radio more extra 44 of 65, more X-rays more extra 48 of 84
+17.6 GHz within 3.0 h: 16 dots | plain ranks: radio 0.55, X-rays 0.59 | radio, X-rays held 0.21 (-0.41 to 0.80) | X-rays, radio held 0.33 (-0.36 to 0.71) | alike pairs: more radio more extra 18 of 26, more X-rays more extra 18 of 33
+17.6 GHz within 4.5 h: 19 dots | plain ranks: radio 0.57, X-rays 0.58 | radio, X-rays held 0.23 (-0.32 to 0.80) | X-rays, radio held 0.26 (-0.40 to 0.66) | alike pairs: more radio more extra 27 of 39, more X-rays more extra 27 of 45
+17.6 GHz within 6.0 h: 24 dots | plain ranks: radio 0.58, X-rays 0.61 | radio, X-rays held 0.31 (-0.12 to 0.71) | X-rays, radio held 0.39 (-0.13 to 0.71) | alike pairs: more radio more extra 42 of 61, more X-rays more extra 41 of 63
+17.6 GHz within 9.0 h: 29 dots | plain ranks: radio 0.61, X-rays 0.51 | radio, X-rays held 0.44 (0.08 to 0.73) | X-rays, radio held 0.19 (-0.29 to 0.59) | alike pairs: more radio more extra 60 of 85, more X-rays more extra 55 of 98
+
+The dots by name, brightest first. X-rays 100 to 200 keV: average, and highest hour, within the dot's own 6 hours
+57199.80  extra 10.69 +- 1.40  X-rays  3.11, top 3.46 ( 86% of the highest dot)  5.1 GHz  0.52 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV  3526
+57194.04  extra  9.03 +- 2.16  X-rays  0.64, top 1.67 ( 18% of the highest dot)  5.1 GHz  0.23 Jy  17.6 GHz  0.45 Jy  INTEGRAL 25 to 200 keV  1065
+57194.57  extra  8.07 +- 1.10  X-rays  0.17, top 0.51 (  5% of the highest dot)  5.1 GHz  0.83 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV   594
+57195.48  extra  6.81 +- 1.62  X-rays  0.41, top 1.71 ( 11% of the highest dot)  5.1 GHz  0.64 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV   480
+57199.58  extra  6.67 +- 1.20  X-rays  2.87, top 3.61 ( 79% of the highest dot)  5.1 GHz    none  17.6 GHz    none  INTEGRAL 25 to 200 keV  4435
+57199.15  extra  5.72 +- 1.29  X-rays  3.61, top 4.51 (100% of the highest dot)  5.1 GHz    none  17.6 GHz  0.73 Jy  INTEGRAL 25 to 200 keV  2781
+57200.54  extra  3.20 +- 0.97  X-rays  0.02, top 0.10 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz    none  INTEGRAL 25 to 200 keV   132
+57199.36  extra  3.14 +- 0.89  X-rays  0.69, top 3.07 ( 19% of the highest dot)  5.1 GHz    none  17.6 GHz  0.47 Jy  INTEGRAL 25 to 200 keV  1062
+57194.31  extra  2.68 +- 0.94  X-rays  1.01, top 3.44 ( 28% of the highest dot)  5.1 GHz  0.72 Jy  17.6 GHz  0.57 Jy  INTEGRAL 25 to 200 keV  1350
+57193.79  extra  2.45 +- 0.76  X-rays  0.10, top 0.15 (  3% of the highest dot)  5.1 GHz  0.18 Jy  17.6 GHz  0.14 Jy  INTEGRAL 25 to 200 keV   313
+57200.30  extra  2.28 +- 0.71  X-rays  0.09, top 0.47 (  2% of the highest dot)  5.1 GHz  0.38 Jy  17.6 GHz  0.14 Jy  INTEGRAL 25 to 200 keV  none
+57200.05  extra  2.07 +- 0.80  X-rays  1.43, top 2.13 ( 40% of the highest dot)  5.1 GHz  0.45 Jy  17.6 GHz  0.16 Jy  INTEGRAL 25 to 200 keV   680
+57191.89  extra  1.50 +- 0.61  X-rays  0.20, top 0.42 (  5% of the highest dot)  5.1 GHz  0.10 Jy  17.6 GHz  0.10 Jy  INTEGRAL 25 to 200 keV   153
+57200.80  extra  1.46 +- 0.67  X-rays  0.11, top 0.23 (  3% of the highest dot)  5.1 GHz  0.10 Jy  17.6 GHz  0.07 Jy  INTEGRAL 25 to 200 keV    54
+57192.49  extra  1.39 +- 0.57  X-rays  0.87, top 2.01 ( 24% of the highest dot)  5.1 GHz  0.24 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV   847
+57192.20  extra  1.31 +- 0.55  X-rays  0.76, top 1.13 ( 21% of the highest dot)  5.1 GHz  0.15 Jy  17.6 GHz  0.16 Jy  INTEGRAL 25 to 200 keV   698
+57198.02  extra  1.04 +- 0.94  X-rays  0.02, top 0.04 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz  0.05 Jy  INTEGRAL 25 to 200 keV  none
+57194.86  extra  0.97 +- 1.03  X-rays  0.08, top 0.61 (  2% of the highest dot)  5.1 GHz  0.45 Jy  17.6 GHz  0.41 Jy  INTEGRAL 25 to 200 keV   336
+57195.11  extra  0.89 +- 0.82  X-rays  1.14, top 2.26 ( 32% of the highest dot)  5.1 GHz  0.48 Jy  17.6 GHz  0.45 Jy  INTEGRAL 25 to 200 keV  1501
+57202.66  extra  0.86 +- 0.51  X-rays  0.02, top 0.03 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz    none  INTEGRAL 25 to 200 keV  none
+57203.49  extra  0.76 +- 0.45  X-rays  0.02, top 0.05 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz    none  INTEGRAL 25 to 200 keV  none
+57191.34  extra  0.69 +- 0.49  X-rays  0.15, top 0.47 (  4% of the highest dot)  5.1 GHz  0.05 Jy  17.6 GHz  0.05 Jy  INTEGRAL 25 to 200 keV   119
+57191.63  extra  0.43 +- 0.45  X-rays  0.57, top 1.03 ( 16% of the highest dot)  5.1 GHz  0.09 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV   506
+57192.76  extra  0.23 +- 0.49  X-rays  0.68, top 1.40 ( 19% of the highest dot)  5.1 GHz  0.28 Jy  17.6 GHz    none  INTEGRAL 25 to 200 keV   484
+57196.99  extra  0.15 +- 0.67  X-rays  0.05, top 0.20 (  1% of the highest dot)  5.1 GHz  0.27 Jy  17.6 GHz  0.14 Jy  INTEGRAL 25 to 200 keV   176
+57191.06  extra  0.02 +- 0.46  X-rays  0.06, top 0.09 (  2% of the highest dot)  5.1 GHz  0.04 Jy  17.6 GHz  0.08 Jy  INTEGRAL 25 to 200 keV    26
+57201.83  extra -0.37 +- 0.45  X-rays  0.02, top 0.06 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz  0.05 Jy  INTEGRAL 25 to 200 keV  none
+57203.08  extra -0.55 +- 0.52  X-rays  0.02, top 0.07 (  1% of the highest dot)  5.1 GHz    none  17.6 GHz    none  INTEGRAL 25 to 200 keV  none
+57197.32  extra -0.56 +- 0.74  X-rays  0.41, top 1.15 ( 11% of the highest dot)  5.1 GHz  0.37 Jy  17.6 GHz  0.52 Jy  INTEGRAL 25 to 200 keV   324
+57202.23  extra -0.85 +- 0.45  X-rays  0.02, top 0.08 (  1% of the highest dot)  5.1 GHz  0.02 Jy  17.6 GHz  0.04 Jy  INTEGRAL 25 to 200 keV  none
+
+==== harder tests
+my two X-ray rulers against each other, ranks: 0.89 over 23 dots
+average X-rays, 5.1 GHz within 6 h, 22 dots: radio 0.46, whole days redrawn (-0.05 to 0.73); X-rays 0.24 (-0.27 to 0.68)
+average X-rays, 17.6 GHz within 6 h, 24 dots: radio 0.31, whole days redrawn (-0.15 to 0.64); X-rays 0.39 (-0.10 to 0.72)
+highest hour of X-rays, 5.1 GHz within 6 h, 22 dots: radio 0.40, whole days redrawn (-0.06 to 0.75); X-rays 0.12 (-0.45 to 0.58)
+highest hour of X-rays, 17.6 GHz within 6 h, 24 dots: radio 0.19, whole days redrawn (-0.29 to 0.67); X-rays 0.37 (-0.27 to 0.72)
+INTEGRAL 25 to 200 keV, 5.1 GHz within 6 h, 19 dots: radio 0.22, whole days redrawn (-0.35 to 0.62); X-rays 0.30 (-0.27 to 0.76)
+INTEGRAL 25 to 200 keV, 17.6 GHz within 6 h, 19 dots: radio 0.10, whole days redrawn (-0.44 to 0.51); X-rays 0.44 (-0.17 to 0.87)
+
+by orbit, extra against X-rays, ranks:
+  orbit 1554: 7 dots, X-rays 0.43 | 5.1 GHz 0.32 on 7 | 17.6 GHz 0.31 on 6
+  orbit 1555: 7 dots, X-rays 0.00 | 5.1 GHz 0.14 on 7 | 17.6 GHz 0.31 on 6
+  orbit 1556: 3 dots, X-rays nan | 5.1 GHz nan on 2 | 17.6 GHz nan on 3
+  orbit 1557: 8 dots, X-rays 0.57 | 5.1 GHz 0.80 on 4 | 17.6 GHz 0.77 on 6
+  orbit 1558: 5 dots, X-rays 0.00 | 5.1 GHz nan on 2 | 17.6 GHz nan on 3
+
+extra = a x X-rays + b x radio + c, weighted by each dot's own error, 6 h
+  5.1 GHz 22 dots: X-rays 0.84 +- 0.82, radio 4.83 +- 2.14 per Jy; misfit 103.8 with both, 131.6 X-rays only, 109.5 radio only, 171.0 neither
+  17.6 GHz 24 dots: X-rays 1.53 +- 0.59, radio 2.22 +- 2.06 per Jy; misfit 83.4 with both, 88.0 X-rays only, 110.1 radio only, 155.2 neither
+
+dots with X-rays under 0.2 (the quietest): 57194.57 extra 8.1 +- 1.1, 57200.54 extra 3.2 +- 1.0, 57193.79 extra 2.5 +- 0.8, 57200.30 extra 2.3 +- 0.7, 57191.89 extra 1.5 +- 0.6, 57200.80 extra 1.5 +- 0.7, 57198.02 extra 1.0 +- 0.9, 57194.86 extra 1.0 +- 1.0, 57202.66 extra 0.9 +- 0.5, 57203.49 extra 0.8 +- 0.4, 57191.34 extra 0.7 +- 0.5, 57196.99 extra 0.1 +- 0.7, 57191.06 extra 0.0 +- 0.5, 57201.83 extra -0.4 +- 0.4, 57203.08 extra -0.5 +- 0.5, 57202.23 extra -0.9 +- 0.4
+  their average, weighted: all 0.66 +- 0.15; without the quiet last orbit 1.33 +- 0.21

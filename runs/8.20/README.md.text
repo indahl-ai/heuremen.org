@@ -5,6 +5,8 @@ Source: arXiv:1603.01169, arXiv:2206.09831. The second team: arXiv:1510.03677, p
 Scripts
 - v404_clock.py
 - v404_xray.py
+- v404_second_figure.py
+- v404_second_match.py
 - v404_slide.py
 - near.py
 
@@ -13,17 +15,17 @@ What they printed
 - v404_slide_out.text
 - near_out.text
 - v404_xray_out.text
+- v404_second_figure_out.text
+- v404_second_match_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 200. Some are sums, rounded sizes or settings.
-
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.20 SOME_EMPTY_FOLDER
-Run from the posted files alone, near.py stops. It reads the picture of a published figure, which is in the paper and not ours to post. v404_xray.py stops for the same reason. Its picture is figure 3 of arXiv:1603.01169.
+Run from the posted files alone, near.py stops. It reads the picture of a published figure, which is in the paper and not ours to post. v404_xray.py stops for the same reason. Its picture is figure 3 of arXiv:1603.01169. The second reading, v404_second_figure.py and v404_second_match.py, needs the same pictures.
 
 The finding: https://heuremen.org/findings.html#f-38ea8dad
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

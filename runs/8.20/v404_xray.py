@@ -21,8 +21,9 @@ kx=np.polyfit(bt,np.arange(4,4+2*len(bt),2),1)
 z=min(lt,key=lambda y:abs(y-(bot-(lt[-1]-lt[0])/(len(lt)-1)*5))); u=(lt[-1]-lt[0])/(len(lt)-1)*10; V=lambda y:(z-y)/u
 print('pixels a day %.2f, pixels a unit %.1f, zero at row %.1f'%(1/kx[0],u,z))
 shade=lambda x:np.median(g[int(bot-40):int(bot-10),x])<240
+assert not black[[int(round(q)) for q in lt],L+17].any(),'an axis tick mark reaches into the curve'
 C=[]
-for x in range(L+3,Rr-2):
+for x in range(L+17,Rr-16):
     t=np.polyval(kx,x); y0=int(z-4.62*u) if 11<t<11.17 else int(z-4.2*u)
     r=np.where(black[y0:bot-12,x])[0]+y0
     if shade(x) or len(r)==0: continue
@@ -30,7 +31,7 @@ for x in range(L+3,Rr-2):
     C.append((t,V(r.min()),V((r.min()+r.max())/2),V(r.max())))
 C=np.array(C); print('columns read',len(C),'highest %.2f at day %.2f'%(C[C[:,1].argmax(),1],C[C[:,1].argmax(),0]))
 T=np.load(D.replace('star/','rr_v4/')+'T.npy'); G=np.array([[float(v) for v in l.split()] for l in open(D+'v404_out.txt').read().split('every gamma dot')[1].split('\n')[1:] if l.strip()])
-def X(t,h,j): k=abs(C[:,0]-t)<=h; return C[k,j].mean() if k.sum()>=5 else np.nan
+def X(t,h,j): k=abs(C[:,0]-t)<=h; return C[k,j].mean() if k.sum()>=3 else np.nan
 A=np.array([[X(t,.125,j) for j in (1,2,3)] for t in G[:,0]])
 print('\nday   extra  error | X-ray in the same 6 h: upper edge, middle, lower edge of the drawn line | radio 17.6 GHz, 5 GHz (Jy)')
 R={round(t[0],2):t[3:5] for t in T}
@@ -65,3 +66,11 @@ for j,lab in enumerate(('upper edge','middle','lower edge')):
 print('\nBY NAME: the dots where the extra light is above 5, with the X-rays in the same 6 hours, each beside the highest dot of its kind')
 for g1,x1 in zip(G,A):
     if g1[1]>5: print('  day %.2f (15 June 2015 is day 0): extra %.1f (error %.1f), %.0f in 100 of the highest | X-ray %.2f, %.0f in 100 of the highest'%(*g1,100*g1[1]/G[:,1].max(),x1[1],100*x1[1]/np.nanmax(A[:,1])))
+print('\nTHE MOST THE X-RAYS COULD DO. Let them make all of the extra light at its brightest dot (day 11.79), and carry that rate to the other bright dots. Heights are on the figure\'s own scale, thousandths of a photon a square centimeter a second.')
+b=G[:,1].argmax()
+for j,lab in enumerate(('upper edge','middle','lower edge')):
+    k=G[b,1]/A[b,j]; print('  X-ray read as the %s, rate %.2f:'%(lab,k),' | '.join('day %.2f X-rays could make %.1f, seen %.1f (error %.1f)'%(G[i,0],k*max(A[i,j],0),G[i,1],G[i,2]) for i in range(len(G)) if G[i,1]>5 and i!=b))
+print('\nTHE X-RAY MATCH ITSELF, all 30 dots. The same made-up outbursts, extra light from the X-rays alone, 4,000 draws')
+for j,lab in enumerate(('upper edge','middle','lower edge')):
+    x=np.clip(A[:,j],0,None); e,d=G[:,1],G[:,2]; k=(e*x/d**2).sum()/(x*x/d**2).sum(); m=np.array([sp(k*x*(1+.2*r.standard_normal(len(x)))+d*r.standard_normal(len(x)),A[:,j]) for _ in range(4000)]); s=sp(e,A[:,j])
+    print('  %s: real %+.2f, made-up middle %+.2f, 95 of 100 in %+.2f to %+.2f, as low as the real one in %.1f of 100'%(lab,s,np.median(m),*np.percentile(m,[2.5,97.5]),100*np.mean(m<=s)))
