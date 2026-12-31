@@ -4,9 +4,11 @@ Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
 
 Scripts
 - grs1915_flip.py
+- grs1915_flip_which_way.py
 - light_line_check.py
 
 What they printed
+- grs1915_flip_which_way_out.text
 - light_line_check_out.text
 - grs1915_flip_back_out.text
 - grs1915_flip_line_out.text

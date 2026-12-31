@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_flip.py	grs1915_flip.py
+~/repo/DISCO/holes/grs1915_flip_which_way.py	grs1915_flip_which_way.py
 ~/repo/DISCO/holes/light_line_check.py	light_line_check.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_countdown.py	grs1915_countdown.py

@@ -1,6 +1,6 @@
 Run files for finding 8.15: The iron line of XTE J1550-564 faded out of sight and came back.
 
-Source: Our analysis of the published RXTE fits in arXiv:astro-ph/0005599. Run files.
+Source: Our analysis of the published RXTE fits, and our own fits to the same public spectra, starting from arXiv:astro-ph/0005599. Run files.
 
 Scripts
 - nights.py

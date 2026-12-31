@@ -4,8 +4,10 @@ Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
 
 Scripts
 - grs1915_hump.py
+- grs1915_quiet_by_day.py
 
 What they printed
+- grs1915_quiet_by_day_out.text
 - bh_hump_pitch.text
 - grs1915_hump_make_out.text
 - grs1915_hump_pitch_out.text

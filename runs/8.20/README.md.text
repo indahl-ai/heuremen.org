@@ -3,10 +3,12 @@ Run files for finding 8.20: In V404 Cygni, light from matter and antimatter most
 Source: arXiv:1603.01169, arXiv:2206.09831; our comparison. Run files.
 
 Scripts
+- v404_clock.py
 - v404_slide.py
 - near.py
 
 What they printed
+- v404_clock_out.text
 - v404_slide_out.text
 - near_out.text
 

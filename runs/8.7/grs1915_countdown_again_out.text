@@ -1,0 +1,46 @@
+  1 10408-01-44-00    1526 s | at 100, 50, 25, 12, 6 s left: 5.6 5.7 7.4 8.1 8.3 | lowest 4.60 (our table 2.90) | per halving 0.75 | miss even steps 0.29 straight 0.70 3/7 0.33
+  2 10408-01-44-00    1333 s | at 100, 50, 25, 12, 6 s left: 5.4 6.0 6.8 7.8 7.5 | lowest 4.24 (our table 2.92) | per halving 0.61 | miss even steps 0.24 straight 0.46 3/7 0.38
+  4 20402-01-45-00     562 s | at 100, 50, 25, 12, 6 s left: 5.3 6.3 6.9 7.4 8.5 | lowest 3.41 (our table 3.13) | per halving 0.81 | miss even steps 0.28 straight 0.50 3/7 0.50
+  5 20402-01-45-00     554 s | at 100, 50, 25, 12, 6 s left: 5.3 6.3 7.3 7.7 8.5 | lowest 3.18 (our table 2.91) | per halving 0.90 | miss even steps 0.22 straight 0.54 3/7 0.48
+  6 20402-01-45-00     542 s | at 100, 50, 25, 12, 6 s left: 5.0 5.6 6.7 6.9 6.9 | lowest 3.34 (our table 3.25) | per halving 0.66 | miss even steps 0.33 straight 0.35 3/7 0.52
+  7 20402-01-52-01     767 s | at 100, 50, 25, 12, 6 s left: 5.2 6.2 6.7 8.0 7.8 | lowest 3.69 (our table 2.97) | per halving 0.70 | miss even steps 0.39 straight 0.55 3/7 0.55
+  9 20402-01-52-02     766 s | at 100, 50, 25, 12, 6 s left: 5.2 6.4 7.0 7.7 8.4 | lowest 3.18 (our table 2.67) | per halving 0.81 | miss even steps 0.17 straight 0.49 3/7 0.42
+ 10 40703-01-18-00     437 s | at 100, 50, 25, 12, 6 s left: 5.3 5.7 6.6 7.5 8.1 | lowest 4.00 (our table 3.83) | per halving 0.68 | miss even steps 0.14 straight 0.58 3/7 0.18
+ 11 40703-01-18-00    1000 s | at 100, 50, 25, 12, 6 s left: 5.0 5.5 6.3 7.9 8.0 | lowest 3.54 (our table 2.50) | per halving 0.73 | miss even steps 0.27 straight 0.67 3/7 0.29
+ 12 40703-01-18-00     441 s | at 100, 50, 25, 12, 6 s left: 5.3 6.1 6.7 7.1 7.6 | lowest 3.76 (our table 3.67) | per halving 0.60 | miss even steps 0.27 straight 0.36 3/7 0.43
+ 13 40703-01-18-00     884 s | at 100, 50, 25, 12, 6 s left: 4.9 5.3 6.6 6.5 7.6 | lowest 3.41 (our table 2.24) | per halving 0.67 | miss even steps 0.18 straight 0.50 3/7 0.30
+ 14 40703-01-19-00    1468 s | at 100, 50, 25, 12, 6 s left: 5.8 6.6 7.7 8.2 9.1 | lowest 4.88 (our table 3.28) | per halving 0.70 | miss even steps 0.20 straight 0.61 3/7 0.26
+ 15 40703-01-19-00    1411 s | at 100, 50, 25, 12, 6 s left: 6.1 6.9 7.4 8.3 8.2 | lowest 5.29 (our table 3.36) | per halving 0.61 | miss even steps 0.22 straight 0.46 3/7 0.37
+ 17 40703-01-35-00     756 s | at 100, 50, 25, 12, 6 s left: 5.6 6.4 7.1 7.5 8.4 | lowest 4.08 (our table 3.42) | per halving 0.62 | miss even steps 0.18 straight 0.43 3/7 0.32
+ 18 40703-01-35-00     409 s | at 100, 50, 25, 12, 6 s left: 5.9 6.4 7.7 7.4 8.0 | lowest 4.37 (our table 4.04) | per halving 0.58 | miss even steps 0.44 straight 0.43 3/7 0.58
+ 19 50703-01-29-00    1827 s | at 100, 50, 25, 12, 6 s left: 5.3 5.8 6.4 7.3 7.4 | lowest 4.69 (our table 3.63) | per halving 0.59 | miss even steps 0.19 straight 0.53 3/7 0.22
+ 20 50703-01-36-01    1125 s | at 100, 50, 25, 12, 6 s left: 4.1 4.9 5.0 6.3 7.1 | lowest 3.14 (our table 2.11) | per halving 0.68 | miss even steps 0.24 straight 0.65 3/7 0.18
+ 21 50703-01-36-00G   1009 s | at 100, 50, 25, 12, 6 s left: 3.9 4.5 5.2 5.7 6.0 | lowest 3.02 (our table 1.98) | per halving 0.49 | miss even steps 0.24 straight 0.47 3/7 0.29
+ 22 50703-01-37-01     553 s | at 100, 50, 25, 12, 6 s left: 4.2 5.1 5.7 6.6 5.1 | lowest 3.18 (our table 2.79) | per halving 0.44 | miss even steps 0.50 straight 0.48 3/7 0.61
+ 23 50703-01-37-01    1076 s | at 100, 50, 25, 12, 6 s left: 4.3 4.8 5.4 6.3 8.2 | lowest 3.11 (our table 1.96) | per halving 0.73 | miss even steps 0.30 straight 0.73 3/7 0.16
+ 24 50703-01-37-00     948 s | at 100, 50, 25, 12, 6 s left: 4.0 4.3 4.7 6.1 6.7 | lowest 3.02 (our table 2.14) | per halving 0.59 | miss even steps 0.28 straight 0.63 3/7 0.17
+ 26 50703-01-37-00     955 s | at 100, 50, 25, 12, 6 s left: 4.1 4.3 5.3 6.7 7.3 | lowest 3.14 (our table 2.21) | per halving 0.81 | miss even steps 0.42 straight 0.89 3/7 0.30
+ 28 50703-01-38-00    1470 s | at 100, 50, 25, 12, 6 s left: 5.7 6.5 6.9 7.8 8.5 | lowest 5.18 (our table 3.46) | per halving 0.60 | miss even steps 0.16 straight 0.52 3/7 0.18
+ 30 50703-01-38-01    1828 s | at 100, 50, 25, 12, 6 s left: 6.0 6.5 7.1 7.8 9.0 | lowest 4.78 (our table 2.91) | per halving 0.63 | miss even steps 0.18 straight 0.56 3/7 0.16
+ 32 50703-01-39-00     848 s | at 100, 50, 25, 12, 6 s left: 4.5 4.9 6.4 6.6 6.9 | lowest 3.05 (our table 2.07) | per halving 0.64 | miss even steps 0.23 straight 0.48 3/7 0.37
+ 33 50703-01-47-00    1140 s | at 100, 50, 25, 12, 6 s left: 4.9 5.9 6.5 7.0 8.0 | lowest 4.12 (our table 2.70) | per halving 0.66 | miss even steps 0.24 straight 0.57 3/7 0.27
+ 37 60701-01-07-01     140 s | at 100, 50, 25, 12, 6 s left: 5.1 4.7 5.2 5.8 5.9 | lowest 4.60 (our table 4.76) | per halving 0.41 | miss even steps 0.25 straight 0.19 3/7 0.28
+ 38 60701-01-07-01      72 s | at 100, 50, 25, 12, 6 s left:  -  5.9 5.7 6.1 7.4 | lowest 5.62 (our table 5.66) | per halving 0.66 | miss even steps 0.19 straight 0.29 3/7 0.15
+ 39 60701-01-07-01      82 s | at 100, 50, 25, 12, 6 s left:  -  2.8 2.9 3.6 4.5 | lowest 2.73 (our table 5.47) | per halving 0.67 | miss even steps 0.10 straight 0.20 3/7 0.07
+ 40 70702-01-16-00    1975 s | at 100, 50, 25, 12, 6 s left: 4.7 5.2 6.6 7.9 8.0 | lowest 4.00 (our table 2.71) | per halving 0.89 | miss even steps 0.34 straight 0.87 3/7 0.33
+ 41 90701-01-10-01     857 s | at 100, 50, 25, 12, 6 s left: 4.8 5.2 6.1 6.9 7.6 | lowest 3.34 (our table 2.41) | per halving 0.67 | miss even steps 0.28 straight 0.59 3/7 0.29
+ 44 90105-03-02-03    1490 s | at 100, 50, 25, 12, 6 s left: 5.0 5.4 6.5 6.4 7.3 | lowest 3.96 (our table 2.65) | per halving 0.57 | miss even steps 0.16 straight 0.42 3/7 0.27
+ 46 90701-01-34-00     204 s | at 100, 50, 25, 12, 6 s left: 4.6 5.0 5.8 6.1 7.6 | lowest 4.12 (our table 3.75) | per halving 0.66 | miss even steps 0.18 straight 0.47 3/7 0.16
+ 47 90701-01-34-00     794 s | at 100, 50, 25, 12, 6 s left: 4.6 5.3 5.7 5.7 7.1 | lowest 2.96 (our table 2.50) | per halving 0.58 | miss even steps 0.28 straight 0.42 3/7 0.37
+ 54 91701-01-39-01     827 s | at 100, 50, 25, 12, 6 s left: 6.2 4.9 3.6 4.2 3.8 | lowest 3.41 (our table 2.80) | per halving -0.02 | miss even steps 0.28 straight 0.28 3/7 0.28
+  0 10408-01-44-00    1255 s | at 100, 50, 25, 12, 6 s left: 5.5 5.9 7.1 7.1 8.5 | lowest 4.20 (our table 2.89) | per halving 0.67 | miss even steps 0.27 straight 0.57 3/7 0.31
+  0 50703-01-29-00    2288 s | at 100, 50, 25, 12, 6 s left: 4.9 6.1 5.7 6.6 7.2 | lowest 4.33 (our table 2.82) | per halving 0.52 | miss even steps 0.23 straight 0.42 3/7 0.31
+  0 50703-01-38-00     743 s | at 100, 50, 25, 12, 6 s left: 6.3 7.2 8.5 9.6 9.5 | lowest 5.18 (our table 4.91) | per halving 0.86 | miss even steps 0.34 straight 0.80 3/7 0.42
+  0 90701-01-34-00     178 s | at 100, 50, 25, 12, 6 s left: 4.5 4.9 5.6 6.4 6.3 | lowest 4.33 (our table 3.89) | per halving 0.55 | miss even steps 0.16 straight 0.39 3/7 0.17
+  0 20402-01-45-00      94 s | at 100, 50, 25, 12, 6 s left:  -  5.8 7.0 6.2 5.4 | lowest 5.39 (our table 5.77) | per halving -0.50 | miss even steps 0.45 straight 0.52 3/7 0.42
+every dip 40 | per halving middle 0.66, half 0.59 to 0.70; by day 18: 0.66, half 0.59 to 0.67 | miss: even 0.24 straight 0.50 3/7 0.30 | even closer than straight 36, than 3/7 30
+     the published law, beat = c x (seconds left + z) to the -3/7: with a height of its own added, miss 0.30, even steps closer in 30; as printed, no height, miss 0.36, even steps closer in 33
+dips where my lowest is within 12 in 100 of our table 12 | per halving middle 0.66, half 0.57 to 0.71; by day 6: 0.62, half 0.59 to 0.71 | miss: even 0.26 straight 0.45 3/7 0.42 | even closer than straight 10, than 3/7 9
+     the published law, beat = c x (seconds left + z) to the -3/7: with a height of its own added, miss 0.42, even steps closer in 9; as printed, no height, miss 0.27, even steps closer in 8
+the rest 28 | per halving middle 0.65, half 0.59 to 0.70; by day 17: 0.65, half 0.59 to 0.67 | miss: even 0.24 straight 0.52 3/7 0.29 | even closer than straight 26, than 3/7 21
+     the published law, beat = c x (seconds left + z) to the -3/7: with a height of its own added, miss 0.29, even steps closer in 21; as printed, no height, miss 0.39, even steps closer in 25
