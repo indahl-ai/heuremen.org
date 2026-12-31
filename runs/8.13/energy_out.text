@@ -1,0 +1,9 @@
+front 0 lines at [ 190.7  227.   303.2  565.7 1486.8] keV per channel 0.3529 zero -13.9 misses keV [-0.1 -0.5 -0.2  1.1 -0.3] 25 to 100 keV = channels 110 to 322
+front 1 lines at [ 188.   223.6  300.9  561.7 1482.9] keV per channel 0.3532 zero -12.9 misses keV [ 0.  -0.7  0.   0.8 -0.2] 25 to 100 keV = channels 107 to 319
+front 2 lines at [ 197.   235.2  314.4  587.  1544.9] keV per channel 0.3394 zero -13.6 misses keV [-0.1 -0.4 -0.2  1.  -0.3] 25 to 100 keV = channels 113 to 334
+front 3 lines at [ 196.3  233.6  311.3  577.8 1514.8] keV per channel 0.3469 zero -14.8 misses keV [-0.1 -0.5 -0.1  1.  -0.3] 25 to 100 keV = channels 114 to 330
+front 4 lines at [ 192.8  230.1  307.   571.6 1500.1] keV per channel 0.3500 zero -14.3 misses keV [-0.2 -0.5 -0.2  1.2 -0.3] 25 to 100 keV = channels 112 to 326
+front 5 lines at [ 190.2  228.8  309.2  584.8 1552.7] keV per channel 0.3358 zero -10.6 misses keV [-0.2 -0.5 -0.1  1.1 -0.3] 25 to 100 keV = channels 106 to 329
+front 6 lines at [ 198.   238.6  319.8  597.1 1576.1] keV per channel 0.3322 zero -12.8 misses keV [-0.5 -0.3  0.1  0.9 -0.3] 25 to 100 keV = channels 113 to 339
+front 7 lines at [ 183.2  219.   294.3  551.9 1456.7] keV per channel 0.3592 zero -12.5 misses keV [-0.1 -0.6 -0.1  1.1 -0.3] 25 to 100 keV = channels 104 to 313
+front 8 lines at [ 190.8  230.   312.9  596.7 1589.2] keV per channel 0.3271 zero -9.2 misses keV [-0.2 -0.7 -0.2  1.4 -0.4] 25 to 100 keV = channels 104 to 333

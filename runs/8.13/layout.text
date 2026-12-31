@@ -3,4 +3,11 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/section8_second_read/ring813.py	ring813.py
 ~/repo/papers/findings/section8_second_read/ring813_whole.py	ring813_whole.py
 ~/repo/papers/findings/section8_second_read/ring813_timed.py	ring813_timed.py
+~/repo/papers/findings/section8_second_read/ring813_make.py	ring813_make.py
+~/work/seat/crystal/work/decode.py	decode.py
+~/work/check_l/light3/ring/setup_flare.py	setup_flare.py
+~/work/check_l/light3/ring/rhclock.py	rhclock.py
+~/work/check_l/light3/ring/energy.py	energy.py
 ~/work/check_c/ring/c7_pitch.py	c7_pitch.py
+~/repo/papers/findings/section8_second_read/ring813_rxte.npz	ring813_rxte.npz
+~/repo/papers/findings/section8_second_read/ring813_rhessi.npz	ring813_rhessi.npz

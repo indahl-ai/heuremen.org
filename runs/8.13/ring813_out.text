@@ -1,4 +1,4 @@
-RXTE row fields ['t', 'x', 'ticks', 'cover', 'lost', 'same', 'pcu', 'chan', 'back', 'flags']
+photons read: RXTE 716795 RHESSI front detectors 1132962
 turns 24-31, parts 3 to 6, 25 to 100 keV             tallest 4.7 at 92; 0 of 297 other places as big
 turns 24-31, parts 3 to 6, all RHESSI light          tallest 1.9 at 93; 11 of 297 other places as big
 turns 24-31, parts 3 to 6, under 25 keV              tallest 1.8 at 90; 19 of 297 other places as big

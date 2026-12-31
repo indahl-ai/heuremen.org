@@ -1,4 +1,4 @@
-RXTE row fields ['t', 'x', 'ticks', 'cover', 'lost', 'same', 'pcu', 'chan', 'back', 'flags']
+photons read: RXTE 716795 RHESSI front detectors 1132962
 seconds with both craft:  0.0 to 382.5 | 763 half-stepped windows, turns 0 to 50
 THE WHOLE FLARE, every second                 763 windows | at 92 2.3, 3 of 297 other rates as big | tallest 88 to 98: 2.4 at 89
 whole flare, parts 3 to 6                     383 windows | at 92 3.1, 0 of 297 other rates as big | tallest 88 to 98: 3.1 at 92

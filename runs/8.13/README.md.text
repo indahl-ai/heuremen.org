@@ -7,13 +7,25 @@ Scripts
 - ring813.py
 - ring813_whole.py
 - ring813_timed.py
+- ring813_make.py
+- decode.py
+- setup_flare.py
+- rhclock.py
+- energy.py
 
 What they printed
 - ring813_out.text
 - ring813_whole_out.text
 - ring813_timed_out.text
+- ring813_make_out.text
+- energy_out.text
 - 7.15_both.text
 - second_check.text
+- setup_flare_out.text
+
+Data the reading uses
+- ring813_rxte.npz
+- ring813_rhessi.npz
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -26,10 +38,16 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.13 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, rh_ring.py stops early. It also reads public data from others, linked in the finding. ring813_whole.py and ring813_timed.py use the readers in ring813.py, so keep the three in one folder. They need the same raw files.
+Start with ring813_timed.py. We ran ring813.py, ring813_whole.py and ring813_timed.py from the posted files alone on 31 December 2026, and every line they printed is the same as in our own printouts. ring813.py, ring813_whole.py and ring813_timed.py read two small files posted here, ring813_rxte.npz and ring813_rhessi.npz, which hold every photon time they use. Keep the five in one folder. rh_ring.py holds the functions of our first reading. It prints nothing by itself, and it needs the two larger files that setup_flare.py and energy.py write.
 
 Raw files not posted
-- ~/work/check_l/light3/ring: energy.npy, flare.npz. Public data from others, named in the finding's source line.
+- ~/work/check_l/light3/ring: energy.npy, flare.npz. Our own working files, made from the two public RHESSI files by setup_flare.py and energy.py. Only rh_ring.py and ring813_make.py read them.
+
+Where the photons come from
+Both records are public, from NASA. To rebuild the two small files yourself, fetch these, put them in the folders decode.py and rhclock.py look in, then run setup_flare.py, energy.py and ring813_make.py in that order. We did that on 31 December 2026 with the posted scripts, and both small files came out the same.
+- RXTE, observation 90132-01-13-09, from the HEASARC archive: FS37_14abbea0-14abc9d2.gz and FS3b_14abbea0-14abc9d4.gz.
+- RHESSI, from https://hesperia.gsfc.nasa.gov/hessidata/2004/12/27/: hsi_20041227_202900_001.fits and hsi_20041227_213300_001.fits.
+Every photon time is a whole count of 1/1,048,576 of a second, the way both spacecraft keep it, so nothing is rounded in the small files.
 
 The finding: https://heuremen.org/findings.html#f-b9dc1759
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

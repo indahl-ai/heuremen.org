@@ -1,9 +1,9 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 ""
-import sys,os,numpy as np
-H=os.path.expanduser('~/work/'); sys.path.insert(0,H+'seat/crystal/work'); from decode import photons as ph2
-RAW=H+'seat/crystal/raw/b/'; G=ph2(RAW+'FS37_14abbea0-14abc9d2.gz',RAW+'FS3b_14abbea0-14abc9d4.gz',346800630,346801020,2); print('RXTE row fields',G[0].dtype.names if hasattr(G[0],'dtype') else list(G[0])); X=np.concatenate([r['x'] for r in G])-346800630.
-q=np.load(H+'check_l/light3/ring/flare.npz'); en=np.load(H+'check_l/light3/ring/energy.npy'); d=np.minimum(q['idx'],8); kev=en[d,0]*q['ch']+en[d,1]; ok=q['idx']<9; T=q['t']-3.38
+import os,numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__))+'/'; U=2**20
+X=np.cumsum(np.load(HERE+'ring813_rxte.npz')['step'].astype(np.int64))/U
+q=np.load(HERE+'ring813_rhessi.npz'); T=np.cumsum(q['step'].astype(np.int64))/U+q['start']/U-3.38; en=q['energy']; kev=en[q['det'],0]*q['ch']+en[q['det'],1]; ok=np.ones(len(T),bool); print('photons read: RXTE',len(X),'RHESSI front detectors',len(T))
 P=7.563; N=2048; st=np.arange(150,300,.5); fr=np.arange(N//2+1); mid=(st+.5)/P
 def F(x):
     x=np.sort(x); o=[]
