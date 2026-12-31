@@ -1,12 +1,14 @@
 Run files for finding 2.12: Waiting qubits lose energy fastest at the start.
 
-Source: Our readout paper. Run files.
+Source: Our readout paper. MIT: arXiv:1508.06299, pages 6, 7 and 21. Run files.
 
 Scripts
 - start_free.py
+- outside_labs.py
 
 What they printed
 - start_free_out.text
+- outside_labs_out.text
 
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line

@@ -1,12 +1,14 @@
 Run files for finding 2.28: Some lost coherence is two frequencies averaged together.
 
-Source: Our data, IBM fez and kingston, October 2026, no pulses in the circuits. Tokyo: arXiv:2307.04337. Run files.
+Source: Our data, IBM fez and kingston, October 2026, no pulses in the circuits. Tokyo: arXiv:2307.04337. Karlsruhe: arXiv:1901.05352, pages 1 and 2. Chalmers: arXiv:1901.04417, page 3. Run files.
 
 Scripts
 - census_raw.py
+- outside_labs.py
 
 What they printed
 - rerun.text
+- outside_labs_out.text
 - second_check.text
 - census_three_names_out.text
 
