@@ -1,0 +1,24 @@
+fig 1, 21 June 2015 06:55-07:54
+   436 to 540 keV: 13.7 without the filter, -7.15 with it (worked back), left -0.52
+   540 to 650 keV: 47.3 without the filter, 25.3 with it (read), left 0.53
+   650 to 850 keV: 28.2 without the filter, 2.18 with it (worked back), left 0.08
+   850 to 1000 keV: 21.9 without the filter, -19.9 with it (worked back), left -0.91
+   all four bands, 436 to 1000 keV: left 0.02
+fig 2, 26 June 2015 12:09-12:59
+   436 to 540 keV: 20.9 without the filter, 5.04 with it (read), left 0.24
+   540 to 650 keV: 29.8 without the filter, 10.1 with it (read), left 0.34
+   650 to 850 keV: 31.6 without the filter, 9.3 with it (read), left 0.29
+   850 to 1000 keV: 47.9 without the filter, 8.56 with it (worked back), left 0.18
+   all four bands, 436 to 1000 keV: left 0.26
+fig 3, 26 June 2015 16:29-17:19
+   436 to 540 keV: 354 without the filter, 132 with it (read), left 0.37
+   540 to 650 keV: 324 without the filter, 103 with it (read), left 0.32
+   650 to 850 keV: 507 without the filter, 270 with it (read), left 0.53
+   850 to 1000 keV: 678 without the filter, 187 with it (read), left 0.28
+   all four bands, 436 to 1000 keV: left 0.39
+fig 4, 17 June-3 July 2015, all
+   436 to 540 keV: 2.05 without the filter, 0.637 with it (read), left 0.31
+   540 to 650 keV: 2.09 without the filter, 0.722 with it (read), left 0.34
+   650 to 850 keV: 1.74 without the filter, -0.0141 with it (worked back), left -0.01
+   850 to 1000 keV: 3.38 without the filter, 0.172 with it (worked back), left 0.05
+   all four bands, 436 to 1000 keV: left 0.16

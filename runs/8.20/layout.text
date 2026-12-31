@@ -5,5 +5,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/holes_butwhat/v404_second/v404_second_match.py	v404_second_match.py
 ~/repo/papers/findings/holes_butwhat/v404_plain_read.py	v404_plain_read.py
 ~/repo/papers/findings/holes_butwhat/v404_plain_match.py	v404_plain_match.py
+~/repo/papers/findings/recount_8.20/filter.py	filter.py
+~/repo/papers/findings/recount_8.20/filter_points.txt	filter_points.text
+~/repo/papers/findings/recount_8.20/filter_drop.py	filter_drop.py
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	v404_slide.py
 ~/work/seat/slow/rr_v4/near.py	near.py

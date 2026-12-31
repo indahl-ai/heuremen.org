@@ -1,0 +1,112 @@
+A. DOES THE READING HOLD TOGETHER?
+  (point - curve)/error worked out from the top panel, against the value drawn in the lower panel: 274 of 297 within .08.
+   off: fig 1 filter no 58 keV: top panel -2.25, lower panel -2.38
+   off: fig 1 filter yes 47 keV: top panel 1.00, lower panel 1.09
+   off: fig 1 filter yes 58 keV: top panel -2.25, lower panel -2.37
+   off: fig 2 filter no 26 keV: top panel 2.12, lower panel 1.97
+   off: fig 2 filter no 32 keV: top panel -2.19, lower panel -2.10
+   off: fig 2 filter no 50 keV: top panel 1.29, lower panel 1.42
+   off: fig 2 filter no 54 keV: top panel 2.25, lower panel 2.14
+   off: fig 2 filter yes 26 keV: top panel 2.12, lower panel 1.97
+   off: fig 2 filter yes 32 keV: top panel -2.19, lower panel -2.10
+   off: fig 2 filter yes 50 keV: top panel 1.29, lower panel 1.42
+   off: fig 2 filter yes 54 keV: top panel 2.25, lower panel 2.13
+   off: fig 3 filter no 40 keV: top panel 1.21, lower panel 1.33
+   off: fig 3 filter no 47 keV: top panel 2.53, lower panel 2.65
+   off: fig 3 filter yes 40 keV: top panel 1.21, lower panel 1.33
+   off: fig 3 filter yes 47 keV: top panel 2.53, lower panel 2.63
+   off: fig 3 filter yes 50 keV: top panel 1.24, lower panel 1.35
+   off: fig 4 filter no 32 keV: top panel -1.70, lower panel -1.60
+   off: fig 4 filter no 54 keV: top panel 0.45, lower panel 0.36
+   off: fig 4 filter no 70 keV: top panel 1.75, lower panel 1.63
+   off: fig 4 filter yes 26 keV: top panel 1.10, lower panel 1.01
+   off: fig 4 filter yes 32 keV: top panel -1.70, lower panel -1.60
+   off: fig 4 filter yes 70 keV: top panel 1.75, lower panel 1.60
+   off: fig 4 filter yes 97 keV: top panel -1.11, lower panel -1.21
+  drawn limit against the unfiltered error in the same band (2.0 = the limit is two errors):
+   fig 1 488 keV: 1.96
+   fig 1 750 keV: 1.96
+   fig 1 961 keV: 1.96
+   fig 4 750 keV: 1.94
+
+B. BAND BY BAND, keV^2/(cm2 s keV). extra = above the smooth curve.
+  FIG 1, 21 June 2015 06:55-07:54
+   436-540 keV: curve 5.06 | no filter 13.7, extra 8.67 (err 6.7, 1.3 errors) | filter: extra -12.2 (err 6.6, -1.9 errors) [drawn as a limit, worked back from the lower panel]
+   540-650 keV: curve 2.51 | no filter 47.3, extra 44.8 (err 9, 5.0 errors) | filter: extra 22.9 (err 8.9, 2.6 errors) [read]
+   650-850 keV: curve 0.814 | no filter 28.2, extra 27.4 (err 12, 2.4 errors) | filter: extra 1.36 (err 11, 0.1 errors) [drawn as a limit, worked back from the lower panel]
+   850-1000 keV: curve 0.222 | no filter 21.9, extra 21.7 (err 17, 1.3 errors) | filter: extra -20.1 (err 17, -1.2 errors) [drawn as a limit, worked back from the lower panel]
+  FIG 2, 26 June 2015 12:09-12:59
+   436-540 keV: curve 15.7 | no filter 20.9, extra 5.19 (err 4.4, 1.2 errors) | filter: extra -10.7 (err 4.4, -2.4 errors) [read]
+   540-650 keV: curve 13.7 | no filter 29.8, extra 16.1 (err 6, 2.7 errors) | filter: extra -3.58 (err 6, -0.6 errors) [read]
+   650-850 keV: curve 11.2 | no filter 31.6, extra 20.5 (err 7.8, 2.6 errors) | filter: extra -1.85 (err 7.7, -0.2 errors) [read]
+   850-1000 keV: curve 8.11 | no filter 47.9, extra 39.8 (err 11, 3.5 errors) | filter: extra 0.454 (err 11, 0.0 errors) [no point drawn, error borrowed from the unfiltered one]
+  FIG 3, 26 June 2015 16:29-17:19
+   436-540 keV: curve 132 | no filter 354, extra 222 (err 66, 3.4 errors) | filter: extra 0 (err 65, 0.0 errors) [read]
+   540-650 keV: curve 90.7 | no filter 324, extra 233 (err 87, 2.7 errors) | filter: extra 12 (err 86, 0.1 errors) [read]
+   650-850 keV: curve 53.5 | no filter 507, extra 454 (err 1.1e+02, 4.0 errors) | filter: extra 217 (err 1.1e+02, 1.9 errors) [read]
+   850-1000 keV: curve 24.9 | no filter 678, extra 653 (err 1.7e+02, 3.9 errors) | filter: extra 164 (err 1.7e+02, 1.0 errors) [read]
+  FIG 4, 17 June-3 July 2015, all
+   436-540 keV: curve 1.3 | no filter 2.05, extra 0.748 (err 0.37, 2.0 errors) | filter: extra -0.667 (err 0.36, -1.8 errors) [read]
+   540-650 keV: curve 0.919 | no filter 2.09, extra 1.17 (err 0.5, 2.3 errors) | filter: extra -0.198 (err 0.49, -0.4 errors) [read]
+   650-850 keV: curve 0.561 | no filter 1.74, extra 1.18 (err 0.66, 1.8 errors) | filter: extra -0.575 (err 0.64, -0.9 errors) [drawn as a limit, worked back from the lower panel]
+   850-1000 keV: curve 0.268 | no filter 3.38, extra 3.11 (err 0.96, 3.2 errors) | filter: extra -0.0956 (err 0.96, -0.1 errors) [no point drawn, error borrowed from the unfiltered one]
+
+C. THE BAND THAT HOLDS 511 AND 600, 540 to 650 keV
+   fig 1 21 June 2015 06:55-07:54: extra 44.8 (9) then 22.9 (8.9)
+     share that stays 0.51
+      if the two errors are 0.0 shared: 0.12 to 1.10 (dropped 0); 0.12 to 1.08 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: 0.15 to 0.89 (dropped 0); 0.15 to 0.88 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: 0.19 to 0.70 (dropped 0); 0.19 to 0.70 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 2 26 June 2015 12:09-12:59: extra 16.1 (6) then -3.58 (6)
+     share that stays -0.22
+      if the two errors are 0.0 shared: -1.53 to 0.65 (dropped 80); -1.44 to 0.62 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -2.30 to 0.41 (dropped 80); -2.19 to 0.41 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -3.02 to 0.31 (dropped 80); -2.98 to 0.31 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 3 26 June 2015 16:29-17:19: extra 233 (87) then 12 (86)
+     share that stays 0.05
+      if the two errors are 0.0 shared: -0.91 to 1.15 (dropped 77); -0.89 to 1.10 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -1.47 to 0.69 (dropped 77); -1.39 to 0.69 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -2.06 to 0.49 (dropped 77); -2.01 to 0.48 (dropped 85)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 4 17 June-3 July 2015, all: extra 1.17 (0.5) then -0.198 (0.49)
+     share that stays -0.17
+      if the two errors are 0.0 shared: -1.78 to 0.95 (dropped 213); -1.65 to 0.89 (dropped 213)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -2.91 to 0.55 (dropped 213); -2.73 to 0.55 (dropped 213)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -3.89 to 0.39 (dropped 213); -3.82 to 0.38 (dropped 213)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+
+D. ALL FOUR BANDS TOGETHER, 436 to 1000 keV: extra energy per cm2 per s = sum of extra/E x band width, keV/(cm2 s)
+   fig 1 21 June 2015 06:55-07:54: no filter 21 (4.7, 4.5 errors) | filter -1.27 (4.6, -0.3 errors)
+     share that stays -0.06
+      if the two errors are 0.0 shared: -0.55 to 0.41 (dropped 0); -0.55 to 0.40 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -0.70 to 0.32 (dropped 0); -0.69 to 0.32 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -0.84 to 0.27 (dropped 0); -0.82 to 0.27 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 2 26 June 2015 12:09-12:59: no filter 16.1 (3.2, 5.1 errors) | filter -3.38 (3.1, -1.1 errors)
+     share that stays -0.21
+      if the two errors are 0.0 shared: -0.67 to 0.18 (dropped 0); -0.67 to 0.18 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -0.81 to 0.15 (dropped 0); -0.80 to 0.15 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -0.94 to 0.13 (dropped 0); -0.92 to 0.13 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 3 26 June 2015 16:29-17:19: no filter 319 (46, 6.9 errors) | filter 87 (46, 1.9 errors)
+     share that stays 0.27
+      if the two errors are 0.0 shared: -0.00 to 0.61 (dropped 0); -0.01 to 0.60 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -0.00 to 0.52 (dropped 0); -0.01 to 0.52 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -0.01 to 0.45 (dropped 0); -0.00 to 0.45 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+   fig 4 17 June-3 July 2015, all: no filter 1.2 (0.27, 4.5 errors) | filter -0.35 (0.26, -1.3 errors)
+     share that stays -0.29
+      if the two errors are 0.0 shared: -0.85 to 0.14 (dropped 0); -0.85 to 0.14 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.5 shared: -1.06 to 0.12 (dropped 0); -1.04 to 0.11 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+      if the two errors are 0.9 shared: -1.22 to 0.10 (dropped 0); -1.21 to 0.10 (dropped 0)  [middle 95 in 100 of 20,000 draws, seeds 1 and 2]
+
+E. HOW OFTEN WOULD PLAIN SCATTER GIVE A FILTERED BAND THIS HIGH?
+   highest of the 16 filtered bands: fig 1, 595 keV, 2.58 errors. One band: 0.0049. Best of 4 in one look: 0.020. Best of 12 in the three short looks: 0.058.
+   filtered bands above the curve: 6 of 16 ; unfiltered: 16 of 16
+
+F. EVERY FILTERED BAND, errors over the curve:
+   fig 1 [-1.85, 2.58, 0.12, -1.21]  no filter [1.29, 5.0, 2.36, 1.28]
+   fig 2 [-2.43, -0.6, -0.24, 0.04]  no filter [1.17, 2.68, 2.62, 3.5]
+   fig 3 [0.0, 0.14, 1.93, 0.99]  no filter [3.39, 2.69, 3.98, 3.91]
+   fig 4 [-1.84, -0.4, -0.9, -0.1]  no filter [2.01, 2.33, 1.8, 3.25]
+
+G. WHAT THE FILTER TOOK OUT (section D, no filter minus filter), beside the X-rays at 98 keV in the same look
+   fig 1: taken out 22.3, X-rays 98.28 at 97 keV, ratio 0.227
+   fig 2: taken out 19.4, X-rays 92.44 at 97 keV, ratio 0.210
+   fig 3: taken out 232, X-rays 916.4 at 97 keV, ratio 0.253
+   fig 4: taken out 1.55, X-rays 9.971 at 97 keV, ratio 0.155

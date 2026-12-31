@@ -1,6 +1,6 @@
 Run files for finding 8.20: In V404 Cygni, light from matter and antimatter mostly rises with the radio light.
 
-Source: arXiv:1603.01169, pages 8 and 9, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6 and figure 6 on page 12; our comparison. Run files.
+Source: arXiv:1603.01169, pages 8 and 9, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6 and figure 6 on page 12; its filter, arXiv:1601.05289, figures 1 to 4 on pages 4 to 7; our comparison. Run files.
 
 Scripts
 - v404_clock.py
@@ -9,6 +9,8 @@ Scripts
 - v404_second_match.py
 - v404_plain_read.py
 - v404_plain_match.py
+- filter.py
+- filter_drop.py
 - v404_slide.py
 - near.py
 
@@ -21,12 +23,15 @@ What they printed
 - v404_second_figure_out.text
 - v404_second_match_out.text
 - v404_plain_read_out.text
+- filter_out.text
+- filter_drop_out.text
+
+Data the reading uses
+- filter_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 1000. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

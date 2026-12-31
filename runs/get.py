@@ -3,7 +3,7 @@ Example: python3 get.py 2.24 my_empty_folder
 Some raw files are too large for this site and sit in our public archive on Zenodo. archive.text in a finding's folder names them.
 Download and unpack those parts yourself, then add the folder you unpacked them in: python3 get.py 1.24 my_empty_folder --archive UNPACKED_FOLDER
 Then run a script with HOME set to that folder. get.py prints the command, and names any Python package you still need."""
-import ast,hashlib,io,os,sys,zipfile,urllib.request,urllib.error,importlib.util
+import ast,hashlib,io,os,re,sys,zipfile,urllib.request,urllib.error,importlib.util
 ARC=None
 if '--archive' in sys.argv[1:-1]: i=sys.argv.index('--archive'); ARC=os.path.abspath(sys.argv[i+1]); del sys.argv[i:i+2]
 if len(sys.argv)<3: sys.exit(__doc__)
@@ -67,12 +67,18 @@ for c in C:
 if C: open(os.path.join(out,'checks.text'),'wb').write(get('runs/%s/checks.text'%n))
 open(os.path.join(out,'run.py'),'wb').write(get('runs/run.py'))
 print('Files are in',out)
+SAY={}; on=False   # the README's list of what to type after a name
+for l in (there('runs/%s/README.md.text'%n) or '').splitlines():
+    if l.startswith('What to type after'): on=True
+    elif on and l.startswith('- ') and l.count(' ')>1: k,v=l[2:].split(' ',1); SAY[k]=re.sub(r'\s+\([^()]*\)$','',v).strip()
+    else: on=False
 def show(p,a=''):
     a=' '.join('"%s"'%(out+w[1:]) if w.startswith('~/') else w for w in a.split())   # a shell would read ~ as your own home folder
     print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
+    if not a and os.path.basename(p) in SAY: print('      after %s, type: %s'%(os.path.basename(p),SAY[os.path.basename(p)]))
 main=[(os.path.normpath(os.path.join(out,c[0][2:])),c[1]) for c in (l.split('\t') for l in (there('runs/%s/commands.text'%n) or '').splitlines()[1:])]; main=[m for m in main if m[0] in first]
 REAL={'numpy':'numpy','scipy':'scipy','astropy':'astropy','matplotlib':'matplotlib','pandas':'pandas','numba':'numba','h5py':'h5py','qiskit':'qiskit','qiskit_ibm_runtime':'qiskit-ibm-runtime','qiskit_aer':'qiskit-aer','braket':'amazon-braket-sdk','boto3':'boto3','botocore':'botocore','iqm':'iqm-client','pypdf':'pypdf','pymupdf':'pymupdf','fitz':'pymupdf','yaml':'PyYAML','requests':'requests'}
-own={os.path.basename(p)[:-3] for p in first}
+own={os.path.basename(p)[:-3] for p in first}|set(getattr(sys,'stdlib_module_names',()))|{'msvcrt','winreg','winsound'}   # the last three are parts of Python on Windows
 def wants(p):   # what a script imports that is not here: real packages, and scripts of ours that are not posted
     try: T=ast.parse(open(p,encoding='utf8').read())
     except SyntaxError: return set(),set()
