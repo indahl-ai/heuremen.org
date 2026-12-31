@@ -1,14 +1,16 @@
 Run files for finding 8.6: The spectrum of GRS 1915+105 hardens as its oscillation slows.
 
-Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
+Source: Our analysis of public RXTE data, 1996 to 2012. AstroSat: arXiv:2007.05273, pages 5 to 7 and tables 1 and 2. Run files.
 
 Scripts
 - grs1915_flip.py
 - grs1915_flip_which_way.py
+- astrosat.py
 - light_line_check.py
 
 What they printed
 - grs1915_flip_which_way_out.text
+- astrosat_out.text
 - light_line_check_out.text
 - grs1915_flip_back_out.text
 - grs1915_flip_line_out.text

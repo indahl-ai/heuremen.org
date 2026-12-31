@@ -1,0 +1,19 @@
+Run files for finding 2.66: Two plates can make an atom wait longer by leaving no room for its light.
+
+Source: arXiv:2401.10625, pages 5 and 6. Paris: arXiv:2209.11654, pages 1 to 4; the smaller waits are our reading of figure 4. Run files.
+
+Scripts
+- paris.py
+
+What they printed
+- paris_out.text
+
+Numbers on the page that these files do not print as such: 10, 10.6, 2.55, 10.2, 0.53, 0.3. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.66 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-3a7ff2d0
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,15 +1,20 @@
 Run files for finding 8.2: GX 339-4 gives up its infrared light at one flicker rate and takes it back at a slower one.
 
-Source: Our analysis of public RXTE X-ray data and published infrared dates (arXiv:1310.5482; the faded disk, page 5), outbursts of 2002 to 2011. Run files.
+Source: Our analysis of public RXTE X-ray data and published infrared dates (arXiv:1310.5482; the faded disk, page 5), outbursts of 2002 to 2011. XTE J1550-564: arXiv:astro-ph/0405398, arXiv:astro-ph/0105395 and arXiv:astro-ph/0105115, tables 2, 2 and 1. Run files.
 
 Scripts
 - ah46_drift.py
+- outside_beats.py
 - ah46_both_marks.py
 
 What they printed
 - rerun.text
 - rerun2.text
 - ah46_both_marks_out.text
+- ah46_both_marks_told_out.text
+- ah46_turned_back_told_out.text
+- both_ways_check_told_out.text
+- outside_beats_out.text
 - second_check.text
 - ah46_drift_out.text
 

@@ -3,6 +3,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/8.2.txt	3f9bb7c221cd17f5e28e16faabfa449b5be31d0b07dd0a74e13ee233e53bdc5b	
 ~/repo/papers/findings/rerun2/8.2.txt	186aa42fada16cffd58cdfe498a5c2912c34d0b49523994a944a6fad0a288d20	
 ~/repo/DISCO/holes/ah46_both_marks_out.txt	45d2247f36e7df256fcb5ea2698437b06ef39356f8f03ee6e379ffa3ceb74622	
+~/repo/DISCO/holes/ah46_both_marks_told_out.txt	3cf186b10439e52009a4ce2bd36c2071a0b10c6c1b8994fd62e19049fe8702f2	
+~/repo/DISCO/holes/ah46_turned_back_told_out.txt	ce79f62e2e4dcf4bea0018a84a06760614ac4ca9986bb22d98d4cfad8b3ece2d	
+~/repo/DISCO/holes/both_ways_check_told_out.txt	ee4a1f18c9372ef9e12e1b09fdd3ce11d5358cb565556f0e2cce648cde30181a	
+~/repo/papers/findings/recount_8.2/outside_beats.py	67eac20178a16b61038a5d9bdc2dd6311cb75d19f650890cc2acabb3e29898bc	
+~/repo/papers/findings/recount_8.2/outside_beats_out.txt	9376a184d3eac74afd092c7d21ffbf06e1cfcba926394881f90279aaf6ebeda4	
 ~/work/check_l/ride/r/ac565518.txt	b3f9ccd98682f4cb6fba98d2acedf727c5ec12dd0f23801b3a3b2eae9ef5b801	
 ~/repo/DISCO/holes/ah46_drift_out.txt	186aa42fada16cffd58cdfe498a5c2912c34d0b49523994a944a6fad0a288d20	
 ~/repo/DISCO/holes/ah46_both_marks.py	4ffdecd12b522dec299005ce81db6bc65c6cc48322ac21e79c2b61cb9e6f4dc5	

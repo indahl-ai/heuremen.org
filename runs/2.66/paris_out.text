@@ -1,0 +1,27 @@
+arXiv:2209.11654
+page 1: "The capacitor spacing is d = 4.1(0.2) mm. "
+page 2: "we estimate the lifetime of 60C to be 1.3 ms, about 7.6 times that in free space at room "
+page 4: "We observe lifetimes up to 1.1 ± 0.1 ms for n = 60. All "
+page 4: "The vertical black line marks the frequency for which λ/2 = d. ward rates. This is consis"
+  long scale mark at 357.5 157.2
+  long scale mark at 357.5 101.7
+  long scale mark at 551.0 157.2
+  long scale mark at 551.0 101.7
+11 filled dots [(366.4, 155.9), (384.3, 158.6), (402.1, 159.5), (419.9, 162.5), (437.7, 176.7), (455.6, 174.0), (473.3, 149.4), (491.1, 121.6), (509.0, 106.6), (526.8, 99.8), (544.6, 99.2)]
+  orbit 50: waits 0.105 thousandths of a second
+  orbit 51: waits 0.094 thousandths of a second
+  orbit 52: waits 0.091 thousandths of a second
+  orbit 53: waits 0.080 thousandths of a second
+  orbit 54: waits 0.044 thousandths of a second
+  orbit 55: waits 0.050 thousandths of a second
+  orbit 56: waits 0.138 thousandths of a second
+  orbit 57: waits 0.439 thousandths of a second
+  orbit 58: waits 0.815 thousandths of a second
+  orbit 59: waits 1.080 thousandths of a second
+  orbit 60: waits 1.111 thousandths of a second
+page 2: "From the 58C level, we transfer the atom into the circular levels from 54C to 60C using microwave π pulses"
+4 hollow dots, a simpler fit to the first part of each fall
+  orbit 57: waits 0.507 thousandths of a second
+  orbit 58: waits 0.881 thousandths of a second
+  orbit 59: waits 1.541 thousandths of a second
+  orbit 60: waits 1.295 thousandths of a second
