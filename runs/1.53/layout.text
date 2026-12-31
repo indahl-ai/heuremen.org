@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/work/clock/sound/q147/pair.py	pair.py
+~/repo/papers/findings/recount_1.53/delft_pairs.py	delft_pairs.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/work/clock/sound/q147/fade.py	fade.py
 ~/repo/DISCO/holes/shut_runs.py	shut_runs.py

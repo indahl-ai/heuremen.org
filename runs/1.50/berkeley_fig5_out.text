@@ -1,0 +1,28 @@
+Berkeley, arXiv:1109.2858, page 4, figure 5: lifetime in billionths of a second while light is on
+photons   lifetime   error
+  0.008      303       80
+  0.032      283       43
+  0.072      303       22
+  0.127      315       34
+  0.197      286       22
+  0.284      291       15
+  0.386      281       15
+  0.502      228        8
+  0.637      265       11
+  0.782      254        8
+  0.949      254        9
+  1.126      235        8
+  1.324      251       11
+  1.531      235        6
+  1.761      222        5
+  2.000      220        5
+  2.251      198        6
+  2.523      198        5
+  2.815      179        7
+  3.114      167        3
+  3.776      136        8
+points: 21
+page 2: "The relaxation (T1) and dephasing (T ∗ 2 ) times at this point are 320 ns"
+page 4: "As cavity occupation increases, T1 decreases"
+page 4: "We speculate that this reduction in T1 with increasing readout power arises from sweeping the qubit through increasing numbers of environmental decay modes"
+page 1: "As ¯n is increased from 0.008 to 0.1, no reduction in T1 is observed"

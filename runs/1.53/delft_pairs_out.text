@@ -1,0 +1,10 @@
+Delft, arXiv:2012.03895, page 16, figure S13(c): thousands of beats a second, both ways round
+B1 and A1   wired      -966   -968
+B1 and B2   wired      -444   -444
+B2 and A2   wired      -103   -104
+A1 and A2   wired      -101    -96
+B1 and A2   no wire       0      0
+B2 and A1   no wire       0      0
+wired pairs run from 96,000 to 968,000 beats a second
+page 12: "four transmons with square connectivity"
+page 13: "The non-tunability of these couplers leads to residual ZZ coupling between the transmons at the bias point"

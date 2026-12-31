@@ -1,19 +1,21 @@
 Run files for finding 1.50: Reading a qubit drains it faster than waiting does.
 
-Source: Our readout paper. IBM, arXiv:2305.10508, page 3; Amazon, arXiv:2603.13857, pages 6, 7 and 8. Run files.
+Source: Our readout paper. IBM, arXiv:2305.10508, page 3; Amazon, arXiv:2603.13857, pages 6, 7 and 8; Berkeley, arXiv:1109.2858, pages 1, 2 and 4. Run files.
 
 Scripts
 - light_costs.py
+- berkeley_fig5.py
 
 What they printed
 - second_check.text
 - light_costs_out.text
+- berkeley_fig5_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 16, 8, 19, 7. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 16, 19. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
