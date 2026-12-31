@@ -1,0 +1,12 @@
+Ranges are the middle 95 in 100 of 4,000 redraws of the readings.
+25 readings side by side, 10 of them heights we estimated
+as paired here                     25 readings  straight +0.58 (0.19 to 0.79)  by rank +0.40 (-0.03 to 0.71)  seed 5
+as paired here                     25 readings  straight +0.58 (0.20 to 0.79)  by rank +0.40 (-0.03 to 0.71)  seed 6
+two edge readings moved            25 readings  straight +0.66 (0.31 to 0.83)  by rank +0.56 (0.20 to 0.78)  seed 5
+two edge readings moved            25 readings  straight +0.66 (0.33 to 0.83)  by rank +0.56 (0.19 to 0.78)  seed 6
+drawn heights only                 15 readings  straight +0.59 (0.03 to 0.84)  by rank +0.39 (-0.25 to 0.81)  seed 5
+drawn heights only                 15 readings  straight +0.59 (0.05 to 0.84)  by rank +0.39 (-0.21 to 0.80)  seed 6
+highest plain light: day 6.66, height 14.17. First team there: 8.09, number 3 from the top
+with the radio, by rank, range from the usual formula for a rank match:
+  16 GHz 23 bins  +0.11 (-0.33 to 0.51)
+  5 GHz  23 bins  +0.36 (-0.07 to 0.68)

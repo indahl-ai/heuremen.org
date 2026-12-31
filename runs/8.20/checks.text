@@ -1,5 +1,6 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/papers/findings/holes_butwhat/v404_clock_out.txt	2a590ee64ba1bd3f321e0b549eb14c4dceefc3aea6decd7659420a074aa93e56	
+~/repo/papers/findings/holes_butwhat/v404_plain_match_out.txt	499de93fd1dd6b7048ff05029b181c79cab41bcada1b1bcb9037f3cf0150ff9a	
 ~/repo/papers/findings/holes_butwhat/v404_slide_out.txt	b9ebe842d9d9c42ebb33b6763f5106da66c211d5261ccc649ce2ecc4b0f41634	
 ~/work/seat/slow/rr_v4/near_out.txt	2bc0f93df0e76ddd922402a1385b8493046d7b26df8e0a69cb60b77cbda355b8	
 ~/repo/papers/findings/holes_butwhat/v404_clock.py	3acfdb2e0ec504df1ddbffdf13a0919e3293d6c005635da905dfaba437492e7b	
@@ -9,5 +10,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/holes_butwhat/v404_second/v404_second_figure_out.txt	d129a0fe7ce04794ee078d66f938719e35aa3bef15287daf91596dc7b7519f5a	
 ~/repo/papers/findings/holes_butwhat/v404_second/v404_second_match.py	c84392ec836a911949dc2236854194e69b13fdacb420e0c94ff3b116297f70a8	
 ~/repo/papers/findings/holes_butwhat/v404_second/v404_second_match_out.txt	f718c4574122381d2e2a9428e8905fec488fee6357f68b7d6a0e844be4b43cc6	
+~/repo/papers/findings/holes_butwhat/v404_plain_read.py	80a2e8683c9a3064f62f87e1d4724b1952ac167ef499c508b76ab5d3932d2cfd	
+~/repo/papers/findings/holes_butwhat/v404_plain_read_out.txt	0c6dc9cfc89fc90d1726a14589a48d9935e97a76990df9ee2e0c8b0f9d1acaea	
+~/repo/papers/findings/holes_butwhat/v404_plain_match.py	5b97f353025fdff5996463f61eb8d761ff7d34f7d148295d7b3c2a42c199c0d3	
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	85ca00e1d3315e98bca8fa8ff38ca60d1e3d525fd21da30a51df52905d712217	
 ~/work/seat/slow/rr_v4/near.py	6262ac815046a80217d112aa2a755c01b912d7489d59d5f94900c1c1494965ca	

@@ -8,3 +8,8 @@ above 0.13	v404_clock_out.txt	-2.50: +0.13 (19)
 0.58 to 0.71 on 9 to 15	v404_clock_out.txt	+5.00: +0.71 (12)
 0.62 over 17	near_out.txt	16 GHz same hours: 17 dots link +0.62
 0.57 over 20	near_out.txt	5 GHz same hours: 20 dots link +0.57
+0.40 (−0.03 to 0.71)	v404_plain_match_out.txt	as paired here                     25 readings  straight +0.58 (0.19 to 0.79)  by rank +0.40 (-0.03 to 0.71)
+0.56 (0.20 to 0.78)	v404_plain_match_out.txt	by rank +0.56 (0.20 to 0.78)
+10 of the 25	v404_plain_match_out.txt	25 readings side by side, 10 of them heights we estimated
+0.36 (−0.07 to 0.68)	v404_plain_match_out.txt	+0.36 (-0.07 to 0.68)
+0.11 (−0.33 to 0.51)	v404_plain_match_out.txt	+0.11 (-0.33 to 0.51)

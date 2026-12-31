@@ -3,33 +3,42 @@
 <p><a href="/findings.html#f-38ea8dad">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.20</h1><pre>Run files for finding 8.20: In V404 Cygni, light from matter and antimatter mostly rises with the radio light.
 
-Source: arXiv:1603.01169, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6; our comparison. Run files.
+Source: arXiv:1603.01169, pages 8 and 9, arXiv:2206.09831. The second team: arXiv:1510.03677, page 2; 1811.06391, page 6 and figure 6 on page 12; our comparison. Run files.
 
 Scripts
 - v404_clock.py
 - v404_xray.py
 - v404_second_figure.py
 - v404_second_match.py
+- v404_plain_read.py
+- v404_plain_match.py
 - v404_slide.py
 - near.py
 
 What they printed
 - v404_clock_out.text
+- v404_plain_match_out.text
 - v404_slide_out.text
 - near_out.text
 - v404_xray_out.text
 - v404_second_figure_out.text
 - v404_second_match_out.text
+- v404_plain_read_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 1000. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.20 SOME_EMPTY_FOLDER
 Run from the posted files alone, near.py stops. It reads the picture of a published figure, which is in the paper and not ours to post. v404_xray.py stops for the same reason. Its picture is figure 3 of arXiv:1603.01169. The second reading, v404_second_figure.py and v404_second_match.py, needs the same pictures. Save figure 3 of arXiv:1603.01169 as p4_x147.jpeg (946 by 686 pixels) and figure 2 of arXiv:2206.09831 as rad.png (576 by 781). Put both in work/night_20261230/shipping/v404_second inside the folder get.py made. Run v404_second_figure.py first, because the other script reads what it writes.
 
+Added 31 December 2026: the second team&#x27;s plain light
+v404_plain_read.py reads the light from 500 to 1000 keV off the lines drawn in figure 6 of arXiv:1811.06391, page 12. Save that paper as 1811.06391.pdf in the folder you run it from. It needs the Python packages pypdf and numpy. v404_plain_match.py has all those readings written in it, beside the first team&#x27;s readings and the radio, and works out the matches on the page. It needs no other file, only the packages numpy and scipy.
+
 The finding: https://heuremen.org/findings.html#f-38ea8dad
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="near.py">near.py</a></li><li><a href="near_out.text">near_out.text</a></li><li><a href="v404_clock.py">v404_clock.py</a></li><li><a href="v404_clock_out.text">v404_clock_out.text</a></li><li><a href="v404_second_figure.py">v404_second_figure.py</a></li><li><a href="v404_second_figure_out.text">v404_second_figure_out.text</a></li><li><a href="v404_second_match.py">v404_second_match.py</a></li><li><a href="v404_second_match_out.text">v404_second_match_out.text</a></li><li><a href="v404_slide.py">v404_slide.py</a></li><li><a href="v404_slide_out.text">v404_slide_out.text</a></li><li><a href="v404_xray.py">v404_xray.py</a></li><li><a href="v404_xray_out.text">v404_xray_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="near.py">near.py</a></li><li><a href="near_out.text">near_out.text</a></li><li><a href="v404_clock.py">v404_clock.py</a></li><li><a href="v404_clock_out.text">v404_clock_out.text</a></li><li><a href="v404_plain_match.py">v404_plain_match.py</a></li><li><a href="v404_plain_match_out.text">v404_plain_match_out.text</a></li><li><a href="v404_plain_read.py">v404_plain_read.py</a></li><li><a href="v404_plain_read_out.text">v404_plain_read_out.text</a></li><li><a href="v404_second_figure.py">v404_second_figure.py</a></li><li><a href="v404_second_figure_out.text">v404_second_figure_out.text</a></li><li><a href="v404_second_match.py">v404_second_match.py</a></li><li><a href="v404_second_match_out.text">v404_second_match_out.text</a></li><li><a href="v404_slide.py">v404_slide.py</a></li><li><a href="v404_slide_out.text">v404_slide_out.text</a></li><li><a href="v404_xray.py">v404_xray.py</a></li><li><a href="v404_xray_out.text">v404_xray_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
