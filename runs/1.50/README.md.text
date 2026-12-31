@@ -5,17 +5,19 @@ Source: Our readout paper. IBM, arXiv:2305.10508, page 3; Amazon, arXiv:2603.138
 Scripts
 - light_costs.py
 - berkeley_fig5.py
+- ibm_fig2.py
 
 What they printed
 - second_check.text
 - light_costs_out.text
 - berkeley_fig5_out.text
+- ibm_fig2_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 16, 19. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 28, 35, 16, 19. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
