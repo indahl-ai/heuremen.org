@@ -2,12 +2,22 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/check_m/last_ride/h03/turns.py	4ec018417ffea12464c6244adcda2028bb2963bf752d0c86208addee0122f206	
 ~/repo/papers/findings/reruns/1.24_all.txt	87b72753596a70c90071ae15909cd847dc9d83f85a3abe6f3f7a1efd0de0c715	
 ~/repo/papers/findings/reruns/1.24_held.txt	31c80e966bb1f860bed0e1133bb56e26cd7b93f480eec3b8640d9561253703d4	
+~/work/first_day_error_20261231/post/floor_out.txt	5a3d293114587588cd4119a6f0a38d68257a0f80dc739b46baf9d733b473efcb	
 ~/work/second check/butwhat/b13_out.txt	04a2c4a778a13f811253fa15a111d3d63f051689e72f8cc88a6675f034519e2b	
 ~/work/second check/butwhat_second/a24_out.txt	1ef9c2c5743e6f17e6415207859ea8de4c1e41ca955054a72bba222ead64ad85	
 ~/work/second check/left_out_s1/audit_rms_out.txt	d16a9b23b9ba3f87254ea1e05f252aba70aeb8dd16e4458c845683f4bf2c9d65	
 ~/work/second check/turn_loss/audit_out.txt	58ce034dacaa7f1830d8dd897879094c0e3bc56d5e913c905f7fb331523a50a0	
 ~/work/seat/lean124/lean_seat.py	a1afad9781215619f5a8058f31913a4ce985a8b863cf053674a4622ea27b358c	
 ~/work/seat/lean124/lean_seat_out.txt	c3e769569c4a05c061c65ca1fb896ad2f95653900d7f57d0ce3fd0e02ae41be8	
+~/work/first_day_error_20261231/post/lean_first.py	d06e36a0a70cee4992fd4ce48383022eb874e783515cc3a6866686f63700d21c	
+~/work/first_day_error_20261231/post/lean_first_out.text	023917cbfc24c6d360d439fd3b45f5adb31fbd630b42bc3a75a8784daa4ce6e2	
+~/work/first_day_error_20261231/post/floor.py	98a1846a337e13eabd0bc15c8b2568fa3fa5dc4c81233183c1302980b615bbef	
+~/work/first_day_error_20261231/post/floor_split.py	3e50cbcf9321aa1797dc80dd35a24424d3d9412e8285b134a9e0b6ddc07729e8	
+~/work/first_day_error_20261231/post/floor_split_out.txt	1d71a82896769a27a67ed61af8008e03ebce9748321d5ccf7e01c8ccf1a459b5	
+~/work/first_day_error_20261231/post/start.py	1aebc57ad8c7b0e5e15441f66509356f468dcbc314b9d7399c1f2d9899418afb	
+~/work/first_day_error_20261231/post/start_out.txt	270efee29003426d7f7700baeb828cb59d8026a97ec1962f4a1e29315eea1bd2	
+~/work/first_day_error_20261231/post/start_second.py	27ce9d12623cbfbb4e0ab361f575de2ea734142997e6bc6288d3eb50d75b7098	
+~/work/first_day_error_20261231/post/start_second_out.txt	03a6b21888ab5e91530e7a10a326ea33ae72f572dcfb380b8b07efc78ac4af1c	
 ~/work/check_l/ride/r/58fb37e0.txt	5853066ca3b8e85d024d026a19362439abc12b004d2041246d680ab4527fa6be	
 ~/work/second check/butwhat/b13.py	d2d51688edbd655c8f4a961dc32e5b18aee8730223e38e65fdd287ca2d387a50	
 ~/work/second check/left_out_s1/audit_rms.py	296fb359eb1760bad2cb356413bec88875123b8b9e82b5f5ba14110342bc5ccc	

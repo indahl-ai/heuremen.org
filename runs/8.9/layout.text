@@ -1,5 +1,9 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_shot_gate.py	grs1915_shot_gate.py
+~/work/second check/dips_color/post/dips_color.py	dips_color.py
+~/work/second check/dips_color/post/dips_color_list.json	dips_color_list.json
+~/work/dips_second_20261231/post/dips_second.py	dips_second.py
+~/work/dips_second_20261231/post/dips_second_list.json	dips_second_list.json
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_balance.py	grs1915_balance.py
 ~/repo/DISCO/holes/grs1915_dips.py	grs1915_dips.py

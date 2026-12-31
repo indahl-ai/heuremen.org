@@ -1,0 +1,24 @@
+fez arms day 1 [('D', 0), ('D', 2), ('D', 4), ('D', 8), ('M', 2), ('M', 4), ('M', 8)] day 2 [('D', 0), ('D', 4), ('D', 8), ('M', 4), ('M', 8)]
+  middle start: day 1 -90 size 0.97 | day 2 -91 size 1.00
+   q56 off +11 | start day 1 -91 size 0.98, day 2 -92 size 1.01
+   q76 off +10 | start day 1 -90 size 0.95, day 2 -92 size 0.97
+   q61 off -10 | start day 1 -91 size 0.92, day 2 -92 size 0.96
+   q116 off -9 | start day 1 -88 size 0.95, day 2 -90 size 1.00
+   q21 off -9 | start day 1 -89 size 0.96, day 2 -93 size 0.97
+kingston arms day 1 [('D', 0), ('D', 2), ('D', 4), ('D', 8), ('M', 2), ('M', 4), ('M', 8)] day 2 [('D', 0), ('D', 4), ('D', 8), ('M', 4), ('M', 8)]
+  middle start: day 1 -90 size 0.97 | day 2 -90 size 1.00
+   q127 off -72 | start day 1 +22 size 0.64, day 2 -92 size 0.99
+   q147 off +71 | start day 1 -67 size 0.55, day 2 -95 size 0.99
+   q130 off -44 | start day 1 -135 size 0.80, day 2 +169 size 0.59
+   q36 off +17 | start day 1 -82 size 0.85, day 2 -90 size 1.00
+   q58 off -7 | start day 1 -92 size 0.99, day 2 -89 size 1.00
+marrakesh arms day 1 [('D', 0), ('D', 2), ('D', 4), ('D', 8), ('M', 2), ('M', 4), ('M', 8)] day 2 [('D', 0), ('D', 4), ('D', 8), ('M', 4), ('M', 8)]
+  middle start: day 1 -91 size 0.96 | day 2 -92 size 0.99
+   q5 off +55 | start day 1 -93 size 0.99, day 2 -92 size 1.00
+   q16 off -29 | start day 1 -91 size 0.96, day 2 -92 size 0.99
+   q9 off -31 | start day 1 -109 size 0.80, day 2 -91 size 0.99
+   q30 off -25 | start day 1 -98 size 0.86, day 2 -94 size 0.99
+   q112 off -16 | start day 1 -92 size 0.97, day 2 -90 size 1.00
+cut 20 deg, 0.80: started right 289 of 325 land, started off 19 of 26 land
+cut 10 deg, 0.85: started right 283 of 313 land, started off 25 of 38 land
+cut 30 deg, 0.70: started right 296 of 334 land, started off 12 of 17 land

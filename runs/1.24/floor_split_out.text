@@ -1,0 +1,2 @@
+as posted {'used': 351, 'land': 308, 'nolight': 93, 'shuffled': 84, 'back': 319, 'not_undone': 115}
+4 in the weights only, plain counting error carried through {'used': 351, 'land': 302, 'nolight': 79, 'shuffled': 75, 'back': 316, 'not_undone': 112}

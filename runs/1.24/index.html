@@ -37,14 +37,30 @@ Added 30 December 2026
 - b13_out.text
 - checks.text
 - commands.text
+- floor.py
+- floor_out.text
+- floor_split.py
+- floor_split_out.text
 - layout.text
+- lean_first.py
+- lean_first_out.text
 - lean_seat.py
 - lean_seat_out.text
 - numbers.text
 - second_check.text
+- start.py
+- start_out.text
+- start_second.py
+- start_second_out.text
 - turns_2.py
 - where.text
 turns_2.py is the same program as turns.py with its notes taken out, set up for get.py.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.24 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.24 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 We ran turns.py all and lean_seat.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="1.24_all.text">1.24_all.text</a></li><li><a href="1.24_held.text">1.24_held.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="a24_out.text">a24_out.text</a></li><li><a href="archive.text">archive.text</a></li><li><a href="audit.py">audit.py</a></li><li><a href="audit_out.text">audit_out.text</a></li><li><a href="audit_rms.py">audit_rms.py</a></li><li><a href="audit_rms_out.text">audit_rms_out.text</a></li><li><a href="b13.py">b13.py</a></li><li><a href="b13_out.text">b13_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="lean_seat.py">lean_seat.py</a></li><li><a href="lean_seat_out.text">lean_seat_out.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="turns.py">turns.py</a></li><li><a href="turns_2.py">turns_2.py</a></li><li><a href="turns_all.text">turns_all.text</a></li><li><a href="turns_held.text">turns_held.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+
+The extra 2 degrees
+turns.py adds 4 square degrees to the squared error of each first-day phase. We set that by hand when we wrote the script, after both days were measured. floor.py tries other sizes. With none, 302 of 351 land, and 79 would if the pulse did nothing. floor_split.py keeps the 4 in the weights only and also gives 302, so the difference comes from the wider error.
+lean_first.py is our first check of the readout correction, and lean_seat.py is a second one written separately. They differ by 1 or 2 qubits in each case.
+Where the two biggest misses started
+start.py and start_second.py were written separately, after the data. Each reads where every neighbor&#x27;s arrow points with no pulse, on both days. Kingston&#x27;s middle neighbor starts at -90 degrees. On the first day q127 started at +22 and q147 at -67, with arrows about 0.6 long in place of 0.97. On the second day both started where they should. Of the 26 neighbors that started more than 20 degrees off or with an arrow under 0.80 on either day, 19 landed. Of the other 325, 289 did. This doesn&#x27;t explain every big miss: marrakesh q5, q16 and q112 started fine.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="1.24_all.text">1.24_all.text</a></li><li><a href="1.24_held.text">1.24_held.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="a24_out.text">a24_out.text</a></li><li><a href="archive.text">archive.text</a></li><li><a href="audit.py">audit.py</a></li><li><a href="audit_out.text">audit_out.text</a></li><li><a href="audit_rms.py">audit_rms.py</a></li><li><a href="audit_rms_out.text">audit_rms_out.text</a></li><li><a href="b13.py">b13.py</a></li><li><a href="b13_out.text">b13_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="floor.py">floor.py</a></li><li><a href="floor_out.text">floor_out.text</a></li><li><a href="floor_split.py">floor_split.py</a></li><li><a href="floor_split_out.text">floor_split_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="lean_first.py">lean_first.py</a></li><li><a href="lean_first_out.text">lean_first_out.text</a></li><li><a href="lean_seat.py">lean_seat.py</a></li><li><a href="lean_seat_out.text">lean_seat_out.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="start.py">start.py</a></li><li><a href="start_out.text">start_out.text</a></li><li><a href="start_second.py">start_second.py</a></li><li><a href="start_second_out.text">start_second_out.text</a></li><li><a href="turns.py">turns.py</a></li><li><a href="turns_2.py">turns_2.py</a></li><li><a href="turns_all.text">turns_all.text</a></li><li><a href="turns_held.text">turns_held.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

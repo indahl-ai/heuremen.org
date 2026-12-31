@@ -1,6 +1,11 @@
 where the scripts look for it	where it is
 ~/work/check_m/last_ride/h03/turns.py	turns_2.py
 ~/work/seat/lean124/lean_seat.py	lean_seat.py
+~/work/first_day_error_20261231/post/lean_first.py	lean_first.py
+~/work/first_day_error_20261231/post/floor.py	floor.py
+~/work/first_day_error_20261231/post/floor_split.py	floor_split.py
+~/work/first_day_error_20261231/post/start.py	start.py
+~/work/first_day_error_20261231/post/start_second.py	start_second.py
 ~/work/second check/butwhat/b13.py	b13.py
 ~/work/second check/left_out_s1/audit_rms.py	audit_rms.py
 ~/work/second check/turn_loss/audit.py	audit.py

@@ -1,0 +1,60 @@
+dips read 168 no 10 s window 0 | deep 40
+DEEP DIPS: this program, then the first one (raw)
+  25 Oct 1996    6408 can't tell beat  4.35 this -0.152 (0.012) step 0.98 | first -0.151 (0.011) step 0.89
+  25 Oct 1996   18359 can't tell beat  4.37 this -0.159 (0.015) step 0.98 | first -0.154 (0.013) step 0.89
+  14 Aug 1997       0 threw      beat  3.97 this -0.089 (0.038) step 0.96 | first -0.111 (0.034) step 0.78
+  14 Aug 1997    1101 can't tell beat  3.65 this -0.103 (0.026) step 0.96 | first -0.083 (0.026) step 0.81
+  14 Aug 1997    6498 threw      beat  3.32 this -0.075 (0.017) step 0.98 | first -0.060 (0.018) step 0.84
+  14 Aug 1997    7219 threw      beat  9.25 this -0.163 (0.087) step 0.83 | first -0.061 (0.099) step 0.40
+  14 Aug 1997   11684 threw      beat  3.62 this -0.093 (0.018) step 0.98 | first -0.092 (0.017) step 0.86
+  14 Aug 1997   12355 can't tell beat  8.61 this -0.054 (0.067) step 0.81 | first -0.043 (0.078) step 0.39
+  15 Aug 1997       0 can't tell beat  4.22 this -0.287 (0.048) step 0.96 | first -0.215 (0.045) step 0.72
+  15 Aug 1997   12539 threw      beat  3.51 this -0.098 (0.022) step 0.98 | first -0.097 (0.015) step 0.84
+  7 Sep 1997      169 threw      beat  4.99 this -0.137 (0.020) step 0.98 | first -0.130 (0.024) step 0.85
+  7 Sep 1997      757 threw      beat  8.74 this +0.059 (0.123) step 0.63 | first +0.017 (0.120) step 0.28
+  7 Sep 1997     1662 can't tell beat  5.06 this -0.108 (0.021) step 0.98 | first -0.103 (0.017) step 0.85
+  7 Sep 1997    12952 can't tell beat  4.90 this -0.167 (0.030) step 0.96 | first -0.174 (0.024) step 0.77
+  7 Sep 1997    17807 threw      beat  6.13 this -0.328 (0.069) step 0.92 | first -0.444 (0.069) step 0.64
+  9 Sep 1997      879 can't tell beat  4.42 this -0.126 (0.026) step 0.96 | first -0.117 (0.020) step 0.78
+  9 Sep 1997     1428 threw      beat  9.74 this +0.105 (0.097) step 0.62 | first +0.129 (0.101) step 0.24
+  9 Sep 1997     7396 threw      beat  4.06 this -0.087 (0.023) step 0.96 | first -0.087 (0.022) step 0.76
+  9 Sep 1997     7925 threw      beat  9.74 this -0.045 (0.077) step 0.60 | first +0.258 (0.195) step 0.19
+  15 Sep 1997   11808 none       beat  7.36 this -0.278 (0.024) step 0.96 | first -0.309 (0.031) step 0.69
+  15 Sep 1997   12448 none       beat  6.36 this -0.198 (0.015) step 0.98 | first -0.202 (0.013) step 0.82
+  15 Sep 1997   13641 none       beat  6.24 this -0.212 (0.020) step 0.97 | first -0.232 (0.023) step 0.82
+  10 Jul 1998       0 none       beat  6.52 this -0.381 (0.035) step 0.96 | first -0.407 (0.035) step 0.76
+  10 Jul 1998     532 none       beat  6.10 this -0.228 (0.020) step 0.97 | first -0.233 (0.022) step 0.83
+  14 Jun 1999       0 threw      beat  4.82 this -0.270 (0.021) step 0.97 | first -0.276 (0.021) step 0.82
+  14 Jun 1999     986 can't tell beat  4.19 this -0.122 (0.015) step 0.98 | first -0.118 (0.015) step 0.87
+  14 Jun 1999    4959 threw      beat  4.72 this -0.224 (0.026) step 0.98 | first -0.234 (0.021) step 0.83
+  14 Jun 1999    6548 threw      beat  3.84 this -0.092 (0.019) step 0.98 | first -0.089 (0.018) step 0.87
+  27 Jul 2002    1062 threw      beat  4.62 this -0.169 (0.010) step 0.98 | first -0.164 (0.009) step 0.88
+  27 Jul 2002    5551 threw      beat  5.03 this -0.161 (0.019) step 0.97 | first -0.189 (0.032) step 0.82
+  27 Jul 2002    6432 threw      beat  4.31 this -0.154 (0.015) step 0.98 | first -0.153 (0.013) step 0.85
+  27 Jul 2002   11600 threw      beat  3.97 this -0.142 (0.010) step 0.98 | first -0.143 (0.010) step 0.89
+  28 Jul 2002    1258 can't tell beat  8.39 this -0.295 (nan) step 0.98 | first -0.283 (0.039) step 0.75
+  28 Jul 2002    1407 threw      beat  4.87 this -0.208 (0.010) step 0.98 | first -0.216 (0.009) step 0.88
+  28 Jul 2002    5647 threw      beat  5.48 this -0.272 (0.043) step 0.97 | first -0.247 (0.033) step 0.82
+  28 Jul 2002   11343 threw      beat  4.81 this -0.230 (0.018) step 0.98 | first -0.238 (0.016) step 0.87
+  28 Jul 2002   12113 threw      beat  4.75 this -0.168 (0.010) step 0.98 | first -0.164 (0.010) step 0.89
+  28 Jul 2002       0 threw      beat  4.28 this -0.162 (0.017) step 0.98 | first -0.170 (0.015) step 0.85
+  28 Jul 2002    1686 none       beat  3.80 this -0.151 (0.012) step 0.98 | first -0.154 (0.013) step 0.87
+  28 Jul 2002    5247 threw      beat  4.69 this -0.207 (0.016) step 0.98 | first -0.214 (0.018) step 0.88
+deep, low energies late in this program: 38 of 40 | hard late by 2 errors: []
+step .5 or more in the first program: low late in this one 114 of 114 | under .5 31 of 54
+SAME RATE                   [1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 8, 12]
+  every dip                 -0.05 (0.04)  5 | -0.01 (0.01) 13 | -0.07 (0.01) 21 | -0.11 (0.01) 27 | -0.15 (0.01) 30 | -0.20 (0.01) 45 | -0.25 (0.01) 65 | -0.32 (0.01) 160 | -0.31 (0.01) 157
+  all threw                 -0.04 (0.05)  4 | -0.02 (0.01)  8 | -0.07 (0.02) 12 | -0.12 (0.00) 17 | -0.15 (0.01) 18 | -0.20 (0.01) 21 | -0.25 (0.01) 23 | -0.35 (0.02) 24 | -0.29 (0.08) 19
+  all none                     none         |    none         | -0.10 (nan)  1 | -0.12 (nan)  2 | -0.13 (0.09)  3 | -0.21 (0.03)  9 | -0.23 (0.02) 23 | -0.33 (0.01) 85 | -0.34 (0.02) 88
+  all can't tell            -0.16 (nan)  1 | +0.00 (0.02)  5 | -0.06 (0.01)  8 | -0.08 (0.01)  8 | -0.16 (0.01)  9 | -0.19 (0.01) 15 | -0.26 (0.01) 19 | -0.27 (0.03) 51 | -0.26 (0.02) 50
+  1996 threw                -0.05 (0.05)  3 | -0.02 (0.02)  4 | -0.06 (0.01)  6 | -0.11 (0.02)  6 | -0.13 (0.02)  6 | -0.12 (0.02)  8 | -0.21 (0.03) 10 | -0.23 (0.04) 11 | -0.04 (0.12)  8
+  1996 none                    none         |    none         |    none         | +0.13 (nan)  1 | -0.00 (nan)  2 | -0.18 (0.01)  6 | -0.20 (0.03) 13 | -0.27 (0.03) 40 | -0.26 (0.04) 42
+  1996 can't tell           -0.16 (nan)  1 | +0.02 (0.04)  4 | -0.06 (0.01)  7 | -0.08 (0.01)  7 | -0.15 (0.02)  8 | -0.19 (0.01) 14 | -0.26 (0.02) 16 | -0.24 (0.04) 41 | -0.23 (0.03) 40
+  1999 threw                +0.03 (nan)  1 | -0.01 (nan)  1 | -0.02 (nan)  1 | -0.11 (0.04)  3 | -0.17 (0.01)  3 | -0.23 (0.02)  3 | -0.30 (0.02)  3 | -0.43 (0.01)  3 | -0.17 (nan)  2
+  1999 none                    none         |    none         |    none         |    none         |    none         |    none         | +0.32 (nan)  1 | -0.31 (0.06)  5 | -0.34 (0.05)  6
+  1999 can't tell              none         | -0.02 (nan)  1 | -0.05 (nan)  1 | -0.06 (nan)  1 | -0.16 (nan)  1 | -0.21 (nan)  1 | -0.28 (nan)  2 | -0.33 (0.02)  6 | -0.30 (0.04)  6
+  2002 threw                   none         | +0.02 (0.04)  3 | -0.11 (0.02)  5 | -0.12 (0.00)  8 | -0.15 (0.01)  9 | -0.20 (0.01) 10 | -0.24 (0.01) 10 | -0.36 (0.03) 10 | -0.41 (0.03)  9
+  2002 none                    none         |    none         | -0.10 (nan)  1 | -0.12 (nan)  1 | -0.14 (nan)  1 | -0.26 (0.19)  3 | -0.26 (0.02)  9 | -0.35 (0.02) 40 | -0.37 (0.02) 40
+  2002 can't tell              none         |    none         |    none         |    none         |    none         |    none         | +0.30 (nan)  1 | -0.32 (0.02)  4 | -0.30 (0.06)  4
+SIGN CHECK, middle band of the real light moved 20 ms later: change in ms, deep dips
+   [21.  20.8 22.1 21.6 20.4 17.4 20.8 18.3 21.4 21.5 19.3 12.5] put in 23.4375

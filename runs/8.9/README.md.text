@@ -4,12 +4,20 @@ Source: Our analysis of public RXTE data with published radio and infrared curve
 
 Scripts
 - grs1915_shot_gate.py
+- dips_color.py
+- dips_second.py
 
 What they printed
+- dips_color_out.text
+- dips_second_out.text
 - grs1915_shot_gate_bins_out.text
 - grs1915_shot_gate_ends_out.text
 - grs1915_shot_gate_forms_out.text
 - grs1915_shot_gate_plain_out.text
+
+Data the reading uses
+- dips_color_list.json
+- dips_second_list.json
 
 Helper scripts these call
 - fits_lite.py
@@ -43,6 +51,13 @@ Raw files not posted
 - ~/repo/DISCO/holes/raw/grs1915/papers/n0001472/src_x: fig1.eps. Public data from others, named in the finding's source line.
 - ~/repo/DISCO/holes/raw/grs1915/papers/n0501624: p.pdf. Public data from others, named in the finding's source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. Public data from others, named in the finding's source line.
+
+Which X-ray color comes late
+Run python dips_color.py LIGHT_FOLDER, then python dips_second.py LIGHT_FOLDER. LIGHT_FOLDER holds the binned light of 13 pointings.
+Two programs, written separately, read the same 168 dips in the same light. dips_color.py came first and dips_second.py second. Both were written after the dips were on file.
+The light: xte_loader.py makes each binned file from the public RXTE files with load(folder of raw pointings, pointing, folder for the binned file). They go in LIGHT_FOLDER as cache/, more/cache/ and unseen/cache/. On 31 December 2026 we made all 13 again this way, and every array these two programs read came out the same.
+In both printouts plus means the higher-energy light comes late, and minus means the lower-energy light does. Each .json list holds the start and end of every dip and its flare group.
+Below 4 a second the two programs count the dips that threw no flare differently. dips_color.py finds one, 28 July 2002. dips_second.py finds the oscillation's rate for itself, and in two more dips the rate falls under 4 for a moment: 2 of 506 ten-second windows on 15 September 1997 and 6 of 241 on 10 July 1998, against 365 of 491 on 28 July 2002. So the page counts one.
 
 The finding: https://heuremen.org/findings.html#f-4f7d5b85
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

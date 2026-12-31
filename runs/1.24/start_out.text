@@ -1,0 +1,45 @@
+fez middle start: day one -90.2 deg size 0.97, day two -90.7 deg size 1.00
+kingston middle start: day one -90.2 deg size 0.97, day two -90.3 deg size 1.00
+marrakesh middle start: day one -91.2 deg size 0.96, day two -91.5 deg size 0.99
+neighbors 351 land 308
+off by >10 deg or size <0.85 | day one off start: 24 of 37 land | day two off start: 7 of 9 land | either: 25 of 38 land | neither: 283 of 313 land
+off by >20 deg or size <0.80 | day one off start: 18 of 25 land | day two off start: 5 of 7 land | either: 19 of 26 land | neither: 289 of 325 land
+off by >30 deg or size <0.70 | day one off start: 11 of 16 land | day two off start: 5 of 7 land | either: 12 of 17 land | neither: 296 of 334 land
+every neighbor off start by the middle choice:
+  fez q72 day one size 0.35 off +91 | day two size 1.39 off +3 | next-day miss -20 (error 9.4) MISSES
+  fez q73 day one size 0.70 off -8 | day two size 0.99 off -1 | next-day miss -6 (error 3.7) LANDS
+  fez q83 day one size 0.71 off -10 | day two size 0.97 off +1 | next-day miss -6 (error 3.8) LANDS
+  fez q93 day one size 0.75 off -16 | day two size 0.99 off -1 | next-day miss -0 (error 4.8) LANDS
+  fez q102 day one size 0.71 off +1 | day two size 1.04 off -1 | next-day miss +1 (error 3.9) LANDS
+  fez q148 day one size 0.24 off +17 | day two size 1.08 off +1 | next-day miss +54 (error 34.3) LANDS
+  kingston q112 day one size 0.42 off -85 | day two size 0.81 off +49 | next-day miss +12 (error 6.4) LANDS
+  kingston q113 day one size 0.74 off -54 | day two size 0.85 off +47 | next-day miss -10 (error 5.1) MISSES
+  kingston q121 day one size 0.47 off +5 | day two size 1.01 off -13 | next-day miss -19 (error 28.7) LANDS
+  kingston q125 day one size 0.59 off +21 | day two size 0.99 off -2 | next-day miss +8 (error 4.3) LANDS
+  kingston q127 day one size 0.64 off +112 | day two size 0.99 off -2 | next-day miss -72 (error 3.7) MISSES
+  kingston q130 day one size 0.80 off -44 | day two size 0.59 off -101 | next-day miss -44 (error 6.7) MISSES
+  kingston q131 day one size 0.48 off -39 | day two size 0.31 off -101 | next-day miss -15 (error 9.4) LANDS
+  kingston q146 day one size 0.03 off -62 | day two size 2.93 off +43 | next-day miss -125 (error 136.7) LANDS
+  kingston q147 day one size 0.55 off +23 | day two size 0.99 off -4 | next-day miss +71 (error 3.7) MISSES
+  marrakesh q26 day one size 0.76 off +1 | day two size 0.95 off -3 | next-day miss +15 (error 14.3) LANDS
+  marrakesh q34 day one size 0.78 off -11 | day two size 0.99 off -1 | next-day miss -3 (error 3.9) LANDS
+  marrakesh q44 day one size 0.76 off -13 | day two size 0.99 off +2 | next-day miss -12 (error 5.7) MISSES
+  marrakesh q51 day one size 1.08 off -25 | day two size 0.99 off +1 | next-day miss -3 (error 3.4) LANDS
+  marrakesh q58 day one size 1.02 off -32 | day two size 1.00 off +1 | next-day miss -3 (error 2.8) LANDS
+  marrakesh q65 day one size 0.71 off -12 | day two size 0.98 off -1 | next-day miss -20 (error 4.7) MISSES
+  marrakesh q83 day one size 0.76 off -23 | day two size 0.97 off -1 | next-day miss -4 (error 3.7) LANDS
+  marrakesh q94 day one size 0.11 off +50 | day two size 1.06 off -4 | next-day miss -3 (error 17.9) LANDS
+  marrakesh q113 day one size 0.84 off -0 | day two size 0.43 off +28 | next-day miss +34 (error 24.5) LANDS
+  marrakesh q126 day one size 1.17 off -39 | day two size 1.00 off +0 | next-day miss -6 (error 7.6) LANDS
+  marrakesh q130 day one size 0.38 off +130 | day two size 0.65 off -64 | next-day miss +88 (error 91.9) LANDS
+the ten biggest misses in errors:
+  kingston q127 miss -72 = 19.4 errors | day one start size 0.64 off +112 | day two size 0.99 off -2
+  kingston q147 miss +71 = 19.3 errors | day one start size 0.55 off +23 | day two size 0.99 off -4
+  marrakesh q5 miss +55 = 17.9 errors | day one start size 0.99 off -2 | day two size 1.00 off -1
+  kingston q130 miss -44 = 6.6 errors | day one start size 0.80 off -44 | day two size 0.59 off -101
+  marrakesh q16 miss -29 = 6.3 errors | day one start size 0.96 off +0 | day two size 0.99 off -0
+  marrakesh q9 miss -31 = 6.0 errors | day one start size 0.80 off -18 | day two size 0.99 off +1
+  marrakesh q30 miss -25 = 6.0 errors | day one start size 0.86 off -6 | day two size 0.99 off -3
+  marrakesh q112 miss -16 = 5.1 errors | day one start size 0.97 off -0 | day two size 1.00 off +1
+  marrakesh q65 miss -20 = 4.2 errors | day one start size 0.71 off -12 | day two size 0.98 off -1
+  fez q56 miss +11 = 4.0 errors | day one start size 0.98 off -1 | day two size 1.01 off -1

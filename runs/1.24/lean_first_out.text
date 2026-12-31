@@ -1,0 +1,22 @@
+Finding 1.24: how much does it matter that the first day isn't corrected for uneven readout? Written 30 December 2026, after seeing the data.
+Same turns.py, all 351 neighbors, run four ways. First day: as posted (no correction); IBM's record saved with that job; the second day's own calibration shots.
+Second day: corrected (as posted) or not.
+as posted                              land 308 of 351 | nothing 93 | shuffled 84 | undo 319 | middle miss 2.37, rms 14.8 | misses fez 14, kingston 7, marrakesh 22
+first day by IBM record                land 297 of 351 | nothing 93 | shuffled 84 | undo 311 | middle miss 2.55, rms 18.4 | misses fez 11, kingston 15, marrakesh 28
+first day by second-day calibration    land 312 of 351 | nothing 93 | shuffled 84 | undo 317 | middle miss 2.32, rms 17.3 | misses fez 12, kingston 8, marrakesh 19
+neither day corrected                  land 311 of 351 | nothing 92 | shuffled 84 | undo 316 | middle miss 2.30, rms 15.5 | misses fez 11, kingston 8, marrakesh 21
+
+first day by IBM record, against as posted, by name
+  fez: miss to land ['q19', 'q40', 'q72'] | land to miss [] | the call for eight pulses moves: middle 0.16 degrees, 95 of 100 under 1.0, most 59.0
+  kingston: miss to land ['q58'] | land to miss ['q1', 'q9', 'q76', 'q83', 'q96', 'q101', 'q115', 'q121', 'q131'] | the call for eight pulses moves: middle 0.32 degrees, 95 of 100 under 11.5, most 203.7
+  marrakesh: miss to land ['q18'] | land to miss ['q13', 'q23', 'q43', 'q61', 'q87', 'q121', 'q155'] | the call for eight pulses moves: middle 0.48 degrees, 95 of 100 under 10.3, most 546.1
+
+first day by second-day calibration, against as posted, by name
+  fez: miss to land ['q19', 'q72'] | land to miss [] | the call for eight pulses moves: middle 0.16 degrees, 95 of 100 under 1.5, most 52.6
+  kingston: miss to land [] | land to miss ['q121'] | the call for eight pulses moves: middle 0.32 degrees, 95 of 100 under 2.1, most 196.3
+  marrakesh: miss to land ['q76', 'q91', 'q104'] | land to miss [] | the call for eight pulses moves: middle 0.32 degrees, 95 of 100 under 3.8, most 27.4
+
+neither day corrected, against as posted, by name
+  fez: miss to land ['q19', 'q59', 'q72'] | land to miss [] | the call for eight pulses moves: middle 0.00 degrees, 95 of 100 under 0.0, most 0.0
+  kingston: miss to land [] | land to miss ['q131'] | the call for eight pulses moves: middle 0.00 degrees, 95 of 100 under 0.0, most 0.0
+  marrakesh: miss to land ['q91', 'q104', 'q136'] | land to miss ['q28', 'q113'] | the call for eight pulses moves: middle 0.00 degrees, 95 of 100 under 0.0, most 0.0

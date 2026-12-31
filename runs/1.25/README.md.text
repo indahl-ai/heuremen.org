@@ -4,11 +4,13 @@ Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Run f
 
 Scripts
 - turns.py
+- floor_back.py
 
 What they printed
 - 1.25a.text
 - 1.25h.text
 - 1.9.text
+- floor_back_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -33,6 +35,9 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The extra 2 degrees
+turns.py adds 4 square degrees to the squared error of each first-day phase, set by hand after both days were measured. floor_back.py tries 4, 1 and none. With none, 317 of 351 match, and 111 without the subtraction.
 
 The finding: https://heuremen.org/findings.html#f-29dd8521
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

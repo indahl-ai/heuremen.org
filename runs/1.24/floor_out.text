@@ -1,0 +1,28 @@
+floor  0.00 deg^2: land 302 | nothing 79 | shuffled 75 | misses [16, 10, 23] | middle miss 2.37, middle error 2.86
+      width that covers 95.45: fez 2.89 kingston 2.38 marrakesh 4.20 | all 3.62
+floor  0.25 deg^2: land 304 | nothing 80 | shuffled 76 | misses [16, 8, 23] | middle miss 2.37, middle error 2.90
+      width that covers 95.45: fez 2.83 kingston 2.36 marrakesh 4.19 | all 3.58
+floor  1.00 deg^2: land 304 | nothing 84 | shuffled 78 | misses [16, 8, 23] | middle miss 2.37, middle error 3.00
+      width that covers 95.45: fez 2.68 kingston 2.27 marrakesh 4.14 | all 3.44
+floor  2.00 deg^2: land 305 | nothing 85 | shuffled 80 | misses [15, 8, 23] | middle miss 2.37, middle error 3.13
+      width that covers 95.45: fez 2.54 kingston 2.21 marrakesh 4.08 | all 3.32
+floor  4.00 deg^2: land 308 | nothing 93 | shuffled 84 | misses [14, 7, 22] | middle miss 2.37, middle error 3.37
+      width that covers 95.45: fez 2.32 kingston 2.09 marrakesh 4.03 | all 3.04
+floor  6.00 deg^2: land 312 | nothing 96 | shuffled 88 | misses [12, 6, 21] | middle miss 2.40, middle error 3.59
+      width that covers 95.45: fez 2.22 kingston 2.02 marrakesh 3.98 | all 2.83
+floor  9.00 deg^2: land 318 | nothing 104 | shuffled 93 | misses [8, 5, 20] | middle miss 2.44, middle error 3.90
+      width that covers 95.45: fez 2.17 kingston 1.90 marrakesh 3.73 | all 2.65
+floor 16.00 deg^2: land 327 | nothing 115 | shuffled 102 | misses [5, 4, 15] | middle miss 2.46, middle error 4.54
+      width that covers 95.45: fez 2.00 kingston 1.72 marrakesh 3.28 | all 2.30
+floor 25.00 deg^2: land 334 | nothing 124 | shuffled 113 | misses [1, 4, 12] | middle miss 2.48, middle error 5.24
+      width that covers 95.45: fez 1.84 kingston 1.64 marrakesh 2.97 | all 2.02
+
+names, floor 4 against none
+  fez lands only with 4: ['q78', 'q86'] | lands only without: [] | call for 8 pulses moves: middle 0.16, most 1.0 | shot errors at 2, 4, 8 pulses, middle: 2.07 2.27 2.67
+  kingston lands only with 4: ['q2', 'q125', 'q140'] | lands only without: [] | call for 8 pulses moves: middle 0.16, most 1.4 | shot errors at 2, 4, 8 pulses, middle: 2.05 2.17 2.49
+  marrakesh lands only with 4: ['q106'] | lands only without: [] | call for 8 pulses moves: middle 0.16, most 9.3 | shot errors at 2, 4, 8 pulses, middle: 2.30 2.62 3.29
+
+first day alone: do 2, 4 and 8 pulses agree with one turn a pulse? misses over shot error, squared, summed, two left over (1 per left over = shot noise covers it)
+  fez without floor: middle 0.72, mean 1.0 | with 4: middle 0.43, mean 0.6 (shot noise alone gives middle .69, mean 1)
+  kingston without floor: middle 0.61, mean 2.2 | with 4: middle 0.34, mean 1.6 (shot noise alone gives middle .69, mean 1)
+  marrakesh without floor: middle 0.58, mean 1.4 | with 4: middle 0.34, mean 1.1 (shot noise alone gives middle .69, mean 1)
