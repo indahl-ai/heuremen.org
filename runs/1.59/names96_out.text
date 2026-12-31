@@ -1,0 +1,23 @@
+
+== ibm_fez read next to each: from the plan; T1 in microseconds from IBM's record that day
+q143 wired T1 166 | loss with the wait 0.94, with readouts 1.13 | +21% , 6.2 of its own errors | kept in 1, wait by round [40.9, 37.7, 38.5, 36.6] readouts [32.0, 32.8, 35.1, 27.6] | from 0, wait [0.1, 0.2, 0.1, 0.5] readouts [0.3, 0.5, 0.3, 0.4]
+q40 wired T1 177 | loss with the wait 2.05, with readouts 1.84 | -10% , -3.4 of its own errors | kept in 1, wait by round [12.7, 13.5, 12.0, 12.8] readouts [16.5, 15.2, 14.7, 15.0] | from 0, wait [0.2, 0.5, 0.9, 0.9] readouts [0.6, 0.4, 0.6, 0.3]
+wired without nothing left out : 90 qubits +0.42% (-0.58 to +1.40)
+wired without [145] : 89 qubits +0.50% (-0.53 to +1.49)
+wired without [143, 40] : 88 qubits +0.47% (-0.33 to +1.27)
+the wait arm against itself, rounds 1 and 4 against 2 and 3: past 3 errors [(36, 3.8), (115, 3.1)] of 101
+the readout arm against itself, the same way: [(100, -3.1)]
+
+== ibm_kingston read next to each: from the plan; T1 in microseconds from IBM's record that day
+q145 wired T1 256 | loss with the wait 0.69, with readouts 1.80 | +160% , 26.0 of its own errors | kept in 1, wait by round [49.5, 50.4, 48.4, 48.2] readouts [16.3, 17.3, 15.9, 17.7] | from 0, wait [1.7, 1.4, 1.6, 1.6] readouts [1.1, 0.8, 0.8, 1.5]
+q69 not wired T1 226 | loss with the wait 1.17, with readouts 0.93 | -20% , -7.0 of its own errors | kept in 1, wait by round [32.2, 30.6, 36.7, 31.9] readouts [41.4, 41.3, 43.0, 38.5] | from 0, wait [2.8, 1.3, 5.5, 0.9] readouts [4.5, 0.8, 2.3, 3.6]
+q43 not wired T1 111 | loss with the wait 1.26, with readouts 1.04 | -17% , -5.9 of its own errors | kept in 1, wait by round [29.1, 27.1, 29.2, 30.3] readouts [34.0, 34.7, 39.1, 34.6] | from 0, wait [3.0, 1.6, 2.7, 1.6] readouts [2.5, 2.1, 2.3, 2.7]
+q9 not wired T1 93 | loss with the wait 1.71, with readouts 1.46 | -15% , -5.4 of its own errors | kept in 1, wait by round [19.0, 17.5, 20.4, 16.1] readouts [22.1, 22.4, 25.3, 23.2] | from 0, wait [0.6, 0.9, 1.1, 0.0] readouts [0.7, 0.8, 0.3, 0.8]
+q95 wired T1 307 | loss with the wait 0.66, with readouts 0.55 | -16% , -5.1 of its own errors | kept in 1, wait by round [53.7, 50.2, 48.4, 53.4] readouts [59.7, 55.3, 57.3, 56.9] | from 0, wait [1.3, 0.7, 1.1, 0.9] readouts [1.1, 1.4, 1.0, 0.7]
+q44 wired T1 142 | loss with the wait 1.29, with readouts 1.13 | -13% , -4.6 of its own errors | kept in 1, wait by round [27.6, 24.9, 28.9, 26.6] readouts [33.7, 32.5, 31.7, 29.9] | from 0, wait [0.1, 0.3, 0.4, 0.1] readouts [0.6, 0.4, 0.4, 0.2]
+q55 wired T1 401 | loss with the wait 0.80, with readouts 0.71 | -12% , -3.7 of its own errors | kept in 1, wait by round [48.1, 44.3, 47.2, 43.0] readouts [52.0, 48.3, 52.2, 45.5] | from 0, wait [2.2, 1.3, 3.2, 1.6] readouts [1.7, 1.7, 1.2, 2.0]
+wired without nothing left out : 93 qubits +0.98% (-1.04 to +4.31)
+wired without [145] : 92 qubits -0.38% (-1.29 to +0.52)
+wired without [145, 69, 43, 9, 95, 44, 55] : 89 qubits +0.09% (-0.64 to +0.83)
+the wait arm against itself, rounds 1 and 4 against 2 and 3: past 3 errors [] of 108
+the readout arm against itself, the same way: [(104, 3.1)]

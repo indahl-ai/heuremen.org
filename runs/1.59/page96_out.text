@@ -1,0 +1,12 @@
+
+ibm_fez read qubits 39 | left out, too faint: [1, 116]
+wired: 90 qubits, extra loss 0.42% (-0.58 to 1.40 from redrawing the qubits), in one decimal 0.4 (-0.6 to 1.4); from shots alone, 1.96 errors, -0.3 to 1.2
+not wired: 11 qubits, extra loss 1.86% (0.30 to 3.01 from redrawing the qubits), in one decimal 1.9 (0.3 to 3.0); from shots alone, 1.96 errors, -0.3 to 4.0
+wired, started in the lower state, found in the upper one more often by 0.11 in 100 (0.06 to 0.15)
+
+ibm_kingston read qubits 39 | left out, too faint: [18, 132]
+wired: 93 qubits, extra loss 0.98% (-1.04 to 4.31 from redrawing the qubits), in one decimal 1.0 (-1.0 to 4.3); from shots alone, 1.96 errors, 0.2 to 1.7
+not wired: 15 qubits, extra loss -4.77% (-8.11 to -1.90 from redrawing the qubits), in one decimal -4.8 (-8.1 to -1.9); from shots alone, 1.96 errors, -6.5 to -3.0
+wired without q145: 92 qubits, extra loss -0.38% (-1.29 to 0.52 from redrawing the qubits), in one decimal -0.4 (-1.3 to 0.5); from shots alone, 1.96 errors, -1.1 to 0.4
+wired, started in the lower state, found in the upper one more often by 0.04 in 100 (-0.02 to 0.10)
+q145: kept its upper state 49 in 100 after waiting, 17 after the readouts; lost 2.6 times as much

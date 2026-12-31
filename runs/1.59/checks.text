@@ -13,6 +13,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/section1_second_read/names159_out.txt	70812b55ea7ec107a4eb5125884049fc19f9fd2e035e449fcd2512a20fcd4b7c	
 ~/repo/papers/findings/section1_second_read/wired159.py	98c7aed7945ec02b3c1716258ecbd4cfc1b0e06ed7e8f3d0911f7c71f458d14c	
 ~/repo/papers/findings/section1_second_read/wired159_out.txt	0a506159856b3e9d60102777af4d9ee4b0db0f2cae13e15c9f9599fbe81c6aa5	
+~/repo/papers/findings/recount_1.59/reads96/count96.py	af1a37bd77a6757c275f95d170ce4a0de52a24d48a314f2362b475e53b9a189c	
+~/repo/papers/findings/recount_1.59/reads96/count96_out.txt	d6d38702a5fd71eeec033090ce955ddda5715b1bc0f6d4c862e8ceca96de515f	
+~/repo/papers/findings/recount_1.59/reads96/names96.py	0ec4a698470784275b462f15375a97cfe9bd3f5c58d520bf432ca817a3a524c1	
+~/repo/papers/findings/recount_1.59/reads96/names96_out.txt	dd890b4913005ea107ec577c1d925dc2677ec4ab4ad6fa2240926bfc0d651f40	
+~/repo/papers/findings/recount_1.59/reads96/page96.py	673ec4ce0aa33dea8a2f79dd10316966eb244fae71e73e25ca1373d8d42f35cf	
+~/repo/papers/findings/recount_1.59/reads96/page96_out.txt	4bb3fceee0bd1abf5f9a63587c84dc84927e822dd60df0155dc6dd57e80e5f8f	
 ~/repo/papers/findings/disco_901/fall_out.txt	13fd73cde0515d2a2129a51ff74536da4b0e7c1c363bdbfdce08db838f6304e8	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_reach_ibm_pittsburgh.json	25e0fcc44f01e8afa4f915cbbb7f67006a5c0e97ac3e6c5f9052a71ea2716ebd	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_wirepaint_ibm_kingston.json	5ab5fa4ad72f9f11e46c0d1b2d06761fef4a877f6f4712bc78ea0624fbca407a	
