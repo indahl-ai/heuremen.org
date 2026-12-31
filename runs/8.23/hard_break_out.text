@@ -1,0 +1,41 @@
+axis labels used: 5 across, 7 up; worst miss 0.000 days and 0.000 a second
+hard, all 38 points, days after MJD 58190 and breaks a second: 2:5.3 4:6.5 10:10.0 12:10.5 15:10.6 19:13.2 22:11.5 24:11.0 26:8.7 30:8.1 32:10.1 34:11.7 36:10.5 40:12.2 42:12.6 46:13.9 48:15.2 50:17.1 52:18.4 56:26.0 60:26.2 62:24.2 66:25.8 68:25.8 70:25.5 74:16.5 76:17.9 80:18.3 82:15.7 84:15.4 90:12.5 96:10.8 100:12.7 106:21.3 110:25.0 205:6.4 207:8.4 209:6.3
+soft, all 38 points, days after MJD 58190 and breaks a second: 1:3.5 4:4.5 7:4.4 10:4.5 12:4.8 15:4.6 18:4.9 22:5.2 24:5.7 28:5.2 30:5.2 32:5.6 34:5.6 36:5.9 40:6.3 42:6.7 46:7.6 48:8.0 50:8.1 52:8.0 56:8.4 60:8.6 64:8.3 66:9.1 70:9.4 76:8.2 80:8.3 82:7.1 84:7.6 90:7.6 96:10.0 100:8.4 105:14.8 198:7.5 200:5.4 204:3.5 208:2.2 210:1.5
+
+first reader, flicker to 64 a second, 91 visits. Middle value (how many) by days
+    0 to  10  ours 0.219 (6)  hard 5.9 (2)  soft 4.4 (3)
+   10 to  20  ours 0.240 (10)  hard 10.6 (4)  soft 4.7 (4)
+   20 to  30  ours 0.301 (9)  hard 11.0 (3)  soft 5.2 (3)
+   30 to  40  ours 0.429 (6)  hard 10.5 (5)  soft 5.6 (5)
+   40 to  48  ours 0.563 (7)  hard 13.9 (3)  soft 7.6 (3)
+   48 to  56  ours 0.725 (7)  hard 17.7 (2)  soft 8.1 (2)
+   56 to  63  ours 0.884 (5)  hard 26.0 (3)  soft 8.5 (2)
+   63 to  71  ours 0.903 (2)  hard 25.8 (3)  soft 9.1 (3)
+   71 to  80  ours 0.799 (9)  hard 17.9 (3)  soft 8.3 (2)
+   80 to  90  ours 0.792 (10)  hard 15.5 (2)  soft 7.3 (2)
+   90 to 100  ours 0.733 (10)  hard 12.5 (3)  soft 8.4 (3)
+  100 to 107  ours 0.793 (3)  hard 21.3 (1)  soft 14.8 (1)
+  107 to 113  ours 1.109 (6)  hard 25.0 (1)  soft none
+  hard, whole first stretch: 34 of 35 points | rank link with our beat 0.90, with days 0.69 | steady change over days taken out of both, link 0.75; slid along by every other amount, as good or better 0 of 33 times
+  hard, day 48 on: 17 of 18 points | rank link with our beat 0.74, with days -0.47 | steady change over days taken out of both, link 0.88; slid along by every other amount, as good or better 0 of 16 times
+  soft, whole first stretch: 30 of 33 points | rank link with our beat 0.89, with days 0.91 | steady change over days taken out of both, link 0.52; slid along by every other amount, as good or better 4 of 29 times
+  soft, day 48 on: 13 of 15 points | rank link with our beat 0.10, with days 0.22 | steady change over days taken out of both, link 0.09; slid along by every other amount, as good or better 6 of 12 times
+
+second reader, flicker to 4 a second, 91 visits. Middle value (how many) by days
+    0 to  10  ours 0.119 (6)  hard 5.9 (2)  soft 4.4 (3)
+   10 to  20  ours 0.127 (10)  hard 10.6 (4)  soft 4.7 (4)
+   20 to  30  ours 0.171 (9)  hard 11.0 (3)  soft 5.2 (3)
+   30 to  40  ours 0.240 (6)  hard 10.5 (5)  soft 5.6 (5)
+   40 to  48  ours 0.325 (7)  hard 13.9 (3)  soft 7.6 (3)
+   48 to  56  ours 0.453 (7)  hard 17.7 (2)  soft 8.1 (2)
+   56 to  63  ours 0.557 (5)  hard 26.0 (3)  soft 8.5 (2)
+   63 to  71  ours 0.605 (2)  hard 25.8 (3)  soft 9.1 (3)
+   71 to  80  ours 0.543 (9)  hard 17.9 (3)  soft 8.3 (2)
+   80 to  90  ours 0.521 (10)  hard 15.5 (2)  soft 7.3 (2)
+   90 to 100  ours 0.461 (10)  hard 12.5 (3)  soft 8.4 (3)
+  100 to 107  ours 0.514 (3)  hard 21.3 (1)  soft 14.8 (1)
+  107 to 113  ours 0.722 (6)  hard 25.0 (1)  soft none
+  hard, whole first stretch: 34 of 35 points | rank link with our beat 0.89, with days 0.69 | steady change over days taken out of both, link 0.78; slid along by every other amount, as good or better 0 of 33 times
+  hard, day 48 on: 17 of 18 points | rank link with our beat 0.70, with days -0.47 | steady change over days taken out of both, link 0.88; slid along by every other amount, as good or better 0 of 16 times
+  soft, whole first stretch: 30 of 33 points | rank link with our beat 0.89, with days 0.91 | steady change over days taken out of both, link 0.54; slid along by every other amount, as good or better 4 of 29 times
+  soft, day 48 on: 13 of 15 points | rank link with our beat 0.09, with days 0.22 | steady change over days taken out of both, link 0.20; slid along by every other amount, as good or better 4 of 12 times

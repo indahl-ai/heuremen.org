@@ -9,6 +9,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.5/soft_papers.py	595a5740ca87c1a11f56494f87243b524517e2fa985e18be4571df6649f0a917	
 ~/repo/papers/findings/recount_8.5/soft_papers_out.txt	de05928c0960d38660d7e3ae264c295e61abaa2d049ae406cc60bc867a84491f	
 ~/repo/DISCO/holes/grs1915_hump_soft_out.txt	e1200068fe43f7eee7490f22859ae6e1fd87e60d3355f26118e4a95efccc0d58	
+~/repo/papers/findings/recount_8.5/astrosat_lines.py	1b45a2df6193e64b30b961e7aa33139c864bef9f9cd8f495dc47df55561c6093	
+~/repo/papers/findings/recount_8.5/astrosat_lines_out.txt	52f71ca92340f90fc0bbba97b17c6b7a830384fdd79b1bde13a7581d5388f7bc	
+~/repo/papers/findings/recount_8.5/astrosat_limit.py	ef83e7e84837d43d7a841a86e59ec747d3f66d00a296f828c499b7055852a0a9	
+~/repo/papers/findings/recount_8.5/astrosat_limit_out.txt	ab6a16db215f7fa6a2f20327d02e021112c5594a9177ae21302f161a63d2e09d	
+~/repo/papers/findings/recount_8.5/hxmt_faint_beats.py	6c3a64ae2bbf716d647515c4b9af4e1458db46c684df06610e9e53f9a2d3d4d5	
+~/repo/papers/findings/recount_8.5/hxmt_faint_beats_out.txt	1789147292523e1aa6f2a9a498a62223234343744874d043bac225ae3dca78d9	
 ~/work/check_l/ride/r/bh_hump_pitch.txt	eaed006982511863627a263d8bca90af3ddeb27cb816312d849743d2b3632ef9	
 ~/repo/DISCO/holes/grs1915_hump_make_out.txt	8878b875dae25151ecf5257679107cf0908d9c209f895252f6797916c610152b	
 ~/repo/DISCO/holes/grs1915_hump_pitch_out.txt	e9b19b1c2cb6bb055d2510346c3c6fa2ab7bd6ab02769c4f9965c1f149c9c7cf	

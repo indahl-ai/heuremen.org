@@ -1,0 +1,15 @@
+check: 0.40 line reads 0.4000, 60000 line reads 59990
+hardness dots inside the frame: 299, first at -5 s, last at 59790 s; dots off the top or bottom of the frame are not drawn
+ -2000 to  40000 s: 188 dots, middle 0.4145, mean 0.4140 +- 0.0008
+ 40000 to  60001 s: 111 dots, middle 0.3979, mean 0.3971 +- 0.0010
+ -2000 to   5000 s:  26 dots, middle 0.4176, mean 0.4153 +- 0.0023
+  5000 to  10000 s:  27 dots, middle 0.4124, mean 0.4129 +- 0.0018
+ 10000 to  16000 s:  25 dots, middle 0.4132, mean 0.4129 +- 0.0023
+ 16000 to  22000 s:  25 dots, middle 0.4186, mean 0.4174 +- 0.0020
+ 22000 to  27000 s:  24 dots, middle 0.4164, mean 0.4158 +- 0.0018
+ 27000 to  33000 s:  28 dots, middle 0.4120, mean 0.4131 +- 0.0017
+ 33000 to  39000 s:  33 dots, middle 0.4133, mean 0.4114 +- 0.0021
+ 39000 to  45000 s:  33 dots, middle 0.3880, mean 0.3907 +- 0.0017
+ 45000 to  51000 s:  34 dots, middle 0.3985, mean 0.3977 +- 0.0017
+ 51000 to  57000 s:  27 dots, middle 0.4027, mean 0.4025 +- 0.0015
+ 57000 to  61000 s:  17 dots, middle 0.3991, mean 0.3998 +- 0.0026

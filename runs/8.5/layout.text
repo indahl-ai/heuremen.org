@@ -4,6 +4,9 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.5/fade.py	fade.py
 ~/repo/papers/findings/recount_8.5/soft_deal.py	soft_deal.py
 ~/repo/papers/findings/recount_8.5/soft_papers.py	soft_papers.py
+~/repo/papers/findings/recount_8.5/astrosat_lines.py	astrosat_lines.py
+~/repo/papers/findings/recount_8.5/astrosat_limit.py	astrosat_limit.py
+~/repo/papers/findings/recount_8.5/hxmt_faint_beats.py	hxmt_faint_beats.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_after.py	grs1915_after.py
 ~/repo/DISCO/holes/grs1915_balance.py	grs1915_balance.py

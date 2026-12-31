@@ -9,4 +9,6 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/disco_holes/j1820/second/j_beat.py	j_beat.py
 ~/repo/papers/findings/disco_holes/j1820/second/j_foretell.py	j_foretell.py
 ~/repo/papers/findings/recount_8.23/second_satellite.py	second_satellite.py
+~/repo/papers/findings/recount_8.23/hard_break.py	hard_break.py
 ~/repo/papers/findings/disco_holes/j1820/particles.py	particles.py
+~/repo/papers/findings/recount_8.23/first_beats.py	first_beats.py
