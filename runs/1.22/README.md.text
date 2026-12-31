@@ -31,6 +31,8 @@ Added 30 December 2026
 - readout_reach.py
 - readout_reach_out.text
 - rerun.text
+- silicon_second.py
+- silicon_second_out.text
 next_door_2.py is the same program as next_door.py with its notes taken out, set up for get.py.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.22 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
 We ran next_door.py all and next_door.py held from the posted files alone on 30 December 2026. Every number they printed is the same as in our own run.

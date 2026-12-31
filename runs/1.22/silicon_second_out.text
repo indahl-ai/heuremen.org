@@ -1,0 +1,10 @@
+arXiv:2512.12648
+page 2, figure 1(b), rates printed on the plot, in kHz (last digit error after each): [('11.8', '5'), ('4.9', '3')]
+page 2, order along the chip: A2 A1 D1 D2; A1 is read, D1 is next to it, D2 is one farther
+page 3: "We observe that the charge-induced phase accumulation extends beyond nearest-neighbour qubits (see Extended Data Fig. 3)."
+page 3: "For odd-parity readout results, the A1 electron moves into the A2 dot, changing the ancilla p"
+page 16, extended figure 3(d), the whole turn while the qubit is read, in kHz, errors are 2 sigma
+  no electron moves, next to the read qubit: 9.2, error 0.1; size 9.2
+  no electron moves, one behind it: -5.4, error 0.3; size 5.4
+  electron moves, next to the read qubit: -2.6, error 0.4; size 2.6
+  electron moves, one behind it: -9.9, error 0.4; size 9.9

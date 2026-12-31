@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/work/seat/findings_public/H-09/next_door.py	next_door_2.py
 ~/repo/papers/findings/recount_1.21/readout_reach.py	readout_reach.py
+~/repo/papers/findings/recount_1.22/silicon_second.py	silicon_second.py
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json

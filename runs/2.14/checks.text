@@ -8,6 +8,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/section2_second_read/no_stretch.py	263afc4f00c5f66f0dc97946c5ae4bbf54dcb5ac9bf9f24816c0aa849269ecc8	
 ~/repo/papers/findings/section2_second_read/by_name.py	0b353ed11e44e0e02486e197a3679cbc107225b3810be1c268604a57c4f23307	
 ~/repo/papers/findings/section2_second_read/by_name_long.py	fa32148f4b69d998b6404f485ccfb019a77f353755822b3037d6146a228a3e7d	
+~/repo/papers/findings/recount_2.9/two_labs.py	b4bd6f52ece84d8e0fefaf9ffc0c5b9517986087a3169edd43370705f6a07bdf	
+~/repo/papers/findings/recount_2.9/two_labs_out.txt	4187b4973f774996311f1f998ff1029b6cd103b558362055b09ee1393ccbb58d	
 ~/repo/DISCO/holes/wait_fill_check.py	6a2c0804bd948ad36c676d0918f5114355c2a973b89babb87fc1dae9a8372ad2	
 ~/repo/checks/reads_seat/tls_spread.py	238495bea00968cd0c4b6d765552494657415cc5ce5175709decbf4eeff91c85	
 ~/repo/DISCO/holes/nodrop.py	44a0732f210ac69d5847e1649ef5cc037ca3ca45f1c5964aca2ac3986a17a8b5	

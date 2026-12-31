@@ -1,3 +1,4 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/two_instruments_len.py	two_instruments_len.py
+~/repo/papers/findings/recount_2.9/two_labs.py	two_labs.py
 ~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json

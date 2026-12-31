@@ -1,13 +1,15 @@
 Run files for finding 2.9: Longer and shorter pulses each cost their own length in time.
 
-Source: Our data, IBM fez, marrakesh and aachen. Run files.
+Source: Our data, IBM fez, marrakesh and aachen. Sydney: arXiv:2512.12648, figure 1(d); the heights are our reading of it. Run files.
 
 Scripts
 - two_instruments_len.py
+- two_labs.py
 
 What they printed
 - rerun.text
 - rerun2.text
+- two_labs_out.text
 - two_1.text
 - two_instruments_len_out.text
 
