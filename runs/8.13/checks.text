@@ -2,6 +2,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/check_l/light3/ring/rh_ring.py	cb70bcda5ac2fe49ca1affdd7f9c6f1e2f6b4fe66c9897f66d831e47172a53c1	
 ~/repo/papers/findings/section8_second_read/ring813.py	6f3ff64ff771a1889290ac28a94eb35cbf863762a20830419a35706f70efba7d	
 ~/repo/papers/findings/section8_second_read/ring813_out.txt	7f17466338a5bd68f631d1dccaf0f04b4ca2b60c5a24e966ce6a383d97d32996	
+~/repo/papers/findings/section8_second_read/ring813_whole.py	b7c0056a88ff850fd4833619c4ecfedfb8c6e2cafec49f00a7ff85d225d21253	
+~/repo/papers/findings/section8_second_read/ring813_whole_out.txt	73a6f7897ce0d768937fddd2c051b9b68b15e6f2e24bb1a82018b48c6b4b8aef	
+~/repo/papers/findings/section8_second_read/ring813_timed.py	abb6bc098d3207998b26b69558adcc0a250ea0448c39a563796e152bae72af87	
+~/repo/papers/findings/section8_second_read/ring813_timed_out.txt	7c5f54d69ba4d3b2362df30c816faee866e1afa24f8dd1df859ac0c0d9a55bf4	
 ~/work/check_c/last_ride/r/7.15_both.txt	9966af7879a3a749610e933bc7607d7cf56c42cfb0b4e3363e7150512868f0bc	
 ~/work/second check/second/b9dc1759.txt	4c59031c1252fbb3ca9aa07722866f81648ead722a975a4bb1057c3ad5f92885	
 ~/work/check_c/ring/c7_pitch.py	547ea3fa5ee7ef71d1668745bc7dd7afefe07ce8ffedb010291b607c2c0b3c71	

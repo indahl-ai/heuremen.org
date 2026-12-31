@@ -1,0 +1,51 @@
+TIMING FROM THE SLOWER LIGHT ALONE. Sign: RXTE late is plus
+  2 to 45 a second, turns 9 to 31: +8.5 ms at turn 20 (+7.5 to +9.5), slide -30 millionths a second (-52 to -10); 95 in 100, whole turns redrawn, 200 draws
+  2 to 25 a second, turns 9 to 31: +7.0 ms at turn 20 (+6.0 to +8.5), slide -38 millionths a second (-64 to -8); 95 in 100, whole turns redrawn, 200 draws
+  8 to 45 a second, turns 9 to 31: +8.5 ms at turn 20 (+7.5 to +10.0), slide -30 millionths a second (-48 to -10); 95 in 100, whole turns redrawn, 200 draws
+  lag by four turns, 2 to 45 a second: 8-11:+11.0 12-15:+8.5 16-19:+10.0 20-23:+8.5 24-27:+8.5 28-31:+5.0 32-35:+3.5 36-39:+4.5
+
+92 READ WITH THE TIMING FROM 2 TO 45 A SECOND
+  turns 9 to 31    at 92: 5.8, arrow -0 degrees, in step +5.8; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 5.8 at 92
+  turns 9 to 19    at 92: 3.8, arrow -21 degrees, in step +3.6; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 3.6 at 92
+  turns 12 to 19   at 92: 3.7, arrow -29 degrees, in step +3.3; 0 of 297 other rates as big, 0 as much in step (their tallest 2.2) | tallest in step 88 to 98: 3.5 at 91
+  turns 20 to 23   at 92: 1.2, arrow -30 degrees, in step +1.1; 81 of 297 other rates as big, 22 as much in step (their tallest 2.5) | tallest in step 88 to 98: 2.5 at 95
+  turns 24 to 31   at 92: 4.7, arrow +19 degrees, in step +4.5; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 4.5 at 92
+  turns 32 to 38   at 92: 1.5, arrow -160 degrees, in step -1.4; 50 of 297 other rates as big, 280 as much in step (their tallest 2.8) | tallest in step 88 to 98: 0.9 at 96
+
+92 READ WITH THE TIMING FROM 2 TO 25 A SECOND
+  turns 9 to 31    at 92: 6.0, arrow -55 degrees, in step +3.4; 0 of 297 other rates as big, 0 as much in step (their tallest 2.1) | tallest in step 88 to 98: 3.4 at 92
+  turns 9 to 19    at 92: 3.7, arrow -63 degrees, in step +1.7; 0 of 297 other rates as big, 4 as much in step (their tallest 2.8) | tallest in step 88 to 98: 1.8 at 91
+  turns 12 to 19   at 92: 3.8, arrow -73 degrees, in step +1.1; 0 of 297 other rates as big, 21 as much in step (their tallest 2.9) | tallest in step 88 to 98: 1.6 at 91
+  turns 20 to 23   at 92: 1.3, arrow -84 degrees, in step +0.1; 85 of 297 other rates as big, 137 as much in step (their tallest 2.8) | tallest in step 88 to 98: 1.9 at 96
+  turns 24 to 31   at 92: 4.7, arrow -46 degrees, in step +3.3; 0 of 297 other rates as big, 0 as much in step (their tallest 2.1) | tallest in step 88 to 98: 3.3 at 92
+  turns 32 to 38   at 92: 1.4, arrow +121 degrees, in step -0.7; 62 of 297 other rates as big, 241 as much in step (their tallest 2.1) | tallest in step 88 to 98: 2.4 at 96
+
+92 READ WITH THE TIMING FROM 8 TO 45 A SECOND
+  turns 9 to 31    at 92: 5.8, arrow -0 degrees, in step +5.8; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 5.8 at 92
+  turns 9 to 19    at 92: 3.8, arrow -21 degrees, in step +3.6; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 3.6 at 92
+  turns 12 to 19   at 92: 3.7, arrow -29 degrees, in step +3.3; 0 of 297 other rates as big, 0 as much in step (their tallest 2.2) | tallest in step 88 to 98: 3.5 at 91
+  turns 20 to 23   at 92: 1.2, arrow -30 degrees, in step +1.1; 81 of 297 other rates as big, 22 as much in step (their tallest 2.5) | tallest in step 88 to 98: 2.5 at 95
+  turns 24 to 31   at 92: 4.7, arrow +19 degrees, in step +4.5; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 4.5 at 92
+  turns 32 to 38   at 92: 1.5, arrow -160 degrees, in step -1.4; 50 of 297 other rates as big, 280 as much in step (their tallest 2.8) | tallest in step 88 to 98: 0.9 at 96
+
+THE FAINTER BEAT NEAR 96, turns 32 to 38, with each timing
+  2 to 45 a second: at 96 2.5, arrow +68 degrees, in step +0.9; 32 of 297 other rates as much in step
+  2 to 25 a second: at 96 2.5, arrow -16 degrees, in step +2.4; 0 of 297 other rates as much in step
+  8 to 45 a second: at 96 2.5, arrow +68 degrees, in step +0.9; 32 of 297 other rates as much in step
+
+THE TIMING'S OWN ERROR CARRIED TO 92, turns 9 to 31, 200 redrawn timings: arrow -31 to +31 degrees, in step 3.8 to 6.0
+
+ONE HALF TIMES THE OTHER, 2 to 45 a second
+  odd turns time even: +9.5 ms, -46
+  turns 9 to 31    at 92: 4.6, arrow +17 degrees, in step +4.4; 0 of 297 other rates as big, 0 as much in step (their tallest 2.2) | tallest in step 88 to 98: 4.4 at 92
+  even turns time odd: +7.5 ms, -10
+  turns 9 to 31    at 92: 3.1, arrow -7 degrees, in step +3.1; 0 of 297 other rates as big, 0 as much in step (their tallest 1.9) | tallest in step 88 to 98: 3.3 at 91
+
+WRONG TURN OF THE OTHER CRAFT, turns 9 to 31, in step at 92: -5: -0.4 -4: +0.3 -3: -0.5 -2: +0.3 -1: -1.3 +1: +0.1 +2: -1.8 +3: +1.1 +4: +0.3 +5: -0.3
+
+HOW OFTEN WOULD SOME OTHER TIMING DO AS WELL? every lag from -20 to +20 ms and every slide two low orbits allow, turns 9 to 31
+  90 of 8211 timings, or 1.10 in 100, bring 92 into step as well as 5.8. The best any of them does is 6.1
+
+WITH THE RHESSI SPIKE AT SECOND 242.7 LEFT IN
+  turns 9 to 31    at 92: 5.8, arrow -0 degrees, in step +5.8; 0 of 297 other rates as big, 0 as much in step (their tallest 2.4) | tallest in step 88 to 98: 5.8 at 92
+  turns 32 to 38   at 92: 1.4, arrow -164 degrees, in step -1.3; 65 of 297 other rates as big, 277 as much in step (their tallest 2.6) | tallest in step 88 to 98: 0.9 at 96

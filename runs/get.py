@@ -87,4 +87,4 @@ if A: print('Install these first, the start command needs them:',', '.join(sorte
 if B: print('Needed only by the other scripts:' if main else 'Needed by at least one script:',', '.join(sorted(B)))
 if O: print('Scripts of ours that are not posted:',', '.join(sorted(O))+'. Do not install a package by one of these names. A script that asks for one will stop.')
 for (doi,pack),f in sorted(left.items()): print('Still needed: %d file%s from our public archive, https://doi.org/%s (%s). archive.text lists them.%s'%(len(f),'' if len(f)==1 else 's',doi,pack,' They were not in the folder you gave.' if ARC else ' Unpack it, then run get.py again with --archive and that folder.'))
-print('The README says whether we ran it this way and what we got: https://heuremen.org/runs/%s/'%n)
+print('The README says whether we ran it this way and what we got: '+(site+'runs/%s/README.md.text'%n if os.path.isdir(site) else 'https://heuremen.org/runs/%s/'%n))

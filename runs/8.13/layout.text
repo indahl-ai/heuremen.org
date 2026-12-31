@@ -1,4 +1,6 @@
 where the scripts look for it	where it is
 ~/work/check_l/light3/ring/rh_ring.py	rh_ring.py
 ~/repo/papers/findings/section8_second_read/ring813.py	ring813.py
+~/repo/papers/findings/section8_second_read/ring813_whole.py	ring813_whole.py
+~/repo/papers/findings/section8_second_read/ring813_timed.py	ring813_timed.py
 ~/work/check_c/ring/c7_pitch.py	c7_pitch.py

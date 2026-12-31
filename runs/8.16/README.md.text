@@ -1,12 +1,15 @@
 Run files for finding 8.16: In some flares of our galaxy's black hole, the infrared peaked first and the field's direction turned second.
 
-Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165. Run files.
+Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The camera check: arXiv:1010.4708, pages 1 and 13. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165. Run files.
 
 Scripts
 - plant816.py
 
 What they printed
 - plant816_out.text
+
+Where the numbers come from
+- where.text: each number on the page, the file it is in and the line
 
 Numbers on the page that these files do not print as such: 80, 40, 5, 25, 45, 75, 53, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
 

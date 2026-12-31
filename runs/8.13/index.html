@@ -3,19 +3,24 @@
 <p><a href="/findings.html#f-b9dc1759">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.13</h1><pre>Run files for finding 8.13: Two spacecraft recorded the same oscillation from one neutron star flare.
 
-Source: Our analysis of public RHESSI and RXTE data. Each craft had reported the oscillation on its own (arXiv:astro-ph/0512630). The comparison between them is ours. Run files.
+Source: Our analysis of public RHESSI and RXTE data. Each craft had reported the oscillation on its own (arXiv:astro-ph/0512630). The comparison between them is ours. The German team: arXiv:1708.05702, pages 4, 9 and 12. The one-second pieces: arXiv:1808.09483, page 13. The weak extra near 95: arXiv:astro-ph/0505255, pages 3 and 4. Run files.
 
 Scripts
 - rh_ring.py
 - ring813.py
+- ring813_whole.py
+- ring813_timed.py
 
 What they printed
 - ring813_out.text
+- ring813_whole_out.text
+- ring813_timed_out.text
 - 7.15_both.text
 - second_check.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+- where.text: each number on the page, the file it is in and the line
 
 Helper scripts these call
 - c7_pitch.py
@@ -24,11 +29,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.13 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, rh_ring.py stops early. It also reads public data from others, linked in the finding.
+For a stranger, rh_ring.py stops early. It also reads public data from others, linked in the finding. ring813_whole.py and ring813_timed.py use the readers in ring813.py, so keep the three in one folder. They need the same raw files.
 
 Raw files not posted
 - ~/work/check_l/light3/ring: energy.npy, flare.npz. Public data from others, named in the finding&#x27;s source line.
 
 The finding: https://heuremen.org/findings.html#f-b9dc1759
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="7.15_both.text">7.15_both.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="c7_pitch.py">c7_pitch.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rh_ring.py">rh_ring.py</a></li><li><a href="ring813.py">ring813.py</a></li><li><a href="ring813_out.text">ring813_out.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="7.15_both.text">7.15_both.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="c7_pitch.py">c7_pitch.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rh_ring.py">rh_ring.py</a></li><li><a href="ring813.py">ring813.py</a></li><li><a href="ring813_out.text">ring813_out.text</a></li><li><a href="ring813_timed.py">ring813_timed.py</a></li><li><a href="ring813_timed_out.text">ring813_timed_out.text</a></li><li><a href="ring813_whole.py">ring813_whole.py</a></li><li><a href="ring813_whole_out.text">ring813_whole_out.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

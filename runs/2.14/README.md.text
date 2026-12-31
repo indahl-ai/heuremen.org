@@ -49,7 +49,7 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The count on the page comes from stated_length.py, which uses the pulse length IBM states. no_stretch.py is a second count by another reader, with its own choice of neighbors.
 
-The first reading is kept here too. tls_spread.py, and wait_fill_check.py and k32.py which build on it, multiply each pulse length by a number between 1.01 and 1.08 (the line that starts with P=). That number was fitted from the same neighbors under pulses, so the wait they were set beside already held part of the loss. Use those three to see the first reading, not the current one.
+The first reading is kept here too. tls_spread.py, and wait_fill_check.py which builds on it, multiply each pulse length by a number between 1.01 and 1.08 (the line that starts with P=). That number was fitted from the same neighbors under pulses, so the wait they were set beside already held part of the loss. Use those two to see the first reading, not the current one.
 
 The finding: https://heuremen.org/findings.html#f-91214f7a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

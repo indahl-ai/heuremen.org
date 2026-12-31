@@ -1,0 +1,179 @@
+RXTE row fields ['t', 'x', 'ticks', 'cover', 'lost', 'same', 'pcu', 'chan', 'back', 'flags']
+seconds with both craft:  0.0 to 382.5 | 763 half-stepped windows, turns 0 to 50
+THE WHOLE FLARE, every second                 763 windows | at 92 2.3, 3 of 297 other rates as big | tallest 88 to 98: 2.4 at 89
+whole flare, parts 3 to 6                     383 windows | at 92 3.1, 0 of 297 other rates as big | tallest 88 to 98: 3.1 at 92
+first half, turns to 19                       301 windows | at 92 3.4, 0 of 297 other rates as big | tallest 88 to 98: 3.4 at 92
+turns 20 on                                   462 windows | at 92 2.9, 0 of 297 other rates as big | tallest 88 to 98: 2.9 at 92
+turns 24 to 31, as on the page                121 windows | at 92 4.5, 0 of 297 other rates as big | tallest 88 to 98: 4.5 at 92
+whole flare without turns 24 to 31            642 windows | at 92 3.0, 0 of 297 other rates as big | tallest 88 to 98: 3.0 at 92
+
+EACH CRAFT ALONE, mean power at 92 with the two rates beside it (2 means nothing there), whole flare then turns 24 to 31
+  RXTE                   whole flare     2.67 | middle of 297 other rates 1.99, as big 0 of 297
+  RXTE                   turns 24 to 31  4.29 | middle of 297 other rates 2.00, as big 0 of 297
+  RHESSI 25 to 100 keV   whole flare     2.34 | middle of 297 other rates 2.03, as big 0 of 297
+  RHESSI 25 to 100 keV   turns 24 to 31  2.43 | middle of 297 other rates 2.01, as big 1 of 297
+
+TURN BY TURN, whole turn
+  turn  0, from second 0: at 92 1.0, 131 of 297 as big | tallest 1.9 at 90
+  turn  1, from second 8: at 92 1.4,  53 of 297 as big | tallest 1.5 at 88
+  turn  2, from second 15: at 92 0.5, 230 of 297 as big | tallest 1.4 at 94
+  turn  3, from second 23: at 92 0.9, 144 of 297 as big | tallest 1.9 at 97
+  turn  4, from second 30: at 92 0.4, 260 of 297 as big | tallest 1.6 at 95
+  turn  5, from second 38: at 92 1.5,  51 of 297 as big | tallest 1.6 at 95
+  turn  6, from second 45: at 92 0.7, 198 of 297 as big | tallest 2.2 at 98
+  turn  7, from second 53: at 92 1.0, 114 of 297 as big | tallest 1.3 at 91
+  turn  8, from second 61: at 92 1.4,  52 of 297 as big | tallest 2.3 at 98
+  turn  9, from second 68: at 92 1.7,  21 of 297 as big | tallest 1.7 at 92
+  turn 10, from second 76: at 92 0.6, 220 of 297 as big | tallest 1.3 at 97
+  turn 11, from second 83: at 92 1.3,  73 of 297 as big | tallest 1.8 at 88
+  turn 12, from second 91: at 92 1.0, 124 of 297 as big | tallest 1.8 at 89
+  turn 13, from second 98: at 92 0.8, 173 of 297 as big | tallest 1.3 at 90
+  turn 14, from second 106: at 92 0.9, 163 of 297 as big | tallest 2.2 at 95
+  turn 15, from second 113: at 92 1.8,  11 of 297 as big | tallest 2.5 at 90
+  turn 16, from second 121: at 92 3.1,   1 of 297 as big | tallest 3.1 at 92
+  turn 17, from second 129: at 92 1.7,  20 of 297 as big | tallest 2.4 at 91
+  turn 18, from second 136: at 92 1.5,  47 of 297 as big | tallest 1.7 at 88
+  turn 19, from second 144: at 92 1.8,  15 of 297 as big | tallest 1.9 at 90
+  turn 20, from second 151: at 92 1.0, 130 of 297 as big | tallest 2.2 at 93
+  turn 21, from second 159: at 92 0.6, 223 of 297 as big | tallest 1.7 at 95
+  turn 22, from second 166: at 92 0.8, 184 of 297 as big | tallest 2.3 at 88
+  turn 23, from second 174: at 92 1.1, 116 of 297 as big | tallest 1.7 at 91
+  turn 24, from second 182: at 92 2.3,   2 of 297 as big | tallest 2.4 at 89
+  turn 25, from second 189: at 92 1.5,  41 of 297 as big | tallest 1.5 at 89
+  turn 26, from second 197: at 92 1.9,   9 of 297 as big | tallest 1.9 at 92
+  turn 27, from second 204: at 92 2.6,   2 of 297 as big | tallest 2.6 at 92
+  turn 28, from second 212: at 92 2.1,   8 of 297 as big | tallest 2.1 at 92
+  turn 29, from second 219: at 92 0.7, 192 of 297 as big | tallest 2.2 at 97
+  turn 30, from second 227: at 92 0.9, 145 of 297 as big | tallest 1.9 at 96
+  turn 31, from second 234: at 92 2.0,  10 of 297 as big | tallest 2.9 at 90
+  turn 32, from second 242: at 92 0.7, 213 of 297 as big | tallest 1.9 at 97
+  turn 33, from second 250: at 92 1.6,  36 of 297 as big | tallest 2.3 at 93
+  turn 34, from second 257: at 92 1.0, 120 of 297 as big | tallest 2.4 at 96
+  turn 35, from second 265: at 92 1.4,  56 of 297 as big | tallest 2.2 at 88
+  turn 36, from second 272: at 92 1.0, 137 of 297 as big | tallest 1.5 at 98
+  turn 37, from second 280: at 92 0.9, 167 of 297 as big | tallest 1.6 at 98
+  turn 38, from second 287: at 92 0.7, 197 of 297 as big | tallest 2.1 at 94
+  turn 39, from second 295: at 92 1.7,  26 of 297 as big | tallest 2.3 at 93
+  turn 40, from second 303: at 92 0.5, 244 of 297 as big | tallest 2.0 at 98
+  turn 41, from second 310: at 92 0.6, 228 of 297 as big | tallest 0.8 at 97
+  turn 42, from second 318: at 92 2.1,   7 of 297 as big | tallest 2.1 at 92
+  turn 43, from second 325: at 92 0.7, 180 of 297 as big | tallest 1.8 at 96
+  turn 44, from second 333: at 92 0.4, 258 of 297 as big | tallest 1.6 at 96
+  turn 45, from second 340: at 92 0.7, 184 of 297 as big | tallest 2.2 at 97
+  turn 46, from second 348: at 92 0.8, 169 of 297 as big | tallest 1.7 at 89
+  turn 47, from second 355: at 92 1.0, 133 of 297 as big | tallest 1.6 at 89
+  turn 48, from second 363: at 92 0.3, 277 of 297 as big | tallest 1.6 at 89
+  turn 49, from second 371: at 92 0.7, 185 of 297 as big | tallest 1.1 at 95
+  turn 50, from second 378: at 92 0.8, 163 of 297 as big | tallest 1.3 at 89
+
+BLOCKS OF EIGHT TURNS
+  turns  0 to  7: at 92 0.9, 141 of 297 as big
+  turns  1 to  8: at 92 0.7, 173 of 297 as big
+  turns  2 to  9: at 92 0.7, 185 of 297 as big
+  turns  3 to 10: at 92 0.6, 234 of 297 as big
+  turns  4 to 11: at 92 0.7, 207 of 297 as big
+  turns  5 to 12: at 92 0.9, 147 of 297 as big
+  turns  6 to 13: at 92 1.2,  80 of 297 as big
+  turns  7 to 14: at 92 1.3,  63 of 297 as big
+  turns  8 to 15: at 92 1.9,  10 of 297 as big
+  turns  9 to 16: at 92 3.6,   0 of 297 as big
+  turns 10 to 17: at 92 2.8,   0 of 297 as big
+  turns 11 to 18: at 92 3.2,   1 of 297 as big
+  turns 12 to 19: at 92 3.6,   0 of 297 as big
+  turns 13 to 20: at 92 3.5,   0 of 297 as big
+  turns 14 to 21: at 92 4.0,   0 of 297 as big
+  turns 15 to 22: at 92 3.6,   0 of 297 as big
+  turns 16 to 23: at 92 3.2,   0 of 297 as big
+  turns 17 to 24: at 92 2.8,   2 of 297 as big
+  turns 18 to 25: at 92 2.5,   2 of 297 as big
+  turns 19 to 26: at 92 3.0,   1 of 297 as big
+  turns 20 to 27: at 92 3.4,   1 of 297 as big
+  turns 21 to 28: at 92 4.1,   0 of 297 as big
+  turns 22 to 29: at 92 4.1,   0 of 297 as big
+  turns 23 to 30: at 92 4.1,   0 of 297 as big
+  turns 24 to 31: at 92 4.5,   0 of 297 as big
+  turns 25 to 32: at 92 3.5,   0 of 297 as big
+  turns 26 to 33: at 92 2.7,   1 of 297 as big
+  turns 27 to 34: at 92 2.3,   4 of 297 as big
+  turns 28 to 35: at 92 1.4,  54 of 297 as big
+  turns 29 to 36: at 92 0.9, 135 of 297 as big
+  turns 30 to 37: at 92 0.5, 250 of 297 as big
+  turns 31 to 38: at 92 0.8, 188 of 297 as big
+  turns 32 to 39: at 92 0.9, 159 of 297 as big
+  turns 33 to 40: at 92 0.7, 193 of 297 as big
+  turns 34 to 41: at 92 0.3, 276 of 297 as big
+  turns 35 to 42: at 92 0.4, 272 of 297 as big
+  turns 36 to 43: at 92 0.5, 226 of 297 as big
+  turns 37 to 44: at 92 0.3, 272 of 297 as big
+  turns 38 to 45: at 92 0.3, 282 of 297 as big
+  turns 39 to 46: at 92 0.7, 190 of 297 as big
+  turns 40 to 47: at 92 0.5, 260 of 297 as big
+  turns 41 to 48: at 92 0.5, 244 of 297 as big
+  turns 42 to 49: at 92 0.6, 210 of 297 as big
+  turns 43 to 50: at 92 0.2, 287 of 297 as big
+  turns 44 to 51: at 92 0.3, 274 of 297 as big
+
+THE ONE-SECOND PIECES OF arXiv:1808.09483 (page 13), starting 165.375 seconds after 21:30:51.378 UTC, which is second 22 on this clock, and one turn later. Mean of nothing is 2
+  second 187.375, turn 24.78, RXTE                     995 photons | tallest 88 to 98: 22.5 at 93, as big 0 of 297
+  second 187.375, turn 24.78, RHESSI 25 to 100 keV     463 photons | tallest 88 to 98: 11.1 at 93, as big 2 of 297
+  second 194.935, turn 25.77, RXTE                     892 photons | tallest 88 to 98: 24.9 at 92, as big 0 of 297
+  second 194.935, turn 25.77, RHESSI 25 to 100 keV     311 photons | tallest 88 to 98: 3.9 at 94, as big 47 of 297
+
+THE CRAFT MOVE. Both circle the Earth at about 7.5 km a second, so the light reaches one craft earlier or later than the other by an amount that can slide by up to .05 thousandths of a second each second. The same slide is offered to every rate, and each rate keeps its own best
+  the whole flare                no slide 2.3 | best slide -0.0275 ms a second: 4.3, 0 of 297 other rates as big at their own best | tallest 88 to 98: 4.7 at 91
+  turns 9 to 21                  no slide 4.0 | best slide -0.0100 ms a second: 4.1, 0 of 297 other rates as big at their own best | tallest 88 to 98: 4.1 at 92
+  turns 14 to 21                 no slide 4.0 | best slide -0.0175 ms a second: 4.0, 0 of 297 other rates as big at their own best | tallest 88 to 98: 4.0 at 92
+  turns 24 to 31                 no slide 4.5 | best slide -0.0300 ms a second: 4.7, 0 of 297 other rates as big at their own best | tallest 88 to 98: 4.7 at 92
+  turns 9 to 31                  no slide 3.0 | best slide -0.0400 ms a second: 6.0, 0 of 297 other rates as big at their own best | tallest 88 to 98: 6.0 at 92
+  whole flare without 24 to 31   no slide 3.0 | best slide -0.0100 ms a second: 3.1, 5 of 297 other rates as big at their own best | tallest 88 to 98: 3.5 at 91
+  all slides, turns 9 to 31 at 92: -0.050:5.8 -0.048:5.9 -0.045:5.9 -0.042:6.0 -0.040:6.0 -0.037:6.0 -0.035:5.9 -0.032:5.9 -0.030:5.8 -0.027:5.7 -0.025:5.5 -0.022:5.4 -0.020:5.2 -0.017:5.0 -0.015:4.7 -0.012:4.5 -0.010:4.2 -0.007:3.9 -0.005:3.6 -0.002:3.3 +0.000:3.0 +0.003:2.7 +0.005:2.3 +0.008:2.0 +0.010:1.7 +0.013:1.3 +0.015:1.0 +0.018:0.7 +0.020:0.5 +0.023:0.4 +0.025:0.5 +0.028:0.8 +0.030:1.0 +0.033:1.2 +0.035:1.5 +0.038:1.7 +0.040:1.9 +0.043:2.0 +0.045:2.2 +0.048:2.3 +0.050:2.5
+
+PHASE OF THE MATCH at 91 to 93, in parts of a beat, by stretch of four turns
+  turns  8 to 11: size 0.8, phase -0.45
+  turns 12 to 15: size 1.8, phase +0.49
+  turns 16 to 19: size 3.4, phase -0.39
+  turns 20 to 23: size 1.1, phase -0.31
+  turns 24 to 27: size 3.7, phase -0.08
+  turns 28 to 31: size 2.6, phase -0.04
+  turns 32 to 35: size 1.7, phase -0.40
+  turns 36 to 39: size 1.1, phase +0.20
+
+SCRAMBLED PAIRS for turns 14 to 21, ring813.py's own way, 88 to 98, and pairs taken from the wrong turn
+  seed 813: tallest 4.0, scrambled pairs as tall 0 of 4000
+  seed 814: tallest 4.0, scrambled pairs as tall 0 of 4000
+  wrong turn -3: at 92 1.0, tallest 1.0
+  wrong turn -2: at 92 0.5, tallest 1.3
+  wrong turn -1: at 92 2.1, tallest 2.1
+  wrong turn +1: at 92 2.5, tallest 2.5
+  wrong turn +2: at 92 2.1, tallest 2.1
+  wrong turn +3: at 92 1.6, tallest 1.7
+  by RHESSI energy: 10 to 25 keV 1.4, 75 of 297 | 25 to 50 keV 2.7, 2 of 297 | 50 to 100 keV 3.2, 0 of 297 | 25 to 100 keV 4.0, 0 of 297 | 100 to 200 keV 1.6, 17 of 297
+  by part of the turn: 0: 1.1 | 1: 0.6 | 2: 1.5 | 3: 3.0 | 4: 1.2 | 5: 0.8 | 6: 1.0 | 7: 0.8 
+  turns 24 to 31 by part:  0: 1.0 | 1: 1.5 | 2: 0.8 | 3: 3.4 | 4: 0.5 | 5: 2.2 | 6: 2.9 | 7: 0.6
+
+TURNS 12 TO 19, a stretch that does not touch turns 20 to 23
+  at 92 3.6, 0 of 297 other rates as big
+  seed 813: tallest 3.6, scrambled pairs as tall 0 of 4000
+  seed 814: tallest 3.6, scrambled pairs as tall 1 of 4000
+  wrong turn of the other craft, at 92: -3: 0.5, -2: 0.4, -1: 2.2, +1: 2.4, +2: 1.9, +3: 2.0
+
+READ THE WAY arXiv:1708.05702 DOES (page 12): one spectrum of the whole flare, smoothed with a bell .6 a second wide. They need a power of about 3 near 90 to see a beat. 2 means no beat
+Their .6 can be a sigma, a variance or a full width, so all three are printed. RHESSI has a spike at second 242.7, 1,586 photons in a hundredth of a second, so it is also read with .3 second there filled in evenly
+  RXTE                     whole flare from second 22  sigma .6       tallest 88 to 98: 2.83 at 91.75 | as big 0 of 297 other rates, their tallest 2.52
+  RXTE                     whole flare from second 22  variance .6    tallest 88 to 98: 2.75 at 91.75 | as big 0 of 297 other rates, their tallest 2.47
+  RXTE                     whole flare from second 22  full width .6  tallest 88 to 98: 3.23 at 91.88 | as big 0 of 297 other rates, their tallest 2.68
+  RXTE                     turns 24 to 31              sigma .6       tallest 88 to 98: 4.25 at 92.62 | as big 0 of 297 other rates, their tallest 2.92
+  RXTE                     turns 24 to 31              variance .6    tallest 88 to 98: 4.11 at 92.62 | as big 0 of 297 other rates, their tallest 2.86
+  RXTE                     turns 24 to 31              full width .6  tallest 88 to 98: 4.49 at 92.12 | as big 0 of 297 other rates, their tallest 3.07
+  RHESSI 25 to 100 keV     whole flare from second 22  sigma .6       tallest 88 to 98: 3.19 at 91.50 | as big 0 of 297 other rates, their tallest 2.76
+  RHESSI 25 to 100 keV     whole flare from second 22  variance .6    tallest 88 to 98: 3.15 at 91.62 | as big 0 of 297 other rates, their tallest 2.74
+  RHESSI 25 to 100 keV     whole flare from second 22  full width .6  tallest 88 to 98: 3.33 at 91.25 | as big 0 of 297 other rates, their tallest 2.94
+  RHESSI 25 to 100 keV     turns 24 to 31              sigma .6       tallest 88 to 98: 2.67 at 93.38 | as big 1 of 297 other rates, their tallest 2.69
+  RHESSI 25 to 100 keV     turns 24 to 31              variance .6    tallest 88 to 98: 2.59 at 93.25 | as big 1 of 297 other rates, their tallest 2.60
+  RHESSI 25 to 100 keV     turns 24 to 31              full width .6  tallest 88 to 98: 2.99 at 91.38 | as big 1 of 297 other rates, their tallest 3.19
+  RHESSI, spike filled in  whole flare from second 22  sigma .6       tallest 88 to 98: 2.41 at 92.88 | as big 2 of 297 other rates, their tallest 2.52
+  RHESSI, spike filled in  whole flare from second 22  variance .6    tallest 88 to 98: 2.38 at 92.62 | as big 1 of 297 other rates, their tallest 2.42
+  RHESSI, spike filled in  whole flare from second 22  full width .6  tallest 88 to 98: 2.49 at 93.25 | as big 2 of 297 other rates, their tallest 2.94
+  RHESSI, spike filled in  turns 24 to 31              sigma .6       tallest 88 to 98: 2.67 at 93.38 | as big 1 of 297 other rates, their tallest 2.69
+  RHESSI, spike filled in  turns 24 to 31              variance .6    tallest 88 to 98: 2.59 at 93.25 | as big 1 of 297 other rates, their tallest 2.60
+  RHESSI, spike filled in  turns 24 to 31              full width .6  tallest 88 to 98: 2.99 at 91.38 | as big 1 of 297 other rates, their tallest 3.19
