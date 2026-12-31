@@ -18,6 +18,10 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.1/grs1739_phase.py	grs1739_phase.py
 ~/repo/papers/findings/recount_8.1/j1535_fig2.py	j1535_fig2.py
 ~/repo/papers/findings/recount_8.1/plain_waits.py	plain_waits.py
+~/repo/DISCO/holes/ah55_dark_set.json	ah55_dark_set.json
+~/repo/papers/findings/recount_8.1/gx_2011_waits.py	gx_2011_waits.py
+~/repo/papers/findings/recount_8.1/radio_waits.py	radio_waits.py
+~/repo/papers/findings/recount_8.1/radio_waits_points.txt	radio_waits_points.text
 ~/repo/DISCO/holes/ah55_dark.py	ah55_dark.py
 ~/repo/DISCO/holes/ah46_ledger_rest.py	ah46_ledger_rest.py
 ~/repo/DISCO/holes/ah33.py	ah33.py

@@ -22,6 +22,8 @@ Scripts
 - grs1739_phase.py
 - j1535_fig2.py
 - plain_waits.py
+- gx_2011_waits.py
+- radio_waits.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -49,12 +51,17 @@ What they printed
 - j1535_fig2_out.text
 - plain_waits_out.text
 - radio_waits_out.text
+- gx_2011_waits_out.text
 - ah55_joules_out.text
+
+Data the reading uses
+- ah55_dark_set.json
+- radio_waits_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
-Numbers on the page that these files do not print as such: 1739, 278, 5.26, 1543, 223. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 1739, 278, 1543, 223. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - ah33.py

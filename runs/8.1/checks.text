@@ -14,7 +14,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.1/delay_out.txt	5280d13f1636c0f581e56cfce14a546805a692cae51bbbfce70911f80abfb742	
 ~/repo/papers/findings/recount_8.1/delay_papers.py	559db33dc4945fcdaa5267c32a001259653bbb37cf6c62f0fd6691f9b9364078	
 ~/repo/papers/findings/recount_8.1/delay_papers_out.txt	dda06c86eac8d0d61223ddf2881e31b35d494f2a7b1bad7f384e8fb72fc1347d	
-~/repo/papers/findings/recount_8.1/late_only.py	58b3e4bc4a8b9de53b9d061a502c854139ce7bf2a75b224f960cfb414dfc1b42	
+~/repo/papers/findings/recount_8.1/late_only.py	691462deab6a175a1c48c8930475c85254850f1b4999c0b9104f9ec58cab4422	
 ~/repo/papers/findings/recount_8.1/late_only_out.txt	36352354fee4b3c2b05828c8c87b70a58b426327126be6ea94971fea4b067821	
 ~/repo/papers/findings/recount_8.1/delay_nir.py	5ba863fbdf8dd67b0fa52b9c06aaddb5963e5f5c03c76cd69448459306bf5543	
 ~/repo/papers/findings/recount_8.1/worlds_nir_out.txt	ad3cf8fa360675fb4b4f99cd7f926ff2bf7af97ba4961379fdd30418d088b67c	
@@ -41,6 +41,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.1/plain_waits.py	0a1df10d11fb1f87aec351b04eeccf420675c3d01ed6beb21cf1a572e48c19d1	
 ~/repo/papers/findings/recount_8.1/plain_waits_out.txt	6fb54604993de52ed1bcb91d946e3b404cf3386667060997a94da076bac71036	
 ~/repo/papers/findings/recount_8.1/radio_waits_out.txt	1eb4f124635f697ecc7adce0a52edfdf813d41b28264c5b2b41b9965e06a94f5	
+~/repo/DISCO/holes/ah55_dark_set.json	96d0a33f75fd9dfbf31579a8b9fa99f1c688c435bca108611a0ac01bec9a32a0	
+~/repo/papers/findings/recount_8.1/gx_2011_waits.py	35c4e9fef7f99465fabd3df9dc448b0328d1458930ed38cfd0b59c37163fdc3f	
+~/repo/papers/findings/recount_8.1/gx_2011_waits_out.txt	1feec491f3484e939a952bbfdb5970788e91f192c7b4b6bdd3a45c3c43c27a88	
+~/repo/papers/findings/recount_8.1/radio_waits.py	f3b33ab9f714f73593559a963a0972342760e512356501e99f14c727e82abe98	
+~/repo/papers/findings/recount_8.1/radio_waits_points.txt	55b282a0dd3b2ff749f8512b9dd0157c72d38807a747e3cb52df4cad9124a3b2	
 ~/repo/DISCO/holes/ah55_joules_out.txt	58df6cccb34bb3867e2d2b9ca3b42d66d6fa100904201015792b8b1dbc91cc74	
 ~/repo/DISCO/holes/ah55_dark.py	cedf3f2f5a8227366ef7b8bcc050a4ea200bc8610397ff6da5f12fde38e32fe3	
 ~/repo/DISCO/holes/ah46_ledger_rest.py	13043498fc7668302fd926f08771ea6ce9a7a1ddcc7ecec391c66fcafa75fd2f	

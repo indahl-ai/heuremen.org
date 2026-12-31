@@ -1,0 +1,153 @@
+SLOW LIGHT, finding 8.31. Defined after the data were seen. Ranges not proven. 4575 readings.
+
+1. THE WAY BACK, BY DATES. Each halfway day is a pair: the last reading before it and the first after it. So each wait is a least and a most, a gap between readings and not an error.
+  GX 339-4, 2003
+    X-rays: halfway up 52719.2 to 52731.6, top 52734.2, halfway down 52742.6 to 52747.0
+    H: halfway up 52744.5 to 52748.5, top 52761.5, halfway down 52775.5 to 52777.5
+       light late by: halfway up 12.9 to 29.3, top 27.3, halfway down 28.5 to 34.9
+    V: halfway up 52750.5 to 52751.5, top 52761.5, halfway down 52776.5 to 52777.5
+       light late by: halfway up 18.9 to 32.3, top 27.3, halfway down 29.5 to 34.9
+  GX 339-4, 2005
+    X-rays: halfway up 53463.2 to 53466.7, top 53472.3, halfway down 53483.7 to 53484.6
+    H: halfway up 53482.5 to 53483.5, top 53496.5, halfway down 53511.5 to 53512.5
+       light late by: halfway up 15.8 to 20.3, top 24.2, halfway down 26.9 to 28.8
+    V: halfway up 53478.5 to 53482.5, top 53490.5, halfway down 53511.5 to 53512.5
+       light late by: halfway up 11.8 to 19.3, top 18.2, halfway down 26.9 to 28.8
+  GX 339-4, 2007, first X-ray flare
+    X-rays: halfway up 54233.5 to 54234.8, top 54239.7, halfway down 54247.9 to 54248.8
+    H: halfway up 54253.5 to 54254.5, top 54299.5, halfway down 54362.5 to 54498.5 (NO NIGHTS IN BETWEEN: the down wait says nothing)
+       light late by: halfway up 18.7 to 21.0, top 59.8, halfway down 113.7 to 250.6
+    V: halfway up 54261.5 to 54267.5, top 54298.5, halfway down 54375.5 to 54498.5 (NO NIGHTS IN BETWEEN: the down wait says nothing)
+       light late by: halfway up 26.7 to 34.0, top 58.8, halfway down 126.7 to 250.6
+  GX 339-4, 2007, second X-ray flare
+    X-rays: halfway up 54294.6 to 54295.6, top 54321.9, halfway down 54347.0 to 54353.3
+    H: halfway up 54258.5 to 54260.5, top 54333.5, halfway down 54362.5 to 54498.5 (NO NIGHTS IN BETWEEN: the down wait says nothing)
+       light late by: halfway up -37.1 to -34.1, top 11.6, halfway down 9.2 to 151.5
+    V: halfway up 54268.5 to 54269.5, top 54319.5, halfway down 54368.5 to 54369.5
+       light late by: halfway up -27.1 to -25.1, top -2.4, halfway down 15.2 to 22.5
+  GX 339-4, 2011
+    X-rays: halfway up 55593.5 to 55597.2, top 55604.0, halfway down 55607.7 to 55611.6
+    H: halfway up 55609.5 to 55610.5, top 55620.5, halfway down 55636.5 to 55637.5
+       light late by: halfway up 12.3 to 17.0, top 16.5, halfway down 24.9 to 29.8
+    V: halfway up 55611.5 to 55612.5, top 55620.5, halfway down 55622.5 to 55623.5
+       light late by: halfway up 14.3 to 19.0, top 16.5, halfway down 10.9 to 15.8
+  XTE J1550-564, 2000
+    X-rays: halfway up 51672.4 to 51673.0, top 51673.4, halfway down 51675.5 to 51676.4
+    H: halfway up 51691.1 to 51692.2, top 51698.1, halfway down 51706.1 to 51709.1
+       light late by: halfway up 18.1 to 19.8, top 24.7, halfway down 29.7 to 33.7
+    V: halfway up 51692.1 to 51693.1, top 51697.2, halfway down 51704.1 to 51705.0
+       light late by: halfway up 19.2 to 20.7, top 23.8, halfway down 27.7 to 29.6
+  4U 1543-47, 2002
+    X-rays: halfway up 52479.7 to 52480.6, top 52481.0, halfway down 52484.0 to 52485.7
+    J: halfway up 52483.0 to 52484.6, top 52487.0, halfway down 52490.6 to 52492.0
+       light late by: halfway up 2.3 to 4.9, top 6.0, halfway down 4.9 to 7.9
+    K: halfway up 52483.5 to 52484.5, top 52488.2, halfway down 52490.9 to 52493.0
+       light late by: halfway up 2.9 to 4.8, top 7.1, halfway down 5.2 to 9.0
+
+2. THE WAY BACK, BY MATCHING, fade taken off. Days the light runs late. Made-up returns are 20 each, with noise of .04 of the top.
+   WHOLE: the light is a copy of the X-rays, so late.  FALL KEPT: the return comes so late, then holds until the light's own real fall.  RETURN KEPT: the real return, then a fall so late.
+  GX 339-4, 2003, H: REAL 28.6 (best single shift 28.0, correlation 0.79)
+    whole        0 late reads 0.2 [-0.0 0.5], 6 late reads 7.0 [7.0 7.5], 10 late reads 10.8 [10.6 11.0], 20 late reads 19.4 [19.0 19.7]
+    fall kept    0 late reads 23.0 [22.9 23.4], 6 late reads 23.6 [23.0 24.2], 10 late reads 25.7 [25.3 26.1], 20 late reads 30.9 [30.2 31.2]
+    return kept  0 late reads 19.5 [19.0 20.0], 6 late reads 20.2 [19.8 20.3], 10 late reads 20.5 [20.2 21.0], 20 late reads 22.8 [22.5 23.2]
+  GX 339-4, 2003, V: REAL 39.7 (best single shift 36.5, correlation 0.78)
+    whole        0 late reads -0.3 [-0.5 -0.0], 6 late reads 5.8 [4.8 6.7], 10 late reads 10.0 [9.1 10.7], 20 late reads 19.9 [19.5 20.4]
+    fall kept    0 late reads 27.0 [26.1 28.2], 6 late reads 29.7 [29.3 30.6], 10 late reads 33.7 [32.4 34.4], 20 late reads 40.8 [39.1 41.6]
+    return kept  0 late reads 19.4 [15.2 21.0], 6 late reads 20.7 [19.9 24.3], 10 late reads 21.7 [20.8 27.3], 20 late reads 28.0 [26.9 29.0]
+  GX 339-4, 2005, H: REAL 21.0 (best single shift 20.5, correlation 0.90)
+    whole        0 late reads 0.8 [0.7 1.0], 6 late reads 7.0 [6.7 7.2], 10 late reads 11.2 [11.2 11.5], 20 late reads 21.2 [21.0 21.2]
+    fall kept    0 late reads 12.8 [12.7 13.3], 6 late reads 16.2 [15.3 16.5], 10 late reads 18.4 [18.0 18.7], 20 late reads 24.4 [24.2 24.7]
+    return kept  0 late reads 14.0 [14.0 14.3], 6 late reads 14.5 [14.5 15.0], 10 late reads 15.2 [15.0 15.7], 20 late reads 18.6 [18.5 18.8]
+  GX 339-4, 2005, V: REAL 24.7 (best single shift 24.5, correlation 0.77)
+    whole        0 late reads 0.7 [0.5 1.0], 6 late reads 7.0 [6.7 7.4], 10 late reads 11.2 [11.0 11.7], 20 late reads 20.7 [20.5 21.2]
+    fall kept    0 late reads 15.1 [14.4 16.3], 6 late reads 18.3 [17.6 19.4], 10 late reads 19.7 [19.2 21.1], 20 late reads 25.0 [24.5 25.5]
+    return kept  0 late reads 19.1 [16.0 21.0], 6 late reads 19.1 [16.5 20.5], 10 late reads 18.6 [18.3 20.5], 20 late reads 21.7 [20.8 22.0]
+  GX 339-4, 2007 (the authors give no wait), H: REAL 14.9 (best single shift 14.5, correlation 0.27)
+    whole        0 late reads 0.8 [0.5 1.0], 6 late reads 6.4 [6.2 6.7], 10 late reads 11.7 [11.4 11.9], 20 late reads 20.5 [20.2 20.7]
+    fall kept    0 late reads 2.7 [2.5 2.7], 6 late reads 5.9 [5.2 6.0], 10 late reads 11.5 [11.5 12.0], 20 late reads 25.5 [24.2 26.5] (19 of 20, the fade could not be fitted in the rest)
+    return kept  0 late reads -8.1 [-8.1 -7.8], 6 late reads -8.0 [-8.1 -7.6], 10 late reads -7.8 [-8.1 -7.6], 20 late reads 19.0 [15.1 22.7]
+  GX 339-4, 2007 (the authors give no wait), V: REAL 13.7 (best single shift 13.5, correlation 0.23)
+    whole        0 late reads 0.5 [0.5 1.0], 6 late reads 6.7 [6.7 6.9], 10 late reads 11.4 [10.9 11.4], 20 late reads 20.2 [20.0 20.3]
+    fall kept    0 late reads 1.5 [1.2 1.5], 6 late reads 6.9 [6.5 7.3], 10 late reads 12.0 [11.8 12.3], 20 late reads 20.4 [20.2 20.7]
+    return kept  0 late reads -5.6 [-6.6 -4.2], 6 late reads -3.9 [-4.2 -3.2], 10 late reads -0.7 [-3.3 2.4], 20 late reads 14.4 [10.0 14.9]
+  GX 339-4, 2011, H: REAL 34.5 (best single shift 37.0, correlation 0.60)
+    whole        0 late reads 2.2 [1.9 2.7], 6 late reads 8.5 [8.2 8.7], 10 late reads 11.4 [11.2 11.5], 20 late reads 23.4 [22.4 24.1]
+    fall kept    0 late reads 23.2 [22.9 24.3], 6 late reads 28.7 [28.4 29.1], 10 late reads 31.4 [30.9 31.6], 20 late reads 35.3 [34.8 36.0]
+    return kept  0 late reads 13.3 [13.3 13.6], 6 late reads 13.9 [13.6 14.0], 10 late reads 15.0 [14.7 15.4], 20 late reads 22.8 [22.2 23.1]
+  GX 339-4, 2011, V: REAL 35.7 (best single shift 33.0, correlation 0.72)
+    whole        0 late reads 0.7 [0.5 1.2], 6 late reads 6.7 [6.5 6.8], 10 late reads 11.0 [10.7 11.4], 20 late reads 22.5 [22.4 23.3]
+    fall kept    0 late reads 23.0 [22.1 24.6], 6 late reads 33.0 [32.0 33.8], 10 late reads 34.7 [34.0 35.1], 20 late reads 44.5 [43.4 45.0]
+    return kept  0 late reads 12.8 [12.7 13.0], 6 late reads 13.0 [13.0 13.2], 10 late reads 13.8 [13.5 13.8], 20 late reads 22.7 [22.4 23.0]
+  XTE J1550-564, 2000, H: REAL 32.4 (best single shift 24.5, correlation 0.98)
+    whole        0 late reads 6.8 [5.4 7.3], 6 late reads 13.2 [12.5 13.8], 10 late reads 16.5 [15.8 17.7], 20 late reads 26.5 [25.9 27.5]
+    fall kept    0 late reads 26.3 [23.9 26.9], 6 late reads 26.3 [25.7 28.6], 10 late reads 26.8 [25.9 28.2], 20 late reads 30.2 [28.3 32.1]
+    return kept  0 late reads 20.0 [19.8 20.0], 6 late reads 20.0 [19.8 20.3], 10 late reads 20.5 [20.3 20.8], 20 late reads 25.7 [25.3 27.2]
+  XTE J1550-564, 2000, V: REAL 38.6 (best single shift 28.0, correlation 0.98)
+    whole        0 late reads 4.6 [3.4 5.5], 6 late reads 11.1 [10.7 12.3], 10 late reads 14.3 [13.9 15.1], 20 late reads 27.1 [25.1 27.8]
+    fall kept    0 late reads 25.1 [24.1 26.3], 6 late reads 30.0 [28.6 31.4], 10 late reads 30.5 [29.8 31.6], 20 late reads 37.4 [36.9 38.6]
+    return kept  0 late reads 18.7 [18.3 18.9], 6 late reads 19.0 [18.5 19.0], 10 late reads 19.5 [19.5 19.7], 20 late reads 25.6 [24.9 25.8]
+  4U 1543-47, 2002, J: REAL 7.8 (best single shift 8.0, correlation 0.80)
+    whole        0 late reads 1.0 [0.7 1.4], 6 late reads 6.5 [6.5 6.8], 10 late reads 10.2 [10.0 10.5], 20 late reads 20.8 [20.5 21.0]
+    fall kept    0 late reads 5.0 [4.8 5.2], 6 late reads 6.8 [6.5 7.2], 10 late reads 8.3 [8.2 8.5], 20 late reads 10.7 [10.2 10.8]
+    return kept  0 late reads 3.9 [3.7 4.0], 6 late reads 7.7 [7.5 7.8], 10 late reads 10.0 [9.8 10.0], 20 late reads 18.3 [18.1 18.6]
+  4U 1543-47, 2002, K: REAL 6.8 (best single shift 10.0, correlation 0.59)
+    whole        0 late reads -8.0 [-8.2 0.5], 6 late reads 7.2 [7.0 7.5], 10 late reads 10.3 [10.2 10.5], 20 late reads 20.2 [20.0 20.8] (11 of 20, the fade could not be fitted in the rest)
+    fall kept    0 late reads 5.1 [3.8 6.0], 6 late reads 5.9 [5.9 6.0], 10 late reads 7.6 [7.5 8.5], 20 late reads 9.8 [9.8 13.0] (12 of 20, the fade could not be fitted in the rest)
+    return kept  0 late reads 4.9 [4.9 4.9], 6 late reads 7.1 [7.0 7.2], 10 late reads 9.3 [9.3 9.5], 20 late reads 17.0 [16.7 17.3]
+
+3. THE CLIMBS, BY MATCHING. Days the X-rays run late. The window holds the climb and the first of the fall. Made-up climbs are 100 each: the light follows the X-rays that many days ahead up to its own top, then its real fall.
+  GX 339-4, 2002, H: REAL 4.5 | 0 late reads 5.0 [4.6 5.3], 3 late reads 4.8 [4.3 5.3], 6 late reads 4.0 [3.3 4.6], 10 late reads 2.5 [0.9 3.9]
+  GX 339-4, 2002, V: REAL 3.8 | 0 late reads 4.1 [3.8 4.5], 3 late reads 4.4 [3.8 4.7], 6 late reads 4.3 [3.4 5.0], 10 late reads 4.0 [2.4 6.0]
+  GX 339-4, 2004, H: REAL 3.1 | 0 late reads 2.0 [1.5 2.5], 3 late reads 2.3 [1.8 3.0], 6 late reads 2.8 [2.3 3.3], 10 late reads 3.6 [2.8 4.1]
+  GX 339-4, 2004, V: REAL 5.5 | 0 late reads 5.3 [5.0 5.8], 3 late reads 5.5 [5.0 6.0], 6 late reads 5.3 [5.0 6.0], 10 late reads 5.6 [5.0 6.0]
+  GX 339-4, 2006, H: REAL 4.5 | 0 late reads 5.0 [4.5 5.0], 3 late reads 4.8 [4.5 5.0], 6 late reads 5.0 [4.8 5.5], 10 late reads 4.5 [4.5 4.8]
+  GX 339-4, 2006, V: REAL 4.1 | 0 late reads 4.0 [3.8 4.3], 3 late reads 4.1 [3.8 4.3], 6 late reads 4.1 [3.8 4.3], 10 late reads 4.0 [3.8 4.3]
+  GX 339-4, 2010, H: REAL 8.5 | 0 late reads 8.7 [8.5 8.7], 3 late reads 8.7 [8.5 9.0], 6 late reads 8.7 [8.5 9.0], 10 late reads 8.7 [8.5 9.0]
+  GX 339-4, 2010, V: REAL 9.2 | 0 late reads 9.1 [8.7 9.4], 3 late reads 9.2 [8.7 9.5], 6 late reads 9.3 [9.0 9.7], 10 late reads 9.4 [9.2 9.7]
+  XTE J1550-564, 2000, H, every X-ray point: REAL 13.3 | 0 late reads 10.2 [10.0 10.4], 3 late reads 10.2 [10.0 10.5], 6 late reads 10.2 [10.0 10.5], 10 late reads 10.0 [10.0 10.2]
+  XTE J1550-564, 2000, H, without the one high X-ray point: REAL 13.2 | 0 late reads 10.2 [8.8 10.2], 3 late reads 10.2 [8.8 10.2], 6 late reads 10.2 [8.8 10.2], 10 late reads 13.2 [13.2 13.7]
+  XTE J1550-564, 2000, V, every X-ray point: REAL 16.2 | 0 late reads 9.3 [9.0 9.7], 3 late reads 9.5 [9.2 9.9], 6 late reads 9.7 [9.3 10.0], 10 late reads 10.2 [10.0 10.3]
+  XTE J1550-564, 2000, V, without the one high X-ray point: REAL 8.8 | 0 late reads 16.7 [16.3 16.8], 3 late reads 7.8 [7.5 8.2], 6 late reads 8.2 [7.5 8.7], 10 late reads 13.2 [9.0 14.0]
+
+4. THE DAY EACH ONE TOPPED ON THE CLIMB. Light by the highest mean of three nights, X-rays by the highest single reading.
+  GX 339-4, 2002: light H 52388.5, V 52393.5 | X-rays 52394.5
+  GX 339-4, 2004: light H 53092.5, V 53081.5 | X-rays 53088.1
+  GX 339-4, 2006: light H 54134.5, V 54133.5 | X-rays 54137.0
+  GX 339-4, 2010: light H 55285.5, V 55285.5 | X-rays 55294.1
+  XTE J1550-564, 2000: light H 51652.3, V 51653.3 (highest single night) | X-rays 51662.2, or 51660.1 without the one high point
+
+5. GX 339-4 WHILE ALREADY ON, 2002, one swell. Days the X-rays run late. X-rays are slid along H, and the best correlation picks the shift.
+  disk X-rays against their smoothed H, by first day used (52425, 52430, 52437, 52445) and spacing (their points, then every day): 20.0, 18.5, 19.5, 19.0, 19.5, 19.5, 19.5, 19.5 (correlation 0.97 to 0.99)
+    against the unsmoothed H, from day 52408, 52425, 52437: 17.5 (correlation 0.60), 14.5 (correlation 0.51), 14.5 (correlation 0.49)
+    by dates: halfway up 17.3, tallest points 25.7, halfway down 22.0
+  all the X-rays against their smoothed H, by first day used (52425, 52430, 52437, 52445) and spacing (their points, then every day): 27.0, 27.5, 27.0, 27.5, 27.0, 27.0, 27.5, 28.0 (correlation 0.93 to 0.96)
+    against the unsmoothed H, from day 52408, 52425, 52437: 23.0 (correlation 0.53), 27.5 (correlation 0.38), 27.5 (correlation 0.31)
+    by dates: halfway up 19.1, tallest points 34.2, halfway down never, before the readings end
+
+6. THE DIP OF SWIFT J1910.2-0546, 2012. Days the hot-gas X-rays run behind each light. Halfway is between the level before the dip and the lowest reading. Days are pairs, as in 1.
+  level before = days 56158 to 56161
+    X-hot-gas lowest is 0.18 of before | halfway down 56168.7 to 56171.3, lowest 56175.4
+    X-disk    lowest is 0.27 of before | halfway down 56168.7 to 56171.3, lowest 56173.4 | hot gas later by: halfway down -2.6 to 2.6, lowest 2.1
+    X-total   lowest is 0.21 of before | halfway down 56168.8 to 56171.3, lowest 56175.5 | hot gas later by: halfway down -2.6 to 2.6, lowest -0.0
+    X-count   lowest is 0.22 of before | halfway down 56168.8 to 56171.3, lowest 56175.5 | hot gas later by: halfway down -2.6 to 2.6, lowest -0.0
+    UV        lowest is 0.40 of before | halfway down 56164.7 to 56168.8, lowest 56171.3 | hot gas later by: halfway down -0.0 to 6.6, lowest 4.1
+    B         lowest is 0.46 of before | halfway down 56164.1 to 56166.1, lowest 56171.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 4.3
+    V         lowest is 0.53 of before | halfway down 56164.1 to 56166.1, lowest 56171.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 4.3
+    R         lowest is 0.51 of before | halfway down 56164.1 to 56166.1, lowest 56168.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 7.3
+    I         lowest is 0.56 of before | halfway down 56164.1 to 56166.1, lowest 56168.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 7.3
+    J         lowest is 0.55 of before | halfway down 56164.1 to 56166.1, lowest 56169.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 6.3
+    H         lowest is 0.52 of before | halfway down 56164.1 to 56166.1, lowest 56171.1 | hot gas later by: halfway down 2.6 to 7.2, lowest 4.3
+    K         lowest is 0.35 of before | halfway down 56166.1 to 56168.1, lowest 56172.1 | hot gas later by: halfway down 0.6 to 5.2, lowest 3.3
+  level before = days 56149 to 56156
+    X-hot-gas lowest is 0.13 of before | halfway down 56164.7 to 56168.7, lowest 56175.4
+    X-disk    lowest is 0.21 of before | halfway down 56168.7 to 56171.3, lowest 56173.4 | hot gas later by: halfway down -6.6 to 0.0, lowest 2.1
+    X-total   lowest is 0.16 of before | halfway down 56164.7 to 56168.8, lowest 56175.5 | hot gas later by: halfway down -4.1 to 4.0, lowest -0.0
+    X-count   lowest is 0.16 of before | halfway down 56164.7 to 56168.8, lowest 56175.5 | hot gas later by: halfway down -4.1 to 4.0, lowest -0.0
+    UV        lowest is 0.35 of before | halfway down 56164.7 to 56168.8, lowest 56171.3 | hot gas later by: halfway down -4.1 to 4.0, lowest 4.1
+    B         lowest is 0.39 of before | halfway down 56161.1 to 56164.1, lowest 56171.1 | hot gas later by: halfway down 0.5 to 7.7, lowest 4.3
+    V         lowest is 0.45 of before | halfway down 56161.1 to 56164.1, lowest 56171.1 | hot gas later by: halfway down 0.6 to 7.7, lowest 4.3
+    R         lowest is 0.44 of before | halfway down 56161.1 to 56164.1, lowest 56168.1 | hot gas later by: halfway down 0.6 to 7.7, lowest 7.3
+    I         lowest is 0.47 of before | halfway down 56161.1 to 56164.1, lowest 56168.1 | hot gas later by: halfway down 0.6 to 7.7, lowest 7.3
+    J         lowest is 0.46 of before | halfway down 56161.1 to 56164.1, lowest 56169.1 | hot gas later by: halfway down 0.6 to 7.7, lowest 6.3
+    H         lowest is 0.42 of before | halfway down 56161.1 to 56164.1, lowest 56171.1 | hot gas later by: halfway down 0.6 to 7.7, lowest 4.3
+    K         lowest is 0.28 of before | halfway down 56164.1 to 56166.1, lowest 56172.1 | hot gas later by: halfway down -1.4 to 4.6, lowest 3.3

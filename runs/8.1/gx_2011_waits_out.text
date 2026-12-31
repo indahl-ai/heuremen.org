@@ -1,0 +1,43 @@
+RADIO VISITS: days after the X-ray flicker came back (MJD 55594.0, known only to 55593.3 to 55594.7), and the radio as a share of its way-up level
+  4.86  0.11
+  7.77  0.17
+  11.81  1.44
+  13.98  1.54
+  16.08  1.80
+  18.97  2.11
+  22.69  1.88
+  25.73  1.68
+  29.66  1.24
+  33.10  1.02
+  35.66  1.15
+REAL with the wait taken out. A = X-rays moved, gap counted from the same start. B = the start moves too
+  out  0.00 A missing 0.84 [0.77, 0.94] | extra 0.81 [0.38, 1.41] | dark 10.80 [7.80, 11.95] d
+  out  0.00 B missing 0.84 [0.77, 0.94] | extra 0.81 [0.38, 1.41] | dark 10.80 [7.80, 11.95] d
+  out  4.50 A missing 0.83 [0.75, 0.94] | extra 0.46 [0.08, 0.99] | dark 11.03 [7.80, 12.15] d
+  out  4.50 B missing 0.76 [0.64, 0.92] | extra 0.86 [0.13, 2.09] | dark 6.53 [3.30, 7.65] d
+  out  7.43 A missing 0.83 [0.74, 0.94] | extra 0.23 [-0.15, 0.71] | dark 11.10 [7.80, 12.25] d
+  out  7.43 B missing 0.63 [0.47, 0.94] | extra 0.91 [-0.59, 8.19] | dark 3.70 [0.40, 4.85] d
+  out  7.80 A missing 0.83 [0.74, 0.94] | extra 0.20 [-0.17, 0.67] | dark 11.15 [7.80, 12.30] d
+  out  7.80 B missing 0.59 [-0.18, 0.95] | extra 0.92 [-0.87, 38.72] | dark 3.35 [0.00, 4.50] d
+  out  8.00 A missing 0.83 [0.74, 0.94] | extra 0.18 [-0.19, 0.65] | dark 11.15 [7.80, 12.30] d
+  out  8.00 B missing 0.57 [-0.17, 0.96] | extra 0.93 [-1.14, 61.74] | dark 3.15 [0.00, 4.30] d
+  out  8.70 A missing 0.82 [0.74, 0.95] | extra 0.12 [-0.23, 0.57] | dark 11.15 [7.80, 12.35] d
+  out  8.70 B missing 0.49 [-0.15, 0.98] | extra 0.91 [-12.99, 119.97] | dark 2.45 [0.00, 3.65] d
+  out 10.80 A missing 0.84 [0.76, 0.94] | extra -0.04 [-0.39, 0.38] | dark 11.10 [7.80, 12.25] d
+  out 10.80 B missing 0.08 [-0.02, 1.08] | extra -3.27 [-132.61, 112.68] | dark 0.30 [0.00, 1.45] d
+  out 12.30 A missing 0.84 [0.77, 0.95] | extra -0.14 [-0.47, 0.28] | dark 11.05 [7.80, 12.15] d
+  out 12.30 B missing 0.00 [-0.41, 0.11] | extra -67.57 [-193.84, 83.51] | dark 0.00 [0.00, 1.85] d
+OUT  0.00 TRUE  4.50 | missing real 0.84 made-up 0.41 (0.31 to 0.49) reach 0 | dark real 10.80 made-up 4.10 (3.20 to 6.75) reach 0 | both 0 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE  7.43 | missing real 0.84 made-up 0.90 (0.78 to 0.93) reach 381 | dark real 10.80 made-up 7.30 (7.15 to 9.45) reach 1 | both 0 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE  7.80 | missing real 0.84 made-up 0.93 (0.91 to 0.94) reach 400 | dark real 10.80 made-up 11.10 (10.90 to 11.30) reach 400 | both 400 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE  8.00 | missing real 0.84 made-up 0.93 (0.91 to 0.94) reach 400 | dark real 10.80 made-up 11.10 (10.95 to 11.30) reach 400 | both 400 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE  8.70 | missing real 0.84 made-up 0.93 (0.91 to 0.94) reach 400 | dark real 10.80 made-up 11.08 (10.90 to 11.25) reach 400 | both 400 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE 10.80 | missing real 0.84 made-up 0.93 (0.91 to 0.94) reach 400 | dark real 10.80 made-up 11.10 (10.95 to 11.30) reach 400 | both 400 of 400 | dark exactly 0: 0
+OUT  0.00 TRUE 12.30 | missing real 0.84 made-up 0.95 (0.94 to 0.96) reach 400 | dark real 10.80 made-up 13.43 (13.35 to 13.50) reach 400 | both 400 of 400 | dark exactly 0: 0
+OUT  4.50 TRUE  4.50 | missing real 0.76 made-up 0.00 (0.00 to 0.22) reach 0 | dark real 6.53 made-up 0.00 (0.00 to 2.70) reach 1 | both 0 of 400 | dark exactly 0: 202
+OUT  7.43 TRUE  7.43 | missing real 0.63 made-up 0.09 (0.00 to 0.26) reach 0 | dark real 3.70 made-up 0.30 (0.00 to 4.10) reach 18 | both 0 of 400 | dark exactly 0: 28
+OUT  7.80 TRUE  7.80 | missing real 0.59 made-up 0.76 (0.65 to 0.78) reach 398 | dark real 3.35 made-up 3.50 (3.30 to 5.15) reach 383 | both 381 of 400 | dark exactly 0: 0
+OUT  8.00 TRUE  8.00 | missing real 0.57 made-up 0.74 (0.62 to 0.76) reach 395 | dark real 3.15 made-up 3.35 (3.15 to 5.25) reach 393 | both 388 of 400 | dark exactly 0: 0
+OUT  8.70 TRUE  8.70 | missing real 0.49 made-up 0.68 (0.55 to 0.70) reach 396 | dark real 2.45 made-up 2.60 (2.40 to 4.45) reach 385 | both 381 of 400 | dark exactly 0: 0
+OUT 10.80 TRUE 10.80 | missing real 0.08 made-up 0.24 (0.16 to 0.31) reach 400 | dark real 0.30 made-up 0.50 (0.33 to 2.55) reach 395 | both 395 of 400 | dark exactly 0: 0
+OUT 12.30 TRUE 12.30 | missing real 0.00 made-up 0.70 (0.49 to 0.72) reach 400 | dark real 0.00 made-up 1.30 (1.20 to 3.00) reach 400 | both 400 of 400 | dark exactly 0: 0

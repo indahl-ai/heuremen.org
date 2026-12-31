@@ -23,7 +23,7 @@ def world(a):
     return tuple(np.percentile(r['dark'], [50, 2.5, 97.5])) + (np.median(r['days']),)
 if __name__ == '__main__':
     N = int(ARG[2]) if len(ARG) > 2 else 400; load(ARG[1])
-    with get_context('spawn').Pool(6, load, (ARG[1],)) as P:
+    with get_context('fork').Pool(6, load, (ARG[1],)) as P:
         for key, lags in WAITS.items():
             print('\n%s, %d made-up returns a row, radio only late, nothing missing' % (key, N))
             for lag, true in lags:
