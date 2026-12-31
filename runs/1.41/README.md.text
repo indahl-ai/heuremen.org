@@ -17,7 +17,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.41 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+We ran by_name_loss.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.

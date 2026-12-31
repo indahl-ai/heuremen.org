@@ -8,7 +8,7 @@ def back(left,full):
     f=lambda i:100*(1-med(abs(left[i]))/med(abs(full[i]))); n=len(full); return (f(np.arange(n)),)+tuple(np.percentile([f(g.integers(0,n,n)) for _ in range(4000)],[2.5,97.5]))
 for lab,d,cs,days in RUNS:
     for c in cs:
-        if not os.path.exists(d+'raw_keystone_ibm_%s_A.npz'%c): print('\n%s, %s: raw file not here'%(lab,c)); continue
+        if not os.path.exists(d+'raw_keystone_ibm_%s_A.npz'%c): print('\n%s, %s: raw file not here'%(lab,c)); [g.integers(0,n,n) for _ in 'ab' for n in (117,48) for _ in range(4000)]; continue
         j=json.load(open(d+'job_keystone_ibm_%s.json'%c)); S=j['S']; n=2*len(j['pairs']); s={}; p={}
         for cp in 'AB':
             z=np.load(d+'raw_keystone_ibm_%s_%s.npz'%(c,cp))

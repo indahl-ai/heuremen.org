@@ -1,2 +1,6 @@
 number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
 511			the energy of the line, 511 keV
+1 to 2			0.7, 0.9 and 2.1 of 100, on the three ways of reading the X-ray curve
+2 to 5			1.9, 3.6 and 5.1 of 100, on the three ways of reading the X-ray curve
+400			the energy the false counts start at, 1811.06391 page 6, in keV
+100 to 200			the X-ray band drawn in figure 3 of 1603.01169, in keV

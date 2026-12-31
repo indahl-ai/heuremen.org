@@ -51,5 +51,7 @@ The numbers on the page come from recount_1_59.py, which sets each run of readou
 
 recount.py is a second count that draws a line through the waits instead. It prints different numbers, up to 20.4% on kingston, where one neighbor, q146, adds 16 of those points. Plain waits set against the same kind of line in recount_1_59.py also come out off zero, so the line itself is off and the page uses the matched waits.
 
+One raw file, the roles list for pittsburgh, has a slightly different name in the pack than in archive.text. If you unpack only the files listed there, unpack its whole folder as well: parallax/out/qubit_fifth_run/data/reads. get.py finds the file by its fingerprint.
+
 The finding: https://heuremen.org/findings.html#f-b69c94a0
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
