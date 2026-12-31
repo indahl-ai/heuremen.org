@@ -3,7 +3,7 @@
 <p><a href="/findings.html#f-017b88ce">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.1</h1><pre>Run files for finding 8.1: After an outburst, near-infrared and radio light stays missing, then comes back.
 
-Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. XTE J1550-564: near-infrared from arXiv:astro-ph/0105115, figure 1, X-rays from RXTE, the turn from arXiv:1310.5482, page 5; the brighter return, arXiv:0705.3594, page 5. Swift J1727.8-1613: arXiv:2506.07798, pages 13 and 27, X-rays from NICER. GX 339-4 in 2021: arXiv:2605.14003, public tables and pages 11, 12 and 33. Radio waits: arXiv:2309.00200, page 5; arXiv:2605.19473, page 3; arXiv:2406.15994, page 5. Near-infrared waits: arXiv:2507.00578, pages 1, 4, 5 and 9. Run files.
+Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. XTE J1550-564: near-infrared from arXiv:astro-ph/0105115, figure 1, X-rays from RXTE, the turn from arXiv:1310.5482, page 5; the brighter return, arXiv:0705.3594, page 5. Swift J1727.8-1613: arXiv:2506.07798, pages 13 and 27, X-rays from NICER. GRS 1739-278: arXiv:1911.06447, pages 2, 3, 7 and 8. MAXI J1535-571: arXiv:1906.01000, pages 4 to 6. GX 339-4 in 2021: arXiv:2605.14003, public tables and pages 11, 12 and 33. Radio waits: arXiv:2309.00200, page 5; arXiv:2605.19473, page 3; arXiv:2406.15994, page 5. Near-infrared waits: arXiv:2507.00578, pages 1, 4, 5 and 9. Run files.
 
 Scripts
 - ah55_joules.py
@@ -20,6 +20,10 @@ Scripts
 - j1550_matched.py
 - two_more_papers.py
 - j1727_back.py
+- ah55_days.py
+- grs1739_all.py
+- grs1739_phase.py
+- j1535_fig2.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -41,12 +45,16 @@ What they printed
 - j1550_matched_out.text
 - two_more_papers_out.text
 - j1727_back_out.text
+- ah55_days_out.text
+- grs1739_all_out.text
+- grs1739_phase_out.text
+- j1535_fig2_out.text
 - ah55_joules_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
-Numbers on the page that these files do not print as such: 1543, 223. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 1739, 278, 5.26, 1543, 223. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - ah33.py
@@ -79,4 +87,4 @@ Raw files not posted
 
 The finding: https://heuremen.org/findings.html#f-017b88ce
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ah33.py">ah33.py</a></li><li><a href="ah33_time.py">ah33_time.py</a></li><li><a href="ah46_data.py">ah46_data.py</a></li><li><a href="ah46_ledger.py">ah46_ledger.py</a></li><li><a href="ah46_ledger_rest.py">ah46_ledger_rest.py</a></li><li><a href="ah46_ledger_rest_out.text">ah46_ledger_rest_out.text</a></li><li><a href="ah55_dark.py">ah55_dark.py</a></li><li><a href="ah55_dark_out.text">ah55_dark_out.text</a></li><li><a href="ah55_joules.py">ah55_joules.py</a></li><li><a href="ah55_joules_out.text">ah55_joules_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="coverage.py">coverage.py</a></li><li><a href="delay.py">delay.py</a></li><li><a href="delay_nir.py">delay_nir.py</a></li><li><a href="delay_out.text">delay_out.text</a></li><li><a href="delay_papers.py">delay_papers.py</a></li><li><a href="delay_papers_out.text">delay_papers_out.text</a></li><li><a href="fall_days.py">fall_days.py</a></li><li><a href="gx_2021.py">gx_2021.py</a></li><li><a href="gx_2021_out.text">gx_2021_out.text</a></li><li><a href="inside_nir.py">inside_nir.py</a></li><li><a href="inside_nir_out.text">inside_nir_out.text</a></li><li><a href="j1550_matched.py">j1550_matched.py</a></li><li><a href="j1550_matched_out.text">j1550_matched_out.text</a></li><li><a href="j1727_back.py">j1727_back.py</a></li><li><a href="j1727_back_out.text">j1727_back_out.text</a></li><li><a href="late_only.py">late_only.py</a></li><li><a href="late_only_out.text">late_only_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="nodrop.py">nodrop.py</a></li><li><a href="one_band.py">one_band.py</a></li><li><a href="one_band_out.text">one_band_out.text</a></li><li><a href="outside_beats.py">outside_beats.py</a></li><li><a href="outside_beats_out.text">outside_beats_out.text</a></li><li><a href="radio_back.py">radio_back.py</a></li><li><a href="radio_back_out.text">radio_back_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="shape_nir.py">shape_nir.py</a></li><li><a href="shape_nir_out.text">shape_nir_out.text</a></li><li><a href="two_more_papers.py">two_more_papers.py</a></li><li><a href="two_more_papers_out.text">two_more_papers_out.text</a></li><li><a href="worlds_nir_out.text">worlds_nir_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ah33.py">ah33.py</a></li><li><a href="ah33_time.py">ah33_time.py</a></li><li><a href="ah46_data.py">ah46_data.py</a></li><li><a href="ah46_ledger.py">ah46_ledger.py</a></li><li><a href="ah46_ledger_rest.py">ah46_ledger_rest.py</a></li><li><a href="ah46_ledger_rest_out.text">ah46_ledger_rest_out.text</a></li><li><a href="ah55_dark.py">ah55_dark.py</a></li><li><a href="ah55_dark_out.text">ah55_dark_out.text</a></li><li><a href="ah55_days.py">ah55_days.py</a></li><li><a href="ah55_days_out.text">ah55_days_out.text</a></li><li><a href="ah55_joules.py">ah55_joules.py</a></li><li><a href="ah55_joules_out.text">ah55_joules_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="coverage.py">coverage.py</a></li><li><a href="delay.py">delay.py</a></li><li><a href="delay_nir.py">delay_nir.py</a></li><li><a href="delay_out.text">delay_out.text</a></li><li><a href="delay_papers.py">delay_papers.py</a></li><li><a href="delay_papers_out.text">delay_papers_out.text</a></li><li><a href="fall_days.py">fall_days.py</a></li><li><a href="grs1739_all.py">grs1739_all.py</a></li><li><a href="grs1739_all_out.text">grs1739_all_out.text</a></li><li><a href="grs1739_phase.py">grs1739_phase.py</a></li><li><a href="grs1739_phase_out.text">grs1739_phase_out.text</a></li><li><a href="gx_2021.py">gx_2021.py</a></li><li><a href="gx_2021_out.text">gx_2021_out.text</a></li><li><a href="inside_nir.py">inside_nir.py</a></li><li><a href="inside_nir_out.text">inside_nir_out.text</a></li><li><a href="j1535_fig2.py">j1535_fig2.py</a></li><li><a href="j1535_fig2_out.text">j1535_fig2_out.text</a></li><li><a href="j1550_matched.py">j1550_matched.py</a></li><li><a href="j1550_matched_out.text">j1550_matched_out.text</a></li><li><a href="j1727_back.py">j1727_back.py</a></li><li><a href="j1727_back_out.text">j1727_back_out.text</a></li><li><a href="late_only.py">late_only.py</a></li><li><a href="late_only_out.text">late_only_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="nodrop.py">nodrop.py</a></li><li><a href="one_band.py">one_band.py</a></li><li><a href="one_band_out.text">one_band_out.text</a></li><li><a href="outside_beats.py">outside_beats.py</a></li><li><a href="outside_beats_out.text">outside_beats_out.text</a></li><li><a href="radio_back.py">radio_back.py</a></li><li><a href="radio_back_out.text">radio_back_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="shape_nir.py">shape_nir.py</a></li><li><a href="shape_nir_out.text">shape_nir_out.text</a></li><li><a href="two_more_papers.py">two_more_papers.py</a></li><li><a href="two_more_papers_out.text">two_more_papers_out.text</a></li><li><a href="worlds_nir_out.text">worlds_nir_out.text</a></li></ul></body></html>

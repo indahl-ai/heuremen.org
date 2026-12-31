@@ -1,14 +1,16 @@
 Run files for finding 6.35: The more charge at the center of an atom, the stronger its brightest X-ray light.
 
-Source: NIST X-ray transition energies, K-L3, experimental column; our comparison. MIT: arXiv:1809.10480, table I on page 9. Run files.
+Source: NIST X-ray transition energies, K-L3, experimental column; our comparison. MIT: arXiv:1809.10480, table I on page 9. Stripped iron: arXiv:1306.4348, table I on page 3. Aluminum: arXiv:2409.15639, page 4. Run files.
 
 Scripts
 - outside_lags.py
+- inner_light.py
 
 What they printed
 - outside_lags_out.text
+- inner_light_out.text
 
-Numbers on the page that these files do not print as such: 1,486.7, 1,740.0, 6,404.0, 8,047.8, 3.13, 3.79, 91. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 1,486.7, 1,740.0, 8,047.8, 3.13, 3.79, 91. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

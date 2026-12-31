@@ -1,6 +1,6 @@
 Run files for finding 8.1: After an outburst, near-infrared and radio light stays missing, then comes back.
 
-Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. XTE J1550-564: near-infrared from arXiv:astro-ph/0105115, figure 1, X-rays from RXTE, the turn from arXiv:1310.5482, page 5; the brighter return, arXiv:0705.3594, page 5. Swift J1727.8-1613: arXiv:2506.07798, pages 13 and 27, X-rays from NICER. GX 339-4 in 2021: arXiv:2605.14003, public tables and pages 11, 12 and 33. Radio waits: arXiv:2309.00200, page 5; arXiv:2605.19473, page 3; arXiv:2406.15994, page 5. Near-infrared waits: arXiv:2507.00578, pages 1, 4, 5 and 9. Run files.
+Source: Our analysis of published near-infrared and radio tables (arXiv:1203.5700, 1204.5835) and public X-ray counts from RXTE and MAXI. MAXI J1836-194, arXiv:1304.3510, pages 1, 3 and 5. MAXI J1348-630: radio from arXiv:2103.12190, X-rays from NICER. 4U 1543-47: arXiv:astro-ph/0409092, pages 5 and 7. Early radio: arXiv:1310.5482, pages 7 and 15. XTE J1550-564: near-infrared from arXiv:astro-ph/0105115, figure 1, X-rays from RXTE, the turn from arXiv:1310.5482, page 5; the brighter return, arXiv:0705.3594, page 5. Swift J1727.8-1613: arXiv:2506.07798, pages 13 and 27, X-rays from NICER. GRS 1739-278: arXiv:1911.06447, pages 2, 3, 7 and 8. MAXI J1535-571: arXiv:1906.01000, pages 4 to 6. GX 339-4 in 2021: arXiv:2605.14003, public tables and pages 11, 12 and 33. Radio waits: arXiv:2309.00200, page 5; arXiv:2605.19473, page 3; arXiv:2406.15994, page 5. Near-infrared waits: arXiv:2507.00578, pages 1, 4, 5 and 9. Run files.
 
 Scripts
 - ah55_joules.py
@@ -17,6 +17,10 @@ Scripts
 - j1550_matched.py
 - two_more_papers.py
 - j1727_back.py
+- ah55_days.py
+- grs1739_all.py
+- grs1739_phase.py
+- j1535_fig2.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -38,12 +42,16 @@ What they printed
 - j1550_matched_out.text
 - two_more_papers_out.text
 - j1727_back_out.text
+- ah55_days_out.text
+- grs1739_all_out.text
+- grs1739_phase_out.text
+- j1535_fig2_out.text
 - ah55_joules_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
-Numbers on the page that these files do not print as such: 1543, 223. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 1739, 278, 5.26, 1543, 223. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - ah33.py

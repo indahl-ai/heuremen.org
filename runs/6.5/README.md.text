@@ -1,0 +1,19 @@
+Run files for finding 6.5: A neutrino can leave with two thirds of the energy of a decay.
+
+Source: Allan Franklin, history of the 1927 experiment, page 14 for the 1930 repeat; today's top energy, arXiv:2005.08481, page 2, a value they took from others, and the shape on pages 4 and 6; the shares and the 315 are our arithmetic. Run files.
+
+Scripts
+- bismuth_average.py
+
+What they printed
+- bismuth_average_out.text
+
+Numbers on the page that these files do not print as such: 120. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 6.5 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-a3f92b12
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

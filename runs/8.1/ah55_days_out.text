@@ -1,0 +1,10 @@
+AH55, HOW LONG EACH HOLD LASTS. From the flicker's return to the day the wave is back on its own way-up line; brackets 95%, proven on planted holds.
+  GX 339-4 2002/03 near-infrared 1.65 um       34.6 [24.3, 54.0] days | 2980 [2625, nan] thousand own beats, in the band; 16146 [15672, nan] thousand own beats, no top edge | kept back 0.66 [0.61, 0.71] of what was due
+  GX 339-4 2004/05 near-infrared 1.65 um       24.0 [15.3, 37.1] days | 2485 [2080, 2696] thousand own beats, in the band; 17407 [16738, 17625] thousand own beats, no top edge | kept back 0.53 [0.48, 0.58] of what was due
+  GX 339-4 2006/07 near-infrared 1.65 um       28.6 [12.2, 65.8] days | 2097 [1474, nan] thousand own beats, in the band; 7646 [6705, nan] thousand own beats, no top edge | kept back 0.56 [0.51, 0.63] of what was due
+  GX 339-4 2010/11 near-infrared 1.65 um       18.5 [4.5, 29.3] days | 1344 [565, 1630] thousand own beats, in the band; 4861 [3104, 5058] thousand own beats, no top edge | kept back 0.52 [0.46, 0.56] of what was due
+  GX 339-4 2004/05 radio 3.33 cm               17.4 [0.8, 19.3] days | 2219 [151, 2318] thousand own beats, in the band; 17017 [761, 17180] thousand own beats, no top edge | kept back 0.46 [0.022, 0.64] of what was due | no visit inside the stretch
+  GX 339-4 2006/07 radio 3.33 cm               18.4 [1.1, 21.9] days | 1826 [171, 1944] thousand own beats, in the band; 7317 [1224, 7471] thousand own beats, no top edge | kept back 0.53 [0.036, 0.74] of what was due | no visit inside the stretch
+  GX 339-4 2010/11 radio 3.33 cm               10.8 [7.2, 12.2] days | 1020 [794, 1091] thousand own beats, in the band; 4335 [3838, 4487] thousand own beats, no top edge | kept back 0.33 [0.26, 0.39] of what was due
+  MAXI J1820+070 2018 radio 1.93 cm            7.1 [0.6, 11.2] days | 464 [70, 627] thousand own beats, NICER | kept back 0.49 [0.35, 0.58] of what was due
+  The own-beat brackets carry the error on the days only; the beats' own error is scored apart (ah46_every_row.py).

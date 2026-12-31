@@ -1,0 +1,29 @@
+frame [354, 4602] [141, 994, 1848, 2701, 3554] radio ticks [2068, 2385]
+X-ray counts a second, first panel
+  58252.4 14 May: 0.15 hard
+  58256.3 18 May: 9.62 soft
+  58259.6 21 May: 16.06 soft
+  58262.3 24 May: 17.89 soft
+  58265.2 27 May: 15.42 soft
+  58268.4 30 May: 11.23 soft
+  58270.8 1 June: 5.24 soft
+  58272.3 3 June: 3.49 soft
+  58275.5 6 June: 1.18 hard
+  58279.0 9 June: 0.28 hard
+  58281.3 12 June: 0.14 hard
+  58284.2 15 June: 0.18 hard
+  58286.5 17 June: 0.91 hard
+  58290.0 20 June: 7.54 soft
+radio at 9 GHz, mJy, third panel (a marker 54 wide; where two touch, each is read from its own outer edge)
+  58252.6 14 May: 1.04
+  58269.3 31 May: 0.19
+  58270.3 1 June: 0.25
+  58271.3 2 June: 0.38
+  58272.3 3 June: 0.76
+  58273.3 4 June: 1.35
+  58275.3 6 June: 2.00
+  58276.3 7 June: 1.76
+  58286.2 17 June: 0.74
+two brightest nights: 6 June 2.00, 7 June 1.76
+dotted lines, where the authors roughly put the turns: MJD 58254.0, 16 May, MJD 58274.0, 5 June, MJD 58288.0, 19 June
+X-rays 0.15 on 14 May going up and 0.14 on 12 June coming home; radio at 9 GHz 1.04 going up. On 12 June the 5.5 and 9 GHz markers sit under the 17 GHz one
