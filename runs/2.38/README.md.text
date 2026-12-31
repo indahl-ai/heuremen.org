@@ -1,10 +1,11 @@
 Run files for finding 2.38: Neutrino oscillation starts when the nucleus decays.
 
-Source: Our analysis of published JUNO counts, arXiv:2609.37895. Run files.
+Source: Our analysis of published JUNO counts, arXiv:2609.37895; Daya Bay counts, arXiv:2211.14988; KamLAND counts, arXiv:1009.4771. Run files.
 
 Scripts
 - start_read.py
 - worked_out.py
+- other_reactors.py
 - after_read.py
 
 What they printed
@@ -12,6 +13,7 @@ What they printed
 - rerun2.text
 - worked_out_out.text
 - after_read_out.text
+- other_reactors_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

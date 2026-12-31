@@ -1,14 +1,16 @@
 Run files for finding 2.35: When a qubit's energy lifetime changes, its coherence lifetime changes with it.
 
-Source: Our data, IBM calibration records and our runs. Run files.
+Source: Our data, IBM calibration records and our runs. Princeton: arXiv:2610.34485, pages 2, 3, 8, 12 and 13. Run files.
 
 Scripts
 - t2t1_hold.py
+- lab_lines.py
 - t2t1_hold_names.py
 
 What they printed
 - rerun2.text
 - t2t1_hold_names_out.text
+- lab_lines_out.text
 - 5.48_t2t1.text
 - second_check.text
 - t2t1_hold_out.text

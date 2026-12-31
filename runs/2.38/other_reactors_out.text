@@ -1,0 +1,11 @@
+Finding 2.38, the same fit on two other reactor experiments. Where does the oscillation start?
+Daya Bay sees the fast oscillation. KamLAND sees the slow one. The start is in radians; a full cycle is 6.28.
+Data: Daya Bay, 3158 days, the files that come with arXiv:2211.14988. KamLAND, fourth release, arXiv:1009.4771.
+The last row fits KamLAND and JUNO (arXiv:2609.37895) with one start.
+Run: python other_reactors.py FOLDER_WITH_start_read.py
+usual mass order         Daya Bay, fast  start -0.15, 95% range -0.65 to 0.65; a start of zero fits worse by 0.21, and the mark for ruling it out is 4.16
+usual mass order         KamLAND, slow   start 1.00, 95% range -2.50 to 1.90; a start of zero fits worse by 3.19, and the mark for ruling it out is 3.86
+usual mass order         KamLAND + JUNO  start 0.00, 95% range -0.10 to 0.10; a start of zero fits worse by 0.00, and the mark for ruling it out is 3.67
+mass order turned over   Daya Bay, fast  start 0.15, 95% range -0.65 to 0.65; a start of zero fits worse by 0.21, and the mark for ruling it out is 4.16
+mass order turned over   KamLAND, slow   start 1.00, 95% range -2.50 to 1.90; a start of zero fits worse by 3.19, and the mark for ruling it out is 3.86
+mass order turned over   KamLAND + JUNO  start 0.00, 95% range -0.10 to 0.10; a start of zero fits worse by 0.00, and the mark for ruling it out is 3.67

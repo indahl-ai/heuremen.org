@@ -1,12 +1,14 @@
 Run files for finding 8.14: Gamma rays and X-rays from two galaxies match best on the same day.
 
-Source: Our analysis of public HAWC gamma-ray data (above 2 and 3 TeV) and Swift BAT X-ray data (15 to 50 keV), November 2014 to April 2016 (arXiv:1703.06968). Run files.
+Source: Our analysis of public HAWC gamma-ray data (above 2 and 3 TeV) and Swift BAT X-ray data (15 to 50 keV), November 2014 to April 2016 (arXiv:1703.06968). FACT: arXiv:2101.10651, pages 6 and 7, and arXiv:2109.03205, page 6. Run files.
 
 Scripts
 - ah73_braid.py
+- fact.py
 
 What they printed
 - ah73_braid_501_out.text
+- fact_out.text
 - ah73_braid_421_out.text
 - braid_421.text
 
