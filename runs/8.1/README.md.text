@@ -21,6 +21,7 @@ Scripts
 - grs1739_all.py
 - grs1739_phase.py
 - j1535_fig2.py
+- plain_waits.py
 - ah55_dark.py
 - ah46_ledger_rest.py
 
@@ -46,6 +47,8 @@ What they printed
 - grs1739_all_out.text
 - grs1739_phase_out.text
 - j1535_fig2_out.text
+- plain_waits_out.text
+- radio_waits_out.text
 - ah55_joules_out.text
 
 Where the numbers come from

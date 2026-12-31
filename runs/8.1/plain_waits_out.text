@@ -1,0 +1,36 @@
+
+2003: near-infrared halfway back up 12.9 to 29.3 days after the X-rays | table 25.32 | REAL missing 0.85, given back 0.01
+  only late by 12.9 (dates), step : missing 0.87, given back 1.10 (lowest 0.54), as little as the real one: 0 of 60
+  only late by 12.9 (dates), slope: missing 0.74, given back 0.98 (lowest 0.59), as little as the real one: 0 of 60
+  only late by 29.3 (dates), step : missing 0.90, given back 0.88 (lowest 0.53), as little as the real one: 0 of 60
+  only late by 29.3 (dates), slope: missing 0.82, given back 0.78 (lowest 0.58), as little as the real one: 0 of 60
+  only late by 25.3 (table), step : missing 0.91, given back 0.92 (lowest 0.59), as little as the real one: 0 of 60
+  only late by 25.3 (table), slope: missing 0.82, given back 0.83 (lowest 0.60), as little as the real one: 0 of 60
+
+2005: near-infrared halfway back up 15.8 to 20.3 days after the X-rays | table 20.20 | REAL missing 0.81, given back 0.18
+  only late by 15.8 (dates), step : missing 0.91, given back 1.00 (lowest 0.66), as little as the real one: 0 of 60
+  only late by 15.8 (dates), slope: missing 0.80, given back 0.95 (lowest 0.61), as little as the real one: 0 of 60
+  only late by 20.3 (dates), step : missing 0.89, given back 0.99 (lowest 0.76), as little as the real one: 0 of 60
+  only late by 20.3 (dates), slope: missing 0.80, given back 0.90 (lowest 0.69), as little as the real one: 0 of 60
+  only late by 20.2 (table), step : missing 0.89, given back 1.00 (lowest 0.76), as little as the real one: 0 of 60
+  only late by 20.2 (table), slope: missing 0.81, given back 0.92 (lowest 0.53), as little as the real one: 0 of 60
+
+2007: near-infrared halfway back up 18.7 to 21.0 days after the X-rays | table 20.00 | REAL missing 0.82, given back -0.07
+  only late by 18.7 (dates), step : missing 0.91, given back 0.71 (lowest 0.45), as little as the real one: 0 of 60
+  only late by 18.7 (dates), slope: missing 0.78, given back 0.58 (lowest 0.19), as little as the real one: 0 of 60
+  only late by 21.0 (dates), step : missing 0.90, given back 0.52 (lowest 0.24), as little as the real one: 0 of 60
+  only late by 21.0 (dates), slope: missing 0.79, given back 0.54 (lowest 0.22), as little as the real one: 0 of 60
+  only late by 20.0 (table), step : missing 0.90, given back 0.52 (lowest 0.30), as little as the real one: 0 of 60
+  only late by 20.0 (table), slope: missing 0.79, given back 0.63 (lowest 0.32), as little as the real one: 0 of 60
+
+2011: near-infrared halfway back up 12.3 to 17.0 days after the X-rays | table 17.86 | REAL missing 0.85, given back 0.02
+  only late by 12.3 (dates), step : missing 0.90, given back 1.05 (lowest 0.64), as little as the real one: 0 of 60
+  only late by 12.3 (dates), slope: missing 0.81, given back 1.04 (lowest 0.68), as little as the real one: 0 of 60
+  only late by 17.0 (dates), step : missing 0.91, given back 1.00 (lowest 0.74), as little as the real one: 0 of 60
+  only late by 17.0 (dates), slope: missing 0.82, given back 1.00 (lowest 0.66), as little as the real one: 0 of 60
+  only late by 17.9 (table), step : missing 0.92, given back 0.97 (lowest 0.74), as little as the real one: 0 of 60
+  only late by 17.9 (table), slope: missing 0.83, given back 0.98 (lowest 0.73), as little as the real one: 0 of 60
+
+dates waits: 0 of 960 gave back as little as the real return of their year; middles run 0.52 to 1.10
+
+table waits: 0 of 480 gave back as little as the real return of their year; middles run 0.52 to 1.00

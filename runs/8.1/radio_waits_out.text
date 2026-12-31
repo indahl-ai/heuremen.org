@@ -1,0 +1,64 @@
+Finding 8.1: how far the radio runs behind the X-rays. Defined after the data was seen. All ranges on planted returns are the spread of the plants, and no range here is proven.
+Half up is between the lowest readings before the rise and the highest after it. Each day is a pair, the last reading under and the first over, so each wait has a least and a most.
+
+1. PLAIN DATES, no curve matching (MJD, every reading used is printed)
+
+MAXI J1820+070 2018 radio: quarter up 58390.9-58391.8, half up 58393.7-58393.9, top 58397.8, half down 58401.9-58402.8, low is 0.03 of top
+   radio 58368.8:3.04e+28 58372.6:3.19e+28 58375.9:2.38e+28 58385.7:3.78e+28 58385.9:3.75e+28 58389.8:1.94e+29 58390.6:2.14e+29 58390.9:2.35e+29 58391.8:3.66e+29 58391.9:3.87e+29 58392.6:3.27e+29 58392.8:3.25e+29 58393.7:3.96e+29 58393.9:5.34e+29 58394.6:6.14e+29 58394.8:5.03e+29 58395.6:5.29e+29 58396.8:7.95e+29 58397.8:1.03e+30 58398.8:7.76e+29 58399.8:6.38e+29 58400.7:5.42e+29 58401.9:4.67e+29 58402.8:4.07e+29 58404.8:3.03e+29 58407.9:2.43e+29 58408.8:2.4e+29 58409.8:2.56e+29 58410.8:2.18e+29 58411.8:2.37e+29 58412.8:2.09e+29 58413.8:2.16e+29 58415.8:2.15e+29 58416.8:1.92e+29 58417.6:1.77e+29 58418.7:1.86e+29 58419.8:1.74e+29
+  X 15-50 keV: quarter up 58382.5-58383.5, half up 58385.5-58386.5, top 58391.5, half down 58397.5-58398.5, low is 0.05 of top
+     RADIO LATE BY: quarter 7.4 to 9.3 | half up 7.2 to 8.4 | top 6.3 | half down 3.4 to 5.3
+  X 15-50 keV, 3-day mean: quarter up 58382.5-58383.5, half up 58384.5-58385.5, top 58391.5, half down 58397.5-58398.5, low is 0.06 of top
+     RADIO LATE BY: quarter 7.4 to 9.3 | half up 8.2 to 9.4 | top 6.3 | half down 3.4 to 5.3
+   X 58365.5:0.00654 58366.5:0.00577 58367.5:0.00385 58368.5:0.00581 58369.5:0.00597 58370.5:0.00301 58381.5:0.0122 58382.5:0.0137 58383.5:0.0261 58384.5:0.0399 58385.5:0.0403 58386.5:0.0493 58387.5:0.0578 58388.5:0.0667 58389.5:0.0782 58390.5:0.0793 58391.5:0.0793 58392.5:0.0784 58393.5:0.0692 58394.5:0.0581 58395.5:0.0621 58396.5:0.056 58397.5:0.0468 58398.5:0.037 58399.5:0.0307 58400.5:0.0217 58401.5:0.0197 58402.5:0.0178 58403.5:0.0156 58404.5:0.00959 58405.5:0.0102 58406.5:0.0135 58407.5:0.00876
+
+GX 339-4 2011 radio: quarter up 55601.8-55605.8, half up 55601.8-55605.8, top 55608.0, half down 55619.7-55623.7, low is 0.08 of top
+   radio 55584.7:0.012 55598.9:0.39 55601.8:0.59 55605.8:4.17 55608.0:3.87 55610.1:3.98 55613.0:3.84 55616.7:2.95 55619.7:2.42 55623.7:1.64 55627.1:1.26 55629.7:1.38 55640.0:0.74 55641.9:0.76
+  X hot gas: quarter up 55593.5-55597.2, half up 55593.5-55597.2, top 55604.0, half down 55607.7-55611.6, low is 0.56 of top
+     RADIO LATE BY: quarter 4.5 to 12.3 | half up 4.5 to 12.3 | top 4.0 | half down 8.2 to 15.9
+  X 4-9 keV: quarter up 55593.5-55594.9, half up 55593.5-55594.9, top 55597.3, half down 55598.7-55601.9, low is 0.89 of top
+     RADIO LATE BY: quarter 6.9 to 12.3 | half up 6.9 to 12.3 | top 10.7 | half down 17.8 to 25.0
+   X 55587.2:1.3e+03 55587.5:1.31e+03 55588.5:1.05e+03 55589.2:1.17e+03 55590.4:1.29e+03 55591.6:1.28e+03 55592.7:1.2e+03 55593.5:1.19e+03 55597.2:1.94e+03 55598.6:1.83e+03 55601.9:1.95e+03 55604.0:2.03e+03 55604.9:2.06e+03 55606.9:1.82e+03 55607.7:1.69e+03 55611.6:1.05e+03 55613.7:814 55615.4:682 55616.6:652 55617.5:566
+
+2. MATCHING CURVES, with made-up returns of a known wait (0, 3, 6 and 10 days) read the same way
+
+MAXI J1820+070 2018 against 15-50 keV, curve matching: REAL middle 6.8 peak 7.0 r 0.93
+   planted whole return    0: -0.7 [-1.4, -0.7] | 3: 2.5 [2.4, 2.9] | 6: 5.8 [5.5, 6.0] | 10: 10.0 [9.5, 10.0]
+   planted real fall kept  0: 1.3 [0.8, 1.6] | 3: 2.8 [2.8, 3.3] | 6: 4.8 [4.3, 4.8] | 10: 7.7 [7.3, 8.0]
+
+MAXI J1820+070 2018 against 15-50 keV, 3-day mean, curve matching: REAL middle 6.8 peak 7.0 r 0.93
+   planted whole return    0: -1.2 [-1.2, -0.5] | 3: 2.5 [2.3, 2.9] | 6: 5.8 [5.5, 6.0] | 10: 10.0 [9.7, 10.2]
+   planted real fall kept  0: 1.3 [0.8, 1.5] | 3: 2.8 [2.5, 3.3] | 6: 4.8 [4.3, 4.8] | 10: 7.7 [7.3, 8.0]
+
+GX 339-4 2011 against hot gas, curve matching: REAL middle 9.8 peak 10.0 r 0.77
+   planted whole return    0: 1.3 [0.8, 2.0] | 3: 3.5 [3.0, 4.2] | 6: 6.5 [5.9, 7.0] | 10: 9.8 [9.2, 10.0]
+   planted real fall kept  0: 5.5 [4.5, 6.4] | 3: 6.2 [5.4, 6.8] | 6: 7.3 [6.7, 7.8] | 10: 8.5 [7.9, 9.0]
+
+GX 339-4 2011 against 4-9 keV, curve matching: REAL middle 19.4 peak 18.0 r 0.92
+   planted whole return    0: 7.1 [5.4, 20.2] | 3: 7.9 [7.1, 9.1] | 6: 9.7 [8.9, 10.4] | 10: 12.2 [11.2, 13.1]
+   planted real fall kept  0: 13.1 [12.0, 14.1] | 3: 13.2 [12.4, 14.2] | 6: 13.4 [11.8, 14.4] | 10: 13.7 [12.6, 14.6]
+
+3. OUR OWN READER, the one that printed 8.7 days on GX 339-4 (3.1 to 13.3 once widened)
+It uses the falling days of four outbursts together: 24 days, of which 11 are from 2010/11 and 9 from 2004/05. The lines headed 'alone' take one outburst at a time.
+GX 339-4, our reader, four outbursts, 4-9 keV light: REAL fall 8.8 [4.4, 12.5] (before the filed widening)
+   way up line slope 0.69 scatter 0.12
+   planted whole return     0 late | reads -0.2 (95% of plants -5.7 to 4.8) | range clear of zero 0.01 | days planted 24 of 24
+   planted whole return     3 late | reads 2.7 (95% of plants -1.2 to 7.5) | range clear of zero 0.06 | days planted 24 of 24
+   planted whole return     6 late | reads 5.6 (95% of plants 1.1 to 11.1) | range clear of zero 0.29 | days planted 24 of 24
+   planted whole return    10 late | reads 9.4 (95% of plants 5.3 to 12.8) | range clear of zero 0.69 | days planted 24 of 24
+   planted real fall kept   0 late | reads 8.8 (95% of plants 8.8 to 8.8) | range clear of zero 1.00 | days planted 0 of 24
+   planted real fall kept   3 late | reads 8.8 (95% of plants 8.8 to 8.8) | range clear of zero 1.00 | days planted 0 of 24
+   planted real fall kept   6 late | reads 8.8 (95% of plants 8.8 to 8.8) | range clear of zero 1.00 | days planted 0 of 24
+   planted real fall kept  10 late | reads 8.8 (95% of plants 8.8 to 8.8) | range clear of zero 1.00 | days planted 0 of 24
+   2010/11 alone, filed days    fall 10.8 [5.2, 14.5] not proven, 11 falling days
+   2004/05 alone                fall 10.0 [1.4, 13.6] not proven, 9 falling days
+   2006/07 alone                fall 8.9 [-7.3, 14.8] not proven, 3 falling days
+   without 2010/11              fall 7.4 [1.5, 12.8] not proven, 13 falling days
+   2010/11 with the faint nights in (28 of 28 days usable): REAL 9.9 [5.0, 14.5] not proven
+     planted whole return     0 late | reads 0.2 (-5.6 to 7.2)
+     planted whole return     3 late | reads 2.9 (-3.8 to 9.2)
+     planted whole return     6 late | reads 6.6 (-0.6 to 12.0)
+     planted whole return    10 late | reads 10.1 (2.8 to 14.1)
+     planted real fall kept   0 late | reads 10.6 (10.0 to 12.0)
+     planted real fall kept   3 late | reads 10.6 (10.0 to 12.0)
+     planted real fall kept   6 late | reads 10.5 (10.0 to 11.5)
+     planted real fall kept  10 late | reads 10.4 (10.0 to 11.8)
