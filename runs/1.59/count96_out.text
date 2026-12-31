@@ -1,5 +1,5 @@
 
-==== ibm_fez dcpv9v90gkds738krgcg | watched 103 wired to a read qubit 91 not wired 12 | 172.0 us, readout 1660 ns, step 448 dt
+==== ibm_fez | watched 103 wired to a read qubit 91 not wired 12 | 172.0 us, readout 1660 ns, step 448 dt
 too faint to read after the wait (under .05 of signal left): [(1, 'not wired', -0.041, -0.044), (116, 'wired', 0.024, 0.022)]
 wired, 90 qubits: extra loss over the wait's loss +0.42% | error from redrawing qubits 0.51, 0.50 (seeds 1, 2), from shots 0.39 | 95% range -0.58 to +1.40, -0.58 to +1.39
    middle qubit +0.72%, unweighted +0.56% | lost more 50, lost less 40 | past 3 of their own errors: more [(143, 20.5)], less [(40, -10.0)]
@@ -16,7 +16,7 @@ repeat floor, wired, started in 1: the wait arm by round [27.991, 27.726, 27.864
 read qubits found in 1, first 8 and last 24 of 96: neighbors started in 0 1.54% 1.01%, in 1 1.58% 1.10%
 most filled, wired: [(16, 0.87, 0.25), (11, 0.65, 0.23), (51, 0.62, 0.29), (135, 0.62, 0.42), (151, 0.47, 0.2), (117, 0.45, 0.23), (62, 0.4, 0.25), (44, 0.37, 0.26)]
 
-==== ibm_kingston dcpvam10gkds738krh70 | watched 110 wired to a read qubit 95 not wired 15 | 221.2 us, readout 2180 ns, step 576 dt
+==== ibm_kingston | watched 110 wired to a read qubit 95 not wired 15 | 221.2 us, readout 2180 ns, step 576 dt
 too faint to read after the wait (under .05 of signal left): [(18, 'wired', 0.043, 0.046), (132, 'wired', 0.032, 0.035)]
 wired, 93 qubits: extra loss over the wait's loss +0.98% | error from redrawing qubits 1.43, 1.44 (seeds 1, 2), from shots 0.38 | 95% range -1.04 to +4.31, -1.04 to +4.36
    middle qubit +0.00%, unweighted +0.86% | lost more 47, lost less 45 | past 3 of their own errors: more [(145, 159.7)], less [(44, -12.7), (55, -11.7), (95, -16.5)]

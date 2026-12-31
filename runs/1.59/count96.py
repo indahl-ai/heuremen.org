@@ -17,7 +17,7 @@ def pooled(d,w,W,ix): return (W[ix]*d[ix]).sum()/(W[ix]*w[ix]).sum()
 def boot(f,ix,seed,n=4000): g=np.random.default_rng(seed); x=np.array([f(g.choice(ix,len(ix))) for _ in range(n)]); return x.std(),np.percentile(x,[2.5,97.5])
 for c in('ibm_fez','ibm_kingston'):
     P,J,K,M=load(c); Q=np.array(P['watch']); wired=np.isin(Q,P['wired']); W=np.array(P['weights']); p,C,Lr,Lw,se=losses(K); d=Lr-Lw; good=np.isfinite(d)&(np.minimum(C['read'],C['wait'])>.05)
-    print('\n====',c,J['job'],'| watched',len(Q),'wired to a read qubit',wired.sum(),'not wired',(~wired).sum(),'| %.1f us, readout %.0f ns, step %d dt'%(P['time_us'],P['readout_ns'],P['step_dt']))
+    print('\n====',c,'| watched',len(Q),'wired to a read qubit',wired.sum(),'not wired',(~wired).sum(),'| %.1f us, readout %.0f ns, step %d dt'%(P['time_us'],P['readout_ns'],P['step_dt']))
     print('too faint to read after the wait (under .05 of signal left):',[(int(q),'wired' if x else 'not wired',round(float(a),3),round(float(b),3)) for q,x,a,b in zip(Q[~good],wired[~good],C['read'][~good],C['wait'][~good])])
     for name,sel in(('wired',wired),('not wired',~wired)):
         ix=np.where(sel&good)[0]; f=lambda i:pooled(d,Lw,W,i); fl=p['read',0]-p['wait',0]; on=p['read',1]-p['wait',1]; every=np.where(sel)[0]
