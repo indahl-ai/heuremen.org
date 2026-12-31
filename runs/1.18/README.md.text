@@ -58,3 +58,9 @@ Added 30 December 2026
 own87_2.py is the same program as own87.py with its notes taken out, set up for get.py.
 hs_2.py is the same program as hs.py with its notes taken out, set up for get.py.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.18 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
+
+The same qubit, lit and dark
+- same_qubit.py: the same qubit on the same chip, at the same number of links from the nearest pulsed qubit, with its patch lit in one layout and dark in another. It uses own87.py and hs.py, in this folder.
+- same_qubit_out.text: what it printed. Every qubit in: 24 of 57 lit and 0 of 57 dark. The qubits in hs.py left out: 24 of 54 lit and 0 of 54 dark.
+- The page said 28 of 54 until 30 December. The 28 counted pairings of one lit layout with one dark one, 28 of 92 with a repeat run on fez in, and the 54 counted comparisons. A reader's rerun turned that up.
+- It needs the reach run's raw files. They are in runs/raw/reach_run.zip. Put them in the experiments folder under 2026-10-22-reach-run, then: EXP=../../experiments python3 same_qubit.py
