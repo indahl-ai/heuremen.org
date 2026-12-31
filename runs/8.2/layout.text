@@ -6,3 +6,4 @@ where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah46_both_marks.py	ah46_both_marks.py
 ~/repo/DISCO/holes/ah37_pitch.py	ah37_pitch.py
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv
+~/repo/DISCO/holes/raw/ah37/half.tsv	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah37/half.tsv

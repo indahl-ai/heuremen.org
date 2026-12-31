@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 8.7</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-81847581">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 8.7</h1><pre>Run files for finding 8.7: GRS 1915+105 speeds up in even steps as a flare approaches.
+<h1>Run files for finding 8.7</h1><pre>Run files for finding 8.7: GRS 1915+105 speeds up as a flare approaches.
 
 Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
 
@@ -43,11 +43,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.7 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, grs1915_countdown.py read stops early. It also reads public data from others, linked in the finding.
+grs1915_countdown.py read can&#x27;t be rerun from what is posted here. It needs four files of ours, 75 MB in all: whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 107 lines (31 December 2026).
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz, 2.7 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz, 72 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
 
 The finding: https://heuremen.org/findings.html#f-81847581
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

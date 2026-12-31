@@ -31,16 +31,18 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.12 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, ah35.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+We ran updown.py from the posted files alone on 31 December 2026 and got our printout, all 29 lines. It needs numpy and scipy. ah35.py read runs once you add the two public files listed below, 1211.1600.src and mllc_GX339-4.fits.gz. We ran it that way too and got all 27 lines. Without them it stops.
 
 What to type after a script's name
 - quotes.py FOLDER        (needs pymupdf)
 
 Raw files not posted
-- ~/repo/DISCO/holes: 14 files. A plan or note of ours that the script checks before it starts.
-- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah35: past_band.npz, pitch.tsv. A table of ours, made from the public data in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes: 14 files, 20 kB in all. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src, 264 kB. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz, 71 kB. Public data from others, named in the finding's source line.
+
+The papers quotes.py reads
+quotes.py prints the lines we lean on from other teams' papers. It needs the Python package pymupdf and a folder with six arXiv papers, each saved under its number: 1211.1600.pdf, 2601.13360.pdf, 1807.06984.pdf, 2307.04622.pdf, 2002.08399.pdf and 2509.06487.pdf. The same folder needs herschel_v5.tex, from the source download of arXiv:1303.2551.
 
 The finding: https://heuremen.org/findings.html#f-b5c60b4a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

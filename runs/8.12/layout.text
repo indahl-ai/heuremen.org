@@ -9,3 +9,5 @@ where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah35_set.json	runs/raw/working_files.zip > repo/DISCO/holes/ah35_set.json
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv
 ~/repo/DISCO/holes/h2/COVERAGE.tsv.count	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv.count
+~/repo/DISCO/holes/raw/ah35/past_band.npz	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah35/past_band.npz
+~/repo/DISCO/holes/raw/ah35/pitch.tsv	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah35/pitch.tsv

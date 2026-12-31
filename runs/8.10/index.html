@@ -35,7 +35,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, grs1915_dips.py read stops early. It also reads public data from others, linked in the finding.
+grs1915_dips.py read can&#x27;t be rerun from what is posted here. It needs 28 files of ours, 35 MB in all, named at the end of this file. With them it gives our printout, all 62 lines (31 December 2026). The public pointing files, whose names end in .xfl.gz, are only used for the on target column. Without them that column says not known, and the rest is the same.
 
 What to type after a script&#x27;s name
 - dip_length.py 0712.0456.pdf      (needs pymupdf)
@@ -45,35 +45,39 @@ What to type after a script&#x27;s name
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/10408-01-44-00: x10408014400.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-45-00: x20402014500.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-01: x20402015201.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-02: x20402015202.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-18-00: x40703011800.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-00: x40703011900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-01: x40703011901.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-35-00: x40703013500.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-29-00: x50703012900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-00G: x50703013600G.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-01: x50703013601.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-00: x50703013700.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-01: x50703013701.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-00: x50703013800.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-01: x50703013801.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-39-00: x50703013900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-00: x50703014700.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-02: x50703014702.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60701-01-07-01: x60701010701.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-27: x60702010127.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-28: x60702010128.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/70702-01-16-00: x70702011600.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-03: x90105030203.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-04: x90105030204.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-10-01: x90701011001.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-34-00: x90701013400.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-00: x91701013900.xfl.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-01: x91701013901.xfl.gz. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files, 35 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/10408-01-44-00: x10408014400.xfl.gz, 358 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-45-00: x20402014500.xfl.gz, 351 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-01: x20402015201.xfl.gz, 42 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-02: x20402015202.xfl.gz, 44 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-18-00: x40703011800.xfl.gz, 143 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-00: x40703011900.xfl.gz, 69 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-19-01: x40703011901.xfl.gz, 68 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/40703-01-35-00: x40703013500.xfl.gz, 38 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-29-00: x50703012900.xfl.gz, 247 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-00G: x50703013600G.xfl.gz, 143 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-36-01: x50703013601.xfl.gz, 48 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-00: x50703013700.xfl.gz, 144 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-37-01: x50703013701.xfl.gz, 57 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-00: x50703013800.xfl.gz, 65 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-38-01: x50703013801.xfl.gz, 127 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-39-00: x50703013900.xfl.gz, 30 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-00: x50703014700.xfl.gz, 39 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/50703-01-47-02: x50703014702.xfl.gz, 28 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60701-01-07-01: x60701010701.xfl.gz, 39 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-27: x60702010127.xfl.gz, 39 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/60702-01-01-28: x60702010128.xfl.gz, 36 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/70702-01-16-00: x70702011600.xfl.gz, 58 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-03: x90105030203.xfl.gz, 36 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90105-03-02-04: x90105030204.xfl.gz, 53 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-10-01: x90701011001.xfl.gz, 41 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/90701-01-34-00: x90701013400.xfl.gz, 139 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-00: x91701013900.xfl.gz, 41 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/obs/91701-01-39-01: x91701013901.xfl.gz, 37 kB. Public data from others, named in the finding&#x27;s source line.
+
+The 28 files grs1915_dips.py needs
+Each is one RXTE observation, binned by us from the public files and named after it.
+10408-01-44-00.npz (3.6 MB), 20402-01-45-00.npz (3.5 MB), 20402-01-52-01.npz (797 kB), 20402-01-52-02.npz (822 kB), 40703-01-18-00.npz (2.1 MB), 40703-01-19-00.npz (1.3 MB), 40703-01-19-01.npz (1.1 MB), 40703-01-35-00.npz (652 kB), 50703-01-29-00.npz (3.1 MB), 50703-01-36-00G.npz (1.5 MB), 50703-01-36-01.npz (902 kB), 50703-01-37-00.npz (2.2 MB), 50703-01-37-01.npz (1.1 MB), 50703-01-38-00.npz (1.2 MB), 50703-01-38-01.npz (1.4 MB), 50703-01-39-00.npz (459 kB), 50703-01-47-00.npz (709 kB), 50703-01-47-02.npz (458 kB), 60701-01-07-01.npz (685 kB), 60702-01-01-27.npz (661 kB), 60702-01-01-28.npz (587 kB), 70702-01-16-00.npz (950 kB), 90105-03-02-03.npz (608 kB), 90105-03-02-04.npz (634 kB), 90701-01-10-01.npz (719 kB), 90701-01-34-00.npz (2.2 MB), 91701-01-39-00.npz (653 kB), 91701-01-39-01.npz (622 kB).
 
 The finding: https://heuremen.org/findings.html#f-b4b87c97
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

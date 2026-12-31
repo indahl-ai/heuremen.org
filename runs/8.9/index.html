@@ -57,7 +57,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.9 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, grs1915_shot_gate.py stops early. It also reads public data from others, linked in the finding.
+grs1915_shot_gate.py can&#x27;t be rerun from what is posted here. Type bins, ends, forms or plain after its name. With nothing after it, it prints nothing. It needs whole.npz (69 MB) and whole.json (3.8 MB) of ours, 11 light curves, 684 kB in all (infrared_50674.tsv, infrared_50675.tsv, infrared_50700.tsv, radio15_50381.tsv, radio15_50583.tsv, radio15_50698.tsv, radio15_50706.tsv, radio15_51343.tsv, radio5_50583.tsv, radio8_50583.tsv and radio8_50700.tsv), and two files from papers: arXiv:astro-ph/0501624 saved as p.pdf, and fig1.eps from the source download of arXiv:astro-ph/0001472. With all of them it gives our four printouts, 46, 51, 28 and 14 lines (31 December 2026).
 
 What to type after a script&#x27;s name
 - dips_color.py LIGHT_FOLDER
@@ -67,10 +67,10 @@ What to type after a script&#x27;s name
 - flare_starts.py astro-ph_0308096.pdf      (needs pymupdf)
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/curves: 11 files. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/papers/n0001472/src_x: fig1.eps. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/papers/n0501624: p.pdf. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/curves: 11 files, 684 kB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/papers/n0001472/src_x: fig1.eps, 51 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/papers/n0501624: p.pdf, 2.5 MB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz, 72 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
 
 Which X-ray color comes late
 Run python dips_color.py LIGHT_FOLDER, then python dips_second.py LIGHT_FOLDER. LIGHT_FOLDER holds the binned light of 13 pointings.

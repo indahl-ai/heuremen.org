@@ -1,0 +1,12 @@
+scale read from 8 printed numbers, 0.5 to 1.2  worst misfit 0.0000
+marks stored in the panel 314
+inside the printed scale 299   middle 0.9836   lowest 0.645 0.650 0.690 0.743 0.767 0.798   highest 1.0000
+inside the scale and below 0.95: 61
+inside the scale and below 0.90: 18
+inside the scale and below 0.80: 6
+below the edge of the printed scale 15   all at ['0.001']
+with all 314 in, the middle is 0.9820
+dates read from 10 month labels, worst misfit 0.0 days
+low points run from 2023-11-03 to 2024-06-02
+up to the last low point: 15 of 95 are low.  After it: 0 of 219
+The paper is arXiv:2611.34450. Its text says 312 flares and a middle match of 0.984.

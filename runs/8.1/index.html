@@ -84,7 +84,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.1 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, ah55_joules.py read stops early. It also reads notes of ours that are not posted and public data from others, linked in the finding.
+ah55_joules.py read runs once you add the public files listed below and one table, j1820_visible.tsv. We ran it that way on 31 December 2026 and got our printout, all 122 lines. Without that table it stops. The table is copied from two papers, arXiv:2104.10370 and arXiv:2206.02461, so it isn&#x27;t ours to post. It has one row for each reading in visible or ultraviolet light, with the columns source, mjd, filter, mag, err and paper_line.
 
 What to type after a script&#x27;s name
 - outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf
@@ -109,18 +109,19 @@ What to type after a script&#x27;s name
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted
-- ~/repo/DISCO/holes: 8 files. A plan or note of ours that the script checks before it starts.
-- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah33_time: ami_epochs.txt, j1820_points.tsv, j1820_visible.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah37: half.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46/1303.2551: 1303.2551.src. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46/beats: beat.tsv, every.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46: j1348_nicer.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah46/radio/2103.12190: 2103.12190.src. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah49/vizier: buxton2012_table3.tsv. Public data from others, named in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/ah55: j1820_xray_2_10.tsv. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes: 8 files, 13 kB in all. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/raw/ah33: 1211.1600.src, 264 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah33_time/bat: MAXIJ1820p070.lc.txt, 385 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah33_time: j1820_visible.tsv, 47 kB. Printed tables of two other teams, arXiv:2104.10370 and arXiv:2206.02461, copied into one file.
+- ~/repo/DISCO/holes/raw/ah35/xte: mllc_GX339-4.fits.gz, 71 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah46/1303.2551: 1303.2551.src, 110 kB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah46/radio/2103.12190: 2103.12190.src, 2.6 MB. Public data from others, named in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/ah49/vizier: buxton2012_table3.tsv, 160 kB. Public data from others, named in the finding&#x27;s source line.
+
+Which tables are our readings
+We read two small tables off figure 2 of arXiv:2507.11303, j1820_points.tsv and ami_epochs.txt. We read j1820_xray_2_10.tsv off the top panel of figure 6 of arXiv:1903.01686. All three are in section8_tables.zip, and get.py puts them in place.
+radio_16jan_out.text is a printout only. The script behind it isn&#x27;t posted. It starts from ah55_dark.py, which stops for a stranger on the public files named below.
+quotes.py prints the lines we lean on from other teams&#x27; papers. It needs the Python package pymupdf and a folder with six arXiv papers, each saved under its number: 1211.1600.pdf, 2601.13360.pdf, 1807.06984.pdf, 2307.04622.pdf, 2002.08399.pdf and 2509.06487.pdf. The same folder needs herschel_v5.tex, from the source download of arXiv:1303.2551.
 
 The finding: https://heuremen.org/findings.html#f-017b88ce
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

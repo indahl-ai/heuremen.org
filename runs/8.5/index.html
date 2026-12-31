@@ -62,7 +62,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.5 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, grs1915_hump.py pitch stops early. It also reads public data from others, linked in the finding.
+grs1915_hump.py pitch can&#x27;t be rerun from what is posted here. It needs eight files of ours, 993 MB in all: power.npy and tie.npy (433 MB each), slow.npz (38 MB), index.npz (14 MB), whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 195 lines (31 December 2026).
 
 What to type after a script&#x27;s name
 - fade.py 2501.03804.pdf 2510.10017.pdf      (needs pymupdf)
@@ -74,9 +74,12 @@ What to type after a script&#x27;s name
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/pieces: index.npz, power.npy, slow.npz, tie.npy. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz. A table of ours, made from the public data in the finding&#x27;s source line.
-- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/pieces: index.npz, power.npy, slow.npz, tie.npy, 918 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz, 2.7 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+- ~/repo/DISCO/holes/raw/grs1915/xte: whole.json, whole.npz, 72 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
+
+The papers quotes.py reads
+quotes.py prints the lines we lean on from other teams&#x27; papers. It needs the Python package pymupdf and a folder with six arXiv papers, each saved under its number: 1211.1600.pdf, 2601.13360.pdf, 1807.06984.pdf, 2307.04622.pdf, 2002.08399.pdf and 2509.06487.pdf. The same folder needs herschel_v5.tex, from the source download of arXiv:1303.2551.
 
 The finding: https://heuremen.org/findings.html#f-f3c9a3be
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

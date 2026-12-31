@@ -72,3 +72,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/ah55_joules_set.json	4d5df0925594d690658fb1d4ca7bba741d6109495022d54b11f639ce4993b325	
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	2b9c5d813f940371f86f425d046e933b6ccb29535e85e8ac97ad68b2234fdca5	
 ~/repo/DISCO/holes/h2/COVERAGE.tsv.count	d261aea14d45f6956b2ac77f34b53bc56863ac305ed73a6e8096edbe1dbf203d	
+~/repo/DISCO/holes/raw/ah33_time/ami_epochs.txt	5bcd047cb3f563dfd8924cdfcaf804035814bea7edc02aefe45bc9756e4be67e	
+~/repo/DISCO/holes/raw/ah33_time/j1820_points.tsv	bb534c6b3fd54694ea560bc130c2fc7bfaf9fd4171003c84c803b9b8c604d9df	
+~/repo/DISCO/holes/raw/ah37/half.tsv	7f1e1806d7beca57d0632d422f80588cd9eb86efcd490bfd219bd787d02c303c	
+~/repo/DISCO/holes/raw/ah46/beats/beat.tsv	24fff16edb5c406aff2c0dbf4008a71192a98d3d9c0ff20da68b9b53d68fcc54	
+~/repo/DISCO/holes/raw/ah46/beats/every.tsv	c1b1c9eea99b826576ab90037941f55a7cbeaeb8fbf956b2f79ee952fd78027a	
+~/repo/DISCO/holes/raw/ah46/j1348_nicer.tsv	19908b45bf8c900faabfbb352b4b956ab8649dca8314a5231218019ddd41c2ee	
+~/repo/DISCO/holes/raw/ah55/j1820_xray_2_10.tsv	deef62a48692a4f133cb7ce6d39139690d7a4cf018d76df4c79e9ec00b41f6d6	

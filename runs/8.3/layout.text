@@ -9,4 +9,8 @@ where the scripts look for it	where it is
 ~/repo/DISCO/holes/ah33_time_widen.json	runs/raw/working_files.zip > repo/DISCO/holes/ah33_time_widen.json
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv
 ~/repo/DISCO/holes/h2/COVERAGE.tsv.count	runs/raw/working_files.zip > repo/DISCO/holes/h2/COVERAGE.tsv.count
+~/repo/DISCO/holes/raw/ah33_time/ami_epochs.txt	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah33_time/ami_epochs.txt
+~/repo/DISCO/holes/raw/ah33_time/j1820_points.tsv	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah33_time/j1820_points.tsv
 ~/repo/DISCO/holes/ah37_gxwait2_set.json	runs/raw/working_files.zip > repo/DISCO/holes/ah37_gxwait2_set.json
+~/repo/DISCO/holes/raw/ah37/gx_worlds2.npz	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah37/gx_worlds2.npz
+~/repo/DISCO/holes/raw/ah37/more/beat.tsv	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah37/more/beat.tsv

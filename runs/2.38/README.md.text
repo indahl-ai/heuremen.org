@@ -32,9 +32,9 @@ What to type after a script's name
 - other_reactors.py FOLDER_WITH_start_read.py
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/ah36/juno/supp: config.yaml. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah36/juno/supp/data_juno207day: 5 files. Public data from others, named in the finding's source line.
-- ~/repo/DISCO/holes/raw/ah36/nu: 7 files. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah36/juno/supp: config.yaml, 6 kB. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah36/juno/supp/data_juno207day: 5 files, 6.7 MB in all. Public data from others, named in the finding's source line.
+- ~/repo/DISCO/holes/raw/ah36/nu: 7 files, 35 kB in all. Public data from others, named in the finding's source line.
 - ~/repo/DISCO/holes/raw/ah36/juno/supp/junofit: 5 files. The JUNO team's own fitting code. It comes with their paper, arXiv:2609.37895, as the extra file supplementary_material.tar.gz. Unpack it into the folder named here.
 
 The finding: https://heuremen.org/findings.html#f-cd65f66a

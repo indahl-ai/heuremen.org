@@ -1,0 +1,19 @@
+Run files for finding 6.40: In many solar flares, the soft X-rays keep a running total of the hard ones.
+
+Source: arXiv:2404.02653, pages 3, 4 and 6; arXiv:astro-ph/0207217, pages 5 and 7, table 1; India, arXiv:2611.34450, pages 2, 3, 5 and 6, figure 2; AU Mic, arXiv:2304.05692, pages 19, 21 and 25.
+
+Scripts
+- flare_dots.py
+
+What they printed
+- flare_dots_out.text
+
+Numbers on the page that these files do not print as such: 149, 1, 123, 1,114, 485, 270, 359, 0.78, 0.41, 0.71, 16, 46, 25. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 6.40 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-5f96251e
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

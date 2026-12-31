@@ -33,8 +33,8 @@ get.py prints the command to start with, and names any Python package you are mi
 For a stranger, ibm_tug.py prints only part of our printout. It also reads calibration records that IBM gives out itself and working files of ours that are not posted.
 
 Raw files not posted
-- ~/repo/qia_mirror/records/ibm_aachen: 2026-10-28T17-42-46-04-00.json.gz. IBM's own calibration records, which IBM gives to account holders.
-- ~/repo/yo/history: 44 files. A working file of ours.
+- ~/repo/qia_mirror/records/ibm_aachen: 2026-10-28T17-42-46-04-00.json.gz, 57 kB. IBM's own calibration records, which IBM gives to account holders.
+- ~/repo/yo/history: 44 files, 2.6 MB in all. A working file of ours.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.

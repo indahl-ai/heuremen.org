@@ -25,7 +25,7 @@ get.py prints the command to start with, and names any Python package you are mi
 We ran home.py open c746c6f7f628cacf from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
 Raw files not posted
-- ~/repo/DISCO/holes: HOME_PLAN_clock.md. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes: HOME_PLAN_clock.md, 6 kB. A plan or note of ours that the script checks before it starts.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

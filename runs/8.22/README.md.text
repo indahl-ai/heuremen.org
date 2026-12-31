@@ -12,6 +12,7 @@ Scripts
 - plant3.py
 - flicker_after.py
 - load_xmm.py
+- plant.py
 
 What they printed
 - gx_second_ruler_out.text
@@ -34,7 +35,7 @@ Where the numbers come from
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.22 SOME_EMPTY_FOLDER
-We ran gx_tie.py, gx_together.py, gx_two_lights.py and gx_second_ruler.py from the posted files alone on 30 December 2026. Every number they printed is the same as in our own printouts. The other scripts read telescope files that are not posted here.
+We ran gx_tie.py, gx_together.py, gx_two_lights.py, gx_second_ruler.py, answer.py, flicker_after.py, tie.py and plant3.py from the posted files alone, on 30 and 31 December 2026. Every number they printed is the same as in our own printouts. load_xmm.py reads the telescope's own public files, which are not posted here. plant.py holds the functions plant3.py uses. For tie_2010_out.text, type h2010_series.npz h2010_picture.npz h2010_event.npz after tie.py. For plant3_both_out.text, type 200 n1_own n2_own after plant3.py. It takes about eight minutes.
 
 What to type after a script's name
 - tie.py file.npz [file2.npz ...]

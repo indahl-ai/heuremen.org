@@ -22,9 +22,9 @@ get.py prints the command to start with, and names any Python package you are mi
 For a stranger, time_ledger.py stops early. It also reads notes of ours that are not posted.
 
 Raw files not posted
-- ~/repo/DISCO/holes: 12 files. A plan or note of ours that the script checks before it starts.
-- ~/repo/DISCO/holes/h2: RESULT_AH22_MERGER.md. A plan or note of ours that the script checks before it starts.
-- ~/repo/index: FINDINGS_INDEX.md. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes: 12 files, 275 kB in all. A plan or note of ours that the script checks before it starts.
+- ~/repo/DISCO/holes/h2: RESULT_AH22_MERGER.md, 1 kB. A plan or note of ours that the script checks before it starts.
+- ~/repo/index: FINDINGS_INDEX.md, 1.5 MB. A plan or note of ours that the script checks before it starts.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

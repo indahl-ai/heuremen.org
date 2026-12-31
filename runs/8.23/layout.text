@@ -14,3 +14,12 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.23/flares_points.txt	flares_points.text
 ~/repo/papers/findings/disco_holes/j1820/particles.py	particles.py
 ~/repo/papers/findings/recount_8.23/first_beats.py	first_beats.py
+~/repo/papers/findings/disco_holes/j1820/climbs.py	climbs.py
+~/repo/DISCO/holes/ah35_pitch.py	ah35_pitch.py
+~/repo/DISCO/holes/h2/coverage.py	coverage.py
+~/repo/DISCO/holes/ah35_pitch_widen.json	runs/raw/working_files.zip > repo/DISCO/holes/ah35_pitch_widen.json
+~/repo/DISCO/holes/raw/ah35/spectra.npz	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah35/spectra.npz
+~/repo/DISCO/holes/raw/ah35/xte/pick.tsv	runs/raw/section8_tables.zip > repo/DISCO/holes/raw/ah35/xte/pick.tsv
+~/repo/papers/findings/disco_holes/j1820/beats.tsv	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/beats.tsv
+~/repo/papers/findings/disco_holes/j1820/pick_j1820.tsv	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/pick_j1820.tsv
+~/repo/papers/findings/disco_holes/j1820/spec_j1820.npz	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/spec_j1820.npz

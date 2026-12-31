@@ -19,7 +19,7 @@ get.py prints the command to start with, and names any Python package you are mi
 For a stranger, bar21.py analyze stops early. It also reads working files of ours that are not posted.
 
 Raw files not posted
-- ~/repo/experts/rigetti/kick_test/barrier21: sent.json. A working file of ours.
+- ~/repo/experts/rigetti/kick_test/barrier21: sent.json, 1 kB. A working file of ours.
 
 The finding: https://heuremen.org/findings.html#f-29c05158
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

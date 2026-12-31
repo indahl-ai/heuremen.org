@@ -19,8 +19,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/ah33_time_widen.json	f0534b78c29d50c536b78bba2419725867e8e792121fabd12e49d376c5228a8d	
 ~/repo/DISCO/holes/h2/COVERAGE.tsv	2b9c5d813f940371f86f425d046e933b6ccb29535e85e8ac97ad68b2234fdca5	
 ~/repo/DISCO/holes/h2/COVERAGE.tsv.count	d261aea14d45f6956b2ac77f34b53bc56863ac305ed73a6e8096edbe1dbf203d	
+~/repo/DISCO/holes/raw/ah33_time/ami_epochs.txt	5bcd047cb3f563dfd8924cdfcaf804035814bea7edc02aefe45bc9756e4be67e	
+~/repo/DISCO/holes/raw/ah33_time/j1820_points.tsv	bb534c6b3fd54694ea560bc130c2fc7bfaf9fd4171003c84c803b9b8c604d9df	
 ~/repo/DISCO/holes/AH33_RULE.md	321859eda0c4a8b5c4b2aa877a4552b38c821272b7252100ba9fd3425b08e4d4	none
 ~/repo/DISCO/holes/AH33_RULE.sha256	8aabfde0cd53fb9600bf98a48b057a7a3d23fc3171ffc97cb25b774653977a81	321859eda0c4a8b5c4b2aa877a4552b38c821272b7252100ba9fd3425b08e4d4
 ~/repo/DISCO/holes/AH33_RULE_2.md	47585aa8a38bf9834ccf117c50d0d888fa18b1822913318ff7c36b2ce76657ae	none
 ~/repo/DISCO/holes/AH33_RULE_2.sha256	d64d0d76ac9d7f58ea0a8586ccaeb6aa69e1b4cbbe7c3c081f689518fe76606a	47585aa8a38bf9834ccf117c50d0d888fa18b1822913318ff7c36b2ce76657ae
 ~/repo/DISCO/holes/ah37_gxwait2_set.json	ece37428afe7170439ae7282dd6922bf8a94479e332373db65f929281d30f149	
+~/repo/DISCO/holes/raw/ah37/more/beat.tsv	ae35fe28bd0c0c7ec6e9d5899690c77fd9ad8d597a43754e92ea8fb9a771360b	

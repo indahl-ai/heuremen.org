@@ -25,7 +25,7 @@ get.py prints the command to start with, and names any Python package you are mi
 For a stranger, cross_chip.py stops early. It also reads calibration records that IBM gives out itself.
 
 Raw files not posted
-- ~/repo/qia_mirror/records/ibm_kingston: 2026-11-02T18-37-11-05-00.json.gz. IBM's own calibration records, which IBM gives to account holders.
+- ~/repo/qia_mirror/records/ibm_kingston: 2026-11-02T18-37-11-05-00.json.gz, 56 kB. IBM's own calibration records, which IBM gives to account holders.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

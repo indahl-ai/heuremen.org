@@ -1,9 +1,10 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# One line is changed for posting: this reads its rows from beats.tsv, plain text. Ours reads the same rows from beats.npy.
 """DEFINED AFTER THE 2019 BEATS WERE SEEN. Which way did the beat go? Slope of log beat with days and with light, in each brightening, against 2018's. Every timed visit first, then those whose light less background is over half the background, then the ones left out, alone.
 Range: 95%, whole 5-day stretches redrawn, 4,000 draws, plain and weighed by each visit's own error. Three rulers of the beat: all the power, 1/256 to 64 a second (8.23's); in the reader's own band; lower hump.
 REPRODUCE: ~/repo/qvenv/bin/python -I -W ignore scripts/after.py > run/after_out.txt"""
 import os,numpy as np
-print(__doc__); A=list(np.load(os.path.expanduser('~/work/second check/j1820_2019/run/beats.npy'),allow_pickle=True)); BG=.0104; ob=np.array([int(r[0][-3:]) for r in A]); T=np.array([r[1] for r in A],float); raw=np.array([r[2] for r in A],float); L=np.log10(np.where(raw-BG<=0,.1*BG,np.maximum(raw-BG,1e-9)))
+print(__doc__); A=[l.rstrip('\n').split('\t') for l in open(os.path.expanduser('~/repo/papers/findings/disco_holes/j1820/beats.tsv'))]; BG=.0104; ob=np.array([int(r[0][-3:]) for r in A]); T=np.array([r[1] for r in A],float); raw=np.array([r[2] for r in A],float); L=np.log10(np.where(raw-BG<=0,.1*BG,np.maximum(raw-BG,1e-9)))
 def sl(v,y,W): m=(W*v).sum()/W.sum(); return (W*(v-m)*y).sum()/max((W*(v-m)**2).sum(),1e-12)
 br=raw-BG>.5*BG
 SET=[('spring, every timed visit',ob<=343),('spring, light over half the background',(ob<=343)&br),('spring, the rest alone',(ob<=343)&~br),('autumn, every timed visit',ob>=344),('autumn, light over half the background',(ob>=344)&br),('autumn, the rest alone',(ob>=344)&~br),('autumn, light rising, to 357',(ob>=344)&(ob<=357)&br),('autumn, light falling, from 357',(ob>=357)&br)]

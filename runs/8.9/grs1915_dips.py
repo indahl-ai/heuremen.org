@@ -1,4 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# One line is changed for posting: with no pointing file this says so. Ours prints nan there.
 
 ""
 import glob, json, os, re, sys, warnings; warnings.filterwarnings('ignore')
@@ -132,7 +133,7 @@ if __name__ == '__main__' and sys.argv[1] == 'read':
     with open(H + '/grs1915_dips.tsv', 'w') as o:
         print('# written by grs1915_dips.py read: every dip in the 28 RXTE pointings, the hole\'s own numbers; table row 0 = not in the paper\'s table', file=o); print(*C, sep='\t', file=o)
         for r in R: print(*('%.5g' % r[c] if isinstance(r[c], float) else r[c] for c in C), sep='\t', file=o)
-    for r in R: print('%2s %-15s %-5s | %4d s (%d unseen, on target %.0f%%) | beats %5.0f, by phase %5.0f, by light alone %5.0f (x%.2f) | low %.1f a second at %3d s, light lowest at %3d s | climb %4d s, %5.0f beats | ends at %.1f a second, light %4.0f, spike %5.0f | light gone, in seconds of the level %4.0f before %4.0f shoulder %4.0f outside | in beats %5.0f %5.0f %5.0f | early: %.1f a second, falls %.2f%% a second, beat %.1f%%, all flicker %.1f%%; whole dip beat %.1f%%' % (r['row'] or '-', r['obs'], r['cut'], r['sec'], r['unseen'], 100 * r['sky'], r['beats'], r['phase'], r['light_beats'], r['own'], r['low_pitch'], r['low_at'], r['light_low_at'], r['climb_s'], r['climb_beats'], r['end_pitch'], r['end_light'], r['spike'], r['gone_s_before'], r['gone_s_shoulder'], r['gone_s_outside'], r['gone_b_before'], r['gone_b_shoulder'], r['gone_b_outside'], r['early_pitch'], 100 * r['early_fall'], 100 * r['early_amp'], 100 * r['early_broad'], 100 * r['amp']))
+    for r in R: print('%2s %-15s %-5s | %4d s (%d unseen, on target %s) | beats %5.0f, by phase %5.0f, by light alone %5.0f (x%.2f) | low %.1f a second at %3d s, light lowest at %3d s | climb %4d s, %5.0f beats | ends at %.1f a second, light %4.0f, spike %5.0f | light gone, in seconds of the level %4.0f before %4.0f shoulder %4.0f outside | in beats %5.0f %5.0f %5.0f | early: %.1f a second, falls %.2f%% a second, beat %.1f%%, all flicker %.1f%%; whole dip beat %.1f%%' % (r['row'] or '-', r['obs'], r['cut'], r['sec'], r['unseen'], '%.0f%%' % (100 * r['sky']) if r['sky'] == r['sky'] else 'not known, no pointing file', r['beats'], r['phase'], r['light_beats'], r['own'], r['low_pitch'], r['low_at'], r['light_low_at'], r['climb_s'], r['climb_beats'], r['end_pitch'], r['end_light'], r['spike'], r['gone_s_before'], r['gone_s_shoulder'], r['gone_s_outside'], r['gone_b_before'], r['gone_b_shoulder'], r['gone_b_outside'], r['early_pitch'], 100 * r['early_fall'], 100 * r['early_amp'], 100 * r['early_broad'], 100 * r['amp']))
 def data():
     import csv, json
     T = {int(r['n']): r for r in csv.DictReader((l for l in open(H + '/grs1915_throws.tsv') if l[0] != '#'), delimiter='\t')}; R = {r['row']: r for r in json.load(open(X + 'dips.json')) if r['row']}
