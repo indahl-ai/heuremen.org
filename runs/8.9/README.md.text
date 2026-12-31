@@ -1,6 +1,6 @@
-Run files for finding 8.9: Radio and infrared flares from GRS 1915+105 came only with the deep slowdowns of its oscillation.
+Run files for finding 8.9: Short radio and infrared flares from GRS 1915+105 came only with the deep slowdowns of its oscillation.
 
-Source: Our analysis of public RXTE data with published radio and infrared curves (arXiv:astro-ph/9710374, 9711097, 0112044), ten nights from 1996 to 2002. The 2018 to 2020 readings: arXiv:2609.15672. The twelve dips: arXiv:astro-ph/0510061, pages 10, 12, 25 and 28. July 2002 infrared: arXiv:astro-ph/0501624, figure 2. Run files.
+Source: Our analysis of public RXTE data with published radio and infrared curves (arXiv:astro-ph/9710374, 9711097, 0112044), ten nights from 1996 to 2002. The 2018 to 2020 readings: arXiv:2609.15672. The twelve dips: arXiv:astro-ph/0510061, pages 10, 12, 25 and 28. Longer flares: arXiv:astro-ph/0008433, pages 2 to 4. July 2002 infrared: arXiv:astro-ph/0501624, figure 2. Run files.
 
 Scripts
 - grs1915_shot_gate.py
@@ -8,12 +8,14 @@ Scripts
 - dips_second.py
 - twelve_dips.py
 - july_match.py
+- long_flares.py
 
 What they printed
 - dips_color_out.text
 - dips_second_out.text
 - twelve_dips_out.text
 - july_match_out.text
+- long_flares_out.text
 - grs1915_shot_gate_bins_out.text
 - grs1915_shot_gate_ends_out.text
 - grs1915_shot_gate_forms_out.text

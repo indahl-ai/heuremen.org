@@ -1,0 +1,42 @@
+spectrum, day | edge free: line in eV with no dip, with the dip | edge held at 9.03: the same
+106 40401-01-07-00 1999-01-07 | 10, 49 | 45, 86
+107 40401-01-08-00 1999-01-09 | 2, 41 | 35, 75
+108 40401-01-09-00 1999-01-10 | -16, 21 | 37, 77
+109 40401-01-10-00 1999-01-10 | 2, 40 | 30, 70
+110 40401-01-11-01 1999-01-12 | 7, 45 | 21, 60
+111 40401-01-12-00 1999-01-13 | -4, 36 | 27, 68
+112 40401-01-13-00 1999-01-14 | 11, 52 | 31, 72
+113 40401-01-13-01 1999-01-14 | 13, 54 | 18, 59
+114 40401-01-14-00 1999-01-16 | 14, 53 | 29, 69
+115 40401-01-15-00 1999-01-18 | 12, 51 | 37, 78
+116 40401-01-16-00 1999-01-18 | 4, 44 | 22, 63
+117 40401-01-17-00 1999-01-20 | 24, 64 | 38, 79
+118 40401-01-18-00 1999-01-22 | 101, 148 | 95, 142
+119 40401-01-19-00 1999-01-23 | 128, 175 | 131, 179
+120 40401-01-20-00 1999-01-25 | 47, 89 | 33, 74
+121 40401-01-21-00 1999-01-26 | 26, 67 | 35, 77
+122 40401-01-22-00 1999-01-27 | 30, 71 | 38, 79
+123 40401-01-23-00 1999-01-28 | 10, 51 | 28, 69
+124 40401-01-24-00 1999-01-30 | 68, 112 | 67, 111
+125 40401-01-25-00 1999-01-30 | 47, 88 | 36, 77
+126 40401-01-26-00 1999-01-31 | 32, 74 | 31, 72
+127 40401-01-27-00 1999-02-02 | 30, 71 | 32, 73
+128 40401-01-28-00 1999-02-03 | 29, 70 | 30, 72
+25 January, edge free, no dip: 47; with the dip: 89
+26 to 28 January, edge free, no dip: 26, 30, 10; with the dip: 67, 71, 51
+30 January, edge free, no dip: 68, 47; with the dip: 112, 88
+31 January to 3 February, edge free, no dip: 32, 30, 29; with the dip: 74, 71, 70
+the 12 January zeros, edge free, no dip: -16 to 24, summed misfit 400
+the 12 January zeros, edge free, dip: 21 to 64, summed misfit 362
+the 12 January zeros, edge held, no dip: 18 to 45, summed misfit 489
+the 12 January zeros, edge held, dip: 59 to 86, summed misfit 452
+control, same dip put at 4.5 keV: misfit changes by 52, better on 0 of 12, middle line -20
+control, same dip put at 5.2 keV: misfit changes by 89, better on 0 of 12, middle line -14
+control, same dip put at 5.8 keV: misfit changes by 264, better on 0 of 12, middle line 20
+control, same dip put at 6.2 keV: misfit changes by 167, better on 0 of 12, middle line 45
+control, same dip put at 6.5 keV: misfit changes by 35, better on 0 of 12, middle line 56
+control, same dip put at 6.9 keV: misfit changes by -38, better on 12 of 12, middle line 47
+control, same dip put at 7.3 keV: misfit changes by -24, better on 8 of 12, middle line 15
+control, same dip put at 7.8 keV: misfit changes by -37, better on 10 of 12, middle line -16
+control, same dip put at 8.5 keV: misfit changes by 10, better on 1 of 12, middle line -13
+control, same dip put at 10.0 keV: misfit changes by 12, better on 3 of 12, middle line 16

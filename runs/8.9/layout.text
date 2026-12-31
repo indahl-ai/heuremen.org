@@ -6,6 +6,7 @@ where the scripts look for it	where it is
 ~/work/dips_second_20261231/post/dips_second_list.json	dips_second_list.json
 ~/repo/papers/findings/recount_8.9/twelve_dips.py	twelve_dips.py
 ~/repo/papers/findings/recount_8.9/july_match.py	july_match.py
+~/repo/papers/findings/recount_8.9/long_flares.py	long_flares.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_balance.py	grs1915_balance.py
 ~/repo/DISCO/holes/grs1915_dips.py	grs1915_dips.py

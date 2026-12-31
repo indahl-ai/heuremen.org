@@ -1,16 +1,21 @@
 Run files for finding 8.15: The iron line of XTE J1550-564 faded out of sight and came back.
 
-Source: Our analysis of the published RXTE fits, and our own fits to the same public spectra, starting from arXiv:astro-ph/0005599. Neutron star: arXiv:2001.00713, pages 2 and 4 to 11. Run files.
+Source: Our analysis of the published RXTE fits, and our own fits to the same public spectra, starting from arXiv:astro-ph/0005599. Dark dip: arXiv:2002.11873, pages 6 and 7. Neutron star: arXiv:2001.00713, pages 2 and 4 to 11. Run files.
 
 Scripts
 - nights.py
 - neutron_star_line.py
+- dark_dip.py
+- iron_fit.py
+- neighbor_team.py
 - refit_hold.py
 
 What they printed
 - rerun.text
 - refit_hold_out.text
 - neutron_star_line_out.text
+- dark_dip_out.text
+- neighbor_team_out.text
 - nights_out.text
 
 Where the numbers come from
