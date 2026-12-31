@@ -1,13 +1,15 @@
 Run files for finding 1.52: Time takes more of a pulsed qubit's energy than the light does on fez and marrakesh.
 
-Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. RIKEN: arXiv:2608.25484, page 8, table II. Run files.
 
 Scripts
 - tshare_pool.py
+- riken_train.py
 
 What they printed
 - rerun.text
 - tshare_pool_everyone.text
+- riken_train_out.text
 - second_check.text
 - energy_pool.text
 - tshare_pool_out.text

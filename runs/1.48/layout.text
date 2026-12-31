@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/paper/time_hunt/check_l/run3.py	run3.py
+~/repo/papers/findings/recount_1.48/riken_train.py	riken_train.py
 ~/repo/DISCO/paper/time_hunt/check_l/score3_lamp.py	score3_lamp.py
 ~/repo/arxiv_one_readout/control_run/analyze.py	analyze.py
 ~/repo/checks/reads_seat/bell_witness/build.py	build.py

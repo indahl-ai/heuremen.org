@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/work/check_f/logic/tshare_pool.py	tshare_pool.py
+~/repo/papers/findings/recount_1.48/riken_train.py	riken_train.py
 ~/work/check_f/logic/held.py	held.py
 ~/repo/arxiv_one_readout/length_repeat/job_ibm_kingston.json	experiments/2026-10-22-length-repeat/job_ibm_kingston.json
 ~/repo/arxiv_one_readout/length_repeat/r2/fez/job_ibm_fez.json	experiments/2026-10-22-length-repeat/job_ibm_fez_r2.json

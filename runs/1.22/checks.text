@@ -3,6 +3,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/1.22.txt	c6e6f02e0db564cb3d6954cb816c6a740d7b4d96f2a95621b9fbafe75701cee9	
 ~/repo/papers/findings/rerun2/1.22a.txt	13799ab292dd127f288e6125b8ebf66476050bdbdfff0787814b12e76006809a	
 ~/repo/papers/findings/rerun2/1.22h.txt	c6e6f02e0db564cb3d6954cb816c6a740d7b4d96f2a95621b9fbafe75701cee9	
+~/repo/papers/findings/recount_1.21/readout_reach.py	232336fbcf28480d7941d8b7d482ab43b66a4c76151ce542706daa73d793ecf1	
+~/repo/papers/findings/recount_1.21/readout_reach_out.txt	7d33232b0f7e3160c51d5b0e590dad18f78dc66f77526046cebdc2e4067299f9	
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
 ~/work/seat/findings_public/H-09/data/control_run/job_ibm_marrakesh.json	bafd555820e44993b67ff6c52d7e82bb523bacb15bd8a393e79c4e694623612d	

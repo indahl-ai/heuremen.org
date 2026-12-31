@@ -1,0 +1,10 @@
+IBM, arXiv:2204.03104, page 1:
+   "We attribute this increased dephasing to random in time Z-phase kicks on the control qubit due to the interplay between spectator relaxation and the control-spectator ZZinteraction"
+IBM, arXiv:2204.03104, page 2:
+   "on qubits from an IBM Quantum Falcon R5 device"
+   "with every additional spectator qubit being prepared in the |1⟩-state, starting from spectator Q1, the dephasing rate of the control qubit increases"
+   "In the ensemble average of many such shots, this shot-by-shot random phase accumulation manifests as an effective dephasing"
+IBM, arXiv:2204.03104, page 4:
+   "can be intuitively understood as a single phase-kick due to the ZZ-coupling when an excited spectator qubit relaxes"
+   "Without any CPMG pulses the control T (0) 2 ≈280 µs drops to T (0) 2 ≈30 µs when all three spectators are in state |1⟩"
+   "with a full revival at n ≈160"

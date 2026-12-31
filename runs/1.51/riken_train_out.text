@@ -1,0 +1,60 @@
+
+RIKEN, arXiv:2608.25484, page 8, figure 7(c), light off: 28 points
+with their printed share lifted back up: share per read from the first 15 reads 0.00478, from every point 0.00460, printed 0.00473
+   later points 20, read high 17, largest miss 3.7
+    17 reads: predicted 91.1, read 91.7
+    19 reads: predicted 90.3, read 91.6
+    22 reads: predicted 89.0, read 90.1
+    27 reads: predicted 86.9, read 88.2
+    33 reads: predicted 84.5, read 85.2
+    40 reads: predicted 81.7, read 83.1
+    49 reads: predicted 78.3, read 77.4
+    60 reads: predicted 74.3, read 75.6
+    73 reads: predicted 69.8, read 71.8
+    89 reads: predicted 64.7, read 65.0
+   108 reads: predicted 59.2, read 59.8
+   132 reads: predicted 52.8, read 50.4
+   161 reads: predicted 46.0, read 46.8
+   197 reads: predicted 38.8, read 39.9
+   240 reads: predicted 31.7, read 32.6
+   293 reads: predicted 24.7, read 23.5
+   358 reads: predicted 18.3, read 21.7
+   436 reads: predicted 12.7, read 16.5
+   533 reads: predicted  8.2, read 11.8
+   650 reads: predicted  4.9, read  7.4
+with no lifting: share per read from the first 15 reads 0.00475, from every point 0.00456, printed 0.00473
+   later points 20, read high 17, largest miss 4.0
+level at 15 reads: 94
+
+RIKEN, arXiv:2608.25484, page 8, figure 7(c), light on: 28 points
+with their printed share lifted back up: share per read from the first 15 reads 0.00781, from every point 0.00745, printed 0.00755
+   later points 20, read high 18, largest miss 2.2
+    17 reads: predicted 87.5, read 88.2
+    19 reads: predicted 86.2, read 86.7
+    22 reads: predicted 84.2, read 83.8
+    27 reads: predicted 81.0, read 80.9
+    33 reads: predicted 77.3, read 77.9
+    40 reads: predicted 73.3, read 74.3
+    49 reads: predicted 68.3, read 68.9
+    60 reads: predicted 62.8, read 63.3
+    73 reads: predicted 56.8, read 58.7
+    89 reads: predicted 50.2, read 52.4
+   108 reads: predicted 43.4, read 44.8
+   132 reads: predicted 36.1, read 37.1
+   161 reads: predicted 28.9, read 31.1
+   197 reads: predicted 22.0, read 23.4
+   240 reads: predicted 16.0, read 17.0
+   293 reads: predicted 10.8, read 11.6
+   358 reads: predicted  6.8, read  8.2
+   436 reads: predicted  4.1, read  4.9
+   533 reads: predicted  2.3, read  3.0
+   650 reads: predicted  1.4, read  1.7
+with no lifting: share per read from the first 15 reads 0.00775, from every point 0.00732, printed 0.00755
+   later points 20, read high 18, largest miss 2.4
+level at 15 reads: 89
+
+printed: light on loses 0.755 in 100 per read, light off 0.473 in 100 per slot of the same length; the wait is 63% of the loss
+after 8 reads: 0.963 left in the dark, 0.941 in the light, so the light took 0.022 more
+from 4 to 8 reads: the wait is 64% of the loss
+page 8: "We fit the resulting class populations to a three-class model with fixed per-measurement transition probability"
+page 19: "As the power increases, P10 rises and then plateaus"

@@ -1,0 +1,11 @@
+St. Louis, arXiv:1703.08371, page 2:
+   "applying 100 ns long probe pulses"
+   "A slight increase in the decay rate as the inter-measurement time interval Tm is decreased is expected from the non-QND character of the measurement"
+   "This either enhances (anti-Zeno effect, below the horizontal line) or suppresses (Zeno effect, above the horizontal line) the decay relative to the case without measurements"
+St. Louis, arXiv:1703.08371, page 6:
+   "we use the measured T1 times for large bath detuning (|δ|/2π > 4 MHz) to determine the additional decay rate arising due to the increased measurement rate and subtract this rate from the measured rates"
+   "These subtracted decay rates are 0.015 µs−1 and 0.007 µs−1 for the 2 MHz and 1 MHz measurement rates respectively"
+1 read(s) a microsecond add 0.007 a microsecond: 0.70 in 100 per read
+2 read(s) a microsecond add 0.015 a microsecond: 0.75 in 100 per read
+page 2, figure 1c, read by eye by two readers: decay about 0.0695 with no reads, 0.0785 at one read a microsecond, 0.084 at two
+by eye that adds about 0.009 and 0.0145 a microsecond: 0.9 and 0.7 in 100 per read

@@ -1,15 +1,17 @@
 Run files for finding 1.47: The energy equation holds through 32 pulses on kingston and fez.
 
-Source: Our data, IBM kingston and fez, October 2026, three runs on each. Run files.
+Source: Our data, IBM kingston and fez, October 2026, three runs on each. RIKEN: arXiv:2608.25484, page 8. Run files.
 
 Scripts
 - energy_equation.py
 - long_trains.py
+- riken_train.py
 
 What they printed
 - rerun.text
 - rerun2.text
 - long_trains_out.text
+- riken_train_out.text
 - second_check.text
 - f448_out.text
 - energy_equation_out.text
