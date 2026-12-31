@@ -23,7 +23,9 @@ def rows():
     R=[]; nb=collections.defaultdict(set)
     for c in ('fez','kingston','marrakesh'):
         J=json.load(open(A+'2026-10-22-reach-run/job_reach_ibm_%s.json'%c)); _rp=A+'2026-10-22-reach-run/raw_reach_ibm_%s.npz'%c; z=np.load(_rp) if os.path.exists(_rp) else None
-        if z is None: print('reach run left out on %s: no raw file at %s'%(c,_rp))
+        if z is None:
+            if os.environ.get('NO_REACH')!='1': sys.exit('own87.py stopped: %s is missing. It is in https://heuremen.org/runs/raw/reach_run.zip. To count without the reach run, set NO_REACH=1.'%_rp)
+            print('reach run left out on %s, NO_REACH=1: no raw file at %s'%(c,_rp))
         for a,b in J['info']['coupling_edges']: nb[a].add(b); nb[b].add(a)
         for i,l in enumerate(J['info']['layouts'] if z is not None else []): t,e,r=turn(z,J['meta'],len(l['S']),dict(layout=i,N=8)); R+=[(c,'reach%d'%l['centre'],q,t[k],e[k],r[k],frozenset(l['E'])) for k,q in enumerate(l['S'])]
         J=json.load(open(A+'2026-10-21-control-run/job_ibm_%s.json'%c)); z=np.load(A+'2026-10-21-control-run/raw_ibm_%s.npz'%c)

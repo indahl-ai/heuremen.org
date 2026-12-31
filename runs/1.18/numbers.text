@@ -33,8 +33,8 @@ and one did not	matched_out.txt	3 columns, 0 rows: sets 68 | inside turned 61 of
 gave −0.11 to 0.05	tones_out.txt	distance held: -0.11
 −0.11 to 0.05	tones_out.txt	distance held: +0.05
 100 neighbors there	tones_out.txt	neighbors 100 |
-against 0.57 to 0.77	tones_out.txt	tone 0.57, place 0.08
-0.57 to 0.77 on	tones_out.txt	tone 0.77, place 0.37
+gave 0.60 to 0.72 with	tones_out.txt	tone with place held 0.60
+0.60 to 0.72 with	tones_out.txt	tone with place held 0.72
 up to about 0.25 would	tones_out.txt	-0.15 to +0.25
 in none of 51 with both dark	bridges_out.txt	no pulsed qubit in either patch: 0 of 51 loud
 21 of 105 readings	bridges_out.txt	not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud

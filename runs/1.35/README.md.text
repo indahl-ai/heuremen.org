@@ -27,6 +27,6 @@ Added 30 December 2026
 - numbers.text
 - rerun2.text
 - score_2.py
-score_2.py is the same program as score.py with its notes taken out, set up for get.py.
+score_2.py is our own copy of score.py, set up for get.py. The two are not identical.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.35 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes. archive.text lists the raw files that are in our public archive, and the part each one is in. With that part unpacked: python3 get.py 1.35 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 We ran score.py open from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
