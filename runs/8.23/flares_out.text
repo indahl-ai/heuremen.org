@@ -1,0 +1,45 @@
+MAXI J1820+070: our beat beside the length of another team's average X-ray flare, day by day. Both come from the same telescope, so this checks the way of counting. Defined after the data.
+Stretches H1 to H6 are the other team's own. A slide moves by days on the clock and never wraps. Ranges: 95%, 4000 redraws of 10-day blocks, not proven by a coverage run.
+Usage: python3 flares.py flares_points.txt    (needs numpy and scipy)
+matched days 82
+H1        days 0.5 to 4.5,  4 matched, beat 0.16 to 0.26: rank soft -1.00 hard -1.00
+H2        days 9.5 to 25.5, 14 matched, beat 0.23 to 0.30: rank soft +0.83 hard +0.87
+H3        days 28.5 to 44.5, 11 matched, beat 0.36 to 0.56: rank soft -0.55 hard -0.65
+H4        days 48.5 to 61.5, 13 matched, beat 0.65 to 0.90: rank soft -0.82 hard -0.90
+H5        days 69.5 to 99.5, 30 matched, beat 0.90 to 0.68: rank soft -0.71 hard -0.74
+H6        days 102.5 to 112.5,  8 matched, beat 0.79 to 1.32: rank soft -0.88 hard -0.93
+after H6  days 114.5 to 115.5,  2 matched, beat 2.35 to 3.31: rank soft +nan hard +nan
+every matched day  soft n 81: rank -0.60 (-0.88 to -0.05; second seed -0.88 to -0.06) | steady change with days out of both -0.27 (-0.76 to +0.17)
+every matched day  hard n 82: rank -0.58 (-0.91 to -0.02; second seed -0.92 to -0.03) | steady change with days out of both -0.17 (-0.77 to +0.27)
+days 48 to 114     soft n 51: rank -0.78 (-0.85 to -0.54; second seed -0.86 to -0.54) | steady change with days out of both -0.79 (-0.85 to -0.42)
+days 48 to 114     hard n 51: rank -0.83 (-0.93 to -0.58; second seed -0.93 to -0.58) | steady change with days out of both -0.85 (-0.90 to -0.46)
+days 8 to 26       soft n 14: rank +0.83 (+0.20 to +0.83; second seed +0.20 to +0.83) | steady change with days out of both +0.15 (+0.02 to +0.49)
+days 8 to 26       hard n 14: rank +0.87 (+0.55 to +0.94; second seed +0.55 to +0.94) | steady change with days out of both +0.09 (-0.12 to +0.94)
+slides, days 48 to 114, flares taken that many days later (+) or earlier (-): rank soft, hard, days left
+  -30 days: +0.09 +0.05, 22
+  -27 days: +0.37 +0.31, 24
+  -24 days: +0.22 +0.21, 27
+  -21 days: +0.46 +0.50, 30
+  -18 days: +0.60 +0.62, 30
+  -15 days: +0.37 +0.43, 29
+  -12 days: +0.17 +0.18, 29
+   -9 days: -0.11 -0.07, 31
+   -6 days: -0.25 -0.29, 35
+   -3 days: -0.45 -0.48, 42
+   +0 days: -0.78 -0.83, 51
+   +3 days: -0.43 -0.51, 42
+   +6 days: +0.05 +0.04, 35
+   +9 days: +0.21 +0.22, 31
+  +12 days: +0.15 +0.11, 29
+  +15 days: +0.27 +0.30, 29
+  +18 days: +0.39 +0.36, 30
+  +21 days: +0.31 +0.27, 30
+  +24 days: +0.09 +0.05, 27
+  +27 days: +0.23 +0.30, 24
+  +30 days: +0.32 +0.34, 22
+day 48.5, 30 April 2018: beat 0.65, soft flare 0.42 s, hard 0.37 s
+day 61.5, 13 May 2018: beat 0.90, soft flare 0.31 s, hard 0.26 s
+day 99.5, 20 June 2018: beat 0.68, soft flare 0.46 s, hard 0.37 s
+day 112.5, 3 July 2018: beat 1.32, soft flare 0.26 s, hard 0.22 s
+day 9.5, 22 March 2018: beat 0.23, soft flare 0.36 s, hard 0.26 s
+day 25.5, 7 April 2018: beat 0.30, soft flare 0.46 s, hard 0.43 s

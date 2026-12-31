@@ -1,6 +1,6 @@
 Run files for finding 8.23: The flicker of MAXI J1820+070 sped up with time and with the color of its light, and brightness told us less.
 
-Source: Public data from NASA's NICER telescope, March to July 2018, and 2019. Our analysis. Second satellite: arXiv:2303.00481, table 1. Hard and soft breaks: arXiv:2502.14508, page 3 and figure 6. Run files.
+Source: Public data from NASA's NICER telescope, March to July 2018, and 2019. Our analysis. Second satellite: arXiv:2303.00481, table 1. Hard and soft breaks: arXiv:2502.14508, page 3 and figure 6. Flare lengths: arXiv:2411.03602, pages 6 and 7 and figure 6 on page 15. Run files.
 
 Scripts
 - four.py
@@ -14,6 +14,7 @@ Scripts
 - j_foretell.py
 - second_satellite.py
 - hard_break.py
+- flares.py
 - particles.py
 - first_beats.py
 
@@ -31,6 +32,10 @@ What they printed
 - second_satellite_out.text
 - hard_break_out.text
 - first_beats_out.text
+- flares_out.text
+
+Data the reading uses
+- flares_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

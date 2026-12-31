@@ -23,5 +23,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_8.23/hard_break.py	f38ccb5a879ed406348e525a23f30694f25e2c8c4d365367e488f3ffbfe89eff	
 ~/repo/papers/findings/recount_8.23/hard_break_out.txt	1d694a20da71b00e6a5085a6615967d5d6a4ce42fff6b00ffe549b5caff38276	
 ~/repo/papers/findings/recount_8.23/first_beats_out.txt	01d88013d211d05f426280d92cf841658ba38bdfd69604e413a0e22d995e28b6	
+~/repo/papers/findings/recount_8.23/flares.py	102b2b3970c310a37acaec260362e80f1796e8e32e1ec08649a82ca78b370e23	
+~/repo/papers/findings/recount_8.23/flares_points.txt	84d1954ed44ce77c8fbf68bb1817e9ca0de4a864533db9e32c8759a91e824ea0	
+~/repo/papers/findings/recount_8.23/flares_out.txt	3bfcb7c582efe15cf9a3b6a4b2178d01c716afdebf471f1eea69fc5948bec8fc	
 ~/repo/papers/findings/disco_holes/j1820/particles.py	31d6d44e7a3d5023c7eb1bbcbeb71fec609074c08cf61c49a42209714bc2fe08	
 ~/repo/papers/findings/recount_8.23/first_beats.py	8186d49e1eaa32441290edbd01f8db46e094d367d4c90670ce48a5c824d76fdc	

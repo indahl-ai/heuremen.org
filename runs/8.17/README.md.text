@@ -1,0 +1,19 @@
+Run files for finding 8.17: The galaxy NGC 1068 sends out far more energy in neutrinos than in gamma rays.
+
+Source: arXiv:2211.09972, 2510.13403, pages 8 and 19 for the newer numbers. Gamma-ray flux: the Fermi catalog, arXiv:2307.12546. The limit at higher energy: the MAGIC telescopes, arXiv:1906.10954, page 2, 95% confidence. The two rereadings: arXiv:2307.02333, table 1 on page 3 and page 4, and arXiv:2307.05142, table 1 on page 2 and page 4.
+
+Scripts
+- two_more.py
+
+What they printed
+- two_more_out.text
+
+Numbers on the page that these files do not print as such: 6, 7, 79, 13, 3.9, 125, 81, 173, 13.1, 110, 102, 3.3. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 8.17 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-3d97def7
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
