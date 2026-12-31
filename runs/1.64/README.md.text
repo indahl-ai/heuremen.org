@@ -1,6 +1,6 @@
 Run files for finding 1.64: A few neighbors carry most of the signal lost beyond waiting, and they are the same ones for six weeks.
 
-Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, with 21 and 22 October. Berkeley, arXiv:2403.18768, pages 10 and 13 to 18. Delft, arXiv:2503.13225, pages 2 and 3. Run files.
+Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, with 21 and 22 October. Outside run: Earl R. Decker, Bright Sand Canada Inc., IBM kingston, 30 December 2026, scored by us from Decker’s counts. Berkeley, arXiv:2403.18768, pages 10 and 13 to 18. Delft, arXiv:2503.13225, pages 2 and 3. Run files.
 
 Scripts
 - names.py
@@ -17,6 +17,7 @@ What they printed
 - mine3_out.text
 - echo112_out.text
 - berkeley_out.text
+- decker_kingston_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

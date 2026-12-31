@@ -1,0 +1,31 @@
+reader sha256 965cde34e3da73d4
+LEDGER of their light: 196791 whole pieces of 8 s in their views, 196161 read, 630 apart (a gap inside the 8 s, or a color with no light)
+loaded in 9 s
+
+HARD: 4047 blocks, 109 days with both; best factor x1.04 [1.00, 1.08] (moods redrawn, 1000), gain 36653 there, 33429 at x1.00
+  seed 1, another day's beat, best factor found again, 2000 deals: middle 18013, most 29226, as much as its own (36653) in 0.0000 | whole moods (39): middle 19435, most 30763, as much in 0.0000
+  seed 2, another day's beat, best factor found again, 2000 deals: middle 18075, most 28563, as much as its own (36653) in 0.0000 | whole moods (39): middle 19376, most 30316, as much in 0.0000
+  day by day at that factor: own beat better than the middle other day on 84, worse on 13, even on 12. Total lead 32113; ten biggest leads 50708:+3137 50707:+2829 50326:+2724 50709:+2333 50315:+2137 51487:+2111 51497:+1663 53139:+1517 50324:+1431 50726:+1236; ten biggest losses 53422:-108 50271:-62 55158:-55 54367:-23 53037:-9 55571:-5 50674:-3 50752:-1 50629:-0 55719:-0
+
+SOFT: 16263 blocks, 152 days with both; best factor x1.04 [1.00, 1.27] (moods redrawn, 1000), gain 6745 there, 6400 at x1.00
+  seed 1, another day's beat, best factor found again, 2000 deals: middle 5782, most 7862, as much as its own (6745) in 0.0765 | whole moods (43): middle 5792, most 8733, as much in 0.0875
+  seed 2, another day's beat, best factor found again, 2000 deals: middle 5808, most 8077, as much as its own (6745) in 0.0850 | whole moods (43): middle 5829, most 7744, as much in 0.0920
+  day by day at that factor: own beat better than the middle other day on 89, worse on 52, even on 11. Total lead 2846; ten biggest leads 53641:+499 53325:+459 52276:+398 53324:+357 50673:+298 52284:+221 52689:+213 50271:+97 52705:+85 53159:+71; ten biggest losses 53661:-304 53422:-179 51284:-26 51503:-18 50627:-9 53037:-8 50270:-7 50817:-6 52192:-5 50889:-4
+
+SOFT, right after a tick: 947 blocks, 98 days with both; best factor x1.08 [0.45, 1.13] (moods redrawn, 1000), gain 744 there, 708 at x1.00
+  seed 1, another day's beat, best factor found again, 2000 deals: middle 750, most 941, as much as its own (744) in 0.5650 | whole moods (33): middle 750, most 926, as much in 0.5685
+  seed 2, another day's beat, best factor found again, 2000 deals: middle 750, most 955, as much as its own (744) in 0.5675 | whole moods (33): middle 749, most 926, as much in 0.5575
+  day by day at that factor: own beat better than the middle other day on 57, worse on 29, even on 12. Total lead 179; ten biggest leads 50707:+23 50691:+16 50329:+15 50698:+14 50706:+12 55076:+9 50752:+7 53296:+7 50629:+7 50371:+6; ten biggest losses 51284:-12 51341:-4 53325:-3 50345:-3 52192:-3 50700:-2 53705:-2 53704:-2 50271:-2 55420:-2
+
+SOFT, no tick before: 15316 blocks, 116 days with both; best factor x1.04 [1.00, 1.32] (moods redrawn, 1000), gain 6003 there, 5692 at x1.00
+  seed 1, another day's beat, best factor found again, 2000 deals: middle 5116, most 7350, as much as its own (6003) in 0.0915 | whole moods (39): middle 5118, most 7098, as much in 0.1025
+  seed 2, another day's beat, best factor found again, 2000 deals: middle 5128, most 7420, as much as its own (6003) in 0.0985 | whole moods (39): middle 5146, most 7134, as much in 0.1010
+  day by day at that factor: own beat better than the middle other day on 62, worse on 44, even on 10. Total lead 2616; ten biggest leads 53641:+499 53325:+459 52276:+367 53324:+341 50673:+290 52284:+221 52689:+213 50271:+99 52705:+85 53159:+71; ten biggest losses 53661:-317 53422:-179 51284:-13 51503:-9 50627:-8 50270:-7 50817:-6 53037:-5 50250:-5 50889:-4
+
+THE COUNTS WITHIN 15 IN 100, days with a standing beat first; whole moods of days dealt, 2000 deals
+  hard, standing beat: 55 of 108 days, 40 moods | middle 32 (95 of 100: 23 to 41), as many in 0.0000 || middle 32 (95 of 100: 23 to 41), as many in 0.0000
+  hard, no standing beat: 7 of 34 days, 13 moods | middle 4 (95 of 100: 1 to 8), as many in 0.1385 || middle 4 (95 of 100: 1 to 8), as many in 0.1515
+  soft, standing beat: 59 of 172 days, 47 moods | middle 46 (95 of 100: 36 to 57), as many in 0.0125 || middle 46 (95 of 100: 35 to 57), as many in 0.0170
+  soft, no standing beat: 33 of 190 days, 20 moods | middle 32 (95 of 100: 22 to 43), as many in 0.4375 || middle 32 (95 of 100: 22 to 43), as many in 0.4495
+
+things looked at: 16 deals; 21 s

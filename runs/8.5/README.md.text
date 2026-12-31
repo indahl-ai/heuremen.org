@@ -1,24 +1,30 @@
-Run files for finding 8.5: The X-ray oscillation of GRS 1915+105 continues while the source looks quiet.
+Run files for finding 8.5: The X-ray oscillation of GRS 1915+105 continues through quiet stretches where its X-rays stay hard.
 
-Source: Our analysis of public RXTE data, 1996 to 2012. The long fade: arXiv:2501.03804, pages 4 and 5, rates read off figure 4; arXiv:2510.10017, pages 1, 4 and 5. Run files.
+Source: Our analysis of public RXTE data, 1996 to 2012. Soft stretches: arXiv:astro-ph/0103062, pages 1 and 2; arXiv:astro-ph/9904087, pages 1, 12 and 15. The long fade: arXiv:2501.03804, pages 4 and 5, rates read off figure 4; arXiv:2510.10017, pages 1, 4 and 5. Run files.
 
 Scripts
 - grs1915_hump.py
 - grs1915_quiet_by_day.py
 - fade.py
+- soft_deal.py
+- soft_papers.py
 
 What they printed
 - grs1915_quiet_by_day_out.text
 - fade_out.text
+- soft_deal_out.text
+- soft_papers_out.text
+- grs1915_hump_soft_out.text
 - bh_hump_pitch.text
 - grs1915_hump_make_out.text
 - grs1915_hump_pitch_out.text
 - grs1915_hump_slow_out.text
-- grs1915_hump_soft_out.text
 - grs1915_hump_strength_out.text
 - grs1915_hump_stretch_out.text
 - grs1915_hump_three_out.text
 - grs1915_hump_tie_out.text
+
+Numbers on the page that these files do not print as such: 4,000. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - fits_lite.py

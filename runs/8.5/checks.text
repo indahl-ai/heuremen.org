@@ -4,11 +4,15 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/grs1915_quiet_by_day_out.txt	46dd91d7bc9464ec47d66fe5643c91766d6f8f5c34e72a9fe081d6b173cb3bc9	
 ~/repo/papers/findings/recount_8.5/fade.py	91c7fa5611b78c7b0222a877d7b400067e7f003df920c9fa8fee928055214ab5	
 ~/repo/papers/findings/recount_8.5/fade_out.txt	6a0655f61b7d2ca3dac136500c2c1b8aa6b8b840d0b3d1fd502f42ac5cb8fc19	
+~/repo/papers/findings/recount_8.5/soft_deal.py	4a9e470b56e025db06116694af521edf1b305a65606c0539e98ba20ae7e6bdca	
+~/repo/papers/findings/recount_8.5/soft_deal_out.txt	6d5e075d1ddc3b8324659f3ee299c0110b6fd5b72c84ae82b36f18d2b7abf793	
+~/repo/papers/findings/recount_8.5/soft_papers.py	595a5740ca87c1a11f56494f87243b524517e2fa985e18be4571df6649f0a917	
+~/repo/papers/findings/recount_8.5/soft_papers_out.txt	de05928c0960d38660d7e3ae264c295e61abaa2d049ae406cc60bc867a84491f	
+~/repo/DISCO/holes/grs1915_hump_soft_out.txt	e1200068fe43f7eee7490f22859ae6e1fd87e60d3355f26118e4a95efccc0d58	
 ~/work/check_l/ride/r/bh_hump_pitch.txt	eaed006982511863627a263d8bca90af3ddeb27cb816312d849743d2b3632ef9	
 ~/repo/DISCO/holes/grs1915_hump_make_out.txt	8878b875dae25151ecf5257679107cf0908d9c209f895252f6797916c610152b	
 ~/repo/DISCO/holes/grs1915_hump_pitch_out.txt	e9b19b1c2cb6bb055d2510346c3c6fa2ab7bd6ab02769c4f9965c1f149c9c7cf	
 ~/repo/DISCO/holes/grs1915_hump_slow_out.txt	a3b2af3bed69de82954c48b245a3bee1c8fe8d5c7430287ff21ad13791712730	
-~/repo/DISCO/holes/grs1915_hump_soft_out.txt	e1200068fe43f7eee7490f22859ae6e1fd87e60d3355f26118e4a95efccc0d58	
 ~/repo/DISCO/holes/grs1915_hump_strength_out.txt	9f6bfc7062fb9daf0d8cdaa7768d38988177c6b1bdb145ef7319c6abfd12b47b	
 ~/repo/DISCO/holes/grs1915_hump_stretch_out.txt	d78f4bc66b6c8ece9b2d54c6370b118636f19096e503ae8eb76c10693177328a	
 ~/repo/DISCO/holes/grs1915_hump_three_out.txt	67332559c2ab452b73f27c8b944f780e75849cded0812c56045ebe234501bfd8	

@@ -1,0 +1,75 @@
+Finding 1.64: Earl R. Decker's run on ibm_kingston, 30 December 2026, scored by our own script from the raw counts. Decker, Bright Sand Canada Inc., wrote and sealed the plan before the run, using our daily runs to set the predictions. The raw counts are Decker's and are not posted here.
+
+E matches plan: True | neighbours 117 | q81 in S: True
+shots per setting pooled: {('D', 2, 'XX'): 2000, ('D', 2, 'YY'): 2000, ('D', 4, 'XX'): 2000, ('D', 4, 'YY'): 2000, ('D', 8, 'XX'): 2000, ('D', 8, 'YY'): 2000, ('M', 2, 'XX'): 2000, ('M', 2, 'YY'): 2000, ('M', 4, 'XX'): 2000, ('M', 4, 'YY'): 2000, ('M', 8, 'XX'): 2000, ('M', 8, 'YY'): 2000}
+q81 c(4,8)=15.6  c(2,4,8)=16.0  c2=17.1 c4=15.5 c8=15.8  copy0=15.4 copy1=15.9  A_D(8)=0.771 R4=0.537
+q81 p0=0.0060 p1=0.9825 |p1-p0|=0.9765; neighbours under 0.5: [146]
+VOID checks q81: copies differ 0.5 limit 5.7 | A_D(8)>=0.20 True | readout ok True
+q81 VERDICT: REPEATED | secondary in 13.5-18.5: True
+rank  qubit  c(4,8)  R(4)  A_D(8)  |p1-p0|  set
+  1  q146    20.2  0.224  0.044  0.017   FAINT
+  2  q81     15.6  0.537  0.771  0.977 CORE  
+  3  q88      7.9  0.744  0.237  0.989 CORE  
+  4  q121     6.8  0.656  0.102  0.570   FAINT
+  5  q86      6.3  0.815  0.278  0.985 CORE  
+  6  q96      3.5  0.849  0.747  0.956 CORE  
+  7  q98      3.5  0.878  0.703  0.989 CORE  
+  8  q43      3.4  0.947  0.249  0.924   
+  9  q93      3.1  0.874  0.762  0.994 CORE  
+ 10  q115     2.3  0.892  0.214  0.980   
+ 11  q136     2.3  0.924  0.885  0.991 full  
+ 12  q24      2.1  0.931  0.375  0.976   
+ 13  q150     2.0  0.946  0.848  0.983 CORE  
+ 14  q116     1.8  0.941  0.633  0.860 full  
+ 15  q12      1.5  0.950  0.843  0.907  (outside) 
+ 16  q67      1.5  0.934  0.782  0.995  (outside) 
+ 17  q87      1.5  0.911  0.626  0.946 full (outside) 
+ 18  q112     1.5  0.946  0.084  0.837 full (outside) FAINT
+ 19  q124     1.5  0.946  0.776  0.944 full (outside) 
+ 20  q113     1.4  0.920  0.212  0.740  (outside) 
+ 21  q130     1.4  1.095  0.243  0.968  (outside) 
+ 22  q127     1.3  0.956  0.730  0.868  (outside) 
+ 23  q107     1.2  0.959  0.797  0.966 full (outside) 
+ 24  q139     1.2  0.897  0.234  0.973 full (outside) 
+ 25  q143     1.1  0.947  0.564  0.962  (outside) 
+named members, every one:
+  q81   rank   2  c= 15.6 R4=0.537 A_D(8)=0.771 CORE IN
+  q86   rank   5  c=  6.3 R4=0.815 A_D(8)=0.278 CORE IN
+  q87   rank  17  c=  1.5 R4=0.911 A_D(8)=0.626  OUT
+  q88   rank   3  c=  7.9 R4=0.744 A_D(8)=0.237 CORE IN
+  q93   rank   9  c=  3.1 R4=0.874 A_D(8)=0.762 CORE IN
+  q96   rank   6  c=  3.5 R4=0.849 A_D(8)=0.747 CORE IN
+  q98   rank   7  c=  3.5 R4=0.878 A_D(8)=0.703 CORE IN
+  q107  rank  23  c=  1.2 R4=0.959 A_D(8)=0.797  OUT
+  q112  rank  18  c=  1.5 R4=0.946 A_D(8)=0.084  OUT
+  q116  rank  14  c=  1.8 R4=0.941 A_D(8)=0.633  IN
+  q124  rank  19  c=  1.5 R4=0.946 A_D(8)=0.776  OUT
+  q136  rank  11  c=  2.3 R4=0.924 A_D(8)=0.885  IN
+  q139  rank  24  c=  1.2 R4=0.897 A_D(8)=0.234  OUT
+  q150  rank  13  c=  2.0 R4=0.946 A_D(8)=0.848 CORE IN
+faint core: [] | I1 True | I2 True (9 of 14)
+IDENTITY: SUPPORTED
+chip median c(4,8) all 117: 0.2 | faint neighbours: [112, 121, 131, 146]
+
+EACH COPY ALONE, AND THE SHOTS REDRAWN (defined after the data)
+pooled: q81 15.6 | I1 True | full set 9 of 14, I2 True | faint core []
+   core failing: []
+   top: [146, 81, 88, 121, 86, 96, 98, 43, 93, 115, 136, 24, 150, 116]
+   q150 R4 0.9455 | median all 0.20
+   seed 1, 1000 redraws: I1 0.381 | full set 9+ 0.618 | both 0.297 | q81 sd 0.86
+   seed 2, 1000 redraws: I1 0.410 | full set 9+ 0.609 | both 0.303 | q81 sd 0.91
+copy 0: q81 15.4 | I1 False | full set 8 of 14, I2 False | faint core []
+   core failing: [(150, 'c 1.6', 'R4 0.9718', 'OUT')]
+   top: [146, 81, 88, 121, 86, 96, 98, 93, 115, 116, 24, 130, 136, 78]
+copy 1: q81 15.9 | I1 True | full set 9 of 14, I2 True | faint core []
+   core failing: []
+   top: [81, 146, 88, 43, 86, 98, 121, 96, 93, 87, 150, 136, 61, 115]
+
+Chance: 14 names picked at random from 117 put 14 x 14 / 117 = 1.7 in the top 14.
+Plan's band for q81: 14.0 to 18.5. Plan's line for the full set: at least 9 of 14. Plan's limit for the core: R(4) under 0.95.
+q81, 95 percent range from redrawn shots: 14.0 to 17.4 (2,000 draws, seed 1; not proven by a coverage run).
+
+OUR 30 DAILY RUNS BY THE SAME STATISTICS
+full shots: I1 days 27 of 30 | count 9 to 14 | q150 R4 median 0.895 range 0.877 to 0.951 | days at or above 0.9455: 1 | q150 c median 2.7
+halves seed 1 : I1 0.874 count 9+ 0.984 q150 R4 >= 0.9455: 0.035
+halves seed 2 : I1 0.877 count 9+ 0.983 q150 R4 >= 0.9455: 0.035
