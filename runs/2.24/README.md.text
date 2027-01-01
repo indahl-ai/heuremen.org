@@ -1,6 +1,6 @@
 Run files for finding 2.24: Lost coherence can return from a coupled neighbor.
 
-Source: Our data, IBM fez and phoenix, 22 October 2026. Rigetti and NASA: arXiv:2403.07836, pages 5, 6 and 14, with the sizes measured from the dots in figure 8. Johns Hopkins and IBM: arXiv:2412.16092, page 10, figure 4. Run files.
+Source: Our data, IBM fez and phoenix, 22 October 2026. Rigetti and NASA: arXiv:2403.07836, pages 5, 6, 8 and 14, with the sizes measured from the dots in figure 8. Johns Hopkins and IBM: arXiv:2412.16092, pages 10 and 27, figures 4 and 16. Run files.
 
 Scripts
 - home.py
@@ -15,6 +15,7 @@ What they printed
 
 Data the reading uses
 - lima_points.text
+- flip_timing_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

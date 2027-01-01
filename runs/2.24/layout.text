@@ -3,6 +3,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/gaps/worked_out.py	worked_out.py
 ~/repo/papers/findings/recount_2.24/rigetti_return.py	rigetti_return.py
 ~/repo/papers/findings/recount_2.24/lima_points.txt	lima_points.text
+~/repo/papers/findings/recount_2.24/flip_timing_points.txt	flip_timing_points.text
 ~/repo/arxiv_one_readout/zz_revival/analyze_zz.py	analyze_zz.py
 ~/repo/DISCO/holes/per_unit.py	per_unit.py
 ~/repo/arxiv_one_readout/zz_revival/job_zz_ibm_fez.json	experiments/2026-10-22-one-neighbour-revival/job_zz_ibm_fez.json

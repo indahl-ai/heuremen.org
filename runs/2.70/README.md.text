@@ -1,6 +1,6 @@
 Run files for finding 2.70: At Yale, brighter and shorter readouts knocked a qubit out of place far more often.
 
-Source: arXiv:2407.10934, pages 1 and 5, table I; the two ratios are ours; Grenoble, arXiv:2509.05126, pages 3, 4 and 15; Google, arXiv:2212.05097, page 2. Run files.
+Source: arXiv:2407.10934, pages 1 and 5, table I; the two ratios are ours; Grenoble, arXiv:2509.05126, pages 3, 4 and 15; Google, arXiv:2212.05097, page 2; RIKEN, arXiv:2608.25484, pages 4 and 19. Zurich, arXiv:2309.07060, pages 11 and 12; Santa Barbara, arXiv:1411.7403, supplement, PDF pages 16, 17, 19 and 21. Run files.
 
 Scripts
 - grenoble_bright.py
@@ -10,8 +10,11 @@ What they printed
 
 Data the reading uses
 - google_points.text
+- riken_points.text
+- zurich_points.text
+- santa_barbara_points.text
 
-Numbers on the page that these files do not print as such: 240, 1.2, 100, 7.6, 0.12, 0.48, 2.14, 7.76, 2.6, 65, 99.5. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 240, 7.6, 0.12, 0.48, 2.14, 7.76, 65, 99.5, 26, 6. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

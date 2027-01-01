@@ -1,6 +1,6 @@
 Run files for finding 2.71: Qubits that share light lose time together.
 
-Source: arXiv:1912.04982, pages 6 to 9, figures 4 and 5; the scores are our reading of figure 4(f); Delft, arXiv:1306.4002, pages 1 to 3 and figures S4 and S6. Run files.
+Source: arXiv:1912.04982, pages 6 to 9 and 12, figures 4 to 6; the scores are our reading of figure 4(f); Delft, arXiv:1306.4002, pages 1 to 3 and figures S4 and S6. Run files.
 
 Scripts
 - delft_pair.py
@@ -10,8 +10,9 @@ What they printed
 
 Data the reading uses
 - mit_drive_points.text
+- brightness_and_beat_points.text
 
-Numbers on the page that these files do not print as such: 0.22, 1.18, 0.24. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 1.18, 35, 28. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

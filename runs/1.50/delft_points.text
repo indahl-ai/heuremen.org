@@ -1,0 +1,5 @@
+# Delft thesis, arXiv:2504.17082, PDF page 122, figure 4.23 b and d, worked out from the drawn curves. Words: PDF page 121.
+# One qubit. No matching wait without light is shown.
+# qubit pitch, gigahertz | flaw pitch, gigahertz | share of 1s that read as 0
+6.106 | 6.104 | 0.127
+6.060 | 6.104 | 0.016

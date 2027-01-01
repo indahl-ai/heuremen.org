@@ -22,6 +22,7 @@ What they printed
 Data the reading uses
 - outside_reads_points.text
 - weizmann_points.text
+- riken_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

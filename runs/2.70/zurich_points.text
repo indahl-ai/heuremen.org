@@ -1,0 +1,7 @@
+# arXiv:2309.07060, Zurich. Readout knocking a qubit above its two levels, and the state of its neighbors. Printed by the team unless marked.
+what	value	where
+middle qubit above its two levels after one cycle, both neighbors in 1	0.37 in 100, error 0.02	page 11
+middle qubit above its two levels after one cycle, both neighbors in 0	0.04 in 100, error 0.05	page 11
+direct test, middle qubit in 0 and one neighbor in 1, both read for 600 billionths of a second: neighbor found in 0 and middle qubit two levels up, highest	about 1 in 100	figure 12b, page 12, read by eye
+same test with the neighbor's pitch moved to either end of the plot	under about 0.1 in 100	figure 12b, page 12, read by eye
+the direct test used weaker light than the cycles, and a longer pulse (600 against 250 billionths of a second)		page 11

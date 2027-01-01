@@ -1,0 +1,9 @@
+# Santa Barbara and Google, arXiv:1411.7403. Photons and pulse length: table S3, PDF page 21.
+# Share above the two working levels after eight rounds: figure S17a, PDF page 19, read off the marks.
+# Two-qubit gates run between the readouts. Cause the team suspects: PDF pages 16 and 17.
+# qubit | photons | pulse, billionths of a second | share at round 8
+Q1 | 37 | 160 | 0.019
+Q3 | 18 | 300 | 0.037
+Q5 | 10 | 300 | 0.038
+Q7 | 14 | 300 | 0.057
+# The caption of figure S17 says part of the rise can come from 1s misread as the higher level.

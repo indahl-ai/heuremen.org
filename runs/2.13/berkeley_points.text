@@ -1,0 +1,9 @@
+# Berkeley, arXiv:2003.03307, page 13, table II. Lower two levels. No errors are printed.
+# Energy share = echo time / (2 x energy lifetime)
+# qubit | energy lifetime, microseconds | echo time, microseconds | energy share
+Q1 | 70 | 71 | 0.507
+Q2 | 49 | 51 | 0.520
+Q3 | 43 | 46 | 0.535
+Q4 | 55 | 64 | 0.582
+Q5 | 63 | 74 | 0.587
+# middle of the five: 0.535

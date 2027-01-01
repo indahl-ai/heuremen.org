@@ -23,6 +23,7 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- atom_computing_points.text
 - atoms.py
 - atoms_out.text
 - checks.text

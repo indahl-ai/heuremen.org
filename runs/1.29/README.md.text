@@ -1,6 +1,6 @@
 Run files for finding 1.29: An echo cancels most of the shift.
 
-Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Silicon: arXiv:2512.12648, pages 2 and 3. Kyiv: arXiv:2604.18734, pages 4 to 7 and 17. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Silicon: arXiv:2512.12648, pages 2 and 3. Kyiv: arXiv:2604.18734, pages 4 to 7 and 17. Phoenix: arXiv:2610.23840, pages 21 to 24. Run files.
 
 Scripts
 - analyze_dd.py
@@ -10,6 +10,9 @@ What they printed
 - rerun.text
 - kyiv_echo_out.text
 - results_dd.text
+
+Data the reading uses
+- phoenix_echo_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

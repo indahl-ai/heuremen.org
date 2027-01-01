@@ -1,0 +1,16 @@
+# IBM, arXiv:2105.15201. Ten qubits timed about once a day for about nine months.
+# Table II, page 10: average and standard deviation of the energy lifetime, microseconds. Spread = their ratio.
+# Table III, page 10: test against a random walk or a slide; a p-value under 0.05 means neither is needed.
+# qubit | average | standard deviation | spread | p-value
+1 | 86.1 | 28.3 | 0.33 | 9.1e-14
+3 | 97.2 | 26.4 | 0.27 | 1.0e-6
+5 | 107.0 | 28.5 | 0.27 | 1.6e-15
+7 | 31.4 | 5.6 | 0.18 | 5.2e-18
+9 | 107.9 | 29.3 | 0.27 | 2.5e-19
+11 | 68.4 | 17.7 | 0.26 | 5.8e-12
+13 | 106 | 32.7 | 0.31 | 1.9e-6
+15 | 98.8 | 28.4 | 0.29 | 3.0e-15
+17 | 104.1 | 28.3 | 0.27 | 1.4e-14
+19 | 113.4 | 35.1 | 0.31 | 7.3e-3
+# Page 12: all ten are linked to their last readings for 1 to 2 days; qubits 1 and 13 appear to have long time trends.
+# Page 5: drift is not observed in these qubits. They are not compared with a posted number.

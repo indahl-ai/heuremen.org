@@ -1,0 +1,14 @@
+# Two checks on where a returning signal comes from. Read by eye by two readers.
+# Rigetti and NASA, arXiv:2403.07836, page 8, figure 5: fitted average curves. 1 is the full signal.
+# flips on the two qubits | qubit | lowest | at, microseconds | next top | at, microseconds | value at 60
+in step | 101 | -0.6 | 27 | 0.15 | 54 | 0.12
+in step | 102 | -0.57 | 24 | 0.12 | 50 | 0.05
+out of step | 101 | no swing | - | - | - | 0.63
+out of step | 102 | no swing | - | - | - | 0.22
+# Johns Hopkins and IBM, arXiv:2412.16092, page 27, figure 16, IBM cairo. Chance of reading the starting state; 0.5 is no signal.
+# neighbors | qubit | first low | at, microseconds | next top | at, microseconds
+left alone | 0 | 0.06 | 20 | 0.87 | 41
+left alone | 3 | 0.13 | 23 | 0.83 | 47
+flipped to cancel the coupling | 0 | 0.48 | 12 | 0.90 | 23
+flipped to cancel the coupling | 3 | 0.25 | 9 | 0.84 | 26
+# With the neighbors cancelled, the team takes the swing that is left as a sign of a flaw in the chip (page 27).

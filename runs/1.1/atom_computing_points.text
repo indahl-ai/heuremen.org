@@ -1,0 +1,9 @@
+# Atom Computing, arXiv:2305.19119, page 5, figure 3, read by eye by two readers.
+# Shift set by the second beam, millions of cycles a second | turn, radians | share of signal lost
+74 | 1.6 | 0.013
+56 | 2.3 to 2.4 | 0.03
+37 | 3.7 to 3.8 | 0.09
+23 | 6.4 | 0.25
+9 | 17 | 0.88
+# second beam alone: 0 turn and 0 loss at all five, within the marks
+# 17 radians is 2.7 full turns; 1.6 radians is 91 degrees, the size printed on page 4

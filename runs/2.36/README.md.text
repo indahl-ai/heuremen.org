@@ -1,6 +1,6 @@
 Run files for finding 2.36: IBM's stated energy lifetimes go out of date between updates.
 
-Source: Our data, 2,762 calibration jobs on eight IBM processors. Maryland: arXiv:2612.48607, pages 9, 10 and 23 to 25. Fermilab: arXiv:2409.09926, page 2. Changsha: arXiv:2602.07522, pages 2 to 5. San Sebastian: arXiv:2207.06838, pages 16 to 18. Run files.
+Source: Our data, 2,762 calibration jobs on eight IBM processors. Maryland: arXiv:2612.48607, pages 9, 10 and 23 to 25. Fermilab: arXiv:2409.09926, page 2. Changsha: arXiv:2602.07522, pages 2 to 5. IBM: arXiv:2105.15201, pages 5, 10 and 12. San Sebastian: arXiv:2207.06838, pages 16 to 18. Run files.
 
 Scripts
 - peg_crawl.py
@@ -21,12 +21,13 @@ What they printed
 Data the reading uses
 - fermilab_points.text
 - spain_points.text
+- ibm_nine_months_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 13, 93. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 33, 93. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - ibm_records.py
@@ -35,7 +36,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.36 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran peg_crawl.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. On 1 January 2027 we ran by_age.py from the posted files and our public archive. Every line it printed is the same as in our own run. Without the archive files it finds no jobs and prints an empty table.
+We ran peg_crawl.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. On 1 January 2027 we ran by_age.py from the posted files and our public archive. Every line it printed is the same as in our own run. Without the archive files it finds no jobs and prints an empty table. On 1 January 2027 we ran changsha.py the same way and got our printout, all 167 lines. Type changsha.py 2602.07522.pdf. It needs pymupdf and numpy, and the paper's PDF from arXiv.
 
 What to type after a script's name
 - maryland_hour.py 2612.48607.pdf      (needs pymupdf)

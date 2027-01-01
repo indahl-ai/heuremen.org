@@ -1,3 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.70/grenoble_bright.py	grenoble_bright.py
 ~/repo/papers/findings/recount_2.70/google_points.txt	google_points.text
+~/repo/papers/findings/recount_2.70/riken_points.txt	riken_points.text
+~/repo/papers/findings/recount_2.70/zurich_points.txt	zurich_points.text
+~/repo/papers/findings/recount_2.70/santa_barbara_points.txt	santa_barbara_points.text
