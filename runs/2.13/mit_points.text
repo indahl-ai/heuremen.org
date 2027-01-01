@@ -1,0 +1,5 @@
+# Finding 2.13. One MIT qubit, arXiv:1801.00467, before and after 20 dB more blocking on the line into its readout resonator. Read by two readers, 1 January 2027.
+# Timing lifetime is with one flip halfway. Times in millionths of a second, as the text on page 4 prints them.
+before: energy 35 to 55, timing 40. Leftover photons in the resonator about 0.006 on average (page 4)
+after:  energy did not change, timing 80. Leftover photons under 0.0006 (page 4). Figure 4b on page 5 shows the spread of timing readings
+also changed between the two: the fridge was warmed and cooled, and an isolator, a directional coupler and an amplifier were added after the resonator (page 8)

@@ -6,6 +6,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.13/stanford_points.txt	stanford_points.text
 ~/repo/papers/findings/recount_2.13/other_labs.py	other_labs.py
 ~/repo/papers/findings/recount_2.13/other_labs_points.txt	other_labs_points.text
+~/repo/papers/findings/recount_2.13/mit_points.txt	mit_points.text
 ~/repo/arxiv_one_readout/hahn_t2/hahn.py	hahn.py
 ~/repo/arxiv_one_readout/hahn_t2/hahn_pool.py	hahn_pool.py
 ~/repo/arxiv_one_readout/ladder_run/job_ladder_ibm_kingston.json	experiments/2026-10-23-coherence-ladder/job_ladder_ibm_kingston.json

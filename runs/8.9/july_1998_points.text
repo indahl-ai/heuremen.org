@@ -1,0 +1,13 @@
+# GRS 1915+105, 10 July 1998. Six small infrared flares, and the X-ray beat beside them. Defined after the data.
+# Infrared: the curve drawn in arXiv:astro-ph/0001472, figure 1, page 11. Times are seconds after the start of day MJD 51004.
+# Beat: our reading of public RXTE data, observations 30182-01-03-00 and 30182-01-03-01. The night's starting beat is 9.06 a second.
+# flare | infrared top, s | height as seen, mJy | start of the nearest slow stretch, s | its lowest beat, a second | note
+1 | 18954 | 0.32 | 18884 | 4.22 |
+2 | 20834 | 0.46 | 20937 | 4.01 |
+3 | 23114 | 0.38 | not seen | 4.54 | no X-rays within 800 s. They came back at about 23955, 841 s after the top, and ran to about 25624 with a gap at each end. The beat was at its lowest, 4.54, as they came back and 6.0 at the end, so the true lowest may have been missed
+4 | 26484 | 0.43 | 26543 | 4.21 | the start was not seen: no X-rays from 25620 to 26544, and the light was already falling when they came back. Going by flares 1, 2 and 6, this stretch began about 30 to 210 s earlier
+5 | 28744 | 0.61 | none | none | no X-rays within 800 s
+6 | 32294 | 0.44 | 32279 | 4.12 | start seen; X-rays running, with no steady beat from 32211 to 32279
+# The team gives 0.3 to 0.6 mJy as seen and about 5 to 10 with the dust corrected (pages 2 and 4).
+# The team says the infrared starts 200 to 600 seconds before the X-ray dips (page 5).
+# The X-ray panel drawn in the paper runs about 205 seconds late against the satellite's own record. We can't tell which panel is off.

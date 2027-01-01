@@ -1,6 +1,6 @@
 Run files for finding 8.16: In some flares of our galaxy's black hole, the infrared peaked first and the direction of its polarization turned second.
 
-Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The camera check: arXiv:1010.4708, pages 1 and 13. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165. The later flares: arXiv:1810.12641, pages 2 and 5, and arXiv:2307.11821, page 3. Run files.
+Source: arXiv:astro-ph/0611737, arXiv:0907.5466, page 7. The camera check: arXiv:1010.4708, pages 1 and 13. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, pages 14 and 16 to 18, arXiv:0712.3165. The later flares: arXiv:1810.12641, pages 2 and 5, and arXiv:2307.11821, page 3. Run files.
 
 Scripts
 - later_flares.py

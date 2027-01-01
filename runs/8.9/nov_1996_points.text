@@ -1,0 +1,10 @@
+# GRS 1915+105, 1 November 1996. arXiv:astro-ph/9909465.
+# interval | average beat, a second | error, 3 sigma | where
+before the outburst | 5.23 | 0.11 | table 3, page 6
+the outburst | not seen | | table 3, page 6
+the dip | 4.12 | 0.18 | table 3, page 6
+after | 5.16 | 0.13 | table 3, page 6
+later | 4.58 | 0.08 | table 3, page 6
+# 4.12 over 5.23 is 0.79.
+# Radio at 15 GHz: about 20 mJy just before the rise, about 60 at the top. Read off figure 2, page 4. The text gives about 60 at the top (page 2).
+# The X-rays were blocked by the Earth while the radio began to rise (page 2).
