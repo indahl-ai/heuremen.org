@@ -1,6 +1,6 @@
 Run files for finding 8.32: In three black holes, the fast flicker of visible or infrared light has come 0.1 to 0.2 seconds after the X-rays.
 
-Source: GX 339-4: arXiv:1005.4685, pages 1 and 19, arXiv:1002.1233, page 3, and arXiv:1510.08907, pages 4 and 5. MAXI J1820+070: arXiv:1910.04174, pages 3 and 4, and arXiv:2105.11769, pages 1, 8 and 12. V404 Cygni: arXiv:1710.09838, pages 2, 10 and 19. Swift J1753.5-0127: arXiv:2407.00195, pages 4 and 7. Swift J1727.8-1613: arXiv:2503.20862, page 5. MAXI J1535-571: arXiv:2102.06710, pages 6 and 8. The count of three: arXiv:2308.15570, page 2. Run files.
+Source: GX 339-4: arXiv:1005.4685, pages 1 and 19, arXiv:1002.1233, page 3, and arXiv:1510.08907, pages 4 and 5. MAXI J1820+070: arXiv:1910.04174, pages 3 and 4, and arXiv:2105.11769, pages 1, 8 and 12. V404 Cygni: arXiv:1710.09838, pages 2, 10 and 19. Swift J1753.5-0127: arXiv:2407.00195, pages 4 and 7. Swift J1727.8-1613: arXiv:2503.20862, page 5. MAXI J1535-571: arXiv:2102.06710, pages 6 to 8. The count of three: arXiv:2308.15570, page 2. Run files.
 
 Scripts
 - light_after_xrays.py
