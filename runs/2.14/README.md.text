@@ -1,6 +1,6 @@
 Run files for finding 2.14: Light costs neighbors more than waiting does, and a few pay most of it.
 
-Source: Our data, six IBM processors, October 2026. IBM: arXiv:2207.04836, pages 8, 13, 27 and 28. Run files.
+Source: Our data, six IBM processors, October 2026. IBM: arXiv:2207.04836, pages 8, 13, 27 and 28. Delft: arXiv:2504.17082, PDF pages 91, 119, 124 and 125, our arithmetic. Run files.
 
 Scripts
 - stated_length.py
@@ -8,6 +8,7 @@ Scripts
 - by_name.py
 - by_name_long.py
 - two_labs.py
+- delft17.py
 
 What they printed
 - rerun.text
@@ -16,6 +17,10 @@ What they printed
 - no_stretch_out.text
 - stated_length_out.text
 - two_labs_out.text
+- delft17_out.text
+
+Data the reading uses
+- delft17_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

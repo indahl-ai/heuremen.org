@@ -1,0 +1,11 @@
+arXiv:2302.12330, figure S5(b), PDF page 16
+axis misfit 0.0002 a second, 0.0000 ms
+wait between readouts in ms, crossings a second, error bar from and to
+ 0.02  0.67  0.61 to 0.72
+ 0.11  0.23  0.20 to 0.26
+ 0.41  0.23  0.19 to 0.26
+ 0.81  0.18  0.15 to 0.21
+ 1.51  0.20  0.17 to 0.23
+ 2.51  0.21  0.18 to 0.24
+ 4.01  0.17  0.15 to 0.20
+first 0.67; the other 6 run 0.17 to 0.23, average 0.20; first over average 3.3

@@ -1,0 +1,23 @@
+arXiv:2504.17082, figure 4.25, PDF page 125
+
+square pulse: 72 pairs, lowest -18, middle 1.0, below zero 29, above 39, at zero 4
+  reading X2, loss on D5: 177 thousand a second, keeps 0.928 of the wait, same readout line
+  reading Z3, loss on D5: 113 thousand a second, keeps 0.954 of the wait, same readout line
+  reading Z2, loss on D6: 45 thousand a second, keeps 0.981 of the wait, same readout line
+  reading Z4, loss on D6: 42 thousand a second, keeps 0.983 of the wait, same readout line
+  reading Z3, loss on D4: 25 thousand a second, keeps 0.990 of the wait, same readout line
+  reading X3, loss on D2: 25 thousand a second, keeps 0.990 of the wait, same readout line
+  the other 68 run from -18 to 25
+  pairs on one line: 30 of 72; of the four largest, 4; shuffled lines do that 0.022 of the time (seed 1)
+  pairs on one line: 30 of 72; of the four largest, 4; shuffled lines do that 0.020 of the time (seed 2)
+
+rounded pulse: 72 pairs, lowest -38, middle 1.0, below zero 29, above 39, at zero 4
+  reading X2, loss on D5: 142 thousand a second, keeps 0.942 of the wait, same readout line
+  reading Z4, loss on D9: 43 thousand a second, keeps 0.982 of the wait, same readout line
+  reading X2, loss on D6: 41 thousand a second, keeps 0.983 of the wait, different line
+  reading Z4, loss on D8: 27 thousand a second, keeps 0.989 of the wait, same readout line
+  reading X2, loss on D3: 25 thousand a second, keeps 0.990 of the wait, same readout line
+  reading X2, loss on D2: 24 thousand a second, keeps 0.990 of the wait, same readout line
+  the other 68 run from -38 to 25
+  pairs on one line: 30 of 72; of the four largest, 3; shuffled lines do that 0.159 of the time (seed 1)
+  pairs on one line: 30 of 72; of the four largest, 3; shuffled lines do that 0.156 of the time (seed 2)

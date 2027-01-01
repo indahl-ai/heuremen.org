@@ -1,14 +1,18 @@
 Run files for finding 5.13: A weak magnetic field steadies a qubit's lifetime.
 
-Source: arXiv:2506.02187; Columbia, arXiv:1609.06352, pages 3 and 4; Yale, arXiv:1406.7300, pages 1 and 4 to 6; the wander is our reading of figure 4. Run files.
+Source: arXiv:2506.02187; Columbia, arXiv:1609.06352, pages 3 and 4; Yale, arXiv:1406.7300, pages 1 and 4 to 6; the wander is our reading of figure 4. Yale, the other kind: arXiv:1406.1769, page 4, and Santa Barbara: arXiv:1608.08752, supplement page 7, both our readings of the plotted points. Run files.
 
 Scripts
 - yale_fig4.py
+- yale_wander.py
+- santa_barbara_field.py
 
 What they printed
 - yale_fig4_out.text
+- yale_wander_out.text
+- santa_barbara_field_out.text
 
-Numbers on the page that these files do not print as such: 208.7, 23.2, 400, 205.4, 10.7, 600, 300, 200, 30, 4, 3. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 208.7, 23.2, 400, 205.4, 10.7, 600, 200, 3, 61, 18. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
@@ -17,6 +21,8 @@ We have not run this one from the posted files alone, and it may stop on a file 
 
 What to type after a script's name
 - yale_fig4.py 1406.7300.pdf      (needs pymupdf, numpy, scipy)
+- yale_wander.py 1406.1769.pdf   (needs pymupdf and numpy)
+- santa_barbara_field.py 1608.08752.pdf   (needs pymupdf and numpy)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 The finding: https://heuremen.org/findings.html#f-72e80ea5

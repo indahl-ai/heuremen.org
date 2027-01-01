@@ -1,0 +1,24 @@
+arXiv:1406.1769, page 4, figure 4
+axis marks used: {0.1: 151.05, 0.2: 131.93, 0.3: 112.8, 0.4: 93.67, 0.5: 74.54}
+axis misfit, ms: 0.0000
+
+a, no field: 300 dots
+ lowest 0.068, highest 0.561, highest over lowest 8.2
+ mean 0.190, typical spread 0.115, spread over mean 0.61
+ middle 0.154; middle half 0.098 to 0.238; middle nine tenths 0.080 to 0.453 (5.6 times)
+ dot to next stored dot, typical step 0.073
+ above 0.2 ms, the line the authors use in their supplement: 107 of 300 stored dots (300 different places)
+
+b, loose charges added: 300 dots
+ lowest 0.057, highest 0.256, highest over lowest 4.5
+ mean 0.119, typical spread 0.034, spread over mean 0.28
+ middle 0.117; middle half 0.096 to 0.136; middle nine tenths 0.071 to 0.175 (2.5 times)
+ dot to next stored dot, typical step 0.015
+ above 0.2 ms, the line the authors use in their supplement: 7 of 300 stored dots (300 different places)
+
+c, cooled in a field: 300 dots
+ lowest 0.188, highest 0.527, highest over lowest 2.8
+ mean 0.357, typical spread 0.066, spread over mean 0.18
+ middle 0.361; middle half 0.316 to 0.404; middle nine tenths 0.231 to 0.451 (2.0 times)
+ dot to next stored dot, typical step 0.043
+ above 0.2 ms, the line the authors use in their supplement: 296 of 300 stored dots (300 different places)

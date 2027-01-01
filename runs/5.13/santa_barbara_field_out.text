@@ -1,0 +1,20 @@
+arXiv:1608.08752, supplement page 7, figure 5
+axis marks: across 0 to 6 GHz, up 0 to 1.4 microseconds; misfit 0.0010 and 0.0005
+
+between 4.5 and 5.5 GHz
+field (thousandths of a gauss), dots, middle lifetime (microseconds), lowest, highest
+ -15   49 1.14 1.00 1.23
+  -5   24 1.25 1.17 1.31
+   0   49 1.27 1.11 1.37
+   5   38 1.24 1.11 1.35
+  15   24 1.14 1.07 1.24
+  30   49 0.90 0.83 0.98
+
+between 2.5 and 3.5 GHz
+field (thousandths of a gauss), dots, middle lifetime (microseconds), lowest, highest
+ -15   49 0.65 0.53 0.87
+  -5   24 0.73 0.56 0.94
+   0   49 0.76 0.60 0.96
+   5   50 0.76 0.57 1.01
+  15   24 0.64 0.53 0.84
+  30   49 0.53 0.42 0.65

@@ -6,6 +6,7 @@ Scripts
 - dose2.py
 - atoms.py
 - readout_reach.py
+- delft_per_photon.py
 
 What they printed
 - rerun.text
@@ -13,6 +14,7 @@ What they printed
 - my_placebo.text
 - atoms_out.text
 - readout_reach_out.text
+- delft_per_photon_out.text
 - dose2_out.text
 
 Where the numbers come from
@@ -32,6 +34,7 @@ We ran dose2.py from the posted files alone on 30 December 2026. Every number it
 What to type after a script's name
 - atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
 - readout_reach.py 1311.5530.pdf 2410.16706.pdf 1411.7403.pdf 2412.14853.pdf      (needs pymupdf, numpy, scipy)
+- delft_per_photon.py 1311.5530.pdf   (needs pymupdf and numpy)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 The finding: https://heuremen.org/findings.html#f-84522a2f

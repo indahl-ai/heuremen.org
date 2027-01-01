@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 4.46</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-fc8e03f3">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 4.46</h1><pre>Run files for finding 4.46: A readout tone makes loose charges in aluminum.
+
+Source: arXiv:2503.07443; the qubits, arXiv:2511.22930, page 1. Yale, arXiv:2302.12330, PDF pages 15 and 16, our reading of figure S5; the strong pulses, arXiv:1406.1769, pages 3 and 4, our count from figure 4, and arXiv:1406.7300, page 2 and Supplementary Notes 2 and 4.
+
+Scripts
+- yale_readout_rate.py
+- yale_wander.py
+
+What they printed
+- yale_readout_rate_out.text
+- yale_wander_out.text
+
+Numbers on the page that these files do not print as such: 6.5, 10,000, 0, 100,000. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 4.46 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+What to type after a script&#x27;s name
+- yale_readout_rate.py 2302.12330.pdf   (needs pymupdf and numpy)
+- yale_wander.py 1406.1769.pdf   (needs pymupdf and numpy)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
+The finding: https://heuremen.org/findings.html#f-fc8e03f3
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="yale_readout_rate.py">yale_readout_rate.py</a></li><li><a href="yale_readout_rate_out.text">yale_readout_rate_out.text</a></li><li><a href="yale_wander.py">yale_wander.py</a></li><li><a href="yale_wander_out.text">yale_wander_out.text</a></li></ul></body></html>

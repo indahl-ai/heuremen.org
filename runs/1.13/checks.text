@@ -7,6 +7,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.25/atoms_out.txt	cd8bb3419b381cc2b242355353a6cd63f17333054969ee1039365954c80ee330	
 ~/repo/papers/findings/recount_1.21/readout_reach.py	232336fbcf28480d7941d8b7d482ab43b66a4c76151ce542706daa73d793ecf1	
 ~/repo/papers/findings/recount_1.21/readout_reach_out.txt	7d33232b0f7e3160c51d5b0e590dad18f78dc66f77526046cebdc2e4067299f9	
+~/repo/papers/findings/recount_1.13/delft_per_photon.py	3177162fb65a9d4a365da9184b05d6361fb74d716e238e568b5a91cd49e099d9	
+~/repo/papers/findings/recount_1.13/delft_per_photon_out.txt	416050826c6f65ac838eb1387d7e78dfdcf507ddc2ed77b8dca1774785141686	
 ~/repo/checks/reads_seat/light_dose/dose2_out.txt	f2253e2eae3b2ca8596b3d1909ed5930ce85c7b5505d3b39b8d1e91373eb0144	
 ~/repo/checks/reads_seat/light_dose/dose.py	8014454f65659dff1349337e0fe72f6aacd17d0f82aa80f61c569777fdc6152a	
 ~/repo/experts/rigetti/PAIR_LOOK/p0_floor.py	5b392c3f0c472a7ca4fdcc3fe7ddf696eae3669c323b3b488275e62b4301aedb	
