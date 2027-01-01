@@ -18,7 +18,9 @@ WAIT | MAXI J1820+070 | 12 Apr 2018 | visible | 150 | - | - | printed | 2103.093
 WAIT | MAXI J1820+070 | 17 Apr 2018 | visible, five colors | 165 | - | - | printed | 1910.04174, p 3, fig 2 | about 165, for 0.5 to 8 flickers a second
 WAIT | MAXI J1820+070 | 16 Mar to 7 Jun 2018 | visible, three to five colors | 200 | - | - | printed | 2105.11769, p 1 and 8, fig 4 | about 200 in all six runs; one of them is the 17 Apr run above
 WAIT | V404 Cygni | 25 Jun 2015, second stretch | visible | 130 | 40 | scatter of 10,000 redrawn curves | printed | 1710.09838, p 2 and 8, fig 1 | while its radio jet brightened
-WAIT | V404 Cygni | 25 Jun 2015, first stretch | visible | - | - | - | printed | 1710.09838, p 2, fig 1 | AGAINST: no wait seen
+WAIT | V404 Cygni | 25 Jun 2015, second stretch, first half | visible | 90 | 40 | the paper's plus or minus | printed | 1710.09838, p 19, supplementary fig 4 | the same stretch cut in two
+WAIT | V404 Cygni | 25 Jun 2015, second stretch, second half | visible | 150 | 50 | the paper's plus or minus | printed | 1710.09838, p 19, supplementary fig 4 | the same stretch cut in two
+WAIT | V404 Cygni | 25 Jun 2015, first stretch | visible | - | - | - | printed | 1710.09838, p 2, 10 and 19, fig 1f and supplementary fig 4 | AGAINST: no clear match within a second either way, so no wait to measure. The first half has a weak opposite match at -50 (80), which the paper calls not significant
 WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 70 | 15 | not named in the sentence | printed | 2503.20862, p 5 | at its beat, 1.2 to 1.6 a second
 WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 110 | 40 | not named in the sentence | printed | 2503.20862, p 5 | same night, 0.5 to 1 a second
 WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 15 | 6 | not named in the sentence | printed | 2503.20862, p 5 | same night, 2 to 5 a second

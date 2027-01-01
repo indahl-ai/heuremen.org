@@ -1,0 +1,6 @@
+# Berlin, arXiv:cond-mat/0604254, figure 4, left panel, PDF page 6. Read by eye by two readers, 1 January 2027, after the results were known. Good to about 0.05. Voltages in millionths of a volt, magnet at 3 thousandths of a tesla each way, sound at 42 MHz.
+# magnet | flat level beside the peak | top of the peak | height above the flat level
+one way (-3) | -0.39 | 1.40 | 1.8
+other way (+3) | -0.46 | 0.61 | 1.1
+# The 0.90 on the page is figure 2, page 5, at 6 thousandths of a tesla, and is read from zero, not from the flat level. The two figures are not one series.
+# The authors call figure 4 a typical result. They put the part that flips with the magnet down to sound dragging magnetic whirls, and the part that does not flip down to fast currents turning into a steady voltage.

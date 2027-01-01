@@ -1,6 +1,6 @@
 Run files for finding 5.10: Sound moving through ordinary metal carries an electric field.
 
-Source: arXiv:1104.3242; niobium, arXiv:cond-mat/0601116, pages 1 to 3 and figure 2; K. R. Lyall, thesis, Simon Fraser University, 1970; Tokyo, arXiv:2403.12745, pages 2 and 3; Berlin, arXiv:cond-mat/0604254, pages 3, 5 and 8 and figures 2 and 3; Osaka, arXiv:2008.09948, pages 4 to 7; Mexico, arXiv:1312.5611, pages 6 and 8. Run files.
+Source: arXiv:1104.3242; niobium, arXiv:cond-mat/0601116, pages 1 to 3 and figure 2; K. R. Lyall, thesis, Simon Fraser University, 1970; Tokyo, arXiv:2403.12745, pages 2 and 3; Berlin, arXiv:cond-mat/0604254, pages 3, 5, 6 and 8 and figures 2 to 4; Osaka, arXiv:2008.09948, pages 4 to 7; Mexico, arXiv:1312.5611, pages 6 and 8. Run files.
 
 Scripts
 - niobium_sound.py
@@ -12,6 +12,7 @@ What they printed
 
 Data the reading uses
 - cooling_points.text
+- berlin_flip_points.text
 
 Numbers on the page that these files do not print as such: 50, 2.35, 86, 4.2. Some are sums, rounded sizes or settings.
 
