@@ -1,0 +1,167 @@
+arXiv:2602.07522, figure 4a, page 5. marks told apart: 134
+The warm-up line on the plot sits at 0.32
+apart, hours | marks | lowest | middle | highest | at or under the warm-up line
+0.4 to 1.2 | 4 | 0.46 | 0.73 | 0.95 | 0
+12.7 to 20.3 | 27 | 0.21 | 0.49 | 0.77 | 6
+34.2 to 93.2 | 34 | 0.20 | 0.38 | 0.58 | 8
+145.6 to 481.7 | 20 | 0.28 | 0.45 | 0.56 | 3
+502.0 to 2398.4 | 49 | 0.23 | 0.31 | 0.50 | 25
+
+Qubit by qubit, same cooldown, named by matching each mark's color to the legend. Hours apart:score
+Q8 cooldown 2 0 to 2 hours | 1 marks | middle 0.46
+Q8 cooldown 2 10 to 24 hours | 4 marks | middle 0.43
+Q8 cooldown 2 24 to 120 hours | 6 marks | middle 0.44
+Q8 cooldown 2 500 to 100000 hours | 22 marks | middle 0.32
+Q11 cooldown 2 10 to 24 hours | 1 marks | middle 0.75
+Q11 cooldown 2 24 to 120 hours | 2 marks | middle 0.51
+Q11 cooldown 2 120 to 500 hours | 11 marks | middle 0.52
+Q11 cooldown 2 500 to 100000 hours | 7 marks | middle 0.43
+Q4 cooldown 2 10 to 24 hours | 3 marks | middle 0.53
+Q4 cooldown 2 24 to 120 hours | 2 marks | middle 0.46
+Q4 cooldown 2 500 to 100000 hours | 16 marks | middle 0.25
+Q10 cooldown 4 41.0:0.34 268.1:0.31 309.8:0.35
+Q11 cooldown 4 41.0:0.31 268.1:0.34 308.5:0.40
+Q12 cooldown 2 12.7:0.30 943.9:0.43 955.6:0.28
+Q14 cooldown 3 0.4:0.85 17.6:0.21 18.0:0.21
+Q15 cooldown 4 41.0:0.46 268.1:0.37 309.8:0.45
+Q19 cooldown 4 41.0:0.41 52.1:0.38 93.2:0.39
+Q20 cooldown 3 0.4:0.61 17.6:0.51 18.0:0.60
+Q6 cooldown 2 12.7:0.51 1510.8:0.45 1523.3:0.35
+Q9 cooldown 3 0.4:0.95 17.6:0.77 18.0:0.70
+Q9 cooldown 4 41.0:0.32 269.2:0.30 309.8:0.38
+
+hours apart	score	cooldown	qubit
+0.4	0.61	cooldown 3	Q20
+0.4	0.85	cooldown 3	Q14
+0.4	0.95	cooldown 3	Q9
+1.2	0.46	cooldown 2	Q8
+12.7	0.27	cooldown 2	Q13
+12.7	0.29	cooldown 2	Q4
+12.7	0.30	cooldown 2	Q12
+12.7	0.31	cooldown 2	Q7
+12.7	0.32	cooldown 2	Q8
+12.7	0.32	cooldown 2	Q22
+12.7	0.35	cooldown 2	Q5
+12.7	0.38	cooldown 2	Q23
+12.7	0.51	cooldown 2	Q6
+16.8	0.61	cooldown 2	Q4
+17.6	0.21	cooldown 3	Q14
+17.6	0.51	cooldown 3	Q20
+17.6	0.77	cooldown 3	Q9
+18.0	0.21	cooldown 3	Q14
+18.0	0.55	cooldown 3	Q4
+18.0	0.60	cooldown 3	Q20
+18.0	0.64	cooldown 3	Q12
+18.0	0.67	cooldown 3	Q22
+18.0	0.70	cooldown 3	Q9
+18.2	0.40	cooldown 3	Q13
+18.2	0.42	cooldown 3	Q5
+18.2	0.50	cooldown 3	Q23
+19.1	0.53	cooldown 2	Q8
+20.3	0.38	cooldown 2	Q8
+20.3	0.49	cooldown 2	Q8
+20.3	0.53	cooldown 2	Q4
+20.3	0.75	cooldown 2	Q11
+34.2	0.58	cooldown 2	Q8
+41.0	0.20	cooldown 4	Q24
+41.0	0.25	cooldown 4	Q21
+41.0	0.25	cooldown 4	Q12
+41.0	0.28	cooldown 4	Q8
+41.0	0.29	cooldown 4	Q4
+41.0	0.29	cooldown 4	Q13
+41.0	0.31	cooldown 4	Q11
+41.0	0.32	cooldown 4	Q9
+41.0	0.34	cooldown 4	Q6
+41.0	0.34	cooldown 4	Q10
+41.0	0.34	cooldown 4	Q16
+41.0	0.35	cooldown 4	Q23
+41.0	0.36	cooldown 4	Q18
+41.0	0.37	cooldown 4	Q27
+41.0	0.37	cooldown 4	Q25
+41.0	0.38	cooldown 4	Q5
+41.0	0.41	cooldown 4	Q7
+41.0	0.41	cooldown 4	Q19
+41.0	0.42	cooldown 4	Q17
+41.0	0.44	cooldown 4	Q22
+41.0	0.46	cooldown 4	Q15
+41.0	0.47	cooldown 4	Q26
+49.0	0.57	cooldown 2	Q11
+51.2	0.46	cooldown 2	Q4
+52.1	0.38	cooldown 4	Q19
+53.4	0.51	cooldown 2	Q8
+54.5	0.38	cooldown 2	Q8
+54.5	0.44	cooldown 2	Q8
+70.4	0.46	cooldown 2	Q11
+71.3	0.45	cooldown 2	Q4
+73.7	0.43	cooldown 2	Q8
+74.9	0.28	cooldown 2	Q8
+93.2	0.39	cooldown 4	Q19
+145.6	0.56	cooldown 2	Q11
+194.3	0.53	cooldown 2	Q11
+216.3	0.44	cooldown 2	Q11
+217.2	0.53	cooldown 2	Q11
+236.9	0.53	cooldown 2	Q11
+264.8	0.45	cooldown 2	Q11
+265.9	0.54	cooldown 2	Q11
+268.1	0.31	cooldown 4	Q10
+268.1	0.34	cooldown 4	Q11
+268.1	0.37	cooldown 4	Q15
+269.2	0.28	cooldown 4	Q14
+269.2	0.30	cooldown 4	Q9
+286.4	0.51	cooldown 2	Q11
+308.5	0.40	cooldown 4	Q11
+309.8	0.35	cooldown 4	Q10
+309.8	0.38	cooldown 4	Q9
+309.8	0.45	cooldown 4	Q15
+411.8	0.52	cooldown 2	Q11
+430.9	0.52	cooldown 2	Q11
+481.7	0.44	cooldown 2	Q11
+502.0	0.48	cooldown 2	Q11
+686.9	0.25	cooldown 2	Q4
+701.3	0.32	cooldown 2	Q8
+704.2	0.24	cooldown 2	Q4
+721.8	0.30	cooldown 2	Q8
+739.9	0.26	cooldown 2	Q4
+755.3	0.25	cooldown 2	Q4
+755.3	0.34	cooldown 2	Q8
+758.5	0.25	cooldown 2	Q4
+774.3	0.31	cooldown 2	Q8
+777.5	0.24	cooldown 2	Q4
+780.7	0.35	cooldown 2	Q8
+800.3	0.37	cooldown 2	Q8
+830.5	0.25	cooldown 2	Q4
+830.5	0.27	cooldown 2	Q8
+834.0	0.38	cooldown 2	Q8
+840.9	0.24	cooldown 2	Q8
+844.4	0.25	cooldown 2	Q4
+847.8	0.27	cooldown 2	Q4
+854.9	0.26	cooldown 2	Q8
+854.9	0.39	cooldown 2	Q8
+858.4	0.27	cooldown 2	Q4
+943.9	0.43	cooldown 2	Q12
+955.6	0.28	cooldown 2	Q12
+1099.6	0.50	cooldown 2	Q11
+1169.8	0.46	cooldown 2	Q11
+1313.0	0.43	cooldown 2	Q11
+1362.7	0.40	cooldown 2	Q11
+1510.8	0.45	cooldown 2	Q6
+1523.3	0.35	cooldown 2	Q6
+1529.6	0.38	cooldown 2	Q8
+1536.0	0.33	cooldown 2	Q4
+1542.3	0.31	cooldown 2	Q8
+1548.7	0.24	cooldown 2	Q4
+1548.7	0.37	cooldown 2	Q8
+1555.1	0.25	cooldown 2	Q8
+1561.5	0.30	cooldown 2	Q8
+1581.0	0.40	cooldown 2	Q11
+1587.5	0.37	cooldown 2	Q4
+1587.5	0.38	cooldown 2	Q8
+1594.1	0.30	cooldown 2	Q8
+1600.7	0.24	cooldown 2	Q4
+1600.7	0.43	cooldown 2	Q11
+1607.3	0.32	cooldown 2	Q4
+1607.3	0.34	cooldown 2	Q8
+1613.9	0.29	cooldown 2	Q8
+1620.6	0.23	cooldown 2	Q4
+2388.6	0.36	cooldown 2	Q8
+2398.4	0.30	cooldown 2	Q8
