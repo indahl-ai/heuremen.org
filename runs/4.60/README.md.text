@@ -1,0 +1,19 @@
+Run files for finding 4.60: In most crystals tested, more light comes with less heat.
+
+Source: Sapphire: Amaré and others, University of Zaragoza copy, pages 2 to 7 and table I. Milan: arXiv:1005.1239, pages 3 to 6 and table 1. Zinc selenide: arXiv:1006.2721, pages 3 to 6 and 11, arXiv:1303.4080, pages 8 and 9 and figure 4, and arXiv:1901.10434, page 3. Xenon: arXiv:hep-ex/0303008 and arXiv:0704.1118, table I.
+
+Scripts
+- zinc_selenide.py
+
+What they printed
+- zinc_selenide_out.text
+
+Numbers on the page that these files do not print as such: 0.02, 0.89, 0.005, 0.87, 2,615, 2.6, 3, 28, 9.5, 0.8, 0.74. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 4.60 SOME_EMPTY_FOLDER
+On 31 December 2026 we ran zinc_selenide.py, in the form posted here, with the one paper it reads. Every line it printed is the same as in our own run. Save arXiv:1303.4080 as a PDF and type its file name after zinc_selenide.py. It needs pymupdf.
+
+The finding: https://heuremen.org/findings.html#f-f50e3ced
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,31 @@
+
+SEED 5
+fez job submitted 2026-10-21T19:04:28-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+kingston job submitted 2026-10-21T19:01:05-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+marrakesh job submitted 2026-10-21T19:02:46-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+
+2 pulses: pair under its weaker qubit past the 95% range: 4 of 144 (about 3.6 by chance)
+  kingston q126-q127 pair 0.91 [0.85, 0.98] | alone 1.02 1.09, weaker [0.99, 1.05]
+  kingston q130-q131 pair 0.92 [0.89, 0.94] | alone 1.06 1.14, weaker [0.98, 1.14]
+  marrakesh q112-q113 pair 0.13 [0.11, 0.15] | alone 1.00 0.22, weaker [0.15, 0.29]
+  marrakesh q136-q143 pair 0.40 [0.38, 0.43] | alone 0.49 0.98, weaker [0.41, 0.56]
+
+4 pulses: pair under its weaker qubit past the 95% range: 2 of 144 (about 3.6 by chance)
+  kingston q130-q131 pair 0.84 [0.81, 0.87] | alone 0.97 1.12, weaker [0.86, 1.08]
+  marrakesh q112-q113 pair 0.00 [0.00, 0.03] | alone 0.96 0.29, weaker [0.22, 0.36]
+
+SEED 6
+fez job submitted 2026-10-21T19:04:28-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+kingston job submitted 2026-10-21T19:01:05-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+marrakesh job submitted 2026-10-21T19:02:46-0400 | arms by pulses [('P', 0, 39), ('P', 2, 39), ('P', 4, 39), ('S', 0, 39), ('S', 2, 39), ('S', 4, 39), ('S', 8, 39)]
+
+2 pulses: pair under its weaker qubit past the 95% range: 4 of 144 (about 3.6 by chance)
+  kingston q126-q127 pair 0.91 [0.85, 0.99] | alone 1.02 1.09, weaker [0.99, 1.05]
+  kingston q130-q131 pair 0.92 [0.89, 0.94] | alone 1.06 1.14, weaker [0.98, 1.14]
+  marrakesh q112-q113 pair 0.13 [0.11, 0.15] | alone 1.00 0.22, weaker [0.16, 0.29]
+  marrakesh q136-q143 pair 0.40 [0.38, 0.43] | alone 0.49 0.98, weaker [0.41, 0.56]
+
+4 pulses: pair under its weaker qubit past the 95% range: 3 of 144 (about 3.6 by chance)
+  kingston q130-q131 pair 0.84 [0.81, 0.87] | alone 0.97 1.12, weaker [0.86, 1.08]
+  marrakesh q104-q105 pair 0.62 [0.59, 0.65] | alone 0.70 0.95, weaker [0.63, 0.77]
+  marrakesh q112-q113 pair 0.00 [0.00, 0.03] | alone 0.96 0.29, weaker [0.22, 0.37]

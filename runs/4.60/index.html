@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 4.60</title>
+<style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
+<p><a href="/findings.html#f-f50e3ced">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
+<h1>Run files for finding 4.60</h1><pre>Run files for finding 4.60: In most crystals tested, more light comes with less heat.
+
+Source: Sapphire: Amaré and others, University of Zaragoza copy, pages 2 to 7 and table I. Milan: arXiv:1005.1239, pages 3 to 6 and table 1. Zinc selenide: arXiv:1006.2721, pages 3 to 6 and 11, arXiv:1303.4080, pages 8 and 9 and figure 4, and arXiv:1901.10434, page 3. Xenon: arXiv:hep-ex/0303008 and arXiv:0704.1118, table I.
+
+Scripts
+- zinc_selenide.py
+
+What they printed
+- zinc_selenide_out.text
+
+Numbers on the page that these files do not print as such: 0.02, 0.89, 0.005, 0.87, 2,615, 2.6, 3, 28, 9.5, 0.8, 0.74. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 4.60 SOME_EMPTY_FOLDER
+On 31 December 2026 we ran zinc_selenide.py, in the form posted here, with the one paper it reads. Every line it printed is the same as in our own run. Save arXiv:1303.4080 as a PDF and type its file name after zinc_selenide.py. It needs pymupdf.
+
+The finding: https://heuremen.org/findings.html#f-f50e3ced
+Heuremen LLC. Free to use with attribution, see TERMS.txt.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="zinc_selenide.py">zinc_selenide.py</a></li><li><a href="zinc_selenide_out.text">zinc_selenide_out.text</a></li></ul></body></html>

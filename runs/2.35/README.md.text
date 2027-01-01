@@ -1,16 +1,18 @@
-Run files for finding 2.35: When a qubit's energy lifetime changes, its coherence lifetime changes with it.
+Run files for finding 2.35: When a qubit's energy lifetime changes, its coherence lifetime often changes with it.
 
-Source: Our data, IBM calibration records and our runs. Princeton: arXiv:2610.34485, pages 2, 3, 8, 12 and 13. Run files.
+Source: Our data, IBM calibration records and our runs. Princeton: arXiv:2610.34485, pages 2, 3, 8, 12 and 13. Karlsruhe: arXiv:1901.05352, pages 3, 8 and 10. Run files.
 
 Scripts
 - t2t1_hold.py
 - lab_lines.py
+- karlsruhe.py
 - t2t1_hold_names.py
 
 What they printed
 - rerun2.text
 - t2t1_hold_names_out.text
 - lab_lines_out.text
+- karlsruhe_out.text
 - 5.48_t2t1.text
 - second_check.text
 - t2t1_hold_out.text
@@ -26,10 +28,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.35 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-On 31 December 2026 we ran lab_lines.py with the four papers named below. Every line it printed is the same as in our own run. For a stranger, t2t1_hold.py real stops early. It also reads our map of the processors, a database of 7.8 GB.
+On 31 December 2026 we ran lab_lines.py with the four papers named below. Every line it printed is the same as in our own run. For a stranger, t2t1_hold.py real stops early. It also reads our map of the processors, a database of 7.8 GB. On 31 December 2026 we ran karlsruhe.py with arXiv:1901.05352. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - lab_lines.py 2610.34485.pdf 1901.04417.pdf 2108.04530.pdf 1912.04982.pdf      (needs pymupdf)
+- karlsruhe.py 1901.05352.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw data

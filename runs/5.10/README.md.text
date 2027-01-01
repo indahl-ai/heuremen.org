@@ -15,7 +15,7 @@ Numbers on the page that these files do not print as such: 50, 2.35, 86, 4.2. So
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 5.10 SOME_EMPTY_FOLDER
-On 31 December 2026 we ran niobium_sound.py from the posted files with the paper it reads. Every line it printed is the same as in our own run. Save arXiv:cond-mat/0601116 as a PDF and type its file name after niobium_sound.py. It needs pymupdf.
+On 31 December 2026 we ran niobium_sound.py from the posted files with the paper it reads. Every line it printed is the same as in our own run. Save arXiv:cond-mat/0601116 as a PDF and type its file name after niobium_sound.py. It needs pymupdf. On 31 December 2026 we ran two_films.py, copied from the site, with two papers saved as PDFs: first Berlin, arXiv:cond-mat/0604254, then Osaka, arXiv:2008.09948. Every line it printed is the same as in our own run. It needs pymupdf and numpy.
 
 What to type after a script's name
 - two_films.py BERLIN.pdf OSAKA.pdf

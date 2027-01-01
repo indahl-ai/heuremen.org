@@ -1,6 +1,6 @@
 import os,sys,io,contextlib,re,pickle,time,collections
 D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
-sys.path.insert(0,D); F=D   # the folder one up holds the job files; sys.argv=['x',F]
+sys.path.insert(0,D); F=D; sys.argv=['x',F]   # the folder one up holds the job files
 import numpy as np, analyze as A
 chips=['ibm_fez','ibm_kingston','ibm_marrakesh','ibm_phoenix']
 runs=['order','neighbour','gates']

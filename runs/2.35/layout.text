@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/t2t1_hold.py	t2t1_hold.py
 ~/repo/papers/findings/recount_2.35/lab_lines.py	lab_lines.py
+~/repo/papers/findings/recount_2.35/karlsruhe.py	karlsruhe.py
 ~/repo/DISCO/holes/t2t1_hold_names.py	t2t1_hold_names.py
 ~/repo/DISCO/holes/shut_runs.py	shut_runs.py
 ~/repo/DISCO/holes/shut_runs.txt	runs/raw/working_files.zip > repo/DISCO/holes/shut_runs.txt

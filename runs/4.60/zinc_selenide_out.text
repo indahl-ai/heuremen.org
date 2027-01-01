@@ -1,0 +1,12 @@
+arXiv:1303.4080, PDF page 8, figure 4, left
+points 79 heat 2603.1 to 2629.8 light 13.1 to 20.3 mean light 16.65
+correlation 0.44  rank 0.48
+bootstrap over events, 10000 draws, seed 1 95% 0.26 to 0.61
+bootstrap over events, 10000 draws, seed 2 95% 0.26 to 0.61
+shuffles at least this high 0 of 20000
+slope 0.087 keV light per keV heat; plain scaling of light with energy would give 0.0064
+only heat 2605 2628 70 0.49
+only heat 2607 2625 60 0.41
+only heat 2600 2617 52 0.40
+only heat 2610 2640 59 0.34
+leave one out 0.41 to 0.48
