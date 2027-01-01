@@ -1,0 +1,52 @@
+Who loses signal: does it follow one pulsed qubit, the one four places over in the same row? Defined after the data, 31 December 2026. Every qubit in.
+Kept = a neighbor's signal after eight pulses over its signal after an equal wait, same job. Lost = kept under 0.90 and past three errors (shot counting).
+Row partner = four places over in the same row, either side. On these chips it was built to a close readout pitch. Turned = 3 degrees a pulse or more, past three errors.
+Pitches: IBM's published settings of January 2025, for fez and marrakesh. Kingston's aren't published, so no gap is given for it.
+Needs numpy, tones.json (argument 1), names_out.txt (argument 2) and the run folder that holds control_run, reach_run and deciding_runs (argument 3).
+
+TWO RUNS, 21 and 22 October, six layouts a processor. Readings 2106 faint waits kept in 43
+  all       lost with the row partner pulsed: 81 of 330 | not pulsed: 9 of 1776
+  fez       lost with the row partner pulsed: 17 of 110 | not pulsed: 0 of 592
+  kingston  lost with the row partner pulsed: 33 of 110 | not pulsed: 3 of 592
+  marrakesh lost with the row partner pulsed: 31 of 110 | not pulsed: 6 of 592
+  same qubit, same run: cases 204 | lost only with it pulsed 51 | only with it not pulsed 0 | both 2
+  own patch pulsed, row partner pulsed: turned 96 of 201 | lost 50 of 201
+  own patch pulsed, row partner dark  : turned 223 of 528 | lost 8 of 528
+  own patch dark  , row partner pulsed: turned 3 of 99 | lost 28 of 99
+  own patch dark  , row partner dark  : turned 0 of 1122 | lost 1 of 1122
+
+A THIRD RUN, 21 October, two layouts a processor, picked before its losses were worked out. Readings 702 faint waits kept in 9
+  all       lost with the row partner pulsed: 38 of 159 | not pulsed: 14 of 543
+  fez       lost with the row partner pulsed: 10 of 53 | not pulsed: 1 of 181
+  kingston  lost with the row partner pulsed: 11 of 53 | not pulsed: 4 of 181
+  marrakesh lost with the row partner pulsed: 17 of 53 | not pulsed: 9 of 181
+  same qubit, same run: cases 93 | lost only with it pulsed 29 | only with it not pulsed 1 | both 2
+  own patch pulsed, row partner pulsed: turned 51 of 141 | lost 35 of 141
+  own patch pulsed, row partner dark  : turned 115 of 264 | lost 11 of 264
+  own patch dark  , row partner pulsed: turned 0 of 3 | lost 1 of 3
+  own patch dark  , row partner dark  : turned 0 of 240 | lost 2 of 240
+  the layout in it that was new: lost with the row partner pulsed 5 of 39
+
+PITCH GAP between the neighbor and its pulsed row partner, two runs
+  fez       under 5 MHz: lost 17 of 92
+  fez       5 or more MHz: lost 0 of 18
+  marrakesh under 5 MHz: lost 30 of 61
+  marrakesh 5 or more MHz: lost 1 of 49
+
+BY NAME, two runs: kept with the row partner pulsed, and not pulsed
+  kingston q81 by ['q85']: pulsed 0.26 0.29 0.28 | not pulsed 1.01 0.98 0.98
+  marrakesh q96 by ['q97']: pulsed 0.02 0.05 0.27 | not pulsed 1.07 1.13 1.05
+  marrakesh q56 by ['q57']: pulsed 0.03 0.05 0.03 | not pulsed 0.96 0.95 0.96
+  lost with no row partner pulsed: kingston q42 0.90 | kingston q54 0.83 | kingston q130 0.53 | marrakesh q35 0.86 | marrakesh q9 0.20 | marrakesh q23 0.83 | marrakesh q45 0.85 | marrakesh q112 0.88 | marrakesh q113 0.48
+  qubits that had it pulsed at least once 216, of them lost at least once 60
+
+THE NAMES FROM 30 DAYS, same 39-qubit pattern: is the row partner in it?
+  kingston, without the one too faint to trust ([]): 12 of 14 names have it
+  kingston: 12 of 14 names have it, against 40 of all 117 neighbors | without: ['q112', 'q87']
+  marrakesh, without the one too faint to trust (['q17']): 10 of 11 names have it
+  marrakesh: 10 of 12 names have it, against 40 of all 117 neighbors | without: ['q113', 'q17']
+
+HOW CLOSE THE PITCHES OF ROW PAIRS ARE, all pairs four over in a row
+  fez: 115 of 117 within 10 MHz, widest 11.7
+  marrakesh: 106 of 117 within 10 MHz, widest 14.0
+  marrakesh q9 kept: reach around q69 0.99; reach around q71 0.95; reach around q90 1.05; control 39 spread 0.20; control ten 0.99; control one 1.02; distance spread 0.97;

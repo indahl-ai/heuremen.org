@@ -1,3 +1,5 @@
 where the scripts look for it	where it is
 ~/repo/papers/findings/recount_4.46/yale_readout_rate.py	yale_readout_rate.py
 ~/repo/papers/findings/recount_5.13/yale_wander.py	yale_wander.py
+~/repo/papers/findings/recount_4.46/caltech_pulse.py	caltech_pulse.py
+~/repo/papers/findings/recount_4.46/maryland_neighbor.py	maryland_neighbor.py

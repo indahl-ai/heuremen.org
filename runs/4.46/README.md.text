@@ -1,21 +1,25 @@
 Run files for finding 4.46: A readout tone makes loose charges in aluminum.
 
-Source: arXiv:2503.07443; the qubits, arXiv:2511.22930, page 1. Yale, arXiv:2302.12330, PDF pages 15 and 16, our reading of figure S5; the strong pulses, arXiv:1406.1769, pages 3 and 4, our count from figure 4, and arXiv:1406.7300, page 2 and Supplementary Notes 2 and 4.
+Source: arXiv:2503.07443; the qubits, arXiv:2511.22930, page 1. Yale, arXiv:2302.12330, PDF pages 15 and 16, our reading of figure S5; the strong pulses, arXiv:1406.1769, pages 3 and 4, our count from figure 4, and arXiv:1406.7300, page 2 and Supplementary Notes 2 and 4. Caltech, arXiv:2111.02587, pages 2 and 3. Maryland, Yizhou Huang’s thesis, PDF pages 188 to 193, our reading of figures 6.16 and 6.17. Run files.
 
 Scripts
 - yale_readout_rate.py
 - yale_wander.py
+- caltech_pulse.py
+- maryland_neighbor.py
 
 What they printed
 - yale_readout_rate_out.text
 - yale_wander_out.text
+- caltech_pulse_out.text
+- maryland_neighbor_out.text
 
-Numbers on the page that these files do not print as such: 6.5, 10,000, 0, 100,000. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 6.5, 10,000, 0, 100,000, 200, 400, 800. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 4.46 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+On 31 December 2026 we ran all four scripts, each with the paper or thesis it reads. Every line they printed is the same as in our own run. For caltech_pulse.py, type caltech_pulse.py 2111.02587.pdf. maryland_neighbor.py reads a University of Maryland thesis. The thesis isn't posted here. Open https://drum.lib.umd.edu/items/b6e6bf94-3583-48ed-b383-f652885d5842 in a browser, download the PDF yourself, and type its file name after maryland_neighbor.py. Both scripts need pymupdf.
 
 What to type after a script's name
 - yale_readout_rate.py 2302.12330.pdf   (needs pymupdf and numpy)

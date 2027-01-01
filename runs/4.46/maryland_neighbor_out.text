@@ -1,0 +1,26 @@
+
+qubit A3, pulsed qubit A2. Axis box [176.7, 82.7, 477.5, 275.5] typical lifetime 69
+  color [0.0, 0.68, 0.94]  2.1 ms after: added loss rate 0.0170 per microsecond, lifetime about 32 microseconds
+  color [0.0, 0.68, 0.94]  4.0 ms after: added loss rate 0.0130 per microsecond, lifetime about 36 microseconds
+  color [0.0, 0.68, 0.94]  1.0 ms after: added loss rate 0.0239 per microsecond, lifetime about 26 microseconds
+  color [0.0, 0.68, 0.94]  7.0 ms after: added loss rate 0.0057 per microsecond, lifetime about 50 microseconds
+  color [0.0, 0.68, 0.94]  10.5 ms after: added loss rate 0.0021 per microsecond, lifetime about 60 microseconds
+  color [0.0, 0.68, 0.94]  1.4 ms after: added loss rate 0.0215 per microsecond, lifetime about 28 microseconds
+  color [0.59, 0.55, 0.0]  1.9 ms after: added loss rate 0.0401 per microsecond, lifetime about 18 microseconds
+  color [0.59, 0.55, 0.0]  4.0 ms after: added loss rate 0.0278 per microsecond, lifetime about 24 microseconds
+  color [0.93, 0.0, 0.55]  4.0 ms after: added loss rate 0.0463 per microsecond, lifetime about 16 microseconds
+
+qubit A1, pulsed qubit A2. Axis box [176.7, 82.7, 477.5, 279.8] typical lifetime 51
+  color [0.0, 0.68, 0.94]  2.1 ms after: added loss rate 0.0067 per microsecond, lifetime about 38 microseconds
+  color [0.0, 0.68, 0.94]  4.0 ms after: added loss rate 0.0036 per microsecond, lifetime about 43 microseconds
+  color [0.0, 0.68, 0.94]  0.0 ms after: added loss rate 0.0119 per microsecond, lifetime about 32 microseconds
+  color [0.59, 0.55, 0.0]  1.9 ms after: added loss rate 0.0154 per microsecond, lifetime about 29 microseconds
+  color [0.93, 0.0, 0.55]  4.0 ms after: added loss rate 0.0160 per microsecond, lifetime about 28 microseconds
+
+page 188: I sent microwave signals at slightly higher powers at the resonant frequencies of the other resonators, and did not observe T1 decrease
+page 189: physically separated by about 2 mm
+page 189: there was no direct continuous path for quasiparticles to diffuse
+page 189: (20 dBm, compared to 6 dBm from Fig. 6.7)
+page 190: was likely due to quasiparticles recombining into phonons near
+page 191: there was a direct galvanic path
+20 against 6 dBm is 25 times the power

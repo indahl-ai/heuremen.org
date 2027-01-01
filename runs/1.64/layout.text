@@ -2,6 +2,9 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/named_loss/names.py	names.py
 ~/repo/papers/findings/section1_second_read/echo112.py	echo112.py
 ~/repo/papers/findings/recount_1.64/berkeley.py	berkeley.py
+~/repo/papers/findings/recount_1.64/row_partner.py	row_partner.py
+~/repo/papers/findings/recount_1.64/beijing_pitch.py	beijing_pitch.py
+~/repo/papers/findings/patch_match/tones.json	tones.json
 ~/repo/papers/findings/named_loss/second/mine.py	mine.py
 ~/repo/papers/findings/named_loss/second/mine2.py	mine2.py
 ~/repo/papers/findings/named_loss/second/mine3.py	mine3.py
@@ -131,3 +134,18 @@ where the scripts look for it	where it is
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_kingston/raw_C.npz	runs/daily/heuremen_daily_kingston.zip > heuremen_daily_kingston/day_20261211_1208_ibm_kingston/raw_C.npz
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/job_clock.json	runs/daily/heuremen_daily_marrakesh.zip > heuremen_daily_marrakesh/day_20261211_1208_ibm_marrakesh/job_clock.json
 ~/repo/the_show/runs/2026-10-31-darkwave-clock/day_20261211_1208_ibm_marrakesh/raw_C.npz	runs/daily/heuremen_daily_marrakesh.zip > heuremen_daily_marrakesh/day_20261211_1208_ibm_marrakesh/raw_C.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/job_distance_ibm_fez.json	experiments/2026-10-22-deciding-runs/job_distance_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/raw_distance_ibm_fez.npz	experiments/2026-10-22-deciding-runs/raw_distance_ibm_fez.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_fez.json	experiments/2026-10-22-reach-run/job_reach_ibm_fez.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/job_distance_ibm_kingston.json	experiments/2026-10-22-deciding-runs/job_distance_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/raw_distance_ibm_kingston.npz	experiments/2026-10-22-deciding-runs/raw_distance_ibm_kingston.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_kingston.json	experiments/2026-10-22-reach-run/job_reach_ibm_kingston.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_runs/job_distance_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/job_distance_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/raw_distance_ibm_marrakesh.npz	experiments/2026-10-22-deciding-runs/raw_distance_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
+~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
+~/repo/papers/findings/named_loss/names_out.txt	runs/1.64/names_out.text

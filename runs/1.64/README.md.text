@@ -1,11 +1,13 @@
 Run files for finding 1.64: A few neighbors carry most of the signal lost beyond waiting, and they are the same ones for six weeks.
 
-Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, with 21 and 22 October. Outside run: Earl R. Decker, Bright Sand Canada Inc., IBM kingston, 30 December 2026, scored by us from the counts Decker sent us. Decker has posted the plan, data and scripts: doi:10.5281/zenodo.25842444. Berkeley, arXiv:2403.18768, pages 10 and 13 to 18. Delft, arXiv:2503.13225, pages 2 and 3. Run files.
+Source: Our data, IBM kingston and marrakesh, 31 October to 11 December 2026, with 21 and 22 October. Outside run: Earl R. Decker, Bright Sand Canada Inc., IBM kingston, 30 December 2026, scored by us from the counts Decker sent us. Decker has posted the plan, data and scripts: doi:10.5281/zenodo.25842444. Berkeley, arXiv:2403.18768, pages 10 and 13 to 18. Delft, arXiv:2503.13225, pages 2 and 3. Beijing, arXiv:2509.05437, page 2. Run files.
 
 Scripts
 - names.py
 - echo112.py
 - berkeley.py
+- row_partner.py
+- beijing_pitch.py
 - mine.py
 - mine2.py
 - mine3.py
@@ -18,6 +20,11 @@ What they printed
 - echo112_out.text
 - berkeley_out.text
 - decker_kingston_out.text
+- row_partner_out.text
+- beijing_pitch_out.text
+
+Data the reading uses
+- tones.json
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -27,7 +34,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.64 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran names.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+On 31 December 2026 we ran names.py and row_partner.py from the posted files alone, and berkeley.py and beijing_pitch.py with the papers they read. Every line they printed is the same as in our own run. row_partner.py needs nothing typed after its name. For beijing_pitch.py, type beijing_pitch.py 2509.05437.pdf. It needs pymupdf.
 
 What to type after a script's name
 - berkeley.py 2403.18768.pdf 2503.13225.pdf      (needs pymupdf)
