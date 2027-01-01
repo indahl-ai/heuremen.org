@@ -1,0 +1,21 @@
+# Spins and atoms that trade light with each other, and how long they stay in step. Put together after the results were known. Read by two readers, 1 January 2027.
+# CRYSTAL, Caltech and Paris, arXiv:2604.26909, page 5, figure 4c. Ytterbium spins in calcium tungstate, in a box tuned 22 megahertz away from them. Nothing is sent in during the wait.
+# Printed: 52 millionths of a second (error 3) at the weakest tie, 3.3 thousandths (error 0.2) at the strongest, about 65 times longer.
+# Read off the marks: when the signal passes 1/e, about a third. The paper doesn't say how its 52 was worked out. The curve drawn through those marks also passes a third at 34. Marks end to end: 3434 over 34, about 100 times.
+# tie, kilohertz | millionths of a second
+0.1 | 34
+0.7 | 109
+2 | 148
+4 | 1947
+7 | 3434
+# The spins' own spread in pitch is under 5 kilohertz, page 2. The tie was raised by lining up more spins, so the number of spins and the tie grow together. Figure S3 labels two of the middle rows 1 and 1.5 kilohertz where figure 4c says 0.7 and 2.
+# A second box, 4.8 megahertz wide, tuned right onto the spins, page 3, figure 2: they give off their energy together within tens of millionths of a second.
+# One flip in the middle of the wait does better: over 150 thousandths of a second, page 2, from earlier work on the same kind of crystal.
+# MOVING ATOMS, Boulder, arXiv:2304.01411, page 5, figure 3C. Rubidium between two mirrors. Contrast is worked out for the atoms still there. With the trading light on it is slightly higher at 25 and 50 millionths of a second, lower than with it off at the five marks from 75 to 175 millionths of a second, and higher at the marks from 200 to 600. Their largest gain is 10 times (error 2).
+# DIAMOND, Hong Kong, arXiv:2608.23748, page 9, figure 3, and page 16, figure E1. After the feeding laser is shut off the shared microwaves last 40 to 50 millionths of a second. The spins' own timing: 0.754 with no flip, 5.7 with one flip, about 21 with a train of flips.
+# At 13.4 times the feeding needed to start, the light comes in separate bursts with no shared beat from one burst to the next, page 8. Shut off at the end of a burst, almost nothing follows, page 9.
+# DIAMOND, Vienna, arXiv:1404.4169, page 15, figure 3, the measured marks. Box tuned onto the spins. How fast the microwaves in the box die, not the spins alone, megahertz, from the weakest tie to the strongest:
+1.2, 1.5, 1.8, 2.7, 3.8, 5.7, 3.8, 3.2, 2.8
+# SILICON, Princeton, arXiv:1702.00504, pages 1 to 4, figure 3C. Box tuned onto the spins. Their own spread 18 kilohertz, page 2; the strong tie splits the signal by 580 kilohertz, pages 2 and 3. Weak tie: 9 millionths of a second, printed. Strong tie: 4 to 5 by eye off the dashed curve. The team says it fades faster because the loss in the box is added in.
+# DIAMOND, Vienna again, arXiv:1512.00248, page 4, figure 3. How fast the ringing between spins and box dies, megahertz: 2.9 (error 0.1) before the strong pulse, 0.25 after (error 0.02 on the figure, 0.01 in the text), 0.88 for the empty box. Weak test pulse 5 millionths of a second later: 1.1 (error 0.1), then 0.40 (error 0.04).
+# Pulse strength against that rate, read by eye, figure 3a's inset: 2.8, 2.6 and 2.5 at the three weakest settings, then 0.6, 0.45, 0.4, 0.35, 0.3 and 0.3.
