@@ -1,6 +1,6 @@
 Run files for finding 1.59: Readouts nearby did not change a typical neighbor's lifetime that we could see.
 
-Source: Our data, IBM fez, kingston, pittsburgh and aachen, 7 and 11 October 2026; Bernd Westrick's data, IBM fez and kingston, 29 December 2026. Sydney: arXiv:2504.07258, pages 11 and 12. Run files.
+Source: Our data, IBM fez, kingston, pittsburgh and aachen, 7 and 11 October 2026; Bernd Westrick's data, IBM fez and kingston, 29 December 2026. Sydney: arXiv:2504.07258, pages 11, 12 and 14. Run files.
 
 Scripts
 - dark.py
@@ -15,6 +15,7 @@ Scripts
 - names96.py
 - page96.py
 - sydney_reads.py
+- sydney_squares.py
 
 What they printed
 - out_all.text
@@ -26,10 +27,12 @@ What they printed
 - names96_out.text
 - page96_out.text
 - sydney_reads_out.text
+- sydney_squares_out.text
 - fall_out.text
 
 Data the reading uses
 - layout_156_family.json
+- sydney_pairs_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -46,6 +49,7 @@ What to type after a script's name
 - names159.py DATA
 - count96.py FOLDER
 - sydney_reads.py 2504.07258.pdf      (needs pymupdf)
+- sydney_squares.py 2504.07258.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files in our public archive

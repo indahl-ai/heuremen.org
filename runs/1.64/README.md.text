@@ -29,6 +29,7 @@ What they printed
 
 Data the reading uses
 - tones.json
+- berkeley_echo_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

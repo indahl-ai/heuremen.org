@@ -1,0 +1,6 @@
+arXiv:2410.16706, page 19. Error in 100 that one readout-long wait adds, all resting qubits added up.
+qubits  first ones on the list  average of all 27  middle of all 27  printed for one readout, page 17
+     5                    3.1                3.9               3.1       10.74
+    10                    5.3                8.7               7.1       16.25
+    15                    9.3               13.5              11.0       26.14
+The paper says it used the first 5, 10 and 15 qubits (page 7). We take that as Q0 up on their list; the other two columns show how much the choice matters. The table does not say whether the timing lifetimes were taken with an echo; if they were, the wait costs more.

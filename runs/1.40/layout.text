@@ -5,6 +5,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.40/two_labs.py	two_labs.py
 ~/repo/papers/findings/recount_1.50/light_costs.py	light_costs.py
 ~/repo/papers/findings/recount_1.21/readout_reach.py	readout_reach.py
+~/repo/papers/findings/recount_1.40/algiers_wait.py	algiers_wait.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json

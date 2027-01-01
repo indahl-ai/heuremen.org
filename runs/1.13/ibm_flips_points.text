@@ -1,0 +1,22 @@
+# IBM, arXiv:2110.04285, page 15, figure S8d. The unread qubit with two flips during the wait, while the other qubit's readout holds light. One pair, one run, no error bars printed. Measured off the marks, 1 January 2027, after the results were known.
+# photons in the pulsed readout | along y | along x | angle left, degrees
+4.8 | -0.06 | 0.98 | -3.5 | several marks run together here
+9.5 | 0.02 | 0.98 | 1.2
+13.3 | -0.06 | 0.97 | -3.5
+14.8 | -0.04 | 0.98 | -2.3
+16.4 | -0.08 | 0.97 | -4.7
+18.1 | -0.03 | 0.97 | -1.8
+19.8 | -0.07 | 0.97 | -4.1
+21.6 | -0.04 | 0.98 | -2.3
+23.5 | -0.04 | 0.98 | -2.3
+25.5 | -0.07 | 0.98 | -4.1
+29.8 | 0.03 | 0.98 | 1.8
+32.1 | -0.13 | 0.96 | -7.7
+34.5 | -0.16 | 0.96 | -9.5 | the mark along x hides under the line here, so x is taken from its neighbors
+36.9 | -0.12 | 0.96 | -7.1
+39.5 | -0.12 | 0.98 | -7.0
+42 | -0.14 | 0.95 | -8.4 | by eye, the mark at the edge of the plot
+# Marks packed together below about 9 photons can't all be told apart.
+# Without the flips, figure S8b, read by eye: 49 degrees at 32 photons, 61 at 39.5 and 64 at 42.
+# A minus sign means the turn points the opposite way from the turn without the flips.
+# Page 13 says that with the flips the turn "was no longer observed".

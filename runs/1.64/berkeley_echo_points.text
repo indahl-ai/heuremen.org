@@ -1,0 +1,11 @@
+# Berkeley, arXiv:2403.18768, pages 15 to 18, figures 8 to 11. The seven neighbors whose phase signal was wiped out, or nearly, with and without an echo. Read by eye off the plots by two readers, 1 January 2027, after the results were known. The figures are pictures, so these are not exact.
+# read, neighbor | signal after 2, 4 and 8 readouts, no echo | the same with an echo | did the echo help
+Q3, Q5 | 0.28 (bars 0.20 to 0.36), 0.09, 0.06 | 0.59 (bars 0.55 to 0.63), 0.38, 0.20 | yes, in part, at all three
+Q3, Q4 | 0.40, 0.05 to 0.26, 0.01 | 0.45, 0.24, 0.00 | no clear change, and its energy fell faster
+Q1, Q0 | 0.33, 0.31, 0.29 | 0.30, 0.28, 0.26 | no, and its energy fell faster
+Q4, Q5 | 0.09, 0.09, 0.08 | 0.07, 0.05, 0.06 | no, and its energy fell faster
+Q5, Q4 | -0.12, -0.15, -0.15 | -0.07, -0.07, -0.05 | no, and its energy fell faster
+Q0, Q1 | 0.05, 0.00, 0.00 | 0.10, 0.08, 0.07 | a trace, and its energy fell faster
+Q0, Q7 | 0.00, -0.15, -0.20 | -0.08, -0.20, -0.20 | no
+# Energy signal of Q4 when Q3 is read, after 2, 4 and 8 readouts: 0.86, 0.79, 0.64 without the echo and 0.72, 0.59, 0.46 with it. For Q7 beside Q0 the energy can't be told from the plot.
+# The team's caption for figure 9 says the echo "has minimal impact on Q4 and Q5" when Q3 is read.

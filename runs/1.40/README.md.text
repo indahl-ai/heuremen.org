@@ -1,6 +1,6 @@
 Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing q0 alone does not.
 
-Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Sandia: arXiv:2410.16706, pages 3 and 4. Oxford: arXiv:2412.14853, pages 5 and 6. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Sandia: arXiv:2410.16706, pages 3, 4, 7, 17 and 19. Oxford: arXiv:2412.14853, pages 5 and 6. Run files.
 
 Scripts
 - check_f_dose_coherence.py
@@ -9,6 +9,7 @@ Scripts
 - two_labs.py
 - light_costs.py
 - readout_reach.py
+- algiers_wait.py
 
 What they printed
 - rerun.text
@@ -17,6 +18,7 @@ What they printed
 - two_labs_out.text
 - light_costs_out.text
 - readout_reach_out.text
+- algiers_wait_out.text
 - held_out.text
 
 Where the numbers come from
@@ -39,6 +41,7 @@ What to type after a script's name
 - two_labs.py CHALMERS.pdf ZURICH.pdf
 - light_costs.py 2607.12118.pdf 2305.10508.pdf 2603.13857.pdf 2003.03307.pdf
 - readout_reach.py 1311.5530.pdf 2410.16706.pdf 1411.7403.pdf 2412.14853.pdf      (needs pymupdf, numpy, scipy)
+- algiers_wait.py 2410.16706.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files in our public archive

@@ -21,10 +21,13 @@ What they printed
 
 Data the reading uses
 - ibm_oxford_points.text
+- ibm_flips_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 7. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - dose.py

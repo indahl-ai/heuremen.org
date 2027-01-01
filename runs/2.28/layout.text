@@ -5,6 +5,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.28/delft_diamond.py	delft_diamond.py
 ~/repo/papers/findings/recount_2.28/delft_diamond_points.txt	delft_diamond_points.text
 ~/repo/papers/findings/recount_2.28/imperial_points.txt	imperial_points.text
+~/repo/papers/findings/recount_2.28/karlsruhe_points.txt	karlsruhe_points.text
 ~/repo/checks/claims_stack/shot_jumps/shot_jumps.py	shot_jumps.py
 ~/repo/checks/tools/qubit_columns.py	qubit_columns.py
 ~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json

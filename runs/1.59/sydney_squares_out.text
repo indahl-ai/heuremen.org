@@ -1,0 +1,7 @@
+chart                              pairs  marked  average  largest  all pairs added up
+their simulation, no crosstalk       253     100    0.053    0.327      13.3
+marrakesh, no readouts               253     106    0.053    0.343      13.4
+marrakesh, with readouts             253     114    0.048    0.236      12.0
+early Heron, January 2024, readouts   153     153    0.237    0.518      36.2
+marrakesh: marked in both 89 | only with readouts 25 | only without 17
+The first three charts are drawn shapes, so their sizes are exact. The January 2024 chart is a picture, so its sizes are good to a few hundredths.

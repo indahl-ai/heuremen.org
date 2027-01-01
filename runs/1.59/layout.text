@@ -12,5 +12,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.59/reads96/names96.py	names96.py
 ~/repo/papers/findings/recount_1.59/reads96/page96.py	page96.py
 ~/repo/papers/findings/recount_1.59/sydney/sydney_reads.py	sydney_reads.py
+~/repo/papers/findings/recount_1.59/sydney_pairs_points.txt	sydney_pairs_points.text
+~/repo/papers/findings/recount_1.59/sydney_squares.py	sydney_squares.py
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_reach_ibm_pittsburgh.json	experiments/2026-10-04-three-positions/data/reads/lookwide_roles_reach_ibm_pittsburgh.json
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_wirepaint_ibm_kingston.json	experiments/2026-10-04-three-positions/data/reads/lookwide_roles_wirepaint_ibm_kingston.json

@@ -1,0 +1,6 @@
+# Karlsruhe, arXiv:1901.05352. Three long watches of one qubit's frequency, in kilohertz from a reference. Read by eye off the plots by two readers, 1 January 2027, after the results were known.
+# watch | hours | what the marks do | lowest | highest | range
+figure 1b, page 2 | 19 | hops between about 84 and 94 for 11.5 hours, drops to about 70, then wanders; the lowest marks touch the edge of the plot | 40 | 110 | 70
+figure 5a, page 10 | 19 | near 205 for 11 hours, then wide swings | 149 | 288 | 140
+figure 6a, page 10, the next time the chip was cooled | 29 | near 121, with a slow drift; a few stray marks reach down to 115 | 115 | 124 | 9
+# The captions give about 100 for figure 5 and a mean noise of 2 for figure 6. The text on page 2 gives 5 to 140 for what they observed overall.

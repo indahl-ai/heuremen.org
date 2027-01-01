@@ -18,9 +18,14 @@ What they printed
 - b10_out.text
 - beam_out.text
 
+Data the reading uses
+- berkeley_atom_points.text
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 12. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - roof.py

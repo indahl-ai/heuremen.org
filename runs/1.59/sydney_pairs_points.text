@@ -1,0 +1,9 @@
+# Sydney with IBM, arXiv:2504.07258, page 14, figure 9. Pairs of qubits whose errors go together, counted from the white squares, 1 January 2027, after the results were known.
+# chart | qubits | pairs marked | pairs in all
+their simulation, figure 9b left | 23 | 100 | 253
+marrakesh, no readouts in the circuit, figure 9b middle | 23 | 106 | 253
+marrakesh, with readouts in the circuit, figure 9b right | 23 | 114 | 253
+an early Heron r1 chip, January 2024, with readouts, figure 9d | 18 | 153 | 153
+# On marrakesh 89 pairs are marked both ways, 25 with readouts and not without, and 17 without and not with.
+# Gates run between the readouts. There is no chart of the January 2024 chip without readouts, and no distances are given.
+# Page 14 says that at that time readouts of certain qubits "caused considerable crosstalk between many qubits", and that this is "mainly resolved" on the newest chips, Heron r2.

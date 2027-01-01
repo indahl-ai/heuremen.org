@@ -1,0 +1,12 @@
+# Berkeley, arXiv:2205.14138, page 4, figure 4c. How much of a second atom's timing signal is left after a first atom is read, by the distance between them. Read off the marks, 1 January 2027, after the results were known.
+# readout | microns | share left | low | high
+glow, 25 millionths of a second | 12.0 | 0.03 | 0.00 | 0.07
+glow, 25 millionths of a second | 23.5 | 0.58 | 0.48 | 0.67
+glow, 25 millionths of a second | 35.0 | 0.96 | 0.88 | 1.04
+glow, 25 millionths of a second | 46.5 | 1.03 | 0.94 | 1.13
+pass-through, 50 millionths of a second | 22.5 | 0.14 | 0.08 | 0.20
+pass-through, 50 millionths of a second | 34.0 | 0.59 | 0.48 | 0.69
+pass-through, 50 millionths of a second | 45.5 | 1.04 | 0.92 | 1.17
+pass-through, 50 millionths of a second | 57.0 | 1.02 | 0.92 | 1.12
+pass-through, 50 millionths of a second | 68.5 | 1.08 | 0.95 | 1.22
+# The text on page 4 says the trouble begins within about 20 microns with the first readout and about 35 with the other, and that each fits the width of the light used.
