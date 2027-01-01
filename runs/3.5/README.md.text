@@ -1,6 +1,6 @@
 Run files for finding 3.5: Most of the IBM calibration records we watched stood still for more than four days in November 2026.
 
-Source: Our data, IBM's public record, November 2026. Tulane: arXiv:2612.15947, pages 2 and 4. Dhaka: arXiv:2612.06168, pages 7 and 8. Taiwan: arXiv:2612.43852, pages 13 and 23. Run files.
+Source: Our data, IBM's public record, November 2026. Tulane: arXiv:2612.15947, pages 2 and 4. Dhaka: arXiv:2612.06168, pages 4, 5, 7 and 8. Taiwan: arXiv:2612.43852, pages 13 and 23. Run files.
 
 Scripts
 - outside_records.py
@@ -12,11 +12,12 @@ What they printed
 
 Data the reading uses
 - gate_errors_points.text
+- dhaka_q79_points.text
 
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 0, 135. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 0, 82, 80. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

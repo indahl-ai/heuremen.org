@@ -1,0 +1,6 @@
+# Dhaka, arXiv:2612.06168, page 5, text. IBM marrakesh qubit 79, two runs 62 hours apart (page 4), 27 and 29 August 2026. Read by two readers, 1 January 2027.
+# IBM's record saved with | share of 1s misread as 0, in the record | share of 1s the team's model predicts | share of 1s observed
+run 2 | 0.81 (81%) | 0.55 | 0.82
+run 1 | 0.028 (2.8%) | 0.80 | 0.82
+# The paper calls qubit 79 the largest miss of run 2, among 135 qubits, and says the run 2 record "evidently did not describe the qubit during that job."
+# The paper does not say which run the 0.82 in the second row was seen in.
