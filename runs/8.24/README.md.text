@@ -10,7 +10,7 @@ What they printed
 - outside_lags_out.text
 - limits_out.text
 
-Numbers on the page that these files do not print as such: 10, 100, 175, 26, 39, 9, 230, 380, 400, 2,000, 75, 32, 1613, 54, 81, 630, 571. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 10, 100, 175, 26, 39, 9, 230, 380, 400, 2,000, 75, 32, 2.3, 1613, 54, 81, 630, 571. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

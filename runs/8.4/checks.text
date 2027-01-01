@@ -4,6 +4,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/j1820_switch_out.txt	b6cea3a9c5d6ae9651edd0d8a9f3de84d89daf62153a823299518a006b7b0caf	
 ~/repo/papers/findings/recount_8.4/before_the_change.py	3adc8d8c3fd9bfe756901e8df567a1a4f8a47b78f5b18b44a8649beb883e2fd2	
 ~/repo/papers/findings/recount_8.4/before_the_change_out.txt	660ad9fb7f8caa25fe6c236cddbaee05791a0a8466d379d2a2642048f4844653	
+~/repo/papers/findings/recount_8.4/zero_crossing.py	400ebfe11a868e5e62365cdbc0d5938b638d57992ec507422ee02b8623a6f2ff	
+~/repo/papers/findings/recount_8.4/zero_crossing_out.txt	4530441458c3af978fadc9cf837a9f00ed6340afd21969d8a369770adbbf8f21	
 ~/work/clock/last_ride/s4/j1820_read.txt	5fc90723035954babf23d7422fdbcf1362e9c26d938078203e97a2e1fbbe4d4d	
 ~/repo/DISCO/holes/j1820_after.py	84cf94172449ad9e2000faa1fb3a47eaded1b87b75bec52c7e6cf728b2cf3670	
 ~/repo/DISCO/holes/nodrop.py	44a0732f210ac69d5847e1649ef5cc037ca3ca45f1c5964aca2ac3986a17a8b5	

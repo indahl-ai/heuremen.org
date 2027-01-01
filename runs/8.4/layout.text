@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/j1820_switch.py	j1820_switch.py
 ~/repo/papers/findings/recount_8.4/before_the_change.py	before_the_change.py
+~/repo/papers/findings/recount_8.4/zero_crossing.py	zero_crossing.py
 ~/repo/DISCO/holes/j1820_after.py	j1820_after.py
 ~/repo/DISCO/holes/nodrop.py	nodrop.py

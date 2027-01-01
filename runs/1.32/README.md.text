@@ -1,4 +1,4 @@
-Run files for finding 1.32: An entangled pair adds its qubits' shifts
+Run files for finding 1.32: The shift of an entangled pair is the sum of its qubits' separate shifts.
 
 Finding 1.32: each qubit measured alone, then the pairs predicted. After eight pulses the typical miss was 2.9 degrees on fez, 3.0 on kingston and 5.4 on marrakesh. If the pulse did nothing, the misses would be 34.8, 82.6 and 59.5.
 

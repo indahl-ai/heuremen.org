@@ -1,19 +1,21 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 8.4</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-7bd27276">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 8.4</h1><pre>Run files for finding 8.4: On 7 July 2018, about half of the flicker in MAXI J1820+070’s low-energy X-rays ran 147 milliseconds behind its higher-energy X-rays.
+<h1>Run files for finding 8.4</h1><pre>Run files for finding 8.4: On 7 July 2018, about half of the flicker in MAXI J1820+070&#x27;s low-energy X-rays ran 147 milliseconds behind its higher-energy X-rays.
 
 Source: Our analysis of public NICER data, observations 1200120196 to 1200120198 and the days after. Long delays after the change of state in this source were already reported by others (arXiv:2103.05616, pages 11 and 12, 2205.00928). The jump before the change: arXiv:2102.07811, pages 4, 6 and 12. Run files.
 
 Scripts
 - j1820_switch.py
 - before_the_change.py
+- zero_crossing.py
 - j1820_after.py
 
 What they printed
 - j1820_after_out.text
 - j1820_switch_out.text
 - before_the_change_out.text
+- zero_crossing_out.text
 - j1820_read.text
 
 Where the numbers come from
@@ -27,7 +29,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.4 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-j1820_switch.py read can&#x27;t be rerun from what is posted here. It needs 18 files of ours, 64 MB in all, and two public ones, ni1200120197.mkf.gz and ni1200120198.mkf.gz (70 MB). With all 20 it gives our printout, all 189 lines (31 December 2026). Ours are beat.tsv (16 kB), beat_weights.npz (74 kB), plants.json (under 1 kB), group_1200120196_1.npz (1.4 MB), and fourteen of 4 to 5 MB each: group_1200120197_0.npz to group_1200120197_6.npz and group_1200120198_0.npz to group_1200120198_6.npz. j1820_after.py read can&#x27;t be rerun from what is posted here either. It needs group_1200120198_0.npz to group_1200120198_6.npz, 91 more files of ours like them (99 MB), for observations 1200120199 and 1200120201 to 1200120212, and the public .mkf.gz file of each of those 14 observations. With them it gives our printout, all 119 lines (31 December 2026).
+j1820_switch.py read can&#x27;t be rerun from what is posted here. It needs 18 files of ours, 64 MB in all, and two public ones, ni1200120197.mkf.gz and ni1200120198.mkf.gz (70 MB). With all 20 it gives our printout, all 189 lines (31 December 2026). Ours are beat.tsv (16 kB), beat_weights.npz (74 kB), plants.json (under 1 kB), group_1200120196_1.npz (1.4 MB), and fourteen of 4 to 5 MB each: group_1200120197_0.npz to group_1200120197_6.npz and group_1200120198_0.npz to group_1200120198_6.npz. j1820_after.py read can&#x27;t be rerun from what is posted here either. It needs group_1200120198_0.npz to group_1200120198_6.npz, 91 more files of ours like them (99 MB), for observations 1200120199 and 1200120201 to 1200120212, and the public .mkf.gz file of each of those 14 observations. With them it gives our printout, all 119 lines (31 December 2026). On 31 December 2026 we ran zero_crossing.py, which reads no file. Every line it printed is the same as in our own run.
 
 What to type after a script&#x27;s name
 - before_the_change.py 2102.07811.pdf      (needs pymupdf)
@@ -39,4 +41,4 @@ Raw files not posted
 
 The finding: https://heuremen.org/findings.html#f-7bd27276
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="before_the_change.py">before_the_change.py</a></li><li><a href="before_the_change_out.text">before_the_change_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="j1820_after.py">j1820_after.py</a></li><li><a href="j1820_after_out.text">j1820_after_out.text</a></li><li><a href="j1820_read.text">j1820_read.text</a></li><li><a href="j1820_switch.py">j1820_switch.py</a></li><li><a href="j1820_switch_out.text">j1820_switch_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="nodrop.py">nodrop.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="before_the_change.py">before_the_change.py</a></li><li><a href="before_the_change_out.text">before_the_change_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="j1820_after.py">j1820_after.py</a></li><li><a href="j1820_after_out.text">j1820_after_out.text</a></li><li><a href="j1820_read.text">j1820_read.text</a></li><li><a href="j1820_switch.py">j1820_switch.py</a></li><li><a href="j1820_switch_out.text">j1820_switch_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="nodrop.py">nodrop.py</a></li><li><a href="where.text">where.text</a></li><li><a href="zero_crossing.py">zero_crossing.py</a></li><li><a href="zero_crossing_out.text">zero_crossing_out.text</a></li></ul></body></html>

@@ -1,0 +1,48 @@
+arXiv:2504.17082, PDF pages 91 and 125, figures 4.1 and 4.25
+wired pairs: 24
+
+square pulse, 72 pairs
+  1 link away                        24 pairs, middle   8.0 thousand a second, keeps 0.997 of the wait, 20 lost extra, 4 did not
+  3 links away                       36 pairs, middle  -1.0 thousand a second, keeps 1.000 of the wait, 14 lost extra, 22 did not
+  5 links away                       12 pairs, middle  -0.5 thousand a second, keeps 1.000 of the wait, 5 lost extra, 7 did not
+  wired, same readout line           18 pairs, middle  10.5 thousand a second, keeps 0.996 of the wait, 16 lost extra, 2 did not
+  wired, other readout line           6 pairs, middle   2.0 thousand a second, keeps 0.999 of the wait, 4 lost extra, 2 did not
+  not wired, same readout line       12 pairs, middle   2.0 thousand a second, keeps 0.999 of the wait, 6 lost extra, 6 did not
+  not wired, other readout line      36 pairs, middle  -1.0 thousand a second, keeps 1.000 of the wait, 13 lost extra, 23 did not
+    D1 middle when a wired qubit is read 6.0, when a farther one is -2.5
+    D2 middle when a wired qubit is read 7.0, when a farther one is 0.0
+    D3 middle when a wired qubit is read 10.5, when a farther one is -1.0
+    D4 middle when a wired qubit is read 19.0, when a farther one is 4.0
+    D5 middle when a wired qubit is read 9.0, when a farther one is 3.0
+    D6 middle when a wired qubit is read 42.0, when a farther one is -1.0
+    D7 middle when a wired qubit is read 1.5, when a farther one is -1.0
+    D8 middle when a wired qubit is read 4.0, when a farther one is -5.0
+    D9 middle when a wired qubit is read -7.0, when a farther one is -1.5
+  lost more beside a wired qubit: 8 of 9 unread qubits
+  largest far pair: reading Z3, loss on D5, 3 links, keeps 0.954
+  largest far pair: reading X3, loss on D2, 3 links, keeps 0.990
+  unread qubits shuffled: a gap this big 11 times in 20,000 (seed 1)
+  unread qubits shuffled: a gap this big 11 times in 20,000 (seed 2)
+
+rounded pulse, 72 pairs
+  1 link away                        24 pairs, middle   9.5 thousand a second, keeps 0.996 of the wait, 19 lost extra, 5 did not
+  3 links away                       36 pairs, middle  -1.0 thousand a second, keeps 1.000 of the wait, 14 lost extra, 22 did not
+  5 links away                       12 pairs, middle   0.5 thousand a second, keeps 1.000 of the wait, 6 lost extra, 6 did not
+  wired, same readout line           18 pairs, middle   8.5 thousand a second, keeps 0.996 of the wait, 14 lost extra, 4 did not
+  wired, other readout line           6 pairs, middle  10.0 thousand a second, keeps 0.996 of the wait, 5 lost extra, 1 did not
+  not wired, same readout line       12 pairs, middle  -1.5 thousand a second, keeps 1.001 of the wait, 4 lost extra, 8 did not
+  not wired, other readout line      36 pairs, middle   0.0 thousand a second, keeps 1.000 of the wait, 16 lost extra, 20 did not
+    D1 middle when a wired qubit is read 6.0, when a farther one is -0.5
+    D2 middle when a wired qubit is read 10.0, when a farther one is 5.0
+    D3 middle when a wired qubit is read 10.0, when a farther one is -3.0
+    D4 middle when a wired qubit is read 5.0, when a farther one is 1.0
+    D5 middle when a wired qubit is read 12.5, when a farther one is 4.0
+    D6 middle when a wired qubit is read 7.0, when a farther one is -2.0
+    D7 middle when a wired qubit is read 4.5, when a farther one is 2.0
+    D8 middle when a wired qubit is read 15.0, when a farther one is -5.0
+    D9 middle when a wired qubit is read 19.0, when a farther one is -7.0
+  lost more beside a wired qubit: 9 of 9 unread qubits
+  largest far pair: reading X1, loss on D4, 3 links, keeps 0.995
+  largest far pair: reading Z1, loss on D9, 3 links, keeps 0.995
+  unread qubits shuffled: a gap this big 2 times in 20,000 (seed 1)
+  unread qubits shuffled: a gap this big 0 times in 20,000 (seed 2)

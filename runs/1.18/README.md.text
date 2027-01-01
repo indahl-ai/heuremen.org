@@ -1,4 +1,4 @@
-Run files for finding 1.18: Most of the shift stays inside the patch the pulsed qubit sits in
+Run files for finding 1.18: Most of the shift stays inside the patch the pulsed qubit sits in.
 
 Finding 1.18: 319 of 729 readings shifted by 3 degrees or more per pulse, and by more than three errors, with a qubit in their own patch pulsed, against 3 of 1,221 with their own patch dark. Eighteen dark readings sat on qubits wired straight to a pulsed one in the next patch, and none shifted. On the angle alone, 21 of the 1,221 dark readings reached 3 degrees, and all but those 3 were within three errors. In a run not used to draw the patches it was 28 of 81 against 0 of 243.
 

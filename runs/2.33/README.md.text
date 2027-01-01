@@ -1,25 +1,30 @@
 Run files for finding 2.33: A neighbor times how long another qubit stays excited.
 
-Source: Our data, IBM pittsburgh, 2 October 2026. Southern California: arXiv:2108.04530, figures 1, 3 and 6; the heights are our reading of them. Run files.
+Source: Our data, IBM pittsburgh, 2 October 2026. Southern California: arXiv:2108.04530, figures 1, 3 and 6; the heights are our reading of them. Chalmers: arXiv:2612.34673, PDF pages 20 and 21, and its public data. Run files.
 
 Scripts
 - readwitness.py
 - b2.py
 - lab_lines.py
+- phoenix_clock.py
 
 What they printed
 - rerun.text
 - rerun2.text
 - b2_out.text
 - lab_lines_out.text
+- phoenix_clock_out.text
 - 5.34_witness.text
 - witness_held.text
+
+Data the reading uses
+- phoenix_clock_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 19, 11. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 19, 11, 42. Some are sums, rounded sizes or settings.
 
 Counts with qubits left out
 - witness_held.text
@@ -29,7 +34,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.33 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran readwitness.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran readwitness.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. On 31 December 2026 we ran phoenix_clock.py with only its points file beside it. Every line it printed is the same as in our own run. The points are five columns of S. N. Elyasi's public table, https://doi.org/10.5281/zenodo.24527677, shared under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Blanks are written as none.
 
 What to type after a script's name
 - lab_lines.py 2610.34485.pdf 1901.04417.pdf 2108.04530.pdf 1912.04982.pdf      (needs pymupdf)

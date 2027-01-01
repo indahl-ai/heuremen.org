@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/reach_coherence.py	reach_coherence.py
+~/repo/papers/findings/recount_2.10/delft_by_links.py	delft_by_links.py
+~/repo/papers/findings/recount_2.10/delft_by_links_points.txt	delft_by_links_points.text
 ~/work/clock/last_ride/r2/reach_held_out.py	reach_held_out.py
 ~/work/clock/last_ride/s6/reach8.py	reach8.py
 ~/repo/arxiv_one_readout/deciding_runs/analyze.py	analyze.py

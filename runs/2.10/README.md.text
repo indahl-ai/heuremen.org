@@ -1,18 +1,23 @@
 Run files for finding 2.10: Far from the light, a pulse costs little more than its time.
 
-Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Delft: arXiv:2504.17082, PDF pages 91 and 125, our arithmetic. Run files.
 
 Scripts
 - reach_coherence.py
+- delft_by_links.py
 - reach_held_out.py
 - reach8.py
 
 What they printed
 - rerun.text
+- delft_by_links_out.text
 - reach_held_out_out.text
 - share_far_everyone.text
 - reach8_out.text
 - reach_coherence_out.text
+
+Data the reading uses
+- delft_by_links_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -30,7 +35,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran reach_coherence.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran reach_coherence.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. On 31 December 2026 we ran delft_by_links.py with only its points file beside it. Every line it printed is the same as in our own run.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

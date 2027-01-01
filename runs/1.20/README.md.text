@@ -1,4 +1,4 @@
-Run files for finding 1.20: The shift reaches qubits with no direct connection to the pulsed one
+Run files for finding 1.20: The shift reaches qubits with no direct connection to the pulsed one.
 
 Finding 1.20: in one layout, qubits three to four links away shifted 0.81 degrees a pulse on fez, 1.77 on kingston and 1.30 on marrakesh, on 15 qubits each. In three other layouts, qubits four links away shifted 0.13 to 0.40.
 

@@ -1,4 +1,4 @@
-Run files for finding 1.22: The nearest qubits respond differently
+Run files for finding 1.22: In two layouts, the qubit next to a lone pulsed one often stayed still while others in the same patch shifted.
 
 Finding 1.22: in the first layout, 3 of 28 nearest qubits shifted, against 39 of 84 farther out in the same patch. In the second, 10 of 24 against 59 of 81.
 

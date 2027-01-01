@@ -1,4 +1,4 @@
-Run files for finding 2.5: Waiting alone predicts what pulses will cost
+Run files for finding 2.5: On pittsburgh, waiting alone predicted what four pulses would cost.
 
 Finding 2.5: fitting only the waits on pittsburgh, then calling the coherence after four pulses, the 86 neighbors kept 0.995 (0.986 to 1.004) of the predicted value. A cost of half a wait or of two waits is ruled out.
 

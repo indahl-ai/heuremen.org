@@ -1,0 +1,9 @@
+wait 147 milliseconds: crosses zero at 3.4 flickers a second, comes back at 6.8
+wait 135 milliseconds: crosses zero at 3.7 flickers a second, comes back at 7.4
+wait 159 milliseconds: crosses zero at 3.1 flickers a second, comes back at 6.3
+  at 2.5 a second the late share runs +0.169 of a turn behind
+  at 3.3 a second the late share runs +0.130 of a turn behind
+  at 3.5 a second the late share runs -0.128 of a turn behind
+  at 5.0 a second the late share runs -0.126 of a turn behind
+  at 6.7 a second the late share runs -0.007 of a turn behind
+  at 6.9 a second the late share runs +0.007 of a turn behind

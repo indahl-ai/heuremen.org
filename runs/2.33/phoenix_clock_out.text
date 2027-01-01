@@ -1,0 +1,34 @@
+arXiv:2612.34673, PDF pages 20 and 21, figure 7
+Q76 after  3 microseconds: turned  -13 degrees, one standard error 7
+Q76 after  8 microseconds: turned  -26 degrees, one standard error 7
+Q76 after 13 microseconds: turned  -62 degrees, one standard error 7
+Q76 after 21 microseconds: turned  -75 degrees, one standard error 7
+Q76 after 31 microseconds: turned -132 degrees, one standard error 9
+Q76 after 43 microseconds: turned -186 degrees, one standard error 10
+Q85 after  3 microseconds: turned  -24 degrees, one standard error 7
+Q85 after  8 microseconds: turned  -38 degrees, one standard error 7
+Q85 after 13 microseconds: turned  -77 degrees, one standard error 7
+Q85 after 21 microseconds: turned -119 degrees, one standard error 7
+Q85 after 31 microseconds: turned -168 degrees, one standard error 7
+Q85 after 43 microseconds: turned -231 degrees, one standard error 8
+Q87 after  3 microseconds: turned  -23 degrees, one standard error 7
+Q87 after  8 microseconds: turned  -41 degrees, one standard error 14
+Q87 after 13 microseconds: turned  -76 degrees, one standard error 31
+Q87 after 21 microseconds: too faint to read, signal 0.055
+Q87 after 31 microseconds: too faint to read, signal 0.049
+Q87 after 43 microseconds: too faint to read, signal 0.012
+Q96 after  3 microseconds: turned  -23 degrees, one standard error 7
+Q96 after  8 microseconds: turned  -33 degrees, one standard error 7
+Q96 after 13 microseconds: turned  -56 degrees, one standard error 7
+Q96 after 21 microseconds: turned  -91 degrees, one standard error 7
+Q96 after 31 microseconds: turned -131 degrees, one standard error 7
+Q96 after 43 microseconds: turned -165 degrees, one standard error 7
+
+Each wait left out and read back from the others
+  true wait  0 microseconds: Q76 0.6, Q85 -0.7, Q87 -2.2, Q96 -2.4
+  true wait  3 microseconds: Q76 3.6, Q85 4.3, Q87 4.3, Q96 5.0
+  true wait  8 microseconds: Q76 6.1, Q85 6.2, Q87 5.9, Q96 6.7
+  true wait 13 microseconds: Q76 15.6, Q85 14.1, Q87 12.6, Q96 13.1
+  true wait 21 microseconds: Q76 17.3, Q85 21.9, Q96 22.3
+  true wait 31 microseconds: Q76 32.1, Q85 30.8, Q96 33.1
+  true wait 43 microseconds: Q76 46.1, Q85 42.4, Q96 39.4

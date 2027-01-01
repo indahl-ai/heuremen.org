@@ -1,4 +1,4 @@
-Run files for finding 1.1: A readout pulse shifts the phase of qubits that were not read
+Run files for finding 1.1: A readout pulse shifts the phase of qubits that were not read.
 
 Finding 1.1: the median shift per pulse is 1.62 degrees on fez, 2.86 on kingston, 2.39 on marrakesh and 1.79 on pittsburgh, with every unread qubit counted.
 

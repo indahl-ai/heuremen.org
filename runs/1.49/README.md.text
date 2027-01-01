@@ -1,4 +1,4 @@
-Run files for finding 1.49: Each pulse takes about the same share of the energy
+Run files for finding 1.49: Each pulse takes about the same share of the pulsed qubit's energy.
 
 Finding 1.49: on IQM Garnet, the loss fitted on 1, 2 and 4 pulses called the rest in advance. At 6 pulses the result was off by 0.007. At 8 it was off by 0.018, just outside the error.
 
