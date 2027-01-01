@@ -46,7 +46,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.7 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-grs1915_countdown.py read can't be rerun from what is posted here. It needs four files of ours, 75 MB in all: whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 107 lines (31 December 2026). false_end.py, false_end_raw.py and grs1915_countdown_again.py can't be rerun from what is posted here either. false_end.py needs whole.npz and whole.json. The other two need 23 more files of ours, 31 MB in all: grs1915_dips.tsv (21 kB) and 22 files of RXTE light, one for each observation. With them all three give our printouts, every line (1 January 2027). The two numbers after false_end.py and false_end_raw.py are the draws and the seed: 100 1, then 100 2.
+grs1915_countdown.py read can't be rerun from what is posted here. It needs four files of ours, 75 MB in all: whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 107 lines (31 December 2026). false_end_raw.py and grs1915_countdown_again.py run from what is posted here. get.py fetches the 23 files they read. false_end.py can't: it needs whole.npz and whole.json. With those it gives our printout, every line (1 January 2027). The two numbers after false_end.py and false_end_raw.py are the draws and the seed: 100 1, then 100 2.
 
 What to type after a script's name
 - false_end.py 100 1

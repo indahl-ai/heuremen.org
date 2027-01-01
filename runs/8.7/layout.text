@@ -18,3 +18,26 @@ where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_whole.py	grs1915_whole.py
 ~/repo/DISCO/holes/nodrop.py	nodrop.py
 ~/repo/DISCO/holes/xte_loader.py	xte_loader.py
+~/repo/DISCO/holes/grs1915_dips.tsv	runs/raw/grs1915_light.zip > repo/DISCO/holes/grs1915_dips.tsv
+~/repo/DISCO/holes/raw/grs1915/xte/cache/10408-01-44-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/10408-01-44-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-45-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-45-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-52-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-52-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-52-02.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/20402-01-52-02.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-18-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-18-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-19-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-19-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-35-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/40703-01-35-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-29-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-29-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-36-00G.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-36-00G.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-36-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-36-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-37-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-37-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-37-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-37-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-38-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-38-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-38-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-38-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-39-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-39-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-47-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/50703-01-47-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/60701-01-07-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/60701-01-07-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/70702-01-16-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/70702-01-16-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/90105-03-02-03.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/90105-03-02-03.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/90701-01-10-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/90701-01-10-01.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/90701-01-34-00.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/90701-01-34-00.npz
+~/repo/DISCO/holes/raw/grs1915/xte/cache/91701-01-39-01.npz	runs/raw/grs1915_light.zip > repo/DISCO/holes/raw/grs1915/xte/cache/91701-01-39-01.npz

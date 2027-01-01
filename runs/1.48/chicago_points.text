@@ -1,0 +1,6 @@
+# Finding 1.48. Read by eye from figure 2b, page 4, of arXiv:2606.00433, by two readers, 1 January 2027.
+# 20 qubits on each of 3 IBM processors, learned from 3 reads in a row, then called for a separate run of 10 reads with a flip before each.
+# Miss at read 10, on a scale from -1 to 1, averaged over 20 qubits. Second number: the same call with what each read does to the qubit left out.
+kingston	about 0.01	0.12
+boston	under 0.01	0.08
+pittsburgh	under 0.01	0.07

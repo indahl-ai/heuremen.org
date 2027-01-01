@@ -1,0 +1,10 @@
+# Finding 2.24. Read by eye from figure 4b, page 10, of arXiv:2412.16092 (IBM's five-qubit Lima), by two readers.
+# The plot prints a chance; signal = twice the chance, less 1. Good to about 0.02 in signal and 1 microsecond.
+# Both qubits start halfway between 0 and 1 and are flipped once at the middle of the wait. One of them is read.
+# pair	lowest signal	at microseconds	signal when back	at microseconds
+qubits 3 and 4	-0.59	14	0.39	28
+qubits 1 and 3	-0.72	17	0.59	34
+qubits 1 and 2	-0.68	21	0.53	41
+qubits 0 and 1	-0.64	23	0.48	47
+# All 4 wired pairs pass through zero, turn over, and come back the right way up, smaller than at the start.
+# Range when back: 0.39 to 0.59 of the full signal.

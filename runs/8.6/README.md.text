@@ -59,10 +59,11 @@ We ran tracks.py and shake.py from the posted files alone on 31 December 2026 an
 
 What to type after a script's name
 - astrosat.py 2007.05273.pdf      (needs pymupdf)
-- color_inside_a_day.py grs1915_flip.tsv      (needs numpy and scipy)
+- color_inside_a_day.py ~/repo/DISCO/holes/grs1915_flip.tsv      (needs numpy and scipy)
 - other_teams.py ID=paper.pdf ...      IDs: astro-ph/9904087  0910.4099  1506.04859  2502.14508      (needs pymupdf)
 - nustar_hardness.py 1506.04859.pdf      (needs pymupdf and numpy)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+~ is the folder you gave get.py, which prints each of these lines with the full place filled in.
 
 Raw files not posted
 - ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz, 2.7 MB in all. A table of ours, made from the public data in the finding's source line.

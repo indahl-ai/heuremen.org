@@ -1,0 +1,23 @@
+# Princeton tantalum qubits, arXiv:2612.10217, average lifetimes in thousandths of a second, copied from their tables.
+# Energy lifetime, then timing lifetime with one flip halfway. Qubits 13 and 14 of table 1 have no timing reading and are not here.
+# where	qubit	energy	timing
+table 1, page 12	1	2.72	2.66
+table 1, page 12	2	2.01	2.18
+table 1, page 12	3	1.16	0.85
+table 1, page 12	4	0.65	0.89
+table 1, page 12	5	1.96	1.22
+table 1, page 12	6	1.09	0.14
+table 1, page 12	7	0.47	0.47
+table 1, page 12	8	0.93	0.91
+table 1, page 12	9	0.96	0.32
+table 1, page 12	10	0.69	0.69
+table 1, page 12	11	0.88	0.19
+table 1, page 12	12	0.84	0.24
+table 7, page 26	1	1.73	0.36
+table 7, page 26	2	0.67	0.43
+table 7, page 26	3	1.12	0.26
+table 7, page 26	4	0.54	0.07
+table 7, page 26	5	0.80	0.59
+table 7, page 26	6	0.55	0.23
+table 7, page 26	7	0.77	0.18
+table 7, page 26	8	0.43	0.27

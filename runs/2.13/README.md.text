@@ -1,10 +1,12 @@
-Run files for finding 2.13: On a typical waiting qubit, most of the coherence lost is not lost energy.
+Run files for finding 2.13: On a typical waiting IBM qubit, most of the coherence lost is not lost energy.
 
-Source: Our data, IBM kingston and marrakesh, 23 October 2026. Chalmers: arXiv:1901.04417, pages 1 and 7. Run files.
+Source: Our data, IBM kingston and marrakesh, 23 October 2026. Princeton: arXiv:2612.10217, tables 1 and 7. Google: arXiv:2412.14360, figures C.4, D.12 and E.20. Oxford: arXiv:2505.22276, table 4, and arXiv:2412.14853, table I. Zurich: arXiv:2112.03708, table I. Mumbai: arXiv:2012.09463, table I. Delft: arXiv:2503.13225, table S1, and arXiv:2602.18388, tables S1 and S2. Chalmers: arXiv:1901.04417, pages 1 and 7. Stanford: arXiv:2610.27137, page 3. Run files.
 
 Scripts
 - ladder.py
 - lab_lines.py
+- princeton.py
+- other_labs.py
 
 What they printed
 - 2.13_k.text
@@ -14,13 +16,18 @@ What they printed
 - ibm_marrakesh.text
 - ibm_marrakesh_r2.text
 - lab_lines_out.text
+- princeton_out.text
+- other_labs_out.text
 - second_check.text
+
+Data the reading uses
+- princeton_points.text
+- stanford_points.text
+- other_labs_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 97. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - hahn.py

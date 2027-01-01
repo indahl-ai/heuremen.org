@@ -1,0 +1,4 @@
+# Finding 2.13. One Stanford qubit, printed in arXiv:2610.27137, page 3, flipped once halfway. Read by two readers, 1 January 2027.
+# Share of the loss that is energy = timing lifetime over twice the energy lifetime.
+switch held open: energy 139 (error 33) microseconds, timing 288 (error 88). 288 over 278 = 104%, so all of it
+switch pulsed:    energy 138 (error 30) microseconds, timing 263 (error 40). 263 over 276 = 95%

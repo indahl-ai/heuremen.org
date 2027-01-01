@@ -1,6 +1,6 @@
 Run files for finding 1.48: Early pulses predict the pulsed qubit's energy after sixteen.
 
-Source: Our data, four IBM processors. RIKEN: arXiv:2608.25484, page 8 and figure 7. Run files.
+Source: Our data, four IBM processors. RIKEN: arXiv:2608.25484, page 8 and figure 7. Chicago and IBM: arXiv:2606.00433, page 4 and figure 2. Run files.
 
 Scripts
 - run3.py
@@ -10,6 +10,9 @@ What they printed
 - rerun.text
 - held4.text
 - riken_train_out.text
+
+Data the reading uses
+- chicago_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

@@ -43,17 +43,17 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-grs1915_dips.py read can&#x27;t be rerun from what is posted here. It needs 28 files of ours, 35 MB in all, named at the end of this file. With them it gives our printout, all 62 lines (31 December 2026). The public pointing files, whose names end in .xfl.gz, are only used for the on target column. Without them that column says not known, and the rest is the same. grs1915_more.py runs from public files alone. It needs the 66 RXTE observations that grs1915_more_read_out.text names, 3.4 GB, with GRS1915+105.fits.gz, RXTE&#x27;s own list of looks at this source, and the source files of astro-ph/0112044. Type grs1915_more.py load to count the light into bins, then grs1915_more.py read. On 31 December 2026 the load step made all 66 of our binned files again, byte for byte, and the read step gave grs1915_more_read_out.text, all 477 lines.
+grs1915_dips.py read runs from what is posted here. get.py fetches the 28 files it reads. It gives our printout, all 62 lines, apart from the on target column (1 January 2027). That column needs the public pointing files, whose names end in .xfl.gz. Without them it says not known. grs1915_more.py runs from public files alone. It needs the 66 RXTE observations that grs1915_more_read_out.text names, 3.4 GB, with GRS1915+105.fits.gz, RXTE&#x27;s own list of looks at this source, and the source files of astro-ph/0112044. Type grs1915_more.py load to count the light into bins, then grs1915_more.py read. On 31 December 2026 the load step made all 66 of our binned files again, byte for byte, and the read step gave grs1915_more_read_out.text, all 477 lines.
 
 What to type after a script&#x27;s name
 - dip_length.py 0712.0456.pdf      (needs pymupdf)
-- nineteen_days.py grs1915_days_out.txt      (needs numpy, scipy)
+- nineteen_days.py ~/repo/DISCO/holes/grs1915_days_out.txt      (needs numpy, scipy)
 - radio_hours.py 9708171.pdf 0112044.pdf     (needs pymupdf)
-- watched_days.py grs1915_days_out.txt grs1915_fired.tsv 1005.3304.pdf      (needs numpy, scipy, pypdf or pymupdf)
+- watched_days.py ~/repo/DISCO/holes/grs1915_days_out.txt ~/repo/DISCO/holes/grs1915_fired.tsv 1005.3304.pdf      (needs numpy, scipy, pypdf or pymupdf)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+~ is the folder you gave get.py, which prints each of these lines with the full place filled in.
 
 Raw files not posted
-- ~/repo/DISCO/holes/raw/grs1915/xte/cache: 28 files, 35 MB in all. A table of ours, made from the public data in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/10408-01-44-00: x10408014400.xfl.gz, 358 kB. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-45-00: x20402014500.xfl.gz, 351 kB. Public data from others, named in the finding&#x27;s source line.
 - ~/repo/DISCO/holes/raw/grs1915/xte/obs/20402-01-52-01: x20402015201.xfl.gz, 42 kB. Public data from others, named in the finding&#x27;s source line.

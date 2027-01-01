@@ -8,6 +8,13 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/clock/last_ride/r3/lad/ibm_marrakesh_r2.txt	02c48e7b67e672dc2717b84cc71eda7526f0fcdbb4d33fae0546dae131ebfb73	
 ~/repo/papers/findings/recount_2.35/lab_lines.py	8042390857e9914f1f67070cf1bb531e1735056ac64071ec52c0777a2b126631	
 ~/repo/papers/findings/recount_2.35/lab_lines_out.txt	85ba259a1ca45e4a87c06392fe7379b84a573d1f6cdc32b4eb0ffa7cae720bbe	
+~/repo/papers/findings/recount_2.13/princeton.py	07599de815de44bd8833a82133b0f62043fec543f039ce42bc967e767bb5d6e7	
+~/repo/papers/findings/recount_2.13/princeton_points.txt	db24288ae73fe426d561d5d098e1de6d8513deaae815ace843e53927fd328c11	
+~/repo/papers/findings/recount_2.13/princeton_out.txt	161dccb2fc2bfc8a302e10da1703560d319b92fdb955d53415fa9d933ff3abb9	
+~/repo/papers/findings/recount_2.13/stanford_points.txt	581e26021d6cf0e713e8e5bca58235589576f9f54e529fdb48f90d84c521f825	
+~/repo/papers/findings/recount_2.13/other_labs.py	82eccce31f378a11d335cdcfec218993f72afd9b76d27042534aa75390c087ad	
+~/repo/papers/findings/recount_2.13/other_labs_points.txt	2c78b13bd49f4a3e50fed38dc9e5620a567bd0c2edc67a384e779a79f8e27fdb	
+~/repo/papers/findings/recount_2.13/other_labs_out.txt	da53a0ad050fada29f5b22462949d15f6826a6bca680572b1f9ace11bc5ee524	
 ~/work/check_f/last_ride/receipts/e2603dc9.txt	cb832fe4baa0b39d0f30f1fc1cc73a148453c03bd97abec3c03e858804116e16	
 ~/repo/arxiv_one_readout/hahn_t2/hahn.py	01dbb334519a5d4f234f2875e2d7b129df5081def4d85523a344a7e36d8b5346	
 ~/repo/arxiv_one_readout/hahn_t2/hahn_pool.py	bf7b7f7e7a69bda67f03647d377ee40289ea6315f19a2ee26559eb0e17596fd8	

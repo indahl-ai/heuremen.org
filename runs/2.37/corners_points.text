@@ -1,0 +1,113 @@
+# lab, which time, qubit, wires, microseconds. Oxford: arXiv:2505.22276 figure 3, page 5. RIKEN: arXiv:2506.21061 figure S5, page S11.
+Oxford	echo time	Q1	2	124
+Oxford	echo time	Q4	2	97
+Oxford	echo time	Q13	2	107
+Oxford	echo time	Q16	2	65
+Oxford	echo time	Q2	3	86
+Oxford	echo time	Q3	3	102
+Oxford	echo time	Q5	3	45
+Oxford	echo time	Q8	3	71
+Oxford	echo time	Q9	3	60
+Oxford	echo time	Q12	3	76
+Oxford	echo time	Q14	3	66
+Oxford	echo time	Q15	3	65
+Oxford	echo time	Q6	4	68
+Oxford	echo time	Q7	4	82
+Oxford	echo time	Q10	4	63
+Oxford	echo time	Q11	4	78
+Oxford	time with no echo	Q1	2	107
+Oxford	time with no echo	Q4	2	39
+Oxford	time with no echo	Q13	2	63
+Oxford	time with no echo	Q16	2	46
+Oxford	time with no echo	Q2	3	56
+Oxford	time with no echo	Q3	3	44
+Oxford	time with no echo	Q5	3	38
+Oxford	time with no echo	Q8	3	32
+Oxford	time with no echo	Q9	3	51
+Oxford	time with no echo	Q12	3	57
+Oxford	time with no echo	Q14	3	53
+Oxford	time with no echo	Q15	3	58
+Oxford	time with no echo	Q6	4	49
+Oxford	time with no echo	Q7	4	45
+Oxford	time with no echo	Q10	4	35
+Oxford	time with no echo	Q11	4	49
+Oxford	energy time	Q1	2	126
+Oxford	energy time	Q4	2	54
+Oxford	energy time	Q13	2	102
+Oxford	energy time	Q16	2	60
+Oxford	energy time	Q2	3	89
+Oxford	energy time	Q3	3	61
+Oxford	energy time	Q5	3	68
+Oxford	energy time	Q8	3	63
+Oxford	energy time	Q9	3	41
+Oxford	energy time	Q12	3	92
+Oxford	energy time	Q14	3	63
+Oxford	energy time	Q15	3	55
+Oxford	energy time	Q6	4	63
+Oxford	energy time	Q7	4	77
+Oxford	energy time	Q10	4	51
+Oxford	energy time	Q11	4	74
+RIKEN	time with no echo, working frequency	Q0	2	1.1
+RIKEN	time with no echo, working frequency	Q3	2	1.5
+RIKEN	time with no echo, working frequency	Q12	2	1.7
+RIKEN	time with no echo, working frequency	Q15	2	1.2
+RIKEN	time with no echo, working frequency	Q1	3	1.6
+RIKEN	time with no echo, working frequency	Q2	3	1.1
+RIKEN	time with no echo, working frequency	Q4	3	1.8
+RIKEN	time with no echo, working frequency	Q7	3	0.3
+RIKEN	time with no echo, working frequency	Q8	3	0.8
+RIKEN	time with no echo, working frequency	Q11	3	2.1
+RIKEN	time with no echo, working frequency	Q13	3	0.9
+RIKEN	time with no echo, working frequency	Q14	3	1.5
+RIKEN	time with no echo, working frequency	Q5	4	1.2
+RIKEN	time with no echo, working frequency	Q6	4	2.2
+RIKEN	time with no echo, working frequency	Q9	4	1.8
+RIKEN	time with no echo, working frequency	Q10	4	1.1
+RIKEN	time with no echo, idle frequency	Q0	2	2.1
+RIKEN	time with no echo, idle frequency	Q3	2	1.1
+RIKEN	time with no echo, idle frequency	Q12	2	1.3
+RIKEN	time with no echo, idle frequency	Q15	2	3.8
+RIKEN	time with no echo, idle frequency	Q1	3	1.3
+RIKEN	time with no echo, idle frequency	Q2	3	2.6
+RIKEN	time with no echo, idle frequency	Q4	3	1.9
+RIKEN	time with no echo, idle frequency	Q7	3	0.9
+RIKEN	time with no echo, idle frequency	Q8	3	0.4
+RIKEN	time with no echo, idle frequency	Q11	3	2.7
+RIKEN	time with no echo, idle frequency	Q13	3	2.7
+RIKEN	time with no echo, idle frequency	Q14	3	1.1
+RIKEN	time with no echo, idle frequency	Q5	4	2.0
+RIKEN	time with no echo, idle frequency	Q6	4	0.9
+RIKEN	time with no echo, idle frequency	Q9	4	1.5
+RIKEN	time with no echo, idle frequency	Q10	4	2.6
+RIKEN	energy time, working frequency	Q0	2	35
+RIKEN	energy time, working frequency	Q3	2	83
+RIKEN	energy time, working frequency	Q12	2	61
+RIKEN	energy time, working frequency	Q15	2	36
+RIKEN	energy time, working frequency	Q1	3	54
+RIKEN	energy time, working frequency	Q2	3	48
+RIKEN	energy time, working frequency	Q4	3	17
+RIKEN	energy time, working frequency	Q7	3	39
+RIKEN	energy time, working frequency	Q8	3	49
+RIKEN	energy time, working frequency	Q11	3	44
+RIKEN	energy time, working frequency	Q13	3	41
+RIKEN	energy time, working frequency	Q14	3	54
+RIKEN	energy time, working frequency	Q5	4	25
+RIKEN	energy time, working frequency	Q6	4	22
+RIKEN	energy time, working frequency	Q9	4	57
+RIKEN	energy time, working frequency	Q10	4	38
+RIKEN	energy time, idle frequency	Q0	2	46
+RIKEN	energy time, idle frequency	Q3	2	68
+RIKEN	energy time, idle frequency	Q12	2	59
+RIKEN	energy time, idle frequency	Q15	2	44
+RIKEN	energy time, idle frequency	Q1	3	63
+RIKEN	energy time, idle frequency	Q2	3	30
+RIKEN	energy time, idle frequency	Q4	3	45
+RIKEN	energy time, idle frequency	Q7	3	28
+RIKEN	energy time, idle frequency	Q8	3	13
+RIKEN	energy time, idle frequency	Q11	3	43
+RIKEN	energy time, idle frequency	Q13	3	20
+RIKEN	energy time, idle frequency	Q14	3	48
+RIKEN	energy time, idle frequency	Q5	4	38
+RIKEN	energy time, idle frequency	Q6	4	46
+RIKEN	energy time, idle frequency	Q9	4	43
+RIKEN	energy time, idle frequency	Q10	4	46

@@ -1,0 +1,15 @@
+# Finding 5.13. Two more labs, printed tables. Checked against the papers by two readers, 1 January 2027.
+Maryland, arXiv:2503.10975, table II, page 4. One aluminum qubit, Q3, cooled again in each field. No errors printed.
+field, thousandths of a gauss (microtesla times 10)	energy lifetime, microseconds
+0	82
+160	61
+230	72
+310	5.5
+390	13
+470	11
+The authors put the drop above 230 down to field entering one arm of the junction.
+IBM, arXiv:2105.14003, table II, page 4, qubit design 1, middle values. Lifetime = 1,000,000 over the printed rate.
+shields	rate per second	energy lifetime, microseconds
+all on	4118.2	243
+magnetic can out	4253.6	235
+Page 3: taking out the can raised the field about 1,000 times, measured at room temperature, and likely let in more radiation too.

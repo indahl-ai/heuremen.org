@@ -1,0 +1,230 @@
+# Energy lifetime, then timing lifetime with one flip halfway, in millionths of a second, copied from each paper's own table or figure.
+# These are papers already on our shelf with four or more qubits, not every lab.
+# Oxford qubits 9 and 14: table 4 prints 24 and 33, and 56 and 60. Figure 3 on page 5 gives 41 and 60, and 63 and 66. The averages and lowest values under table 4 fit the figure, so the figure is used here.
+# Google figure E.20: the caption gives 27 as the middle timing. Table E.3 on page 36 gives 68.48, which is what the grid gives.
+# where	qubit	energy	timing
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	1	76	123
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	2	34	63
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	3	79	126
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	4	70	83
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	5	80	142
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	6	51	71
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	7	65	71
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	8	71	94
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	9	74	96
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	10	64	50
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	11	72	105
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	12	77	61
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	13	83	96
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	14	72	77
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	15	73	109
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	16	71	94
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	17	75	141
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	18	62	53
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	19	66	112
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	20	69	106
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	21	73	59
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	22	82	97
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	23	73	114
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	24	90	117
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	25	76	77
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	26	46	75
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	27	67	86
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	28	73	113
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	29	76	50
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	30	77	110
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	31	68	67
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	32	41	52
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	33	56	66
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	34	77	126
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	35	32	42
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	36	63	106
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	37	76	114
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	38	71	97
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	39	75	109
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	40	47	64
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	41	64	87
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	42	69	102
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	43	86	114
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	44	65	54
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	45	67	94
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	46	79	45
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	47	29	28
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	48	74	73
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	49	80	97
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	50	69	73
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	51	59	64
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	52	76	136
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	53	70	120
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	54	66	127
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	55	57	66
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	56	64	72
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	57	57	115
+Google 105-qubit chip, arXiv:2412.14360, figure D.12, page 30	58	19	29
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	1	71	95
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	2	69	96
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	3	71	87
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	4	72	104
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	5	75	100
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	6	84	101
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	7	76	90
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	8	93	95
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	9	80	16
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	10	91	63
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	11	80	96
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	12	68	103
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	13	80	112
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	14	90	98
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	15	92	80
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	16	95	45
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	17	97	122
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	18	76	70
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	19	87	89
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	20	48	86
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	21	69	62
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	22	73	105
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	23	59	76
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	24	60	72
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	25	82	54
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	26	96	77
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	27	80	103
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	28	75	66
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	29	63	102
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	30	69	88
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	31	68	86
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	32	71	60
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	33	83	53
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	34	71	48
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	35	87	100
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	36	68	88
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	37	70	78
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	38	71	68
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	39	80	106
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	40	69	54
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	41	66	70
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	42	77	87
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	43	84	110
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	44	91	59
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	45	35	40
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	46	74	48
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	47	88	88
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	48	76	63
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	49	80	92
+Google 72-qubit chip, arXiv:2412.14360, figure C.4, page 23	50	78	73
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	1	94	105
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	2	64	39
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	3	104	49
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	4	88	92
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	5	79	83
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	6	69	80
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	7	84	23
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	8	68	48
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	9	69	88
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	10	92	126
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	11	96	38
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	12	76	91
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	13	72	115
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	14	79	72
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	15	74	56
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	16	83	78
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	17	97	120
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	18	83	105
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	19	87	74
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	20	87	42
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	21	72	78
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	22	86	99
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	23	70	33
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	24	67	37
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	25	67	68
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	26	85	82
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	27	90	105
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	28	89	112
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	29	81	63
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	30	82	49
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	31	64	74
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	32	78	101
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	33	60	20
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	34	88	45
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	35	72	49
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	36	89	65
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	37	86	92
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	38	56	64
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	39	73	82
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	40	85	81
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	41	69	89
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	42	68	68
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	43	79	41
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	44	83	67
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	45	83	50
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	46	85	99
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	47	75	50
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	48	32	20
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	49	80	35
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	50	71	79
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	51	70	72
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	52	88	37
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	53	82	84
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	54	99	66
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	55	81	99
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	56	82	12
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	57	88	46
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	58	101	58
+Google 72-qubit chip, arXiv:2412.14360, figure E.20, page 37	59	78	30
+Oxford, arXiv:2505.22276, table 4, page 12	1	126	124
+Oxford, arXiv:2505.22276, table 4, page 12	2	89	86
+Oxford, arXiv:2505.22276, table 4, page 12	3	61	102
+Oxford, arXiv:2505.22276, table 4, page 12	4	54	97
+Oxford, arXiv:2505.22276, table 4, page 12	5	68	45
+Oxford, arXiv:2505.22276, table 4, page 12	6	63	68
+Oxford, arXiv:2505.22276, table 4, page 12	7	77	82
+Oxford, arXiv:2505.22276, table 4, page 12	8	63	71
+Oxford, arXiv:2505.22276, table 4, page 12	9	41	60
+Oxford, arXiv:2505.22276, table 4, page 12	10	51	63
+Oxford, arXiv:2505.22276, table 4, page 12	11	74	78
+Oxford, arXiv:2505.22276, table 4, page 12	12	92	76
+Oxford, arXiv:2505.22276, table 4, page 12	13	102	107
+Oxford, arXiv:2505.22276, table 4, page 12	14	63	66
+Oxford, arXiv:2505.22276, table 4, page 12	15	55	65
+Oxford, arXiv:2505.22276, table 4, page 12	16	60	65
+Zurich, arXiv:2112.03708, table I, page 10	1	29.1	46.2
+Zurich, arXiv:2112.03708, table I, page 10	2	33.0	52.2
+Zurich, arXiv:2112.03708, table I, page 10	3	65.5	49.3
+Zurich, arXiv:2112.03708, table I, page 10	4	59.3	75.5
+Zurich, arXiv:2112.03708, table I, page 10	5	32.2	56.1
+Zurich, arXiv:2112.03708, table I, page 10	6	60.2	89.3
+Zurich, arXiv:2112.03708, table I, page 10	7	36.0	72.5
+Zurich, arXiv:2112.03708, table I, page 10	8	33.1	59.1
+Zurich, arXiv:2112.03708, table I, page 10	9	25.9	36.3
+Zurich, arXiv:2112.03708, table I, page 10	10	12.4	15.8
+Zurich, arXiv:2112.03708, table I, page 10	11	17.4	33.0
+Zurich, arXiv:2112.03708, table I, page 10	12	18.5	16.1
+Zurich, arXiv:2112.03708, table I, page 10	13	12.6	33.1
+Zurich, arXiv:2112.03708, table I, page 10	14	17.0	31.5
+Zurich, arXiv:2112.03708, table I, page 10	15	42.7	26.0
+Zurich, arXiv:2112.03708, table I, page 10	16	29.7	53.6
+Zurich, arXiv:2112.03708, table I, page 10	17	27.5	53.6
+Delft, arXiv:2503.13225, table S1, page 8	1	31.5	32.8
+Delft, arXiv:2503.13225, table S1, page 8	2	76.2	70.0
+Delft, arXiv:2503.13225, table S1, page 8	3	68.2	95.9
+Delft, arXiv:2503.13225, table S1, page 8	4	81.4	80.0
+Delft, arXiv:2503.13225, table S1, page 8	5	34.1	35.7
+Oxford, a smaller chip, arXiv:2412.14853, table I, page 4	1	49	33
+Oxford, a smaller chip, arXiv:2412.14853, table I, page 4	2	50	45
+Oxford, a smaller chip, arXiv:2412.14853, table I, page 4	3	52	38
+Oxford, a smaller chip, arXiv:2412.14853, table I, page 4	4	47	46
+Delft, chip S-5, arXiv:2602.18388, table S1, page 10	1	15	27
+Delft, chip S-5, arXiv:2602.18388, table S1, page 10	2	21	37
+Delft, chip S-5, arXiv:2602.18388, table S1, page 10	3	19	33
+Delft, chip S-5, arXiv:2602.18388, table S1, page 10	4	23	43
+Delft, chip S-5, arXiv:2602.18388, table S1, page 10	5	15	16
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	1	31	12
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	2	15	7
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	3	23	5
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	4	18	12
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	5	22	14
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	6	36	8
+Delft, chip S-7, arXiv:2602.18388, table S2, page 11	7	49	28
+Mumbai, arXiv:2012.09463, table I, page 9	1	41	8
+Mumbai, arXiv:2012.09463, table I, page 9	2	31	24
+Mumbai, arXiv:2012.09463, table I, page 9	3	37	20
+Mumbai, arXiv:2012.09463, table I, page 9	4	35	29

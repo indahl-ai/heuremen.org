@@ -3,14 +3,27 @@
 <p><a href="/findings.html#f-0306b802">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 2.37</h1><pre>Run files for finding 2.37: Qubits at the ends of rows keep coherence about 30% longer on pittsburgh and boston.
 
-Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Run files.
+Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Oxford, arXiv:2505.22276, figure 3; RIKEN, arXiv:2506.21061, figure S5. Run files.
+
+Scripts
+- corners.py
 
 What they printed
 - rowend_0.text
+- corners_out.text
+
+Data the reading uses
+- corners_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.37 SOME_EMPTY_FOLDER
+get.py prints the command to start with, and names any Python package you are missing.
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -18,4 +31,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-0306b802
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="rowend_0.text">rowend_0.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="corners.py">corners.py</a></li><li><a href="corners_out.text">corners_out.text</a></li><li><a href="corners_points.text">corners_points.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rowend_0.text">rowend_0.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
