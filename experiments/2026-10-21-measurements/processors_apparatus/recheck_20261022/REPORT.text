@@ -4,7 +4,7 @@ Files: sim.py (measurement-chain simulator), run.py (26 jobs, 9 variants), bits.
 recheck_20261022/
 
 ## 1. What was actually used
-- Data: /Users/heuremen/forge/heuremen.org/experiments/2026-10-21-measurements/processors_apparatus/data/time_runs_ruler_copies.json. Per qubit, three copies (a, b, c), each with levels at 30, 100, 300, 600 us. First row dumped: `[0, 0.90585, 0.65234, 0.25362, 0.07788, ...]`.
+- Data: ~/forge/heuremen.org/experiments/2026-10-21-measurements/processors_apparatus/data/time_runs_ruler_copies.json. Per qubit, three copies (a, b, c), each with levels at 30, 100, 300, 600 us. First row dumped: `[0, 0.90585, 0.65234, 0.25362, 0.07788, ...]`.
 - The levels are NOT classified bits. They are continuous (negative values occur, e.g. -0.037; no grid of 1/shots). Each is the mean of the raw readout signal projected on the line between the two clouds, scaled so OFF cloud = 0 and ON cloud = 1 from the same job.
 - Test: a copy counts as "below the line" if its 30 us level < (its own 300 us level)^(30/300).
 - Published null (null_check.py): per qubit, take the mean 300 us level of the 3 copies, draw the 300 us level and the 30 us level around the exact exponential line with each qubit's own copy-to-copy scatter, 20 draws per qubit, same test. Result 47.8-51.5 % per job. I re-ran it: 47.2-51.7 % with a different random seed, same thing.

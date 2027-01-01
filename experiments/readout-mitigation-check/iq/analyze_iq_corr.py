@@ -2,7 +2,7 @@
 from the folder given as the first argument (default: this folder). Standard numpy only."""
 import json, glob, os, sys
 import numpy as np
-HERE = '/Users/heuremen/forge/arxiv_one_readout/control_run/'; MULT = float(sys.argv[1]); B = 2000; CAL_STORE = {}; D2 = 3.5 ** 2
+HERE = (sys.argv[2] if len(sys.argv) > 2 else sys.exit('Please type a multiplier (0, 1 or 2), then the folder arxiv_one_readout/control_run from https://doi.org/10.5281/zenodo.25304674')); MULT = float(sys.argv[1]); B = 2000; CAL_STORE = {}; D2 = 3.5 ** 2
 
 def bm(x, rng):
     x = np.asarray(x, float); x = x[np.isfinite(x)]

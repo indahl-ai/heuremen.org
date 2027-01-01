@@ -1,0 +1,28 @@
+arXiv:cond-mat/0604254, Berlin
+  Berlin page 3: "100nm thick c-axis oriented YBCO films where grown on polished y-cut LiNbO3 wafers"
+  Berlin page 3: "base frequency of 42MHz"
+  Berlin page 5: "FIG. 2: Induced dc voltage between contacts 2 and 3 with and without surface acoustic wave at an applied field of -6 mT. The SAW propagates along x, the magn"
+  Berlin page 5: "there are no significant features in the signal when sweeping the temperature through the super- conducting transition. However"
+  Berlin page 5: "a pronounced dc-voltage peak appears in the vicinity of Tc,m when the superconducting film is simultaneously stimulated by a surface acoustic wave (42MHz) traveling a"
+  Berlin page 5: "A similar peak, however, is observed also in zero applied magnetic field (see figure 3). While thi"
+  Berlin page 5: "it will be attributed to an ac-dc conversion-effect"
+  Berlin page 8: "the SAW induced dc signal peaks at Tc,m"
+  Figure 2, frame 218.9 to 415.0 across, 75.0 to 258.5 down; curves of over 20 joined points: 2
+    200 points, 82.0 to 90.0 kelvin: highest 0.90 millionths of a volt at 86.0 kelvin | middle from 82 to 85: 0.11 | lowest and highest from 82 to 85: 0.10 to 0.13
+      above half its height from 85.7 to 86.5 kelvin; back within .05 of the cold level below 85.5 kelvin
+    152 points, 83.1 to 90.4 kelvin: highest 0.08 millionths of a volt at 86.5 kelvin | middle from 82 to 85: 0.07 | lowest and highest from 82 to 85: 0.07 to 0.08
+
+arXiv:2008.09948, Osaka
+  page 3: ". In other words, the absolute value of resistance, that is a voltage V divided by an applied current I, remains positive. In general, a negative resistance state at the zero bias limit violates either the conserva- tion law of energy or the second law of thermodynamics, and thus is unstable in nor"
+  page 4: "The negative resistance does not appear in either 2H-NbS2 or Nb devices which have no charge density wave (CDW) phase, but is realized only in the NbSe2"
+  page 4: " in the modulation of electronic properties of the thin films (16-22). In this report, we demonstrate that the irradiation of SAWs induces a negative re- sistance at the zero bias current limit, i.e., an opposite voltage drop with respect to the current direction, in a superconducting gap of thin 2"
+  page 5: " nm) in a vacuum chamber. Each IDT consists of 10 pairs of comb-shaped electrodes. The wave- length and the resonance frequency (f0) for the designed IDTs are 1.0 m and 3.25 GHz, respectively. The latter has been determined from the scattering (S)-parameter meas- urement with a network analyzer. "
+  page 5: "sharp superconducting transition can be seen at 33 K and 7.2 K respectively, as well"
+  page 6: "negative differential resistance has never been observed in the NbS2 (see Figs. 2E-2H) and Nb devices (see Fig. S4 in Supplementary Materials). Th"
+  page 6: " 6 exposed to the SAW sent from the left to right IDTs (see Fig. 1B) with different rf powers. The standard I-V curve is obtained except for in the vicinity of zero current. The critical current IC for this device is about 0.8 mA, which is almost independent of the rf power (up to 30 W). Th"
+  page 7: " temperature and magnetic field, respectively. We note that the resistance obtained with the ac method corresponds to the differential resistance of the I-V curve in the zero bias limit and enables us to continuously sweep as a function of temperature. Although the critical temperature TC (= 7.2 K)"
+  page 10: "layed in Fig. 4C (see Supplementary Materials for derivation). We qualitatively reproduce a negative resistance in the superconducting gap; the negative slope appears at zero current in the superconducting gap. On the other hand, there is a difference between the experimental result and the theoretica"
+  page 10: "esult and the theoretical calculation; in most cases (see Figs. 2B and S5D in Supplementary Materi- als), the negative resistance is realized only in the vicinity of the zero current and the zero resistance state is recovered again at finite bias regions (up to IC), while in the "
+  page 20: "tached on a LiNbO3 substrate. The film is electrically connected by Ti/Au electrodes. Each IDT consists of 10 pairs of electrodes. The resonance frequency of the IDTs is 3.25 GHz. (C) Temperature depend- ence of resistances of the NbSe2 and NbS2 devices measured with the four-terminal lock-in tech"
+  page 22: " 22 shown in (A) near zero bias current. (C) Differential resistance obtained by numerically differentiating the I-V curve shown in (A). (D) Closeup of"
+  page 22: " near zero bias current. (C) Differential resistance obtained by numerically differentiating the I-V curve shown in (A). (D) Closeup of the dV/dI curve shown in (C) near zero bias current. (E) Dc voltage of the NbS2 thin film exposed to the SAW with different rf powers as a function of bias current"

@@ -1,19 +1,24 @@
 Run files for finding 5.10: Sound moving through ordinary metal carries an electric field.
 
-Source: arXiv:1104.3242; niobium, arXiv:cond-mat/0601116, pages 1 to 3 and figure 2; K. R. Lyall, thesis, Simon Fraser University, 1970; Tokyo, arXiv:2403.12745, pages 2 and 3; Mexico, arXiv:1312.5611, pages 6 and 8. Run files.
+Source: arXiv:1104.3242; niobium, arXiv:cond-mat/0601116, pages 1 to 3 and figure 2; K. R. Lyall, thesis, Simon Fraser University, 1970; Tokyo, arXiv:2403.12745, pages 2 and 3; Berlin, arXiv:cond-mat/0604254, pages 3, 5 and 8 and figures 2 and 3; Osaka, arXiv:2008.09948, pages 4 to 7; Mexico, arXiv:1312.5611, pages 6 and 8. Run files.
 
 Scripts
 - niobium_sound.py
+- two_films.py
 
 What they printed
 - niobium_sound_out.text
+- two_films_out.text
 
-Numbers on the page that these files do not print as such: 30, 50, 2.35, 5, 4.2. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 50, 2.35, 86, 4.2. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 5.10 SOME_EMPTY_FOLDER
 On 31 December 2026 we ran niobium_sound.py from the posted files with the paper it reads. Every line it printed is the same as in our own run. Save arXiv:cond-mat/0601116 as a PDF and type its file name after niobium_sound.py. It needs pymupdf.
+
+What to type after a script's name
+- two_films.py BERLIN.pdf OSAKA.pdf
 
 The finding: https://heuremen.org/findings.html#f-3f668bb6
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

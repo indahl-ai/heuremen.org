@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/ref_zz')
+import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 Jb=J('ibm_phoenix');taus=Jb.taus
 C={a:np.array([coh(Jb,a,t,(0,1)) for t in taus]) for a in('Z','P1','P2')}

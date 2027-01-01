@@ -1,4 +1,4 @@
-/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/referee_mitig/pairs/analyze_pairs_corr.py:20: RuntimeWarning: invalid value encountered in sqrt
+scratch/referee_mitig/pairs/analyze_pairs_corr.py:20: RuntimeWarning: invalid value encountered in sqrt
   return 2 * max(0.0, r03 - np.sqrt(p[1] * p[2]), r12 - np.sqrt(p[0] * p[3]))
 INJOB_CAL ibm_fez median over pair qubits e01 0.0049 e10 0.0144 (x1)
 ================================================================================================

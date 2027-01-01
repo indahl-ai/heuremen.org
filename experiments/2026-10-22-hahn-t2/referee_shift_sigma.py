@@ -1,6 +1,6 @@
 """Outside referee, 23 Oct 2026 (defined after the data): run-1 to run-2 shift of the planned-fit median under one unchanged record, against shot noise alone (binomial redraw of both runs, 300 draws). Kingston and marrakesh."""
-import json, numpy as np
-D='/Users/heuremen/forge/heuremen.org/experiments/2026-10-22-hahn-t2/'
+import json, os, numpy as np
+D=os.path.dirname(os.path.abspath(__file__))+'/'
 T=np.array([0,10,20,40,60,90,120,160,220,300,400.]); G=np.geomspace(1,2000,600); E=np.exp(-T[None,:]/G[:,None])
 def p1(tag):
     job=json.load(open(D+f'job_hahn_ibm_{tag}.json')); z=np.load(D+f'raw_hahn_ibm_{tag}.npz'); acc={}

@@ -4,7 +4,7 @@ copy 1 and pooled, each with one of four outcomes. Standard numpy only."""
 import json, glob, os, sys
 import numpy as np
 
-HERE = '/Users/heuremen/forge/heuremen.org/experiments/2026-10-21-control-run'
+HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '2026-10-21-control-run')
 MULT = float(sys.argv[1]); OUTD = sys.argv[2]
 import json as _j
 def RO(chip, qs):

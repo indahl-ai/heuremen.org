@@ -15,7 +15,7 @@ def rms_table(rec, z):
             d = np.unwrap(np.array([p[0][j] for p in po])[live] - np.array([p[0][j] for p in pz])[live]); c = np.polyfit(T[live], d, 1)
             out[(j, arm)] = float(np.sqrt(np.mean((d - np.polyval(c, T[live])) ** 2)))
     return out
-for chip, d in (('ibm_fez', '/Users/heuremen/forge/heuremen.org/experiments/2026-10-22-direct-zz'), ('ibm_phoenix', A.D)):
+for chip, d in (('ibm_fez', A.D), ('ibm_phoenix', A.D)):
     A.D = d; rec, z = A.load(chip); props = json.load(open(f'{d}/props_direct_{chip}.json')); zz = A.zz_table(props, {tuple(e) for e in rec['edges']})
     rows = A.table(rec, A.shifts(rec, z, (0, 1)), zz); rm = rms_table(rec, z)
     keys = [(j, arm) for j in range(len(rec['triples'])) for arm in ('O1', 'O2')]

@@ -32,7 +32,8 @@ if lay is None:   # nothing has to be put in place: just bring the files
         os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'wb').write(get('runs/%s/%s'%(n,f)))
     s=[f for f in F if f.endswith('.py')]; print('Files are in',out)
     print('README.md.text says how to run '+', '.join(s)+'.' if s else 'This finding has printouts only, with no script to run. numbers.text and where.text show where each number is.'); sys.exit()
-for l in lay.splitlines()[1:]:
+listed={l.split('\t')[0] for l in lay.splitlines()[1:]}; more=[l for l in (there('runs/%s/layout_2.text'%n) or '').splitlines()[1:] if l.split('\t')[0] not in listed]   # a folder kept by hand can have a second list (1.1)
+for l in lay.splitlines()[1:]+more:
     place,where=l.split('\t'); p=os.path.normpath(os.path.join(out,place[2:]))
     if not p.startswith(out+os.sep): sys.exit('bad place: '+place)
     os.makedirs(os.path.dirname(p),exist_ok=True); b=one(where)

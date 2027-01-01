@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/checks/claims_stack/rescued_holes_code_20261222/ck5.py	ck5.py
+~/repo/papers/findings/recount_1.36/weaker_qubit.py	weaker_qubit.py
 ~/work/clock/last_ride/s2/pairs.py	pairs.py
 ~/work/second check/held_back_in/pair_names.py	pair_names.py
 ~/repo/arxiv_one_readout/control_run/analyze.py	analyze.py
@@ -11,3 +12,54 @@ where the scripts look for it	where it is
 ~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_B.npz
 ~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_A.npz
 ~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_B.npz
+~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	experiments/2026-10-21-control-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/job_ibm_marrakesh.json	experiments/2026-10-21-control-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_fez_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/control_run/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-21-pairs-run/pairsjob_ibm_marrakesh_copy1.json
+~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_kingston.npz	experiments/2026-10-21-control-run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/control_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-control-run/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	experiments/2026-10-22-dd-run/job_dd_ibm_fez.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_kingston.json	experiments/2026-10-22-dd-run/job_dd_ibm_kingston.json
+~/repo/arxiv_one_readout/dd_run/job_dd_ibm_marrakesh.json	experiments/2026-10-22-dd-run/job_dd_ibm_marrakesh.json
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_fez.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_fez.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_kingston.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_kingston.npz
+~/repo/arxiv_one_readout/dd_run/raw_dd_ibm_marrakesh.npz	experiments/2026-10-22-dd-run/raw_dd_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/deciding_run/job_ibm_fez.json	experiments/2026-10-21-readout-vs-idle/job_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_run/job_ibm_kingston.json	experiments/2026-10-21-readout-vs-idle/job_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_run/job_ibm_marrakesh.json	experiments/2026-10-21-readout-vs-idle/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_run/raw_ibm_fez.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_run/raw_ibm_kingston.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_run/raw_ibm_marrakesh.npz	experiments/2026-10-21-readout-vs-idle/raw_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_fez.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_fez.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_kingston.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_kingston.json
+~/repo/arxiv_one_readout/deciding_runs/job_excitation_ibm_marrakesh.json	experiments/2026-10-22-deciding-runs/job_excitation_ibm_marrakesh.json
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_fez.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_fez.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_kingston.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_kingston.npz
+~/repo/arxiv_one_readout/deciding_runs/raw_excitation_ibm_marrakesh.npz	experiments/2026-10-22-deciding-runs/raw_excitation_ibm_marrakesh.npz
+~/repo/arxiv_one_readout/dose_repeat/job_ibm_fez.json	experiments/2026-10-22-dose-repeat/job_ibm_fez.json
+~/repo/arxiv_one_readout/dose_repeat/raw_ibm_fez.npz	experiments/2026-10-22-dose-repeat/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/length_run/job_ibm_fez.json	experiments/2026-10-22-length-run/job_ibm_fez.json
+~/repo/arxiv_one_readout/length_run/job_ibm_kingston.json	experiments/2026-10-22-length-run/job_ibm_kingston.json
+~/repo/arxiv_one_readout/length_run/job_ibm_marrakesh.json	experiments/2026-10-22-length-run/job_ibm_marrakesh.json
+~/repo/arxiv_one_readout/length_run/raw_ibm_fez.npz	runs/raw/length_run.zip > repo/arxiv_one_readout/length_run/raw_ibm_fez.npz
+~/repo/arxiv_one_readout/length_run/raw_ibm_kingston.npz	runs/raw/length_run.zip > repo/arxiv_one_readout/length_run/raw_ibm_kingston.npz
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_fez_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_fez_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_kingston_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_kingston_copy1.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy0.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy0.json
+~/repo/arxiv_one_readout/pairs_repeat/pairsjob_ibm_marrakesh_copy1.json	experiments/2026-10-22-pairs-repeat/pairsjob_ibm_marrakesh_copy1.json
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_C.npz	runs/raw/single_shots.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_kingston_C.npz
+~/repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_C.npz	runs/raw/single_shots.zip > repo/the_show/runs/2026-10-31-keystone/raw_keystone_ibm_marrakesh_C.npz
+~/repo/yo_school/research/kick_today/code/job_keystone_ibm_fez.json	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/code/job_keystone_ibm_fez.json
+~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_A.npz	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_A.npz
+~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_B.npz	runs/raw/kick_today.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_B.npz
+~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_C.npz
+~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_kingston_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_kingston_C.npz
+~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_marrakesh_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_marrakesh_C.npz

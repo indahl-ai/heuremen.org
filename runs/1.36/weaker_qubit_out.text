@@ -1,0 +1,59 @@
+fez: October lone-qubit runs: control (2000 shots an axis), 0 or 1, kept in 0 (2000 shots an axis), 0 or 1, second run (4000 shots an axis), no echo (8000 shots an axis), light levels again (2000 shots an axis), pulse length (10000 shots an axis)
+kingston: October lone-qubit runs: control (2000 shots an axis), 0 or 1, kept in 0 (2000 shots an axis), 0 or 1, second run (4000 shots an axis), no echo (8000 shots an axis), pulse length (10000 shots an axis)
+marrakesh: October lone-qubit runs: control (2000 shots an axis), 0 or 1, kept in 0 (2000 shots an axis), 0 or 1, second run (4000 shots an axis), no echo (8000 shots an axis), pulse length (10000 shots an axis)
+
+The same 39 qubits were pulsed in every run. Picked by the October lone-qubit readings, both kept shares multiplied under 0.90: 14 of 144 pairs. Kept by the pair | by its weaker qubit alone | by the other one
+  marrakesh q130 and q131, 21 and 22 Oct pair 0.00 | q131 alone 0.83 | q130 alone 1.06   FAINT
+  marrakesh q130 and q131, 31 Oct        pair 970.41 | q131 alone 0.86 | q130 alone 1.24   FAINT
+  marrakesh q130 and q131, 17 Nov        pair 5.09 | q130 alone 0.00 | q131 alone 0.86   FAINT
+  marrakesh q112 and q113, 21 and 22 Oct pair 0.02 | q113 alone 0.24 | q112 alone 0.93
+  marrakesh q112 and q113, 31 Oct        pair 0.17 | q113 alone 0.66 | q112 alone 0.98
+  marrakesh q112 and q113, 17 Nov        pair 0.21 | q113 alone 0.33 | q112 alone 0.98
+  marrakesh q136 and q143, 21 and 22 Oct pair 0.16 | q136 alone 0.16 | q143 alone 0.99
+  marrakesh q136 and q143, 31 Oct        pair 0.34 | q136 alone 0.31 | q143 alone 0.96
+  marrakesh q136 and q143, 17 Nov        pair 0.38 | q136 alone 0.34 | q143 alone 0.97
+  kingston  q76 and q81, 21 and 22 Oct pair 0.53 | q81 alone 0.54 | q76 alone 1.01
+  kingston  q76 and q81, 31 Oct        pair 0.51 | q81 alone 0.54 | q76 alone 1.00
+  kingston  q76 and q81, 17 Nov        pair 0.52 | q81 alone 0.51 | q76 alone 1.00
+  kingston  q146 and q147, 21 and 22 Oct pair 0.53 | q146 alone 0.00 | q147 alone 0.99   FAINT
+  kingston  q146 and q147, 31 Oct        pair 0.00 | q147 alone 0.93 | q146 alone 394.23   FAINT
+  kingston  q146 and q147, 17 Nov        pair 659.86 | q147 alone 0.94 | q146 alone 1.25   FAINT
+  marrakesh q104 and q105, 21 and 22 Oct pair 0.62 | q104 alone 0.67 | q105 alone 0.98
+  marrakesh q104 and q105, 31 Oct        pair 0.82 | q104 alone 0.84 | q105 alone 1.01
+  marrakesh q104 and q105, 17 Nov        pair 0.84 | q104 alone 0.86 | q105 alone 1.00
+  kingston  q86 and q87, 21 and 22 Oct pair 0.73 | q86 alone 0.78 | q87 alone 0.96
+  kingston  q86 and q87, 31 Oct        pair 0.77 | q86 alone 0.69 | q87 alone 0.97
+  kingston  q86 and q87, 17 Nov        pair 0.73 | q86 alone 0.84 | q87 alone 0.94
+  fez       q3 and q16, 21 and 22 Oct pair 0.73 | q3 alone 0.69 | q16 alone 0.99
+  fez       q3 and q16, 17 Nov        pair 0.67 | q3 alone 0.64 | q16 alone 1.01
+  marrakesh q132 and q133, 21 and 22 Oct pair 0.78 | q133 alone 0.77 | q132 alone 0.93
+  marrakesh q132 and q133, 31 Oct        pair 0.95 | q133 alone 0.94 | q132 alone 0.99
+  marrakesh q132 and q133, 17 Nov        pair 0.98 | q133 alone 0.94 | q132 alone 0.98
+  fez       q86 and q87, 21 and 22 Oct pair 0.78 | q86 alone 0.78 | q87 alone 0.98
+  fez       q86 and q87, 17 Nov        pair 0.79 | q86 alone 0.76 | q87 alone 1.01
+  fez       q64 and q65, 21 and 22 Oct pair 0.78 | q64 alone 0.79 | q65 alone 1.01
+  fez       q64 and q65, 17 Nov        pair 0.80 | q64 alone 0.78 | q65 alone 1.00
+  fez       q140 and q141, 21 and 22 Oct pair 0.83 | q141 alone 0.84 | q140 alone 1.00
+  fez       q140 and q141, 17 Nov        pair 0.82 | q141 alone 0.84 | q140 alone 1.02
+  marrakesh q126 and q127, 21 and 22 Oct pair 0.84 | q127 alone 0.86 | q126 alone 1.00
+  marrakesh q126 and q127, 31 Oct        pair 0.98 | q127 alone 0.91 | q126 alone 0.94
+  marrakesh q126 and q127, 17 Nov        pair 1.12 | q127 alone 0.83 | q126 alone 1.00
+  kingston  q79 and q93, 21 and 22 Oct pair 0.87 | q93 alone 0.86 | q79 alone 1.01
+  kingston  q79 and q93, 31 Oct        pair 0.83 | q93 alone 0.85 | q79 alone 0.97
+  kingston  q79 and q93, 17 Nov        pair 0.86 | q93 alone 0.84 | q79 alone 1.02
+
+Middle miss, pair against three guesses
+  21 and 22 Oct picked pairs                   14 pairs: weaker qubit 0.017 | both multiplied 0.023 | keeps everything 0.267 | within 0.10 of the weaker qubit: 11 of 14
+  21 and 22 Oct picked pairs, faint ones out   12 pairs: weaker qubit 0.016 | both multiplied 0.022 | keeps everything 0.244 | within 0.10 of the weaker qubit: 11 of 12
+  21 and 22 Oct every pair                    144 pairs: weaker qubit 0.011 | both multiplied 0.014 | keeps everything 0.016 | within 0.10 of the weaker qubit: 138 of 144
+  31 Oct        picked pairs                   10 pairs: weaker qubit 0.047 | both multiplied 0.071 | keeps everything 0.359 | within 0.10 of the weaker qubit: 7 of 10
+  31 Oct        picked pairs, faint ones out    8 pairs: weaker qubit 0.027 | both multiplied 0.033 | keeps everything 0.205 | within 0.10 of the weaker qubit: 7 of 8
+  31 Oct        every pair                     96 pairs: weaker qubit 0.021 | both multiplied 0.024 | keeps everything 0.019 | within 0.10 of the weaker qubit: 87 of 96
+  17 Nov        picked pairs                   14 pairs: weaker qubit 0.034 | both multiplied 0.041 | keeps everything 0.242 | within 0.10 of the weaker qubit: 9 of 14
+  17 Nov        picked pairs, faint ones out   12 pairs: weaker qubit 0.027 | both multiplied 0.028 | keeps everything 0.202 | within 0.10 of the weaker qubit: 9 of 12
+  17 Nov        every pair                    144 pairs: weaker qubit 0.025 | both multiplied 0.033 | keeps everything 0.018 | within 0.10 of the weaker qubit: 131 of 144
+
+The pairs not picked: how many kept at least 0.90 and at most 1.10
+  21 and 22 Oct 122 of 124 readable, 6 more too faint to read | outside: kingston q130 and q131 0.82 (q130 alone 0.99, q131 alone 1.79), kingston q150 and q151 0.90 (q150 alone 0.91, q151 alone 1.01)
+  31 Oct        77 of 80 readable, 6 more too faint to read | outside: kingston q130 and q131 1.34 (q130 alone 1.04, q131 alone 1.31), kingston q139 and q155 0.82 (q139 alone 0.89, q155 alone 1.00), kingston q150 and q151 0.90 (q150 alone 0.88, q151 alone 1.01)
+  17 Nov        118 of 123 readable, 7 more too faint to read | outside: fez q152 and q153 0.88 (q152 alone 0.99, q153 alone 0.84), kingston q130 and q131 0.86 (q130 alone 1.11, q131 alone 0.90), kingston q139 and q155 0.82 (q139 alone 1.02, q155 alone 1.01), kingston q150 and q151 0.90 (q150 alone 0.86, q151 alone 0.99), marrakesh q139 and q155 0.90 (q139 alone 0.99, q155 alone 1.00)

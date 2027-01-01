@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/ref_zz')
+import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 G=np.arange(0.10,2.5001,0.0025)
 for chip in('ibm_phoenix','ibm_fez'):

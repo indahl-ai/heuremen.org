@@ -1,5 +1,5 @@
-import json,numpy as np
-D='/Users/heuremen/forge/arxiv_one_readout/deciding_runs/'
+import json,os,numpy as np
+D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
 def bits(arr,n): return np.unpackbits(np.asarray(arr,np.uint8),axis=1,bitorder='big')[:,::-1][:,:n].astype(np.int8)
 def load(chip):
     rec=json.load(open(D+f'job_revival_ibm_{chip}.json')); z=np.load(D+f'raw_revival_ibm_{chip}.npz'); props=json.load(open(D+f'props_revival_ibm_{chip}.json'))

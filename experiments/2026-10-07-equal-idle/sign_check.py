@@ -27,7 +27,7 @@ def run():
     print('  A positive inventory kick is therefore a NEGATIVE kick in the paper convention, i.e. the same direction as the 21-22 Oct kick (all negative there).')
     # ---- check 2
     print('SIGN CHECK 2: 21 Oct control run kingston, N = 8, arm S, pooled copies, through est.py (hands mapping applied to the 21 Oct <X>,<Y> and back)')
-    CR = os.path.join(ROOT, 'control_run'); _a = sys.argv; sys.argv = sys.argv[:1] + [CR]
+    CR = os.path.join(ROOT, '2026-10-21-control-run'); _a = sys.argv; sys.argv = sys.argv[:1] + [CR]
     import importlib.util
     sp = importlib.util.spec_from_file_location('ctl_analyze', os.path.join(CR, 'analyze.py')); C = importlib.util.module_from_spec(sp); sp.loader.exec_module(C); sys.argv = _a
     rec = json.load(open(os.path.join(CR, 'job_ibm_kingston.json'))); z = np.load(os.path.join(CR, 'raw_ibm_kingston.npz')); meta = rec['meta']; nS = len(rec['S'])
@@ -41,7 +41,7 @@ def run():
         xs, ys = paper_xy_from_hands(eXh, eYh); out[mode] = phase(xs, ys)
     tot = total_gap({8: out['M']}, {8: out['D']}, [8]); k = slope0(tot, [8])
     print('  21 Oct kingston, recomputed through est.py: median kick = %+.4f deg per readout, n=%d' % (np.median(k), len(k)))
-    txt = open(os.path.join(CR, 'results_prereg.txt')).read().split('=' * 100)
+    txt = open(os.path.join(CR, 'results_prereg.text')).read().split('=' * 100)
     blk = [b for b in txt if b.strip().startswith('ibm_kingston')][0]
     line = [l for l in blk.split('\n') if 'R1 kick' in l and 'pooled' in l][0]; print('  committed results_prereg.txt:  ' + line.strip())
     cm = float(re.search(r'pooled\s+([+-][0-9.]+)', line).group(1)); print('  difference %.2e deg -> %s' % (abs(np.median(k) - cm), 'IDENTICAL (code path and sign agree)' if abs(np.median(k) - cm) < 5e-4 else 'MISMATCH'))

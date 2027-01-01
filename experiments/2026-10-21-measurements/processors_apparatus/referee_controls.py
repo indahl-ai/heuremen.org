@@ -1,7 +1,6 @@
 """Outside referee check of the idle-in-0 offset (claim: 300 us level above the zero-wait 0 level; 600 us; per-job widths) and of the
 decay-time repeats (shot-noise simulation of the median fading time). Written 22 Oct 2026 by an outside referee after the data. Run from this folder."""
 import json,math,statistics as st,numpy as np
-B='/Users/heuremen/forge/'
 d=json.load(open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'data','time_runs_ruler_copies.json')))['runs']
 print(len(d))
 pos=0;n600up=0

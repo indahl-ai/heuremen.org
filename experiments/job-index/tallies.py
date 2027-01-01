@@ -1,9 +1,8 @@
 """Hand-added counts in the paper/site, recomputed from published files. stdlib + numpy only. Read-only."""
-import json, re, glob, os, collections, datetime as dt
+import json, re, glob, os, sys, collections, datetime as dt
 import numpy as np
-B = '/Users/heuremen/forge'
-X = B + '/heuremen.org/experiments'
-A = B + '/arxiv_one_readout'
+X = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+A = sys.argv[1].rstrip('/') if len(sys.argv) > 1 else None   # our folder arxiv_one_readout, whose dd_coherence/nulls is not posted. Without it the recount of item 3 is left out, and said so
 def verdict(ok, mine, paper):
     print('   -> %s   (computed: %s | paper: %s)' % ('REPRODUCES' if ok else 'DIFFERS', mine, paper))
 def hdr(s): print('\n' + '=' * 100 + '\n' + s)
@@ -138,17 +137,19 @@ def tallies(path):
 t1 = tallies(X + '/2026-10-22-dd-run/null_floor.text')
 print('   echo run, null_floor.text (heuremen.org): readings %d, ABOVE %d, BELOW %d -> resolved %d (%.1f%%)' % (t1.sum(), t1[0], t1[1], t1[0] + t1[1], 100 * (t1[0] + t1[1]) / t1.sum()))
 verdict((t1.sum(), t1[0] + t1[1]) == (396, 20), '%d of %d' % (t1[0] + t1[1], t1.sum()), '20 of 396')
-p3 = A + '/dd_coherence/null_floor.txt'
+p3 = X + '/2026-10-22-dd-run/null_floor_coherence.text'   # the same file as dd_coherence/null_floor.txt
 t2 = tallies(p3)
 t2b = np.zeros(4, int); n2b = 0
-for f in sorted(glob.glob(A + '/dd_coherence/nulls/null_*.txt')):
+for f in sorted(glob.glob(A + '/dd_coherence/nulls/null_*.txt')) if A else []:
     for l in open(f):
         m = re.match(r'TALLY readings (\d+): ABOVE (\d+), BELOW (\d+), CONSISTENT (\d+), CANNOT TELL (\d+)', l)
         if m: t2b += np.array([int(x) for x in m.groups()[1:]]); n2b += int(m.group(1))
 print('   coherence-echo run (arxiv_one_readout/dd_coherence; NOT under heuremen.org/experiments):')
 print('     null_floor.txt per-seed lines: readings %d, resolved %d (%.1f%%)' % (t2.sum(), t2[0] + t2[1], 100 * (t2[0] + t2[1]) / t2.sum()))
-print('     recount from nulls/null_11..16.txt TALLY lines: readings %d, resolved %d (%.1f%%)' % (n2b, t2b[0] + t2b[1], 100 * (t2b[0] + t2b[1]) / n2b))
-verdict((t2.sum(), t2[0] + t2[1], n2b, t2b[0] + t2b[1]) == (528, 32, 528, 32), '%d of %d (null_floor.txt), %d of %d (recount)' % (t2[0] + t2[1], t2.sum(), t2b[0] + t2b[1], n2b), '32 of 528')
+if A: print('     recount from nulls/null_11..16.txt TALLY lines: readings %d, resolved %d (%.1f%%)' % (n2b, t2b[0] + t2b[1], 100 * (t2b[0] + t2b[1]) / n2b))
+else: print('     recount from nulls/null_11..16.txt: not done, those files are not posted')
+if A: verdict((t2.sum(), t2[0] + t2[1], n2b, t2b[0] + t2b[1]) == (528, 32, 528, 32), '%d of %d (null_floor.txt), %d of %d (recount)' % (t2[0] + t2[1], t2.sum(), t2b[0] + t2b[1], n2b), '32 of 528')
+else: verdict((t2.sum(), t2[0] + t2[1]) == (528, 32), '%d of %d (null_floor.txt)' % (t2[0] + t2[1], t2.sum()), '32 of 528')
 print('   (counted from saved null outputs; the synthetic script was not re-run. The 528 file is in the arXiv folder, not in heuremen.org/experiments.)')
 
 # ---------------------------------------------------------------- item 4

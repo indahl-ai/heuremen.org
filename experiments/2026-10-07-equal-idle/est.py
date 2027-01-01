@@ -3,8 +3,8 @@ deciding_runs/analyze.py. total_gap() is copied verbatim from the nested total()
 adding wrapped increments). The only new code is data loading and the hand -> (<X>,<Y>) mapping."""
 import sys, os
 import numpy as np
-ROOT = '/Users/heuremen/forge/arxiv_one_readout'
-sys.path.insert(0, os.path.join(ROOT, 'deciding_runs'))
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')   # the experiments folder
+sys.path.insert(0, os.path.join(ROOT, '2026-10-22-deciding-runs'))
 _argv = sys.argv; sys.argv = sys.argv[:1]
 import analyze as A          # deciding_runs/analyze.py, unchanged
 sys.argv = _argv

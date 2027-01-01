@@ -3,10 +3,11 @@
 <p><a href="/findings.html#f-d658aaa1">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 1.36</h1><pre>Run files for finding 1.36: A typical entangled pair shifts with each readout pulse and keeps nearly all the entanglement it had.
 
-Source: Our data, IBM kingston and marrakesh, 31 October 2026. Run files.
+Source: Our data, IBM kingston and marrakesh, 31 October 2026. The comparison with single qubits also uses fez, and runs from 21 and 22 October and 17 November. Run files.
 
 Scripts
 - ck5.py
+- weaker_qubit.py
 - pairs.py
 - pair_names.py
 
@@ -15,6 +16,7 @@ What they printed
 - pairs_out.text
 - own31.text
 - pair_names_out.text
+- weaker_qubit_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -31,10 +33,22 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran ck5.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+What to type after a script&#x27;s name
+- weaker_qubit.py FOLDER
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/control_run: 6 files
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/length_run: raw_ibm_marrakesh.npz
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/pairs_repeat: 6 files
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder yo_school/research/kick_today/code: 6 files
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.36 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
 The finding: https://heuremen.org/findings.html#f-d658aaa1
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="ck5.py">ck5.py</a></li><li><a href="commands.text">commands.text</a></li><li><a href="keystone.py">keystone.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="own31.text">own31.text</a></li><li><a href="pair_names.py">pair_names.py</a></li><li><a href="pair_names_out.text">pair_names_out.text</a></li><li><a href="pairs.py">pairs.py</a></li><li><a href="pairs_out.text">pairs_out.text</a></li><li><a href="pooters.py">pooters.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="ck5.py">ck5.py</a></li><li><a href="commands.text">commands.text</a></li><li><a href="keystone.py">keystone.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="own31.text">own31.text</a></li><li><a href="pair_names.py">pair_names.py</a></li><li><a href="pair_names_out.text">pair_names_out.text</a></li><li><a href="pairs.py">pairs.py</a></li><li><a href="pairs_out.text">pairs_out.text</a></li><li><a href="pooters.py">pooters.py</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="weaker_qubit.py">weaker_qubit.py</a></li><li><a href="weaker_qubit_out.text">weaker_qubit_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

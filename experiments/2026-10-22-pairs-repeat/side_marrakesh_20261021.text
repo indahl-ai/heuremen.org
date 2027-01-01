@@ -1,5 +1,5 @@
 SIDE reading, ibm_marrakesh, pairs not wired to measured qubits 82/100/119 (side_marrakesh.py; analysis = control_run/analyze_pairs_iq.py unchanged).
-Source: /Users/heuremen/forge/arxiv_one_readout/control_run
+Source: ~/forge/arxiv_one_readout/control_run
 copy 0: 48 pairs, 5 removed (wired to [82, 100, 119]): [[76, 81], [83, 84], [101, 102], [112, 113], [132, 133]]
 copy 1: 48 pairs, 5 removed (wired to [82, 100, 119]): [[76, 81], [83, 84], [101, 102], [112, 113], [132, 133]]
 R5 below still includes 82/100/119 (computed over all 39 measured qubits).

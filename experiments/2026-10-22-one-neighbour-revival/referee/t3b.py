@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/Users/heuremen/forge/arxiv_one_readout/zz_revival')
+import os,sys;D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');sys.path.insert(0,D)
 import analyze_zz as A, numpy as np
 def run(folder):
     A.HERE=folder
@@ -14,6 +14,6 @@ def run(folder):
     r=lambda mask:np.nanmedian(np.where(mask&ok,d,np.nan))
     return ok.sum(),(zc[ok]<=0.15).sum(),r(np.ones(m,bool)),r(zc>0.15),r(zc<=0.15),np.nanmedian(np.where((zc<=0.15)&ok,h,np.nan)),np.nanmedian(zc[ok])
 print('folder n  n(Z<=.15)  R2all  R2(Z>.15)  R2(Z<=.15)  h(Z<=.15)  median Z(t*)')
-print('REAL',*np.round(run('/Users/heuremen/forge/arxiv_one_readout/zz_revival'),3))
-for d in['sg_11','sg_12','sg_13','sg_14','sg_15','sg_16','sg_18','sg_19','sg_20','sf_1.0_1','sf_1.0_2']:
-    print(d,*np.round(run('/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/ref_zz/'+d),3))
+print('REAL',*np.round(run(D),3))
+for d in sys.argv[1:]:   # the made-up runs, which are not posted: type their folders after the name. synth_fez.py FOLDER 1.0 1 makes one. Ours were sg_11 to sg_16, sg_18 to sg_20, sf_1.0_1 and sf_1.0_2
+    print(os.path.basename(d.rstrip('/')),*np.round(run(d),3))

@@ -1,5 +1,5 @@
 import json, numpy as np, sys, itertools
-D='/Users/heuremen/forge/heuremen.org/experiments/2026-10-21-measurements/processors_apparatus/data/time_runs_ruler_copies.json'
+D=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','data','time_runs_ruler_copies.json')
 runs=json.load(open(D))['runs']
 T=np.array([30,100,300,600.]); EXP=30/300
 rng=np.random.default_rng(7)

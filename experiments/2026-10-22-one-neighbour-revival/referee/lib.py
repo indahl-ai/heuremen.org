@@ -1,5 +1,5 @@
 import json,numpy as np,os
-D='/Users/heuremen/forge/arxiv_one_readout/zz_revival'
+D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 class J:
     def __init__(s,chip):
         s.r=json.load(open(f'{D}/job_zz_{chip}.json')); s.z=np.load(f'{D}/raw_zz_{chip}.npz'); s.p=json.load(open(f'{D}/props_zz_{chip}.json'))

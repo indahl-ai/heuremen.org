@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """sim_gate_nonexp.py -- how large a negative slope per gate can NON-EXPONENTIAL decay produce with PERFECT (zero-cost) X gates?
 
-Reads gate_cost/data/gate_cost.json (read-only). Needs numpy: /Users/heuremen/forge/venv_quantum/bin/python sim_gate_nonexp.py
+Reads gate_cost/data/gate_cost.json (read-only). Needs numpy: python3 sim_gate_nonexp.py
 Estimator as in verify_gate_cost.py:
   circuit  : start |0>, n x [ wait 30 us ; X ]  (n = 2,6,10), read right after the last X  (so n-1 excited waits)
   reference: start |1> (X), wait 30 / 90 / 300 us, read
@@ -13,7 +13,7 @@ Synthetic qubits reuse each real run's readable-qubit list, its R300 as per-qubi
 import json, sys, os
 import numpy as np
 
-DATA = '/Users/heuremen/forge/heuremen.org/experiments/2026-10-21-measurements/gate_cost/data/gate_cost.json'
+DATA = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', 'gate_cost', 'data', 'gate_cost.json')
 NS = (2, 6, 10)
 RUNS = json.load(open(DATA))['runs']
 SEL = [371, 392, 721, 722, 723, 441, 711, 712, 713]          # fez, kingston x4, boston x4 (the nine runs analysed)

@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/Users/heuremen/forge/arxiv_one_readout/zz_revival')
+import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 import analyze_zz as A, numpy as np
 from scipy.optimize import curve_fit
 for chip in('ibm_fez','ibm_phoenix'):

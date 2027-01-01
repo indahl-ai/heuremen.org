@@ -1,5 +1,5 @@
-import numpy as np, json, sys
-chip=sys.argv[1]; D='/Users/heuremen/forge/arxiv_one_readout/dd_run/'
+import numpy as np, json, os, sys
+chip=sys.argv[1]; D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
 z=np.load(D+'raw_dd_%s.npz'%chip); j=json.load(open(D+'job_dd_%s.json'%chip)); meta=j['meta']; S=np.array(j['info']['S']); n=j['n_qubits']
 def ex(dd,mode,N,st,copies=(0,1)):
     acc=[]

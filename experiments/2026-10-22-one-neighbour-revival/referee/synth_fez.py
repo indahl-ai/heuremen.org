@@ -1,7 +1,7 @@
 """Fez-like synthetic: real fez triples, real props (zz, T1, T2, readout), fez tau grid; same physics as synth_zz.py. python synth_fez.py OUTDIR SCALE SEED"""
 import json,os,sys,shutil
 import numpy as np
-D='/Users/heuremen/forge/arxiv_one_readout/zz_revival'; sys.path.insert(0,'/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/ref_zz')
+D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import zzmap,qp
 OUT,S,SEED=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]);os.makedirs(OUT,exist_ok=True);rng=np.random.default_rng(SEED)
 rec=json.load(open(D+'/job_zz_ibm_fez.json'));props=json.load(open(D+'/props_zz_ibm_fez.json'))

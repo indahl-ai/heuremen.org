@@ -3,10 +3,11 @@
 the 2 October idle-level sentence of Sec. "Idle decay: shape ..." (paragraph Shape), the equator-start sentence of Sec. "Gate cost ..."
 (paragraph Back-to-back gates) and the abstract's "over-correcting by 1 to 2% on marrakesh", from the raw IBM job results.
 
-    /Users/heuremen/forge/qvenv/bin/python3 verify_xtrain.py        (numpy only; ~1-2 minutes)
+    python3 verify_xtrain.py        (numpy only; ~1-2 minutes)
 
 Writes results_xtrain.text next to this file and prints it. Reads only ./data/ (a verbatim copy of the raw per-circuit IQ results, run
 meta and job records; see data/<chip>/run<N>_{results.npz,meta.json,job.json}).
+The data folder is too large to post. It is qubit_fifth_run/data/fire in our public archive, https://doi.org/10.5281/zenodo.25262742: put it here under the name data.
 
 RAW RECORD. results.npz holds one array per circuit: shots x qubits of complex IQ points (key 'OFF|p0__L1' = start |0>, no gate, one look).
 LEVELS. For each qubit the OFF|p0 cloud is level 0 and the ON|p0 cloud level 1 (same job): level = Re[(x - c0) conj(d)] / |d|^2 with

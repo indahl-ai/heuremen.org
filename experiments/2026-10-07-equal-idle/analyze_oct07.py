@@ -1,15 +1,19 @@
 """Re-read of the 7 Oct 2026 equal-idle runs with the paper's committed estimators. Read-only on the raw data; outputs only in this folder.
 Estimators: est.py (imports deciding_runs/analyze.py unchanged: wrap, boot, boot2, outcome, reading [copy gap first, then pooled reading, 95 % bootstrap over
 qubits, 2000 resamples, ABOVE/BELOW/CONSISTENT/CANNOT TELL], bfs). Dead-clock guard as reach_run/analyze_reach.py. Data loading and hand mapping are the only new parts.
-Usage: python3 -I analyze_oct07.py > results_oct07.txt"""
+Usage: python3 analyze_oct07.py FOLDER > results_oct07.txt
+FOLDER is qubit_fifth_run/data from our public archive, https://doi.org/10.5281/zenodo.25262742"""
 import os, sys, json, glob
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from est import *
 import sign_check
-Q = '/Users/heuremen/forge/parallax/out/qubit_fifth_run/data'
+if len(sys.argv) < 2: sys.exit('Please give the folder qubit_fifth_run/data from https://doi.org/10.5281/zenodo.25262742')
+Q = sys.argv[1].rstrip('/')
 SHOTS = 400
 LOOK6 = [1, 2, 3, 4, 6, 9]; LOOK3 = [1, 2, 4]
+def reads(name):   # one role file is not in the archive folder; it is posted with the 4 October runs
+    p = '%s/reads/%s' % (Q, name); return p if os.path.exists(p) else os.path.join(ROOT, '2026-10-04-three-positions', 'data', 'reads', name)
 def rr(chip, a, b): return list(range(a, b + 1))
 
 # family: chip, name, reads, roles file, pairs [(label, Mstem, Dstem, Ns, pool)], note
@@ -70,7 +74,7 @@ def ledger_audit(chip, r):
 
 RESULTS = []        # (chip, family, pair label, reading label, p or None)
 def run_family(F):
-    chip = F['chip']; roles = json.load(open('%s/reads/%s' % (Q, F['roles']))); R = [load_run(chip, r) for r in F['runs']]
+    chip = F['chip']; roles = json.load(open(reads(F['roles']))); R = [load_run(chip, r) for r in F['runs']]
     wit = sorted(int(k) for k in roles['witness_of']); n = roles['n']
     adj = {q: set() for q in range(n)}
     for a, b in roles['edges']:

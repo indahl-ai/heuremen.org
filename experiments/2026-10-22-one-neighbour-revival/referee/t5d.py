@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/private/tmp/claude-501/-Users-heuremen/80087010-0cb3-4ae5-9e13-362e6d5086ad/scratchpad/ref_zz')
+import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 for chip in('ibm_phoenix','ibm_fez'):
     Jb=J(chip);ts=np.array(Jb.taus)*1e-6
