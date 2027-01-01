@@ -1,0 +1,22 @@
+
+ibm_kingston: 351 readings, faint 8 (named: ['q121', 'q131', 'q146', 'q121', 'q146', 'q121', 'q131', 'q146'])
+  1.00 steps:  33 readings, middle turn -2.24, half of them -4.04 to -0.23, past 3 errors 23 down 2 up
+  1.41 steps:  13 readings, middle turn -2.51, half of them -4.02 to +0.12, past 3 errors 8 down 1 up
+  2.00 steps:  46 readings, middle turn -0.34, half of them -4.07 to +0.06, past 3 errors 21 down 5 up
+  2.24 steps:  30 readings, middle turn -0.68, half of them -1.65 to -0.01, past 3 errors 16 down 0 up
+  2.83 steps:  26 readings, middle turn -0.12, half of them -1.60 to +0.05, past 3 errors 9 down 0 up
+  3.00 steps:  11 readings, middle turn -0.13, half of them -1.45 to -0.03, past 3 errors 4 down 0 up
+  3.16 steps:  10 readings, middle turn +0.05, half of them -0.06 to +0.12, past 3 errors 0 down 0 up
+  3.61 steps:  25 readings, middle turn +0.00, half of them -0.11 to +0.10, past 3 errors 1 down 0 up
+  4.00 steps:  28 readings, middle turn -0.04, half of them -0.14 to +0.02, past 3 errors 0 down 0 up
+  4.12 steps:   9 readings, middle turn +0.06, half of them +0.01 to +0.10, past 3 errors 0 down 0 up
+  4.24 steps:   4 readings, middle turn +0.10, half of them +0.04 to +0.45, past 3 errors 0 down 1 up
+  4.47 steps:  18 readings, middle turn -0.03, half of them -0.08 to +0.01, past 3 errors 0 down 0 up
+  5.00 steps:  23 readings, middle turn -0.04, half of them -0.08 to +0.07, past 3 errors 0 down 0 up
+  every lit dot adds     explains 0.04 of the size on the ball it never saw (0.03 0.07 0.02), falls as r to the power [np.float64(3.5), np.float64(4.5), np.float64(3.5)]
+  nearest lit only       explains 0.04 of the size on the ball it never saw (0.04 0.06 0.02), falls as r to the power [np.float64(2.5), np.float64(3.5), np.float64(2.5)]
+  adds, then squared     explains 0.04 of the size on the ball it never saw (0.02 0.07 0.03), falls as r to the power [np.float64(4.5), np.float64(6.0), np.float64(4.5)]
+  turns dealt to other names: best of the three explains up to 0.00
+  all three balls: power 4.0, one lit dot one step away turns -1.75 degrees a pulse; against the sum, rank -0.38
+  biggest leftovers, seen/field: q115(ball 3) +21.4/-3.9, q50(ball 3) -21.8/-0.9, q45(ball 2) +17.5/-0.5, q85(ball 2) -17.5/-0.4, q115(ball 2) -17.3/-0.3, q13(ball 2) -17.2/-0.2, q49(ball 3) +15.8/-0.6, q48(ball 3) +14.6/-0.9, q40(ball 1) -14.7/-0.0, q61(ball 1) -13.6/-0.2, q115(ball 1) -13.2/-0.1, q55(ball 1) +11.5/-0.4, q53(ball 3) -12.1/-0.4, q9(ball 2) -11.0/-0.3
+  same name within 3 steps of two different balls: 71 pairs, leftover against leftover rank +0.39, turn against turn +0.37 | q115 +25.3 -17.0, q115 +25.3 -13.1, q115 -17.0 -13.1, q45 -3.1 +18.0, q44 -9.0 -10.5, q44 -7.7 -10.5, q109 -8.5 -8.4, q44 -7.7 -9.0

@@ -14,6 +14,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.64/beijing_pitch.py	b06a7c87f0efd99c87815362a958be1c134b50d9474599cd1a55702868f588f6	
 ~/repo/papers/findings/recount_1.64/beijing_pitch_out.txt	258693f626dc89a9835af68f5524ef62588a3250c63c454c2551bc3a30513f67	
 ~/repo/papers/findings/patch_match/tones.json	663999b449bd1e113abb2f5635103da67baa649a69d5842f40a18d18f8a653c6	
+~/repo/papers/findings/recount_1.64/other_sets.py	1fd54ff7a4e75840c937370440f4154508ffe603a21119bb14bb77f57302001c	
+~/repo/papers/findings/recount_1.64/other_sets_out.txt	77252e064da5d40d5f7d6c31aaaa5481438fe5a0d9b56ee2941756cb5005fb45	
 ~/repo/papers/findings/named_loss/second/mine.py	8cb4c701a2aef8aed41c9dc6e52d376bc689c6e4b75958b183b0f0af41f45ccd	
 ~/repo/papers/findings/named_loss/second/mine2.py	0083c5f49bcf27fc4ab2e5a74307cb83b877292085ddcdb0d4dd1a4554a42a9e	
 ~/repo/papers/findings/named_loss/second/mine3.py	d5190fb40ffaada60687ba8cd1be3012bfb5d865240dd4648ba53b6ad023b57b	

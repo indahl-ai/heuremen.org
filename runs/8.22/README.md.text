@@ -1,6 +1,6 @@
 Run files for finding 8.22: GX 339-4's visible and ultraviolet light kept the same 2 to 1 beat with its X-rays in 2010, but not in 2004.
 
-Source: Public telescope data, XMM-Newton observation 0654130401 and the infrared night of finding 8.11. Our analysis. Other black holes: arXiv:2111.13642, pages 1, 2 and 4; arXiv:2503.20862, table A1; arXiv:1509.06768, pages 2 and 8. Run files.
+Source: Public telescope data, XMM-Newton observation 0654130401 and the infrared night of finding 8.11. Our analysis. Other black holes: arXiv:2111.13642, pages 1, 2 and 4; arXiv:2503.20862, page 5 and table A1; arXiv:1509.06768, pages 2 and 8. Run files.
 
 Scripts
 - gx_tie.py

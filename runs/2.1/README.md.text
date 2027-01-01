@@ -30,7 +30,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.1 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-On 31 December 2026 we ran first_leg_hoard.py again, with the files from our public archive. Every line it printed is the same as in our own run. It needs numpy. Its first line counts three runs that we have on disk and leave out, and those three are not in the archive.
+On 31 December 2026 we ran first_leg_hoard.py again, with the files from our public archive. Every line it printed is the same as in our own run. It needs numpy. Its first line counts three runs that we have on disk and leave out, and those three are not in the archive. hoard_everyone.py gave our printout too, all 17 lines. It needs numpy. Type any word after its name, such as all. The word only names a file the script saves.
 
 What to type after a script's name
 - two_labs.py 2512.12648.pdf 2207.04836.pdf      (needs pymupdf)

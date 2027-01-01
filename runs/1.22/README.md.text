@@ -36,3 +36,8 @@ Added 30 December 2026
 next_door_2.py is the same program as next_door.py with its notes taken out, set up for get.py.
 To set up the scripts: https://heuremen.org/runs/get.py, then python3 get.py 1.22 SOME_EMPTY_FOLDER. layout.text lists each file and where it goes.
 We ran next_door.py all and next_door.py held from the posted files alone on 30 December 2026. Every number they printed is the same as in our own run.
+
+What to type after a script's name
+- readout_reach.py 1311.5530.pdf 2410.16706.pdf 1411.7403.pdf 2412.14853.pdf      (needs pymupdf, numpy, scipy)
+- silicon_second.py 2512.12648.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.

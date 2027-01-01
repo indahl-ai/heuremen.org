@@ -27,7 +27,7 @@ We ran give_back.py from the posted files alone on 30 December 2026. Its lines f
 
 What to type after a script's name
 - atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
-- zurich_2019.py PAPER.pdf
+- zurich_2019.py 1902.06946.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 The finding: https://heuremen.org/findings.html#f-4bf1605f

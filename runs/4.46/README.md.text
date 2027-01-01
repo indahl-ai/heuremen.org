@@ -30,6 +30,10 @@ On 31 December 2026 we ran all seven scripts, each with the paper or thesis it r
 What to type after a script's name
 - yale_readout_rate.py 2302.12330.pdf   (needs pymupdf and numpy)
 - yale_wander.py 1406.1769.pdf   (needs pymupdf and numpy)
+- caltech_pulse.py 2111.02587.pdf      (needs pymupdf)
+- chalmers_hops.py 2602.01945.pdf      (needs pymupdf)
+- helsinki_tone.py 2102.00484.pdf      (needs pymupdf)
+- nist_three_photons.py 2603.13837.pdf      (needs pymupdf)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 The finding: https://heuremen.org/findings.html#f-fc8e03f3

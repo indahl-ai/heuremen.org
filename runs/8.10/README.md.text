@@ -8,6 +8,11 @@ Scripts
 - nineteen_days.py
 - radio_hours.py
 - watched_days.py
+- grs1915_unseen.py
+- grs1915_marks.py
+- grs1915_more_fetch.py
+- grs1915_fetch.py
+- ah35_list.py
 - second_check.py
 - grs1915_more.py
 
@@ -20,8 +25,11 @@ What they printed
 - radio_hours_out.text
 - watched_days_out.text
 - count_cuts_out.text
+- grs1915_more_read_out.text
 - second_check.text
 - grs1915_dips_out.text
+- grs1915_unseen_out.text
+- grs1915_marks_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -32,7 +40,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-grs1915_dips.py read can't be rerun from what is posted here. It needs 28 files of ours, 35 MB in all, named at the end of this file. With them it gives our printout, all 62 lines (31 December 2026). The public pointing files, whose names end in .xfl.gz, are only used for the on target column. Without them that column says not known, and the rest is the same.
+grs1915_dips.py read can't be rerun from what is posted here. It needs 28 files of ours, 35 MB in all, named at the end of this file. With them it gives our printout, all 62 lines (31 December 2026). The public pointing files, whose names end in .xfl.gz, are only used for the on target column. Without them that column says not known, and the rest is the same. grs1915_more.py runs from public files alone. It needs the 66 RXTE observations that grs1915_more_read_out.text names, 3.4 GB, with GRS1915+105.fits.gz, RXTE's own list of looks at this source, and the source files of astro-ph/0112044. Type grs1915_more.py load to count the light into bins, then grs1915_more.py read. On 31 December 2026 the load step made all 66 of our binned files again, byte for byte, and the read step gave grs1915_more_read_out.text, all 477 lines.
 
 What to type after a script's name
 - dip_length.py 0712.0456.pdf      (needs pymupdf)

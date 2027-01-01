@@ -42,3 +42,11 @@ Added 30 December 2026
 - zurich_gap.py
 - zurich_gap_out.text
 
+
+What to type after a script's name
+- phoenix_fig18.py 2610.23840.pdf
+- zurich_fig12.py 2112.03708.pdf      (needs pymupdf)
+- ibm_2022.py 2207.04836.pdf
+- atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
+- zurich_2019.py 1902.06946.pdf
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.

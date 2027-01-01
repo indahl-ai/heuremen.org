@@ -1,0 +1,22 @@
+
+ibm_fez: 351 readings, faint 6 (named: ['q0', 'q149', 'q0', 'q149', 'q0', 'q149'])
+  1.00 steps:  33 readings, middle turn -1.51, half of them -3.90 to -0.19, past 3 errors 21 down 1 up
+  1.41 steps:  13 readings, middle turn -2.80, half of them -3.83 to -0.37, past 3 errors 9 down 0 up
+  2.00 steps:  47 readings, middle turn -1.17, half of them -3.19 to +0.02, past 3 errors 26 down 0 up
+  2.24 steps:  30 readings, middle turn -0.25, half of them -0.83 to -0.07, past 3 errors 10 down 0 up
+  2.83 steps:  26 readings, middle turn -0.14, half of them -0.71 to +0.01, past 3 errors 6 down 0 up
+  3.00 steps:  11 readings, middle turn -0.01, half of them -0.16 to +0.21, past 3 errors 2 down 1 up
+  3.16 steps:  10 readings, middle turn +0.08, half of them -0.10 to +0.13, past 3 errors 0 down 0 up
+  3.61 steps:  25 readings, middle turn -0.04, half of them -0.24 to +0.10, past 3 errors 1 down 0 up
+  4.00 steps:  29 readings, middle turn +0.04, half of them -0.13 to +0.21, past 3 errors 0 down 0 up
+  4.12 steps:  10 readings, middle turn +0.03, half of them -0.06 to +0.13, past 3 errors 0 down 0 up
+  4.24 steps:   4 readings, middle turn -0.04, half of them -0.23 to +0.14, past 3 errors 0 down 0 up
+  4.47 steps:  17 readings, middle turn -0.01, half of them -0.13 to +0.07, past 3 errors 0 down 0 up
+  5.00 steps:  24 readings, middle turn +0.00, half of them -0.10 to +0.13, past 3 errors 0 down 0 up
+  every lit dot adds     explains 0.05 of the size on the ball it never saw (-0.02 0.10 0.07), falls as r to the power [np.float64(3.5), np.float64(3.5), np.float64(3.5)]
+  nearest lit only       explains 0.05 of the size on the ball it never saw (0.00 0.09 0.05), falls as r to the power [np.float64(2.5), np.float64(2.5), np.float64(3.0)]
+  adds, then squared     explains 0.05 of the size on the ball it never saw (-0.05 0.14 0.08), falls as r to the power [np.float64(4.5), np.float64(4.5), np.float64(4.5)]
+  turns dealt to other names: best of the three explains up to 0.01
+  all three balls: power 3.5, one lit dot one step away turns -1.30 degrees a pulse; against the sum, rank -0.42
+  biggest leftovers, seen/field: q50(ball 3) -12.7/-0.9, q119(ball 3) -11.1/-2.4, q99(ball 2) -10.0/-2.0, q13(ball 2) -6.5/-0.2, q105(ball 1) -6.1/-0.6, q59(ball 3) -5.9/-0.7, q61(ball 1) -5.4/-0.2, q48(ball 3) -5.9/-0.9, q105(ball 3) -6.9/-2.0, q32(ball 2) -6.8/-2.2, q59(ball 1) -6.5/-2.0, q113(ball 2) -4.4/-0.5, q75(ball 3) +1.8/-1.9, q95(ball 1) -4.1/-0.5
+  same name within 3 steps of two different balls: 72 pairs, leftover against leftover rank +0.57, turn against turn +0.60 | q105 -4.9 -5.5, q59 -5.2 -4.5, q119 -8.7 -0.7, q119 -8.7 -0.1, q99 -8.0 +0.3, q113 -3.9 -3.2, q115 -3.3 -2.9, q115 -3.3 -2.8

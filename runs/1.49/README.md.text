@@ -25,3 +25,7 @@ Added 31 December 2026
 - stlouis_reads.py
 - stlouis_reads_out.text
 
+
+What to type after a script's name
+- stlouis_reads.py 1703.08371.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.

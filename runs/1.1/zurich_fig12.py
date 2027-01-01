@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-
+""
 import sys,pymupdf,re,statistics as st
 print("arXiv:2112.03708, page 16, figure 12: the numbers printed in the boxes. Pages 15 and 16 describe the test.")
 d=pymupdf.open(sys.argv[1])

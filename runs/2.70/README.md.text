@@ -15,5 +15,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 2.70 SOME_EMPTY_FOLDER
 On 31 December 2026 we ran grenoble_bright.py from the posted files with the paper it reads. Every line it printed is the same as in our own run. Type grenoble_bright.py 2509.05126.pdf. It needs pymupdf.
 
+What to type after a script's name
+- grenoble_bright.py 2509.05126.pdf      (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 The finding: https://heuremen.org/findings.html#f-6b01bbdf
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

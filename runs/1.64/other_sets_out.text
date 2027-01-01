@@ -1,0 +1,76 @@
+
+9 PULSES, 19 runs
+ 31 pulsed, runs and how many wait: [(331, 86), (332, 86), (333, 86), (661, 86)] too faint for the start test in some run, kept in: ['q95', 'q146']
+   waiting by the test in some runs but not in most, so left out of those: {330: [], 660: []}
+ 25 pulsed, runs and how many wait: [(1101, 60), (1102, 60), (1103, 60), (1191, 60), (1192, 60), (1193, 60), (1241, 60), (1242, 60), (1243, 60)] too faint for the start test in some run, kept in: ['q146']
+   waiting by the test in some runs but not in most, so left out of those: {1100: [], 1190: [], 1240: ['q120']}
+ 20 pulsed, runs and how many wait: [(1051, 67), (1052, 67), (1053, 67), (1071, 67), (1072, 67), (1073, 67)] too faint for the start test in some run, kept in: ['q113', 'q146']
+   waiting by the test in some runs but not in most, so left out of those: {1050: [], 1070: []}
+ row partner pulsed: lost 14 of 62: q24(31 set, 4 runs, kept 0.58) q54(31 set, 4 runs, kept 0.81) q84(31 set, 4 runs, kept 0.67) q122(31 set, 4 runs, kept 0.74) q128(31 set, 4 runs, kept 0.85) q144(31 set, 4 runs, kept 0.87) q75(25 set, 9 runs, kept 0.86) q86(25 set, 9 runs, kept 0.65) q93(25 set, 9 runs, kept 0.72) q134(25 set, 9 runs, kept 0.87) q41(20 set, 6 runs, kept 0.83) q54(20 set, 6 runs, kept 0.82) q88(20 set, 6 runs, kept 0.46) q122(20 set, 6 runs, kept 0.79)
+   kept under 0.90 whatever the range: 15; no reading formed in some run: []
+ partner not pulsed: lost 1 of 151: q86(20 set, 6 runs, kept 0.84)
+   kept under 0.90 whatever the range: 3; no reading formed in some run: ['q146(25 set)']
+ other distances along the row, leaving out neighbors whose partner four over is pulsed
+   1 over pulsed: lost 0 of 37 []
+   2 over pulsed: lost 0 of 33 []
+   3 over pulsed: lost 1 of 26 ['q86']
+   5 over pulsed: lost 0 of 19 []
+   6 over pulsed: lost 1 of 28 ['q86']
+   7 over pulsed: lost 0 of 22 []
+   8 over pulsed: lost 0 of 19 []
+ same neighbor, partner pulsed in one set and not in another: 41; lost only when pulsed [24, 54, 75, 84, 88, 93, 134, 144], only when not [], both [86]
+
+8 PULSES, 15 runs
+ 31 pulsed, runs and how many wait: [(341, 125), (342, 125), (343, 125), (761, 125), (762, 125), (763, 125)] too faint for the start test in some run, kept in: ['q95', 'q121', 'q146']
+   waiting by the test in some runs but not in most, so left out of those: {340: [], 760: []}
+ 25 pulsed, runs and how many wait: [(941, 93), (942, 93), (943, 93), (971, 110), (972, 110), (973, 110)] too faint for the start test in some run, kept in: ['q121', 'q146']
+   waiting by the test in some runs but not in most, so left out of those: {940: ['q113'], 970: []}
+ 20 pulsed, runs and how many wait: [(1171, 66), (1172, 66), (1173, 66)] too faint for the start test in some run, kept in: ['q146']
+   waiting by the test in some runs but not in most, so left out of those: {1170: []}
+ row partner pulsed: lost 18 of 77: q23(31 set, 6 runs, kept 0.87) q24(31 set, 6 runs, kept 0.54) q54(31 set, 6 runs, kept 0.83) q84(31 set, 6 runs, kept 0.73) q90(31 set, 6 runs, kept 0.86) q112(31 set, 6 runs, kept 0.44) q117 bridge(31 set, 6 runs, kept 0.86) q122(31 set, 6 runs, kept 0.74) q130(31 set, 6 runs, kept 0.28) q144(31 set, 6 runs, kept 0.87) q27(25 set, 3 runs, kept 0.89) q93(25 set, 6 runs, kept 0.74) q97 bridge(25 set, 6 runs, kept 0.63) q117 bridge(25 set, 6 runs, kept 0.81) q128(25 set, 3 runs, kept 0.81) q134(25 set, 6 runs, kept 0.90) q54(20 set, 3 runs, kept 0.85) q122(20 set, 3 runs, kept 0.78)
+   kept under 0.90 whatever the range: 24; no reading formed in some run: []
+ partner not pulsed: lost 5 of 241: q131(31 set, 6 runs, kept 0.29) q137 bridge(31 set, 6 runs, kept 0.75) q76 bridge(25 set, 3 runs, kept 0.90) q112(25 set, 3 runs, kept 0.73) q149(25 set, 6 runs, kept 0.67)
+   kept under 0.90 whatever the range: 16; no reading formed in some run: []
+ other distances along the row, leaving out neighbors whose partner four over is pulsed
+   1 over pulsed: lost 2 of 52 ['q131', 'q112']
+   2 over pulsed: lost 1 of 62 ['q149']
+   3 over pulsed: lost 0 of 46 []
+   5 over pulsed: lost 1 of 38 ['q131']
+   6 over pulsed: lost 0 of 46 []
+   7 over pulsed: lost 0 of 31 []
+   8 over pulsed: lost 2 of 36 ['q76', 'q112']
+ same neighbor, partner pulsed in one set and not in another: 48; lost only when pulsed [23, 24, 54, 84, 90, 93, 97, 134, 144], only when not [131], both [112]
+
+lost in both groups of runs, same set
+ row partner pulsed: ['q54(20 set)', 'q122(20 set)', 'q93(25 set)', 'q134(25 set)', 'q24(31 set)', 'q54(31 set)', 'q84(31 set)', 'q122(31 set)', 'q144(31 set)']
+ partner not pulsed: []
+
+LOSS BY NUMBER OF PULSES, eight-pulse runs, percent lost beyond the wait (waits filled in between 0, 10 and 20 microseconds), average of the runs and lowest to highest run
+ 31 set q23, partner pulsed, lost | 1: 2 (-1 to 4) | 2: 4 (-2 to 7) | 3: 5 (-5 to 11) | 4: 6 (-8 to 11) | 6: 5 (-3 to 11) | 8: 13 (3 to 25)
+ 31 set q24, partner pulsed, lost | 1: 3 (-3 to 8) | 2: 9 (6 to 12) | 3: 17 (12 to 24) | 4: 21 (13 to 40) | 6: 34 (27 to 43) | 8: 46 (34 to 57)
+ 31 set q54, partner pulsed, lost | 1: 4 (-1 to 11) | 2: 7 (1 to 14) | 3: 8 (1 to 12) | 4: 8 (0 to 14) | 6: 11 (-3 to 18) | 8: 17 (12 to 20)
+ 31 set q84, partner pulsed, lost | 1: 11 (7 to 14) | 2: 13 (8 to 17) | 3: 12 (2 to 20) | 4: 13 (5 to 24) | 6: 17 (13 to 22) | 8: 27 (23 to 35)
+ 31 set q90, partner pulsed, lost | 1: 4 (1 to 11) | 2: 4 (0 to 7) | 3: 7 (1 to 13) | 4: 8 (4 to 13) | 6: 8 (4 to 13) | 8: 14 (7 to 19)
+ 31 set q97, partner not pulsed | 1: -0 (-4 to 3) | 2: -2 (-9 to 10) | 3: 1 (-6 to 12) | 4: -0 (-17 to 5) | 6: -2 (-10 to 12) | 8: 2 (-9 to 13)
+ 31 set q112, partner pulsed, lost | 1: -88 (-107 to -73) | 2: 22 (6 to 34) | 3: 8 (-11 to 17) | 4: -17 (-40 to 6) | 6: 14 (7 to 21) | 8: 56 (25 to 78)
+ 31 set q117, partner pulsed, lost | 1: 2 (-4 to 5) | 2: 7 (2 to 14) | 3: 2 (-11 to 11) | 4: 8 (-7 to 17) | 6: 11 (4 to 21) | 8: 14 (8 to 20)
+ 31 set q122, partner pulsed, lost | 1: 7 (3 to 14) | 2: 7 (2 to 12) | 3: 8 (3 to 13) | 4: 8 (-1 to 14) | 6: 19 (4 to 37) | 8: 26 (10 to 33)
+ 31 set q130, partner pulsed, lost | 1: -4 (-15 to 8) | 2: -48 (-91 to -14) | 3: -100 (-166 to -37) | 4: -93 (-195 to -35) | 6: -19 (-61 to 8) | 8: 72 (55 to 80)
+ 31 set q131, partner not pulsed, lost | 1: -40 (-72 to -13) | 2: -15 (-43 to 7) | 3: -101 (-157 to -41) | 4: -28 (-57 to -1) | 6: 33 (-11 to 69) | 8: 71 (36 to 83)
+ 31 set q137, partner not pulsed, lost | 1: -16 (-26 to -11) | 2: -7 (-27 to 4) | 3: 2 (-21 to 19) | 4: 19 (-21 to 33) | 6: 2 (-31 to 21) | 8: 25 (4 to 43)
+ 31 set q144, partner pulsed, lost | 1: 4 (1 to 7) | 2: 5 (3 to 7) | 3: 5 (0 to 12) | 4: 7 (-1 to 13) | 6: 7 (-1 to 14) | 8: 13 (3 to 22)
+ 31 set q149, partner not pulsed | 1: 33 (26 to 36) | 2: 48 (42 to 56) | 3: -8 (-20 to -2) | 4: 12 (-34 to 22) | 6: -10 (-30 to 0) | 8: 30 (-54 to 52)
+ 25 set q27, partner pulsed, lost | 1: 3 (1 to 6) | 2: 4 (-0 to 8) | 3: 10 (8 to 12) | 4: 9 (4 to 13) | 6: 12 (3 to 17) | 8: 11 (9 to 12)
+ 25 set q76, partner not pulsed, lost | 1: 7 (2 to 13) | 2: 4 (2 to 6) | 3: 3 (-4 to 12) | 4: 3 (-1 to 8) | 6: 1 (-9 to 10) | 8: 10 (7 to 14)
+ 25 set q93, partner pulsed, lost | 1: 8 (2 to 15) | 2: 9 (1 to 17) | 3: 14 (7 to 20) | 4: 12 (6 to 20) | 6: 17 (10 to 27) | 8: 26 (10 to 35)
+ 25 set q97, partner pulsed, lost | 1: 6 (2 to 10) | 2: 11 (1 to 18) | 3: 19 (11 to 24) | 4: 22 (7 to 31) | 6: 31 (20 to 44) | 8: 37 (26 to 51)
+ 25 set q112, partner not pulsed, lost | 1: -99 (-124 to -85) | 2: 16 (-2 to 31) | 3: -13 (-22 to -5) | 4: -22 (-37 to -7) | 6: -6 (-11 to 0) | 8: 27 (25 to 29)
+ 25 set q117, partner pulsed, lost | 1: 3 (0 to 6) | 2: 2 (-1 to 8) | 3: 10 (5 to 13) | 4: 9 (-2 to 14) | 6: 11 (6 to 17) | 8: 19 (14 to 27)
+ 25 set q128, partner pulsed, lost | 1: -3 (-5 to -2) | 2: 5 (1 to 10) | 3: 4 (1 to 6) | 4: 5 (3 to 7) | 6: 6 (-10 to 19) | 8: 19 (15 to 22)
+ 25 set q131, partner not pulsed | 1: 2 (-9 to 16) | 2: -6 (-19 to 4) | 3: -9 (-25 to -3) | 4: -1 (-15 to 23) | 6: 6 (-8 to 21) | 8: 4 (-5 to 16)
+ 25 set q134, partner pulsed, lost | 1: 4 (1 to 11) | 2: 7 (6 to 9) | 3: 4 (-6 to 14) | 4: 8 (0 to 15) | 6: 10 (2 to 18) | 8: 10 (-2 to 22)
+ 25 set q137, partner not pulsed | 1: -16 (-22 to -12) | 2: -11 (-31 to -2) | 3: -8 (-17 to -4) | 4: 9 (-25 to 40) | 6: -21 (-35 to -12) | 8: 13 (-5 to 26)
+ 25 set q149, partner not pulsed, lost | 1: 38 (29 to 43) | 2: 39 (31 to 48) | 3: -0 (-8 to 6) | 4: 38 (31 to 44) | 6: -3 (-14 to 4) | 8: 33 (17 to 45)
+ 20 set q54, partner pulsed, lost | 1: 2 (1 to 3) | 2: 4 (-4 to 9) | 4: 8 (2 to 12) | 8: 15 (9 to 19)
+ 20 set q122, partner pulsed, lost | 1: 6 (4 to 9) | 2: 8 (2 to 12) | 4: 15 (14 to 18) | 8: 22 (15 to 28)
+ 20 set q131, partner pulsed | 1: 2 (-1 to 5) | 2: 7 (4 to 12) | 4: 6 (-2 to 11) | 8: 3 (-12 to 10)

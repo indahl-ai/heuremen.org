@@ -7,6 +7,8 @@ Scripts
 - share_left.py
 - second_reader.py
 - atoms.py
+- own87.py
+- hs.py
 - b10.py
 
 What they printed
@@ -27,7 +29,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.17 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran beam.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran share_left.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran beam.py, share_left.py and b10.py from the posted files alone, on 30 and 31 December 2026. Every line they printed is the same as in our own runs. After b10.py, type 1 to leave out the qubits we once set aside, or 0 to keep every qubit in. They need numpy.
 
 What to type after a script's name
 - atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
