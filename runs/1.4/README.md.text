@@ -4,6 +4,7 @@ Source: Our data, IBM fez, kingston and marrakesh, October 2026. Run files.
 
 Scripts
 - f106.py
+- turns.py
 - b1.py
 
 What they printed
@@ -12,6 +13,10 @@ What they printed
 - b1_out.text
 - f106_ladder_out.text
 - f106_out.text
+- turns_out.text
+
+Data the reading uses
+- f106_units.json
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -21,7 +26,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.4 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran f106.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+On 31 December 2026 we ran both scripts again. b1.py needs only the posted files. f106.py needs the files from our public archive as well, and stops early without them. Every line the two printed is the same as in our own runs. Both need numpy.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.

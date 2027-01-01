@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/qia_leads/replies/evidence/daily/cross_chip.py	cross_chip.py
 ~/work/second check/butwhat/b8.py	b8.py
+~/repo/papers/findings/recount_1.39/kingston_pairs_points.txt	kingston_pairs_points.text
 ~/repo/lib/ibm_records.py	ibm_records.py
 ~/repo/darkwave_daily/day_20261102_0212_ibm_kingston/kick_table_ibm_kingston_20261102T021251Z.json	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261102_0212_ibm_kingston/kick_table_ibm_kingston_20261102T021251Z.json
 ~/repo/darkwave_daily/day_20261102_0213_ibm_marrakesh/kick_table_ibm_marrakesh_20261102T021326Z.json	runs/raw/daily_table_marrakesh.zip > repo/darkwave_daily/day_20261102_0213_ibm_marrakesh/kick_table_ibm_marrakesh_20261102T021326Z.json

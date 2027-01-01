@@ -5,6 +5,14 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/work/second check/left_out_s1/who_alone.py	213aa117322e2dc51b1ffbc78ba86a7691ca2a17d54d3644bcd136f9ec876dfa	
 ~/work/second check/left_out_s1/who_alone_curve.py	87e1c1d9fba42144e29e19cd1ffe7ad5cd329a1fdc78ca875a6afb746d519fe0	
 ~/work/second check/left_out_s1/repeats_all_runs.py	d6530f6cc01f544d48e1a5a88e07f850d2dc07ac6bd123afd57c049c1c88a8b1	
+~/repo/papers/findings/recount_1.26/first_count.py	118bcf6ce07e026b80bea566e8b4a1f961e45617ff6052a5d44635be4aba14be	
+~/repo/papers/findings/recount_1.26/first_count_by_size.py	438f417fd87aea3ad7f5f8b8d49ff71807b93f60a794060dd2135891a8788bf4	
+~/repo/papers/findings/recount_1.26/first_count_out.txt	785f0e2c68fba432680a51f56a71a4fb12d7094e298880286c7ce6c8a449db5d	
+~/repo/papers/findings/recount_1.26/first_count_by_size_out.txt	9a343181897c78bbc429c15248b5c2096ef074a51bedc6c16a6c13566a5a005e	
+~/repo/papers/findings/recount_1.26/first_count_without_901_to_903_out.txt	08aeac6b31833770ee151becf66ed3625981396271be861b6409eb60f51f934f	
+~/repo/papers/findings/recount_1.26/first_count_by_size_without_901_to_903_out.txt	e9cdec836f37310673e223369665d1b1157d6d34b4ada217474b1c3a4e53b6ed	
+~/repo/papers/findings/recount_1.26/split_out.txt	b7cb9eb5bba28ecfd6b8bbc3b14e37d809b1e3bfdd42f00e7f7acc28f360dace	
+~/repo/papers/findings/recount_1.26/worlds_noheld_out.txt	1a2ea1565f6384424228baf078a3551f2b8bbda25df8f2189ce1d76c39fb934a	
 ~/work/second check/held_back_in/repeats_everyone_out.txt	edc332abb751d9d33cfb06bdbd2b9b8e23e6f161682c53c1bc13baf680227439	
 ~/repo/DISCO/receipts/F660/repeats_out.txt	f1679fe6c227b03ec381f7d410642b5c688353e85e5765f6f7fa79865bb81a88	
 ~/work/second check/left_out_s1/repeats_all_runs_out.txt	22ba0c8eba379cd1e72ce265f096b7035b89589ce974707ba5e95c6582d358b3	

@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/tone_power.py	tone_power.py
 ~/repo/papers/findings/recount_1.22/silicon_second.py	silicon_second.py
+~/repo/papers/findings/recount_1.23/cepheus_readout_points.txt	cepheus_readout_points.text
 ~/repo/DISCO/holes/per_unit.py	per_unit.py
 ~/repo/DISCO/holes/shut_runs.py	shut_runs.py
 ~/repo/DISCO/holes/shut_runs.txt	runs/raw/working_files.zip > repo/DISCO/holes/shut_runs.txt

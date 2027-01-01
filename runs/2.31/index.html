@@ -13,17 +13,17 @@ Scripts
 What they printed
 - rerun2.text
 - swing_ranges_out.text
+- ibm_tug_out_31_december.text
 - b3_out.text
 - swing_held.text
 - ibm_tug_out.text
 
 Data the reading uses
 - swing_rows.json
+- ibm_zz_points.text
 
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 2, 3. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - attack.py
@@ -40,11 +40,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.31 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, ibm_tug.py prints only part of our printout. It also reads calibration records that IBM gives out itself and working files of ours that are not posted.
-
-Raw files not posted
-- ~/repo/qia_mirror/records/ibm_aachen: 2026-10-28T17-42-46-04-00.json.gz, 57 kB. IBM&#x27;s own calibration records, which IBM gives to account holders.
-- ~/repo/yo/history: 44 files, 2.6 MB in all. A working file of ours.
+On 31 December 2026 we ran ibm_tug.py with the files from our public archive, and every line it printed is the same as in our own run, which is ibm_tug_out_31_december.text. Without those files it stops early. It reads ibm_zz_points.txt, a small table of ours with only the values it uses from IBM&#x27;s records. It needs numpy.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -69,4 +65,4 @@ On 23 December we corrected our layout list. 25 kingston qubits in runs 941 to 9
 
 The finding: https://heuremen.org/findings.html#f-3fcfea72
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="attack.py">attack.py</a></li><li><a href="b3.py">b3.py</a></li><li><a href="b3_out.text">b3_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="ibm_tug.py">ibm_tug.py</a></li><li><a href="ibm_tug_out.text">ibm_tug_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="swing_held.text">swing_held.text</a></li><li><a href="swing_ranges.py">swing_ranges.py</a></li><li><a href="swing_ranges_out.text">swing_ranges_out.text</a></li><li><a href="swing_rows.json">swing_rows.json</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation.py">turn_equation.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="attack.py">attack.py</a></li><li><a href="b3.py">b3.py</a></li><li><a href="b3_out.text">b3_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="ibm_tug.py">ibm_tug.py</a></li><li><a href="ibm_tug_out.text">ibm_tug_out.text</a></li><li><a href="ibm_tug_out_31_december.text">ibm_tug_out_31_december.text</a></li><li><a href="ibm_zz_points.text">ibm_zz_points.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="swing_held.text">swing_held.text</a></li><li><a href="swing_ranges.py">swing_ranges.py</a></li><li><a href="swing_ranges_out.text">swing_ranges_out.text</a></li><li><a href="swing_rows.json">swing_rows.json</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation.py">turn_equation.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

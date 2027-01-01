@@ -1,0 +1,10 @@
+aachen     empty runs 15 start-1 share 0.01 | turn deg/pulse touching -0.93 (runs -1.15 to -0.68)  1-2 -1.80 (runs -2.79 to -0.40)  beyond 2 -0.70 (runs -1.06 to -0.17) | time equation miss 0.030
+aachen     mixed runs  3 start-1 share 0.06 | turn deg/pulse touching -1.03 (runs -1.03 to -1.03)  1-2 -2.11 (runs -3.04 to -1.86)  beyond 2 -0.18 (runs -0.29 to +0.00) | time equation miss 0.024
+boston     empty runs  9 start-1 share 0.00 | turn deg/pulse touching -0.83 (runs -0.85 to -0.50)  1-2 -1.31 (runs -1.85 to -0.72)  beyond 2 -0.63 (runs -1.07 to -0.36) | time equation miss 0.029
+fez        empty runs 19 start-1 share 0.01 | turn deg/pulse touching -0.79 (runs -1.59 to -0.46)  1-2 -1.09 (runs -1.74 to -0.12)  beyond 2 -0.25 (runs -0.56 to +0.16) | time equation miss 0.016
+kingston   empty runs 40 start-1 share 0.01 | turn deg/pulse touching -1.18 (runs -3.60 to -0.21)  1-2 -1.35 (runs -3.86 to -0.57)  beyond 2 -0.29 (runs -0.71 to +0.10) | time equation miss 0.021
+marrakesh  empty runs 25 start-1 share 0.01 | turn deg/pulse touching -1.56 (runs -2.42 to +0.20)  1-2 -1.58 (runs -6.64 to -0.28)  beyond 2 -0.59 (runs -1.47 to +0.01) | time equation miss 0.033
+marrakesh  mixed runs  1 start-1 share 0.72 | turn deg/pulse touching -0.23 (runs -0.23 to -0.23)  1-2 -2.25 (runs -2.25 to -2.25)  beyond 2 -0.94 (runs -0.94 to -0.94) | time equation miss 0.054
+phoenix    empty runs 14 start-1 share 0.00 | turn deg/pulse touching -2.27 (runs -2.88 to -1.46)  1-2 -1.91 (runs -4.88 to +0.56)  beyond 2 -1.10 (runs -5.42 to +0.46) | time equation miss 0.072
+pittsburgh empty runs 44 start-1 share 0.01 | turn deg/pulse touching -0.83 (runs -2.44 to +0.47)  1-2 -1.32 (runs -2.51 to -0.61)  beyond 2 -0.27 (runs -0.82 to +0.07) | time equation miss 0.032
+pittsburgh mixed runs  2 start-1 share 0.72 | turn deg/pulse touching -1.24 (runs -1.47 to -1.02)  1-2 -2.38 (runs -2.97 to -1.79)  beyond 2 -0.09 (runs -0.17 to -0.02) | time equation miss 0.038

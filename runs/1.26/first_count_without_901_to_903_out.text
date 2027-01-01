@@ -1,0 +1,113 @@
+rows 8117 incomplete 0
+
+REAL | half shots | all
+  aachen      at nine    0.1% low (  -0.0 to    2.1)   last three alone   -0.1% low (  -0.5 to    5.9)   973 readings, 79 qubits
+  boston      at nine    0.3% low (   0.0 to    1.1)   last three alone    1.6% low (   0.5 to    6.2)   474 readings, 83 qubits
+  fez         at nine    0.0% low (  -0.1 to    1.3)   last three alone   -0.1% low (  -0.8 to    3.1)   748 readings, 78 qubits
+  kingston    at nine   -4.1% low (  -8.7 to    1.0)   last three alone   -7.7% low ( -16.0 to    0.9)   1134 readings, 80 qubits
+  marrakesh   at nine    0.1% low (  -0.2 to    0.7)   last three alone    0.4% low (  -0.4 to    1.9)   1268 readings, 107 qubits
+  phoenix     at nine    1.7% low (   1.0 to    5.6)   last three alone    3.4% low (  -0.6 to   10.7)   314 readings, 61 qubits
+  pittsburgh  at nine    0.3% low (  -0.1 to    1.1)   last three alone    0.9% low (  -0.8 to    4.3)   2301 readings, 115 qubits
+  pooled      at nine   -0.1% low (  -0.8 to    0.3)   last three alone   -0.0% low (  -1.3 to    1.1)   7212 readings, 603 qubits
+  mean of 7   at nine   -0.2% low (  -0.9 to    0.8)   last three alone   -0.2% low (  -1.5 to    1.9)   
+
+REAL | half shots | big, 3 deg or more
+  aachen      at nine    0.8% low (  -0.3 to    3.1)   last three alone    2.2% low (  -1.2 to    9.7)   214 readings, 50 qubits
+  boston      at nine    0.1% low (  -1.3 to    1.6)   last three alone    1.1% low (  -2.8 to    5.3)   81 readings, 23 qubits
+  fez         at nine    0.1% low (  -0.6 to    1.3)   last three alone   -0.0% low (  -3.4 to    3.4)   126 readings, 33 qubits
+  kingston    at nine   -1.3% low (  -3.8 to    0.8)   last three alone   -2.4% low (  -7.0 to    1.5)   287 readings, 50 qubits
+  marrakesh   at nine    0.6% low (   0.0 to    1.7)   last three alone    2.0% low (   0.3 to    5.1)   393 readings, 75 qubits
+  phoenix     at nine    2.6% low (   0.7 to    5.3)   last three alone    3.9% low (  -2.3 to   10.4)   122 readings, 37 qubits
+  pittsburgh  at nine    0.9% low (   0.2 to    2.7)   last three alone    3.3% low (   0.4 to    9.8)   459 readings, 75 qubits
+  pooled      at nine    0.5% low (   0.0 to    1.1)   last three alone    1.7% low (   0.4 to    3.6)   1682 readings, 343 qubits
+  mean of 7   at nine    0.6% low (   0.1 to    1.3)   last three alone    1.4% low (  -0.0 to    3.5)   
+
+REAL | half shots | big, 10 deg or more
+  aachen      at nine    0.2% low (  -0.8 to    1.5)   last three alone    0.4% low (  -3.4 to    4.7)   53 readings, 10 qubits
+  boston      at nine    0.4% low (  -0.5 to    1.8)   last three alone    2.0% low (  -0.9 to    6.7)   36 readings, 11 qubits
+  fez         at nine    0.0% low (  -1.5 to    0.4)   last three alone    0.0% low (  -2.4 to    2.6)   33 readings, 7 qubits
+  kingston    at nine   -1.6% low (  -4.7 to    0.9)   last three alone   -3.3% low (  -8.8 to    1.1)   132 readings, 20 qubits
+  marrakesh   at nine    0.4% low (  -0.0 to    1.4)   last three alone    1.2% low (  -0.1 to    4.2)   153 readings, 30 qubits
+  phoenix     at nine    1.5% low (   0.0 to    3.7)   last three alone    1.9% low (  -3.7 to    7.9)   33 readings, 9 qubits
+  pittsburgh  at nine    0.5% low (  -0.1 to    1.9)   last three alone    1.9% low (  -0.8 to    8.1)   186 readings, 24 qubits
+  pooled      at nine    0.2% low (  -0.3 to    0.7)   last three alone    0.8% low (  -0.6 to    2.5)   626 readings, 111 qubits
+  mean of 7   at nine    0.2% low (  -0.3 to    0.8)   last three alone    0.6% low (  -0.7 to    2.5)   
+
+REAL | other repeats | all
+  aachen      at nine    0.0% low (  -0.1 to    1.6)   last three alone   -0.3% low (  -0.8 to    4.6)   919 readings, 78 qubits
+  boston      at nine   -3.7% low ( -10.8 to    6.9)   last three alone   -4.9% low ( -45.4 to    7.6)   468 readings, 82 qubits
+  fez         at nine    5.5% low (  -0.6 to   39.0)   last three alone   13.3% low (  -1.8 to   87.2)   662 readings, 75 qubits
+  kingston    at nine   -4.6% low (  -9.2 to    1.3)   last three alone   -9.8% low ( -18.5 to    0.3)   1043 readings, 80 qubits
+  marrakesh   at nine    0.1% low (  -0.2 to    0.9)   last three alone    0.6% low (  -0.5 to    2.6)   1203 readings, 104 qubits
+  phoenix     at nine    1.5% low (   1.0 to    4.9)   last three alone    2.8% low (  -0.5 to    7.7)   302 readings, 54 qubits
+  pittsburgh  at nine    0.3% low (  -0.2 to    1.6)   last three alone    1.3% low (  -0.4 to    7.5)   2012 readings, 114 qubits
+  pooled      at nine   -0.2% low (  -1.6 to    0.6)   last three alone   -0.1% low (  -2.8 to    1.7)   6609 readings, 587 qubits
+  mean of 7   at nine   -0.1% low (  -1.5 to    5.8)   last three alone    0.4% low (  -6.0 to   11.8)   
+
+REAL | other repeats | big, 3 deg or more
+  aachen      at nine    0.4% low (  -0.7 to    2.4)   last three alone    1.1% low (  -2.6 to    8.3)   157 readings, 28 qubits
+  boston      at nine    0.4% low (  -2.8 to    2.5)   last three alone    1.8% low (  -6.3 to    7.8)   66 readings, 16 qubits
+  fez         at nine    0.9% low (  -5.7 to    6.2)   last three alone    0.2% low ( -20.5 to   22.1)   83 readings, 19 qubits
+  kingston    at nine   -1.3% low (  -4.3 to    1.2)   last three alone   -4.3% low ( -10.4 to    0.2)   230 readings, 33 qubits
+  marrakesh   at nine    0.8% low (   0.0 to    2.0)   last three alone    2.3% low (   0.2 to    6.2)   326 readings, 51 qubits
+  phoenix     at nine    2.7% low (   1.0 to    5.6)   last three alone    4.2% low (  -0.8 to   10.2)   93 readings, 21 qubits
+  pittsburgh  at nine    0.9% low (   0.2 to    2.2)   last three alone    3.7% low (   0.6 to    9.6)   361 readings, 46 qubits
+  pooled      at nine    0.5% low (  -0.1 to    1.2)   last three alone    1.7% low (   0.1 to    3.6)   1316 readings, 214 qubits
+  mean of 7   at nine    0.7% low (  -0.3 to    1.8)   last three alone    1.3% low (  -1.8 to    4.8)   
+
+REAL | other repeats | big, 10 deg or more
+  aachen      at nine    0.1% low (  -0.8 to    0.8)   last three alone   -0.4% low (  -3.6 to    1.5)   50 readings, 8 qubits
+  boston      at nine    0.6% low (  -5.2 to    2.8)   last three alone    1.4% low ( -18.6 to    8.1)   29 readings, 9 qubits
+  fez         at nine    1.4% low (  -4.0 to    7.3)   last three alone    3.9% low ( -11.1 to   19.2)   18 readings, 3 qubits
+  kingston    at nine   -1.8% low (  -5.6 to    0.8)   last three alone   -5.0% low ( -13.1 to    0.3)   124 readings, 18 qubits
+  marrakesh   at nine    0.5% low (  -0.1 to    1.6)   last three alone    1.2% low (  -0.5 to    4.6)   141 readings, 22 qubits
+  phoenix     at nine    1.3% low (   0.5 to    3.0)   last three alone    1.3% low (  -3.6 to    3.7)   26 readings, 6 qubits
+  pittsburgh  at nine    0.7% low (  -0.1 to    2.0)   last three alone    3.0% low (  -0.1 to    9.6)   183 readings, 18 qubits
+  pooled      at nine    0.2% low (  -0.5 to    0.8)   last three alone    0.9% low (  -1.0 to    2.9)   571 readings, 84 qubits
+  mean of 7   at nine    0.4% low (  -0.8 to    1.3)   last three alone    0.8% low (  -2.9 to    3.3)   
+
+REAL | OLD WAY, same shots | all
+  aachen      at nine    0.3% low (   0.1 to    5.3)   last three alone    0.4% low (  -0.2 to   13.8)   973 readings, 79 qubits
+  boston      at nine    0.4% low (   0.1 to    1.9)   last three alone    1.9% low (   0.8 to    8.3)   474 readings, 83 qubits
+  fez         at nine    0.1% low (  -0.0 to    3.9)   last three alone    0.1% low (  -0.1 to   10.0)   748 readings, 78 qubits
+  kingston    at nine   -3.8% low (  -8.4 to    1.5)   last three alone   -6.9% low ( -15.1 to    2.1)   1134 readings, 80 qubits
+  marrakesh   at nine    0.2% low (  -0.1 to    1.0)   last three alone    0.8% low (  -0.0 to    2.9)   1268 readings, 107 qubits
+  phoenix     at nine    2.3% low (   1.3 to    7.4)   last three alone    5.1% low (   2.9 to   16.6)   314 readings, 61 qubits
+  pittsburgh  at nine    0.4% low (  -0.0 to    1.3)   last three alone    1.1% low (  -0.6 to    4.7)   2301 readings, 115 qubits
+  pooled      at nine    0.0% low (  -0.6 to    0.5)   last three alone    0.3% low (  -0.9 to    1.5)   7212 readings, 603 qubits
+  mean of 7   at nine   -0.0% low (  -0.6 to    1.6)   last three alone    0.4% low (  -0.7 to    4.2)   
+
+REAL | OLD WAY, same shots | big, 3 deg or more
+  aachen      at nine    1.8% low (   0.6 to    5.4)   last three alone    4.4% low (   0.8 to   14.6)   172 readings, 33 qubits
+  boston      at nine    0.6% low (  -0.5 to    2.2)   last three alone    2.3% low (  -0.8 to    7.2)   66 readings, 17 qubits
+  fez         at nine    0.5% low (   0.1 to    4.4)   last three alone    1.0% low (  -0.0 to    9.1)   107 readings, 24 qubits
+  kingston    at nine   -0.8% low (  -3.4 to    1.2)   last three alone   -1.3% low (  -6.3 to    2.8)   252 readings, 39 qubits
+  marrakesh   at nine    1.1% low (   0.4 to    2.6)   last three alone    3.3% low (   1.1 to    7.7)   346 readings, 64 qubits
+  phoenix     at nine    4.4% low (   2.4 to    8.2)   last three alone    8.3% low (   3.0 to   17.2)   104 readings, 30 qubits
+  pittsburgh  at nine    1.2% low (   0.4 to    3.3)   last three alone    4.0% low (   0.9 to   11.8)   379 readings, 58 qubits
+  pooled      at nine    1.0% low (   0.5 to    1.6)   last three alone    2.9% low (   1.4 to    5.1)   1426 readings, 265 qubits
+  mean of 7   at nine    1.3% low (   0.8 to    2.3)   last three alone    3.1% low (   1.9 to    5.9)   
+
+REAL | OLD WAY, same shots | big, 10 deg or more
+  aachen      at nine    0.4% low (  -0.3 to    2.7)   last three alone    1.1% low (  -1.8 to   10.7)   52 readings, 9 qubits
+  boston      at nine    0.6% low (  -0.2 to    2.0)   last three alone    2.5% low (  -0.1 to    7.5)   30 readings, 10 qubits
+  fez         at nine    0.1% low (  -1.1 to    0.8)   last three alone    0.1% low (  -2.5 to    3.2)   29 readings, 4 qubits
+  kingston    at nine   -1.5% low (  -4.7 to    0.9)   last three alone   -3.2% low (  -8.6 to    1.1)   127 readings, 20 qubits
+  marrakesh   at nine    0.5% low (  -0.0 to    1.5)   last three alone    1.4% low (  -0.0 to    4.4)   150 readings, 30 qubits
+  phoenix     at nine    1.7% low (   0.6 to    4.0)   last three alone    2.7% low (  -1.7 to    9.3)   28 readings, 8 qubits
+  pittsburgh  at nine    0.5% low (  -0.2 to    1.8)   last three alone    1.9% low (  -0.9 to    7.8)   183 readings, 22 qubits
+  pooled      at nine    0.2% low (  -0.3 to    0.7)   last three alone    0.9% low (  -0.4 to    2.6)   599 readings, 103 qubits
+  mean of 7   at nine    0.3% low (  -0.2 to    1.0)   last three alone    0.9% low (  -0.3 to    3.1)   
+
+kept 7212 of 8117 | turns past 180 at nine: 364 {np.str_('aachen'): 26, np.str_('boston'): 7, np.str_('fez'): 29, np.str_('kingston'): 71, np.str_('marrakesh'): 109, np.str_('phoenix'): 13, np.str_('pittsburgh'): 109}
+
+with 8 errors on every arrow:
+  half shots | all                              at nine 0.1, last three 0.1
+  half shots | big, 3 deg or more               at nine 0.4, last three 1.0
+  half shots | big, 10 deg or more              at nine 0.2, last three 0.5
+  other repeats | all                           at nine 0.3, last three 0.5
+  other repeats | big, 3 deg or more            at nine 0.6, last three 1.5
+  other repeats | big, 10 deg or more           at nine 0.4, last three 1.0
+  OLD WAY, same shots | all                     at nine 0.2, last three 0.4
+  OLD WAY, same shots | big, 3 deg or more      at nine 0.8, last three 2.0
+  OLD WAY, same shots | big, 10 deg or more     at nine 0.2, last three 0.5

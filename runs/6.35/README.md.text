@@ -15,7 +15,7 @@ Numbers on the page that these files do not print as such: 1,486.7, 1,740.0, 8,0
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 6.35 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+On 31 December 2026 we ran outside_lags.py and inner_light.py from the posted files with the papers named below. Every line they printed is the same as in our own runs. outside_lags.py needs pypdf.
 
 What to type after a script's name
 - outside_lags.py 2309.00200.pdf 2605.19473.pdf 1812.09907.pdf 2507.23126.pdf 1809.10480.pdf

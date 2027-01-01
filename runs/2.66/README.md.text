@@ -13,7 +13,7 @@ Numbers on the page that these files do not print as such: 10, 10.6, 2.55, 10.2,
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.66 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+On 31 December 2026 we ran paris.py from the posted files with the paper named below. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - paris.py 2209.11654.pdf      (needs pymupdf)

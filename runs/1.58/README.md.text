@@ -19,7 +19,7 @@ Numbers on the page that these files do not print as such: 50. Some are sums, ro
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.58 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+On 31 December 2026 we ran outside_labs.py from the posted files with the two papers named below. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - outside_labs.py 2309.07060.pdf 2211.04728.pdf      (needs pymupdf)

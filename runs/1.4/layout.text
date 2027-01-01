@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/work/second check/ship/f106.py	f106.py
+~/work/second check/turns/turns.py	turns.py
+~/work/second check/ship/f106_units.json	f106_units.json
 ~/work/second check/butwhat/b1.py	b1.py
 ~/repo/arxiv_one_readout/length_run/job_ibm_fez.json	experiments/2026-10-22-length-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/length_run/job_ibm_kingston.json	experiments/2026-10-22-length-run/job_ibm_kingston.json
@@ -33,3 +35,6 @@ where the scripts look for it	where it is
 ~/repo/heuremen.org/experiments/2026-10-22-length-repeat/raw_ibm_fez_r2.npz	experiments/2026-10-22-length-repeat/raw_ibm_fez_r2.npz
 ~/repo/heuremen.org/experiments/2026-10-22-length-repeat/raw_ibm_kingston.npz	experiments/2026-10-22-length-repeat/raw_ibm_kingston.npz
 ~/repo/heuremen.org/experiments/2026-10-22-length-repeat/raw_ibm_kingston_r2.npz	experiments/2026-10-22-length-repeat/raw_ibm_kingston_r2.npz
+~/repo/heuremen.org/experiments/2026-10-21-control-run/backend_properties_ibm_fez.json	experiments/2026-10-21-control-run/backend_properties_ibm_fez.json
+~/repo/heuremen.org/experiments/2026-10-21-control-run/backend_properties_ibm_marrakesh.json	experiments/2026-10-21-control-run/backend_properties_ibm_marrakesh.json
+~/repo/heuremen.org/experiments/2026-10-22-dose-repeat/backend_properties_ibm_fez.json	experiments/2026-10-22-dose-repeat/backend_properties_ibm_fez.json

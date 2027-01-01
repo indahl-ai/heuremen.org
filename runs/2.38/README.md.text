@@ -26,7 +26,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.38 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, start_read.py bars 400 stops early. It also reads public data from others, linked in the finding.
+On 31 December 2026 we ran start_read.py bars 400 with the public files listed below in place. Every result line it printed is the same as in our own run. Only the line that names its folder differs. Without those files it stops early. From arXiv:2609.37895, take the extra file supplementary_material.tar.gz and unpack it into juno/supp. From arXiv:2211.14988, take the six Daya Bay files named DayaBay_BackgroundSpectrum and DayaBay_IBDPromptSpectrum, and put them in nu. From the data release with arXiv:1009.4771, take EnergySpectrum_0.1MeVbin_4th_result.dat and put it in nu too. It needs numpy and scipy.
 
 What to type after a script's name
 - other_reactors.py FOLDER_WITH_start_read.py

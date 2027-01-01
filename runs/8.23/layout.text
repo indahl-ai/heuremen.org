@@ -12,6 +12,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_8.23/hard_break.py	hard_break.py
 ~/repo/papers/findings/recount_8.23/flares.py	flares.py
 ~/repo/papers/findings/recount_8.23/flares_points.txt	flares_points.text
+~/repo/papers/findings/recount_8.22/same_beat.py	same_beat.py
 ~/repo/papers/findings/disco_holes/j1820/particles.py	particles.py
 ~/repo/papers/findings/recount_8.23/first_beats.py	first_beats.py
 ~/repo/papers/findings/disco_holes/j1820/climbs.py	climbs.py

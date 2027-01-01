@@ -1,4 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# One line is changed for posting: this reads each qubit's lifetime from cepheus_t1_points.txt. Ours reads the same numbers from Amazon's full record.
 
 import json,glob,os,collections,numpy as np
 B=os.path.expanduser('~/repo/experts/rigetti/kick_test/'); L=collections.defaultdict(list)
@@ -27,7 +28,7 @@ src=None
 for f in r:
     j=json.load(open(f)); v=t1(j,15)
     if v: src=(f,j); break
-if src is None: c=json.load(open('~/repo/archive_private/temp_rescue_20261222/ACCOUNT/scratchpad/cap.json'))['standardized']['oneQubitProperties']; src=('published 21 Dec (no 7 Dec T1 in our rounds)',{'x':c})
+if src is None: c={l.split()[0]:{'T1':float(l.split()[1])} for l in open(os.path.expanduser('~/repo/papers/findings/recount_1.46/cepheus_t1_points.txt')) if l[0]!='#'}; src=('published 21 Dec (no 7 Dec T1 in our rounds)',{'x':c})
 T=lambda q:t1(src[1],q); print('T1 from',os.path.basename(os.path.dirname(src[0])) or src[0])
 P=collections.defaultdict(lambda:collections.defaultdict(list))
 for f in glob.glob(B+'late/data/raw/late_*_[01].json'):

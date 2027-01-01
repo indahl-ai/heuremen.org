@@ -15,6 +15,9 @@ What they printed
 - bar_out.text
 - clock_out.text
 
+Data the reading uses
+- cepheus_t1_points.text
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
@@ -22,10 +25,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.46 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, clock.py stops early. It also reads working files of ours that are not posted.
-
-Raw files not posted
-- ~/repo/archive_private/temp_rescue_20261222/ACCOUNT/scratchpad: cap.json, 477 kB. A working file of ours.
+On 31 December 2026 we ran b46.py from the posted files alone. clock.py needs the files from our public archive as well, and prints only 2 of its 6 lines without them. Every line they printed is the same as in our own runs. clock.py also reads cepheus_t1_points.txt, a small table of ours with only the values it uses. It needs numpy.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -39,4 +39,4 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 
 The finding: https://heuremen.org/findings.html#f-5fba997c
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="b46.py">b46.py</a></li><li><a href="b46_out.text">b46_out.text</a></li><li><a href="bar_out.text">bar_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="clock.py">clock.py</a></li><li><a href="clock_out.text">clock_out.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="b46.py">b46.py</a></li><li><a href="b46_out.text">b46_out.text</a></li><li><a href="bar_out.text">bar_out.text</a></li><li><a href="cepheus_t1_points.text">cepheus_t1_points.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="clock.py">clock.py</a></li><li><a href="clock_out.text">clock_out.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li></ul></body></html>

@@ -3,9 +3,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/1.4.txt	c3119cf167c8fd898b25e6e210b37eff52701cc401085670d3d672fc9ee01cec	
 ~/repo/papers/findings/rerun2/1.4.txt	992386b1259be41299023c43bafad2dfd426fc1396cac607e4ca0f004e47fed9	
 ~/work/second check/butwhat/b1_out.txt	ec91344ca5076df047f201ae6cbe161fe63398367ddb8a51ce85b4f0d1dd5b19	
+~/work/second check/turns/turns.py	34831567fed2f9b3c438ae82564a0c87c8c63c81415e88ca4d40dadc43f2ceb5	
+~/work/second check/ship/f106_units.json	41cba59231a6e75c450a86553283f7ffddfe23b8f9aaaf14934ab900f17e7c22	
 ~/work/second check/ship/f106_ladder_out.txt	ed41589424ab6688f9996232259838330db1de7a43c7ae64214cb85e18f9b549	
 ~/work/second check/ship/f106_out.txt	992386b1259be41299023c43bafad2dfd426fc1396cac607e4ca0f004e47fed9	
 ~/work/second check/butwhat/b1.py	062917820fa4fa30c49bae463ad0ef410f1ad75e0c4005ce12004d2b7fcd268a	
+~/work/second check/turns/turns_out.txt	84a73db18daccdd39b31a76e66de75bc42043a6eaec2ab3d0fbbc0e32bfcacb9	
 ~/repo/arxiv_one_readout/length_run/job_ibm_fez.json	50f698604e9a82adae0f000851ee63eb85fa09f71374c0cfc4784896fae62d6c	
 ~/repo/arxiv_one_readout/length_run/job_ibm_kingston.json	954ad292dd4d56b91e992485284c1ee38ce112691d8c98937b34f1c589f35ce2	
 ~/repo/arxiv_one_readout/length_run/job_ibm_marrakesh.json	a925979682fd839b76fc1fa07a39d9369a791163791809d557163d9a38aabe58	

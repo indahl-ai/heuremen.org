@@ -81,7 +81,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.1 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-ah55_joules.py read runs once you add the public files listed below and one table, j1820_visible.tsv. We ran it that way on 31 December 2026 and got our printout, all 122 lines. Without that table it stops. The table is copied from two papers, arXiv:2104.10370 and arXiv:2206.02461, so it isn't ours to post. It has one row for each reading in visible or ultraviolet light, with the columns source, mjd, filter, mag, err and paper_line.
+ah55_joules.py read runs once you add the public files listed below and one table, j1820_visible.tsv. We ran it that way on 31 December 2026 and got our printout, all 122 lines. Without that table it stops. The table is copied from two papers, arXiv:2104.10370 and arXiv:2206.02461, so it isn't ours to post. It has one row for each reading in visible or ultraviolet light, with the columns source, mjd, filter, mag, err and paper_line. For radio_waits.py, type radio_waits.py radio_waits_points.txt.
 
 What to type after a script's name
 - outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf

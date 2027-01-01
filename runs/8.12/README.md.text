@@ -31,7 +31,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.12 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran updown.py from the posted files alone on 31 December 2026 and got our printout, all 29 lines. It needs numpy and scipy. ah35.py read runs once you add the two public files listed below, 1211.1600.src and mllc_GX339-4.fits.gz. We ran it that way too and got all 27 lines. Without them it stops.
+We ran updown.py from the posted files alone on 31 December 2026 and got our printout, all 29 lines. Type updown.py updown_points.txt. It needs numpy and scipy. ah35.py read runs once you add the two public files listed below, 1211.1600.src and mllc_GX339-4.fits.gz. We ran it that way too and got all 27 lines. Without them it stops.
 
 What to type after a script's name
 - quotes.py FOLDER        (needs pymupdf)

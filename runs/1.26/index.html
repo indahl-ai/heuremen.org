@@ -9,18 +9,27 @@ Scripts
 - who_alone.py
 - who_alone_curve.py
 - repeats_all_runs.py
+- first_count.py
+- first_count_by_size.py
 - repeats_everyone.py
 - repeats.py
 
 What they printed
 - who_alone_curve_out.text
 - who_alone_out.text
+- first_count_out.text
+- first_count_by_size_out.text
+- first_count_without_901_to_903_out.text
+- first_count_by_size_without_901_to_903_out.text
+- split_out.text
+- worlds_noheld_out.text
 - repeats_everyone_out.text
 - repeats_out.text
 - repeats_all_runs_out.text
 
 Data the reading uses
 - turn_equation_rows.json
+- first_count_arrows.npz
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -33,6 +42,7 @@ Helper scripts these call
 - split.py
 
 Counts with qubits left out
+- worlds_noheld_out.text
 - worlds_noheld.py
 We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
 
@@ -40,7 +50,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.26 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran who_alone_curve.py and who_alone.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number they printed is the same as in our own run. Without the archive files they stop early.
+On 31 December 2026 we ran first_count.py and first_count_by_size.py from the posted files alone. After either one, type first_count_arrows.npz. Add 901 902 903 after that to leave those three runs out. We ran the other seven scripts with the files from our public archive, and they stop early without them. Every line the nine printed is the same as in our own runs. They need numpy.
+
+What to type after a script&#x27;s name
+- first_count.py first_count_arrows.npz
+- first_count_by_size.py first_count_arrows.npz
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.
@@ -60,4 +74,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-4b9ec5f5
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="repeats.py">repeats.py</a></li><li><a href="repeats_all_runs.py">repeats_all_runs.py</a></li><li><a href="repeats_all_runs_out.text">repeats_all_runs_out.text</a></li><li><a href="repeats_everyone.py">repeats_everyone.py</a></li><li><a href="repeats_everyone_out.text">repeats_everyone_out.text</a></li><li><a href="repeats_out.text">repeats_out.text</a></li><li><a href="split.py">split.py</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation_rows.json">turn_equation_rows.json</a></li><li><a href="where.text">where.text</a></li><li><a href="who_alone.py">who_alone.py</a></li><li><a href="who_alone_curve.py">who_alone_curve.py</a></li><li><a href="who_alone_curve_out.text">who_alone_curve_out.text</a></li><li><a href="who_alone_out.text">who_alone_out.text</a></li><li><a href="worlds_noheld.py">worlds_noheld.py</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="first_count.py">first_count.py</a></li><li><a href="first_count_arrows.npz">first_count_arrows.npz</a></li><li><a href="first_count_by_size.py">first_count_by_size.py</a></li><li><a href="first_count_by_size_out.text">first_count_by_size_out.text</a></li><li><a href="first_count_by_size_without_901_to_903_out.text">first_count_by_size_without_901_to_903_out.text</a></li><li><a href="first_count_out.text">first_count_out.text</a></li><li><a href="first_count_without_901_to_903_out.text">first_count_without_901_to_903_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="repeats.py">repeats.py</a></li><li><a href="repeats_all_runs.py">repeats_all_runs.py</a></li><li><a href="repeats_all_runs_out.text">repeats_all_runs_out.text</a></li><li><a href="repeats_everyone.py">repeats_everyone.py</a></li><li><a href="repeats_everyone_out.text">repeats_everyone_out.text</a></li><li><a href="repeats_out.text">repeats_out.text</a></li><li><a href="split.py">split.py</a></li><li><a href="split_out.text">split_out.text</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation_rows.json">turn_equation_rows.json</a></li><li><a href="where.text">where.text</a></li><li><a href="who_alone.py">who_alone.py</a></li><li><a href="who_alone_curve.py">who_alone_curve.py</a></li><li><a href="who_alone_curve_out.text">who_alone_curve_out.text</a></li><li><a href="who_alone_out.text">who_alone_out.text</a></li><li><a href="worlds_noheld.py">worlds_noheld.py</a></li><li><a href="worlds_noheld_out.text">worlds_noheld_out.text</a></li></ul></body></html>

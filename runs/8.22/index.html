@@ -3,7 +3,7 @@
 <p><a href="/findings.html#f-444852ee">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.22</h1><pre>Run files for finding 8.22: GX 339-4&#x27;s visible and ultraviolet light kept the same 2 to 1 beat with its X-rays in 2010, but not in 2004.
 
-Source: Public telescope data, XMM-Newton observation 0654130401 and the infrared night of finding 8.11. Our analysis. Run files.
+Source: Public telescope data, XMM-Newton observation 0654130401 and the infrared night of finding 8.11. Our analysis. Other black holes: arXiv:2111.13642, pages 1, 2 and 4; arXiv:2503.20862, table A1; arXiv:1509.06768, pages 2 and 8. Run files.
 
 Scripts
 - gx_tie.py
@@ -16,6 +16,7 @@ Scripts
 - flicker_after.py
 - load_xmm.py
 - plant.py
+- same_beat.py
 
 What they printed
 - gx_second_ruler_out.text
@@ -25,6 +26,7 @@ What they printed
 - flicker_after_out.text
 - plant3_both_out.text
 - tie_2010_out.text
+- same_beat_out.text
 - gx_tie_out.text
 
 Data the reading uses
@@ -35,14 +37,16 @@ Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
+Numbers on the page that these files do not print as such: 1613. Some are sums, rounded sizes or settings.
+
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.22 SOME_EMPTY_FOLDER
-We ran gx_tie.py, gx_together.py, gx_two_lights.py, gx_second_ruler.py, answer.py, flicker_after.py, tie.py and plant3.py from the posted files alone, on 30 and 31 December 2026. Every number they printed is the same as in our own printouts. load_xmm.py reads the telescope&#x27;s own public files, which are not posted here. plant.py holds the functions plant3.py uses. For tie_2010_out.text, type h2010_series.npz h2010_picture.npz h2010_event.npz after tie.py. For plant3_both_out.text, type 200 n1_own n2_own after plant3.py. It takes about eight minutes.
+We ran gx_tie.py, gx_together.py, gx_two_lights.py, gx_second_ruler.py, answer.py, flicker_after.py, tie.py and plant3.py from the posted files alone, on 30 and 31 December 2026. Every number they printed is the same as in our own printouts. load_xmm.py reads the telescope&#x27;s own public files, which are not posted here. plant.py holds the functions plant3.py uses. For tie_2010_out.text, type h2010_series.npz h2010_picture.npz h2010_event.npz after tie.py. For plant3_both_out.text, type 200 n1_own n2_own after plant3.py. It takes about eight minutes. We ran same_beat.py too, on 31 December 2026, and every line it printed is the same as in our own run. Put five papers from arXiv in one folder, named 2111.13642.pdf, 2503.20862.pdf, 1509.06768.pdf, 1912.07625.pdf and 2406.15994.pdf, and type the name of that folder after same_beat.py. It needs pymupdf.
 
 What to type after a script&#x27;s name
 - tie.py file.npz [file2.npz ...]
 
 The finding: https://heuremen.org/findings.html#f-444852ee
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="answer.py">answer.py</a></li><li><a href="answer_out.text">answer_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="flicker_after.py">flicker_after.py</a></li><li><a href="flicker_after_out.text">flicker_after_out.text</a></li><li><a href="gx_half_seconds.npz">gx_half_seconds.npz</a></li><li><a href="gx_second_ruler.py">gx_second_ruler.py</a></li><li><a href="gx_second_ruler_out.text">gx_second_ruler_out.text</a></li><li><a href="gx_tie.py">gx_tie.py</a></li><li><a href="gx_tie_out.text">gx_tie_out.text</a></li><li><a href="gx_together.py">gx_together.py</a></li><li><a href="gx_together_out.text">gx_together_out.text</a></li><li><a href="gx_two_lights.py">gx_two_lights.py</a></li><li><a href="gx_two_lights_out.text">gx_two_lights_out.text</a></li><li><a href="ir_half_seconds.npz">ir_half_seconds.npz</a></li><li><a href="layout.text">layout.text</a></li><li><a href="load_xmm.py">load_xmm.py</a></li><li><a href="plant.py">plant.py</a></li><li><a href="plant3.py">plant3.py</a></li><li><a href="plant3_both_out.text">plant3_both_out.text</a></li><li><a href="tie.py">tie.py</a></li><li><a href="tie_2010_out.text">tie_2010_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="answer.py">answer.py</a></li><li><a href="answer_out.text">answer_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="flicker_after.py">flicker_after.py</a></li><li><a href="flicker_after_out.text">flicker_after_out.text</a></li><li><a href="gx_half_seconds.npz">gx_half_seconds.npz</a></li><li><a href="gx_second_ruler.py">gx_second_ruler.py</a></li><li><a href="gx_second_ruler_out.text">gx_second_ruler_out.text</a></li><li><a href="gx_tie.py">gx_tie.py</a></li><li><a href="gx_tie_out.text">gx_tie_out.text</a></li><li><a href="gx_together.py">gx_together.py</a></li><li><a href="gx_together_out.text">gx_together_out.text</a></li><li><a href="gx_two_lights.py">gx_two_lights.py</a></li><li><a href="gx_two_lights_out.text">gx_two_lights_out.text</a></li><li><a href="ir_half_seconds.npz">ir_half_seconds.npz</a></li><li><a href="layout.text">layout.text</a></li><li><a href="load_xmm.py">load_xmm.py</a></li><li><a href="plant.py">plant.py</a></li><li><a href="plant3.py">plant3.py</a></li><li><a href="plant3_both_out.text">plant3_both_out.text</a></li><li><a href="same_beat.py">same_beat.py</a></li><li><a href="same_beat_out.text">same_beat_out.text</a></li><li><a href="tie.py">tie.py</a></li><li><a href="tie_2010_out.text">tie_2010_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

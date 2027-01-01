@@ -1,0 +1,27 @@
+
+fez: 0 names past 3 errors and 1 degree in copy 0 with q0 alone lit
+  q0 alone all 117 names added with sign -7 deg a flash, middle -0.08, a lit qubit's share -7.4
+  10 lit   all 117 names added with sign -50 deg a flash, middle -0.13, a lit qubit's share -5.0
+  39 lit   all 117 names added with sign -269 deg a flash, middle -1.62, a lit qubit's share -6.9
+
+kingston: 7 names past 3 errors and 1 degree in copy 0 with q0 alone lit
+  q23  q0 alone -17.8 (copies -18.0 -17.5, err 0.3) | 10 lit -17.9 | 39 lit -18.1 (err 0.3)
+  q21  q0 alone -4.2 (copies -4.6 -3.9, err 0.3) | 10 lit -4.2 | 39 lit -4.6 (err 0.3)
+  q36  q0 alone -4.2 (copies -4.5 -3.8, err 0.8) | 10 lit -2.6 | 39 lit -7.2 (err 0.8)
+  q1   q0 alone -4.1 (copies -4.1 -4.2, err 0.3) | 10 lit -3.7 | 39 lit -4.0 (err 0.3)
+  q20  q0 alone -3.6 (copies -4.0 -3.3, err 0.7) | 10 lit -4.3 | 39 lit -4.4 (err 0.7)
+  q3   q0 alone -2.5 (copies -3.2 -1.9, err 0.3) | 10 lit -2.4 | 39 lit -3.1 (err 0.3)
+  q16  q0 alone -1.2 (copies -1.4 -0.9, err 0.3) | 10 lit -0.9 | 39 lit -7.6 (err 0.3)
+  q0 alone all 117 names added with sign -36 deg a flash, middle +0.01, a lit qubit's share -35.8
+  10 lit   all 117 names added with sign -193 deg a flash, middle -0.28, a lit qubit's share -19.3
+  39 lit   all 117 names added with sign -976 deg a flash, middle -3.29, a lit qubit's share -25.0
+
+marrakesh: 5 names past 3 errors and 1 degree in copy 0 with q0 alone lit
+  q23  q0 alone -9.7 (copies -9.3 -10.2, err 0.3) | 10 lit -10.0 | 39 lit -10.6 (err 0.4)
+  q20  q0 alone -4.6 (copies -5.0 -4.3, err 0.4) | 10 lit -5.1 | 39 lit -6.1 (err 0.5)
+  q21  q0 alone -3.5 (copies -3.9 -3.0, err 0.4) | 10 lit -2.4 | 39 lit -3.6 (err 0.4)
+  q1   q0 alone -3.4 (copies -3.4 -3.4, err 0.3) | 10 lit -3.2 | 39 lit -3.6 (err 0.3)
+  q3   q0 alone -2.5 (copies -2.4 -2.6, err 0.3) | 10 lit -2.1 | 39 lit -2.6 (err 0.3)
+  q0 alone all 117 names added with sign -30 deg a flash, middle -0.03, a lit qubit's share -30.0
+  10 lit   all 117 names added with sign -169 deg a flash, middle -0.23, a lit qubit's share -16.9
+  39 lit   all 117 names added with sign -682 deg a flash, middle -2.52, a lit qubit's share -17.5

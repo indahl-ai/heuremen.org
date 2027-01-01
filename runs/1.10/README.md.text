@@ -6,6 +6,9 @@ Scripts
 - solve_chain.py
 - energy_limit.py
 - second_reader.py
+- audit.py
+- turns.py
+- joint_fit.py
 - c110.py
 
 What they printed
@@ -14,6 +17,13 @@ What they printed
 - c110_out.text
 - second_check.text
 - solve_chain_out.text
+- audit_out.text
+- joint_fit_out.text
+
+Data the reading uses
+- flipjob_ibm_fez.json
+- flipjob_ibm_kingston.json
+- flipjob_ibm_marrakesh.json
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -26,7 +36,13 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.10 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran solve_chain.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. We ran energy_limit.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran solve_chain.py and energy_limit.py again on 31 December 2026, from the posted files alone. c110.py needs the files from our public archive as well, and stops without them. Every line the three printed is the same as in our own runs. They need numpy.
+
+Raw files in our public archive
+These are too large for this site. They have been on Zenodo since December 2026.
+- Part 5, https://doi.org/10.5281/zenodo.25304674, folder arxiv_one_readout/flipcheck_run2: flipraw_ibm_fez.npz, flipraw_ibm_kingston.npz, flipraw_ibm_marrakesh.npz
+archive.text lists every one with its fingerprint. Download the part, unpack it as the README there says, then:
+  python3 get.py 1.10 SOME_EMPTY_FOLDER --archive THE_UNPACKED_FOLDER
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

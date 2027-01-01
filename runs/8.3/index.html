@@ -3,13 +3,14 @@
 <p><a href="/findings.html#f-9d044f51">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 8.3</h1><pre>Run files for finding 8.3: The radio light of MAXI J1820+070 trails its X-rays longer on the way back.
 
-Source: Our analysis of public Swift BAT and RXTE X-ray data and published radio readings (arXiv:2507.11303, 1211.1600). The other team&#x27;s delays, and MAXI J1348-630: arXiv:2605.19473, page 2 for the way up. Insight-HXMT: arXiv:2309.00200, pages 4 and 5. Run files.
+Source: Our analysis of public Swift BAT and RXTE X-ray data and published radio readings (arXiv:2507.11303, 1211.1600). The other team&#x27;s delays, and MAXI J1348-630: arXiv:2605.19473, page 2 for the way up, and arXiv:2406.15994, pages 4 and 5. Insight-HXMT: arXiv:2309.00200, pages 4 and 5. Run files.
 
 Scripts
 - ah33_time.py
 - outside_lags.py
 - ah37_gxwait2.py
 - maxi83.py
+- same_beat.py
 - ah33_time_diff.py
 
 What they printed
@@ -18,6 +19,7 @@ What they printed
 - ah37_gxwait2_out.text
 - outside_lags_out.text
 - maxi83_out.text
+- same_beat_out.text
 - ah33_time_diff_out.text
 
 Where the numbers come from
@@ -34,7 +36,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.3 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-ah33_time.py and ah37_gxwait2.py read run once you add the public files listed below. We ran both that way on 31 December 2026. ah33_time.py gave our printout, all 22 lines. ah37_gxwait2.py gave 61 of our 63 lines. The other two differ in the third decimal, and the page uses neither. Without the public files both stop.
+ah33_time.py and ah37_gxwait2.py read run once you add the public files listed below. We ran both that way on 31 December 2026. ah33_time.py gave our printout, all 22 lines. ah37_gxwait2.py gave 61 of our 63 lines. The other two differ in the third decimal, and the page uses neither. Without the public files both stop. We ran same_beat.py too, on 31 December 2026, and every line it printed is the same as in our own run. Put five papers from arXiv in one folder, named 2111.13642.pdf, 2503.20862.pdf, 1509.06768.pdf, 1912.07625.pdf and 2406.15994.pdf, and type the name of that folder after same_beat.py. It needs pymupdf.
 
 What to type after a script&#x27;s name
 - outside_lags.py 2309.00200.pdf 2605.19473.pdf 1812.09907.pdf 2507.23126.pdf 1809.10480.pdf
@@ -51,4 +53,4 @@ maxi83.py reads MAXI J1820+070 a second way, worked out on 30 December 2026, aft
 
 The finding: https://heuremen.org/findings.html#f-9d044f51
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ah33.py">ah33.py</a></li><li><a href="ah33_time.py">ah33_time.py</a></li><li><a href="ah33_time_diff.py">ah33_time_diff.py</a></li><li><a href="ah33_time_diff_out.text">ah33_time_diff_out.text</a></li><li><a href="ah33_time_out.text">ah33_time_out.text</a></li><li><a href="ah37_gxwait2.py">ah37_gxwait2.py</a></li><li><a href="ah37_gxwait2_out.text">ah37_gxwait2_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="coverage.py">coverage.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="maxi83.py">maxi83.py</a></li><li><a href="maxi83_out.text">maxi83_out.text</a></li><li><a href="outside_lags.py">outside_lags.py</a></li><li><a href="outside_lags_out.text">outside_lags_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="ah33.py">ah33.py</a></li><li><a href="ah33_time.py">ah33_time.py</a></li><li><a href="ah33_time_diff.py">ah33_time_diff.py</a></li><li><a href="ah33_time_diff_out.text">ah33_time_diff_out.text</a></li><li><a href="ah33_time_out.text">ah33_time_out.text</a></li><li><a href="ah37_gxwait2.py">ah37_gxwait2.py</a></li><li><a href="ah37_gxwait2_out.text">ah37_gxwait2_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="coverage.py">coverage.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="maxi83.py">maxi83.py</a></li><li><a href="maxi83_out.text">maxi83_out.text</a></li><li><a href="outside_lags.py">outside_lags.py</a></li><li><a href="outside_lags_out.text">outside_lags_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="same_beat.py">same_beat.py</a></li><li><a href="same_beat_out.text">same_beat_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

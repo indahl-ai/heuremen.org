@@ -1,0 +1,45 @@
+
+fez | 117 names, faint in some reading: ['q143', 'q148'] | the two runs' turn a flash agree: rank 0.81
+  1 flash x3 vs 3    all in        n=115 first-flash extra -0.072 of a flash [-0.216, +0.068] | bigger first 59, smaller 56; past 2 err 2 and 2
+  1 flash x3 vs 3    clear turners n= 46 first-flash extra -0.106 of a flash [-0.265, +0.032] | bigger first 20, smaller 26; past 2 err 1 and 1
+  1 flash x3 vs 3    wired to lit  n= 30 first-flash extra -0.078 of a flash [-0.251, +0.073] | bigger first 15, smaller 15; past 2 err 1 and 0
+  1 flash x3 vs 3    not wired     n= 16 first-flash extra -0.203 of a flash [-0.580, +0.132] | bigger first 5, smaller 11; past 2 err 0 and 1
+     plants: 0.0 reads -0.00 [-0.19, 0.17], 0.2 reads 0.20 [0.05, 0.38]
+  2 flashes x2 vs 4  all in        n=115 first-flash extra +0.166 of a flash [-0.150, +0.402] | bigger first 61, smaller 54; past 2 err 1 and 3
+  2 flashes x2 vs 4  clear turners n= 46 first-flash extra +0.130 of a flash [-0.223, +0.371] | bigger first 24, smaller 22; past 2 err 1 and 2
+  2 flashes x2 vs 4  wired to lit  n= 30 first-flash extra +0.233 of a flash [-0.074, +0.512] | bigger first 18, smaller 12; past 2 err 1 and 1
+  2 flashes x2 vs 4  not wired     n= 16 first-flash extra -0.259 of a flash [-1.127, +0.439] | bigger first 6, smaller 10; past 2 err 0 and 1
+     plants: 0.0 reads 0.02 [-0.26, 0.26], 0.2 reads 0.21 [-0.07, 0.46]
+  by name (turn a flash count/control | extra, in degrees, count run, control run, +: bigger first):
+   q19 -17.3/-16.9 | +0.9(3.1) +3.3(4.8); q56 -12.8/-13.6 | -4.0(3.0) +7.8(4.4); q33 -10.6/-9.8 | +1.5(3.3) +2.8(4.8); q141 -7.3/-7.6 | -4.2(3.3) -4.7(5.0); q139 -6.7/-8.1 | +0.5(3.3) -5.8(5.3); q125 -7.0/-7.0 | -2.1(3.2) +2.6(4.8); q16 -6.3/-5.8 | -7.4(3.2) -0.3(4.6); q36 -5.8/-5.9 | +3.2(3.1) +8.3(4.5); q112 -5.9/-4.6 | -3.2(3.1) +8.6(4.4); q109 -4.9/-5.4 | -2.8(3.2) -3.6(4.7); q58 -5.7/-4.4 | -4.5(3.1) +3.9(4.6); q94 -4.7/-5.0 | +3.4(3.1) -0.5(4.7); q101 -5.0/-4.6 | +0.3(3.4) +0.3(7.2); q96 -4.0/-5.6 | -1.3(3.1) +3.9(4.4); q27 -4.6/-4.6 | -2.2(3.1) -14.5(4.9); q114 -4.2/-4.8 | +0.8(3.1) -1.3(4.5)
+  do the two runs name the same qubits? rank 0.05; extra past 1.5 err in both: []; short in both: []
+
+kingston | 117 names, faint in some reading: ['q121', 'q146'] | the two runs' turn a flash agree: rank 0.92
+  1 flash x3 vs 3    all in        n=115 first-flash extra -0.018 of a flash [-0.064, +0.020] | bigger first 53, smaller 62; past 2 err 1 and 2
+  1 flash x3 vs 3    clear turners n= 73 first-flash extra -0.021 of a flash [-0.063, +0.015] | bigger first 29, smaller 44; past 2 err 0 and 1
+  1 flash x3 vs 3    wired to lit  n= 51 first-flash extra -0.010 of a flash [-0.051, +0.042] | bigger first 22, smaller 29; past 2 err 0 and 1
+  1 flash x3 vs 3    not wired     n= 22 first-flash extra -0.086 of a flash [-0.169, -0.011] | bigger first 7, smaller 15; past 2 err 0 and 0
+     plants: 0.0 reads 0.00 [-0.04, 0.05], 0.2 reads 0.20 [0.15, 0.24]
+  2 flashes x2 vs 4  all in        n=115 first-flash extra -0.071 of a flash [-0.192, -0.004] | bigger first 39, smaller 76; past 2 err 2 and 3
+  2 flashes x2 vs 4  clear turners n= 73 first-flash extra -0.071 of a flash [-0.191, -0.003] | bigger first 22, smaller 51; past 2 err 1 and 3
+  2 flashes x2 vs 4  wired to lit  n= 51 first-flash extra -0.046 of a flash [-0.178, +0.030] | bigger first 18, smaller 33; past 2 err 1 and 3
+  2 flashes x2 vs 4  not wired     n= 22 first-flash extra -0.210 of a flash [-0.376, -0.037] | bigger first 4, smaller 18; past 2 err 0 and 0
+     plants: 0.0 reads 0.00 [-0.07, 0.07], 0.2 reads 0.20 [0.13, 0.26]
+  by name (turn a flash count/control | extra, in degrees, count run, control run, +: bigger first):
+   q87 -89.3/-89.8 | -1.5(3.4) -0.5(5.1); q105 -32.6/-32.6 | +1.9(3.0) -7.0(4.4); q133 -32.8/-31.8 | -0.2(3.2) +1.8(4.8); q125 -26.0/-36.6 | -3.4(3.3) +38.1(8.4); q5 -29.8/-30.7 | +3.9(3.2) -5.0(4.4); q147 -23.5/-28.1 | -5.5(4.7) -0.4(8.7); q91 -24.2/-24.0 | -3.0(3.1) -5.5(4.6); q55 -22.4/-22.3 | -1.7(3.1) -5.4(4.6); q12 -21.3/-20.6 | +4.1(3.1) -0.5(4.6); q131 -14.9/-26.3 | -1.6(5.1) -9.3(10.9); q33 -19.0/-19.6 | -1.4(3.0) -2.9(4.4); q23 -19.5/-18.4 | -1.4(3.1) -4.2(4.4); q58 -18.5/-18.5 | -3.7(3.0) +4.8(4.4); q40 -15.5/-16.0 | +1.6(3.0) -6.6(4.4); q80 -14.9/-15.5 | -3.1(3.0) -2.1(4.3); q115 -17.6/-12.3 | -11.8(4.2) +8.9(8.4)
+  do the two runs name the same qubits? rank -0.03; extra past 1.5 err in both: []; short in both: []
+
+marrakesh | 117 names, faint in some reading: ['q17', 'q61', 'q94', 'q96', 'q130', 'q136'] | the two runs' turn a flash agree: rank 0.91
+  1 flash x3 vs 3    all in        n=111 first-flash extra +0.018 of a flash [-0.021, +0.083] | bigger first 62, smaller 49; past 2 err 2 and 1
+  1 flash x3 vs 3    clear turners n= 66 first-flash extra +0.016 of a flash [-0.020, +0.078] | bigger first 33, smaller 33; past 2 err 1 and 0
+  1 flash x3 vs 3    wired to lit  n= 50 first-flash extra +0.010 of a flash [-0.037, +0.079] | bigger first 24, smaller 26; past 2 err 1 and 0
+  1 flash x3 vs 3    not wired     n= 16 first-flash extra +0.056 of a flash [-0.056, +0.204] | bigger first 9, smaller 7; past 2 err 0 and 0
+     plants: 0.0 reads 0.00 [-0.05, 0.06], 0.2 reads 0.20 [0.15, 0.25]
+  2 flashes x2 vs 4  all in        n=111 first-flash extra +0.001 of a flash [-0.071, +0.060] | bigger first 53, smaller 58; past 2 err 0 and 4
+  2 flashes x2 vs 4  clear turners n= 66 first-flash extra -0.002 of a flash [-0.075, +0.054] | bigger first 26, smaller 40; past 2 err 0 and 3
+  2 flashes x2 vs 4  wired to lit  n= 50 first-flash extra +0.010 of a flash [-0.061, +0.077] | bigger first 19, smaller 31; past 2 err 0 and 3
+  2 flashes x2 vs 4  not wired     n= 16 first-flash extra -0.070 of a flash [-0.224, +0.112] | bigger first 7, smaller 9; past 2 err 0 and 0
+     plants: 0.0 reads -0.00 [-0.08, 0.07], 0.2 reads 0.20 [0.12, 0.27]
+  by name (turn a flash count/control | extra, in degrees, count run, control run, +: bigger first):
+   q5 -65.5/-67.5 | +0.9(3.1) -1.2(4.5); q131 -55.2/-51.8 | -3.1(3.4) +3.1(5.1); q121 -41.1/-43.2 | -0.5(3.2) +3.4(4.8); q133 -28.8/-29.4 | +3.2(3.4) +5.3(5.1); q45 -25.1/-27.1 | -0.9(4.5) -1.3(5.4); q40 -21.2/-21.6 | +3.1(3.3) -5.7(4.8); q27 -20.4/-21.2 | -3.7(3.5) +4.1(4.9); q87 -17.2/-18.3 | +5.7(3.3) -1.5(4.9); q151 -16.5/-15.9 | +4.5(3.5) -0.9(5.1); q33 -15.6/-16.7 | +2.0(3.1) +1.4(4.8); q9 -19.0/-11.5 | +2.6(3.1) -5.7(5.3); q106 -14.8/-14.8 | +1.3(3.3) -1.1(5.2); q88 -14.4/-14.1 | -1.1(4.1) -2.7(8.9); q91 -12.5/-15.3 | +1.4(3.1) -14.9(7.3); q143 -12.3/-14.6 | +2.0(3.7) -2.0(5.3); q115 -14.6/-11.4 | -1.6(3.2) -3.6(4.7)
+  do the two runs name the same qubits? rank -0.19; extra past 1.5 err in both: []; short in both: []

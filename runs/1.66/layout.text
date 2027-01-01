@@ -5,6 +5,8 @@ where the scripts look for it	where it is
 ~/work/second check/late_dip/ladder.py	ladder.py
 ~/work/seat/q47/cut.py	cut.py
 ~/work/second check/late_dip/matched.py	matched_2.py
+~/work/second check/late_dip/episode.py	episode.py
+~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_ibm_kingston.json	lookwide_roles_ibm_kingston.json
 ~/work/second check/late_dip/repeat3.py	repeat3.py
 ~/work/seat/q47/data/run1191_final.npz	runs/raw/run1191_final.npz
 ~/work/seat/q47/data/run1192_final.npz	runs/raw/run1192_final.npz

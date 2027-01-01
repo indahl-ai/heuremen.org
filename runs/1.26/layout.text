@@ -3,11 +3,14 @@ where the scripts look for it	where it is
 ~/work/second check/left_out_s1/who_alone.py	who_alone.py
 ~/work/second check/left_out_s1/who_alone_curve.py	who_alone_curve.py
 ~/work/second check/left_out_s1/repeats_all_runs.py	repeats_all_runs.py
+~/repo/papers/findings/recount_1.26/first_count.py	first_count.py
+~/repo/papers/findings/recount_1.26/first_count_by_size.py	first_count_by_size.py
 ~/work/second check/held_back_in/repeats_everyone.py	repeats_everyone.py
 ~/repo/DISCO/receipts/F660/repeats.py	repeats.py
 ~/work/seat/late_turn/worlds_noheld.py	worlds_noheld.py
 ~/repo/checks/tools/true_looks.py	true_looks.py
 ~/work/check_m/catA/repo/checks/reads_seat/look_up_jumps/equation.py	equation.py
 ~/work/seat/late_turn/split.py	split.py
+~/repo/papers/findings/recount_1.26/first_count_arrows.npz	first_count_arrows.npz
 ~/repo/checks/layout_catalog.json	runs/raw/working_files.zip > repo/checks/layout_catalog.json
 ~/work/check_m/catA/repo/checks/reads_seat/look_up_jumps/turn_equation_rows.json	turn_equation_rows.json

@@ -1,4 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# Three lines are changed for posting: this reads the readout frequencies from cepheus_readout_points.txt. Ours reads the same ones from a 531 MB file.
 ""
 import hashlib, json, os, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -92,9 +93,9 @@ def world(a):
     nm, kw, seed = a; g = np.random.default_rng(seed); H = laid(kw, g); r = word(H, g); return r[0], r[1][0], r[2][0], (r[6][4]).sum(), *r[7][:2], back(H).sum()
 def pitches():
     ro = {}
-    for l in open(H_ + '/freq_values_rows.tsv'):
-        p = l.rstrip('\n').split('\t')
-        if p[0] == 'cepheus' and p[2] and p[3] == 'readout': ro.setdefault(int(p[2]), []).append(1000 * float(p[4]))
+    for l in open(os.path.expanduser('~/repo/papers/findings/recount_1.23/cepheus_readout_points.txt')):
+        p = l.split()
+        if p[0] != '#': ro.setdefault(int(p[0]), []).extend([1000 * float(p[1])] * int(p[2]))
     ro = {q: float(np.median(v)) for q, v in ro.items()}; return np.array([min(abs(ro[q] - ro[e]) for e in EM) for q in CL])
 X0 = pitches()
 DIST = np.array([min(abs(q // 9 - e // 9) + abs(q % 9 - e % 9) for e in EM) for q in CL]); NEARS = [np.where(DIST == d)[0] for d in np.unique(DIST)]

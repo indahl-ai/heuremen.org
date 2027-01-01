@@ -1,6 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/light_on_gates/clock.py	clock.py
 ~/work/second check/number_ties/s1/b46.py	b46.py
+~/repo/papers/findings/recount_1.46/cepheus_t1_points.txt	cepheus_t1_points.text
 ~/repo/experts/rigetti/kick_test/tasks/task_15-16_0.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_0.json
 ~/repo/experts/rigetti/kick_test/tasks/task_15-16_1.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_1.json
 ~/repo/experts/rigetti/kick_test/tasks/task_15-16_2.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_15-16_2.json
@@ -10,3 +11,4 @@ where the scripts look for it	where it is
 ~/repo/experts/rigetti/kick_test/tasks/task_95-104_0.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_0.json
 ~/repo/experts/rigetti/kick_test/tasks/task_95-104_1.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_1.json
 ~/repo/experts/rigetti/kick_test/tasks/task_95-104_2.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/tasks/task_95-104_2.json
+~/work/check_m/last_ride/s2/bar_out.txt	runs/1.46/bar_out.text

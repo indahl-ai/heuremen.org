@@ -1,5 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/daily_first_leg.py	daily_first_leg.py
+~/work/clock/last_ride/s6/clock8.py	clock8.py
 ~/work/clock/last_ride/s6/daily3.py	daily3.py
 ~/repo/darkwave_daily/day_20261102_0212_ibm_kingston/job_daily_table.json	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261102_0212_ibm_kingston/job_daily_table.json
 ~/repo/darkwave_daily/day_20261102_0212_ibm_kingston/raw.npz	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261102_0212_ibm_kingston/raw.npz

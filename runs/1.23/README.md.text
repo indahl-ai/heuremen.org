@@ -13,6 +13,9 @@ What they printed
 - second_check.text
 - tone_power_out.text
 
+Data the reading uses
+- cepheus_readout_points.text
+
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
 
@@ -24,7 +27,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.23 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, tone_power.py real stops early. It also reads notes of ours that are not posted and a raw file too large to post.
+On 31 December 2026 we ran tone_power.py real from the posted files alone, and silicon_second.py with its paper. Every line they printed is the same as in our own runs. tone_power.py reads cepheus_readout_points.txt, a small table of ours with only the values it uses. It needs numpy.
 
 What to type after a script's name
 - silicon_second.py 2512.12648.pdf      (needs pymupdf)
@@ -32,7 +35,6 @@ A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files not posted
 - ~/repo/DISCO/holes: TONE_POWER_PLAN.md, 27 kB. A plan or note of ours that the script checks before it starts.
-- ~/repo/DISCO/holes: freq_values_rows.tsv, 531 MB. Too large to post here (531 MB).
 
 The finding: https://heuremen.org/findings.html#f-f4492a3e
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

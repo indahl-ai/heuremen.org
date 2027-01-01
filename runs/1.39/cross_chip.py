@@ -1,4 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# One line is changed for posting: this reads the wired pairs from kingston_pairs_points.txt. Ours reads the same pairs from IBM's full record.
 ""
 import json, glob, statistics as st, random, math
 B='~/repo/darkwave_daily'; random.seed(13)
@@ -12,8 +13,7 @@ def med(chip, key):
 xy={}
 for r in range(8):
     for i in range(16): xy[20*r+i]=(float(i),2.0*r)
-import sys; sys.path.insert(0,'~/repo/lib'); import ibm_records as IR
-d=IR.load(IR.files('ibm_kingston','202611020000','202611022359')[-1]); E2={tuple(sorted(g['qubits'])) for g in d['gates'] if len(g.get('qubits',[]))==2}
+E2={tuple(map(int,l.split())) for l in open('~/repo/papers/findings/recount_1.39/kingston_pairs_points.txt') if l[0]!='#'}
 for q in range(156):
     if q not in xy:
         nb=[x for e in E2 if q in e for x in e if x!=q]; xy[q]=(xy[min(nb)][0],xy[min(nb)][1]+1.0)

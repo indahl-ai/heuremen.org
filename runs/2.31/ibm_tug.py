@@ -1,13 +1,17 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
+# The part that looks up IBM's stated numbers is changed for posting: this reads them from ibm_zz_points.txt. Ours reads the same numbers from IBM's full records.
 
 
 import json,os,re,sys,multiprocessing as mp,numpy as np,warnings; warnings.filterwarnings('ignore')
-B=os.path.expanduser('~/repo/'); sys.path[:0]=[B+'checks/reads_seat/look_up_jumps',B+'lib']; import attack as T,ibm_records as IR; E=T.E; TS=(10,20,30,60); SC=np.arange(0,2.01,.1)
+B=os.path.expanduser('~/repo/'); sys.path[:0]=[B+'checks/reads_seat/look_up_jumps',B+'lib']; import attack as T; E=T.E; TS=(10,20,30,60); SC=np.arange(0,2.01,.1)
+ZZ={}
+for l in open(B+'papers/findings/recount_2.31/ibm_zz_points.txt'):
+    w=l.split()
+    if w[0]=='record': cur=ZZ.setdefault((w[1],w[2]),{})
+    elif w[0]!='#': cur[int(w[0]),int(w[1])]=float(w[2])
 def zzmap(chip,t0):
-    st=t0[:10].replace('-','')+t0[11:13]+t0[14:16]; fs=IR.files('ibm_'+chip); f=[x for x in fs if IR._stamp(x)<=st]; f=(f or fs)[-1] if f else fs[0]; d=IR.load(f); em={}
-    for g in d['gates']:
-        if len(g['qubits'])==2: a,b=sorted(g['qubits']); em[f'{a}{b}']=(a,b); em[f'{b}{a}']=(a,b)
-    return {em[g['name'][3:]]:g['value']*1e3 for g in d['general'] if g['name'].startswith('zz_') and g['name'][3:] in em},IR._stamp(f)
+    st=t0[:10].replace('-','')+t0[11:13]+t0[14:16]; fs=sorted(s for c,s in ZZ if c==chip); f=[s for s in fs if s<=st]; f=f[-1] if f else fs[0]
+    return {k:v*1e3 for k,v in ZZ[chip,f].items()},f
 def one(a):
     chip,run=a; z=np.load(f'{E.P}ibm_{chip}/run{run}_results.npz'); m=json.load(open(f'{E.P}ibm_{chip}/run{run}_meta.json'))
     try: zz,st=zzmap(chip,m['start_time'])

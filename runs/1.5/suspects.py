@@ -1,5 +1,5 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
-""
+""""""
 import io,contextlib,sys
 with contextlib.redirect_stdout(io.StringIO()): exec(open('~/work/seat/field/lineup.py').read().split("def deal(u,v,lab):")[0])
 S0=list(Y['fez'][3]); E0=set(map(int,J1['info']['E'])); src=open('~/work/seat/field/dots.py').read().split("print('\\n%s: %d readings")[0]; OB={}; LIT={}; faint=0

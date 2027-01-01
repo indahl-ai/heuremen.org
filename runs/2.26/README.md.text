@@ -21,7 +21,7 @@ Helper scripts these call
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.26 SOME_EMPTY_FOLDER
-We ran analyze_threebox.py for both processors from the posted files alone on 30 December 2026 (raw_ibm_fez.npz model_ibm_fez.json, then raw_ibm_marrakesh.npz model_ibm_marrakesh.json). Both printouts are identical to ours.
+We ran analyze_threebox.py for both processors from the posted files alone on 30 December 2026 (raw_ibm_fez.npz model_ibm_fez.json, then raw_ibm_marrakesh.npz model_ibm_marrakesh.json). Both printouts are identical to ours. On 31 December we ran toronto.py with the paper named below, and every line it printed is the same as in our own run.
 
 What to type after a script's name
 - toronto.py quant-ph_0310091.pdf      (needs pymupdf)

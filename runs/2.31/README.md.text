@@ -10,17 +10,17 @@ Scripts
 What they printed
 - rerun2.text
 - swing_ranges_out.text
+- ibm_tug_out_31_december.text
 - b3_out.text
 - swing_held.text
 - ibm_tug_out.text
 
 Data the reading uses
 - swing_rows.json
+- ibm_zz_points.text
 
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 2, 3. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - attack.py
@@ -37,11 +37,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.31 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, ibm_tug.py prints only part of our printout. It also reads calibration records that IBM gives out itself and working files of ours that are not posted.
-
-Raw files not posted
-- ~/repo/qia_mirror/records/ibm_aachen: 2026-10-28T17-42-46-04-00.json.gz, 57 kB. IBM's own calibration records, which IBM gives to account holders.
-- ~/repo/yo/history: 44 files, 2.6 MB in all. A working file of ours.
+On 31 December 2026 we ran ibm_tug.py with the files from our public archive, and every line it printed is the same as in our own run, which is ibm_tug_out_31_december.text. Without those files it stops early. It reads ibm_zz_points.txt, a small table of ours with only the values it uses from IBM's records. It needs numpy.
 
 Raw files in our public archive
 These are too large for this site. They have been on Zenodo since December 2026.

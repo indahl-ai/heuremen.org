@@ -15,6 +15,9 @@ What they printed
 - second_check.text
 - f78_out.text
 
+Data the reading uses
+- kingston_pairs_points.text
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 
@@ -25,10 +28,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.39 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-For a stranger, cross_chip.py stops early. It also reads calibration records that IBM gives out itself.
-
-Raw files not posted
-- ~/repo/qia_mirror/records/ibm_kingston: 2026-11-02T18-37-11-05-00.json.gz, 56 kB. IBM&#x27;s own calibration records, which IBM gives to account holders.
+On 31 December 2026 we ran cross_chip.py and b8.py from the posted files alone. Every line they printed is the same as in our own runs. cross_chip.py reads kingston_pairs_points.txt, a small table of ours with only the values it uses from IBM&#x27;s records. b8.py needs numpy.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
@@ -36,4 +36,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-604a662e
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b8.py">b8.py</a></li><li><a href="b8_out.text">b8_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="cross_chip.py">cross_chip.py</a></li><li><a href="f78_out.text">f78_out.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="b8.py">b8.py</a></li><li><a href="b8_out.text">b8_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="cross_chip.py">cross_chip.py</a></li><li><a href="f78_out.text">f78_out.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="kingston_pairs_points.text">kingston_pairs_points.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li></ul></body></html>

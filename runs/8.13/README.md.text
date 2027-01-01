@@ -12,6 +12,7 @@ Scripts
 - setup_flare.py
 - rhclock.py
 - energy.py
+- pitch.py
 
 What they printed
 - ring813_out.text
