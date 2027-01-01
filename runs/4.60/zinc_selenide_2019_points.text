@@ -1,0 +1,8 @@
+# arXiv:1901.10434, page 5 as printed (PDF page 6), figure 3, left plot, and page 4 as printed for the 76. Width of the 2,615 keV line after light and heat are used together, as a percent of its width from heat alone. 23 of the 26 crystals are plotted. Read by eye by two readers, 1 January 2027, after the results were known.
+# crystal | percent of the old width
+22 | 76 (6) as printed
+12 | 81
+the other 21 | 87 to 100
+# So the best two lines are about 24 and 19 percent narrower, and the other 21 are 13 percent narrower or less.
+# The right plot uses the other light detector: 77 and 78 for the same two crystals, 88 to 100 for the rest.
+# The method tries many settings and keeps the best for each crystal.
