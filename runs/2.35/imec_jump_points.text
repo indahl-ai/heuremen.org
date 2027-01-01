@@ -1,0 +1,7 @@
+# imec and KU Leuven, arXiv:2403.01312, page 3, figure 2b. One qubit, followed for about 60 hours, timing measured with one flip.
+# quantity | microseconds | where
+timing before the jump, average | 92.7 | printed on the figure
+timing after the jump, average | 167.1 | printed on the figure
+energy lifetime, whole record, average | 112.8 | printed on the figure
+# The authors report no jump in the energy lifetime at the same time.
+# The record has an empty stretch from about 45 to 47 hours, read by eye, and the jump falls inside it. The authors don't mention it.

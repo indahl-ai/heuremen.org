@@ -1,21 +1,24 @@
 Run files for finding 2.37: Qubits at the ends of rows keep coherence about 30% longer on pittsburgh and boston.
 
-Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Oxford, arXiv:2505.22276, figure 3; RIKEN, arXiv:2506.21061, figure S5. Fermilab: arXiv:2503.14424, page 14. Oxford wafer: arXiv:2602.12773, pages 8 and 13. Run files.
+Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Oxford, arXiv:2505.22276, figure 3; RIKEN, arXiv:2506.21061, figure S5. Fermilab: arXiv:2503.14424, page 14. Oxford wafer: arXiv:2602.12773, pages 8 and 13. imec: arXiv:2403.01312, page 3, figure 2. Run files.
 
 Scripts
 - corners.py
 - fermilab_ends.py
 - oxford_wafer.py
+- imec_wafer.py
 
 What they printed
 - rowend_0.text
 - corners_out.text
 - fermilab_ends_out.text
 - oxford_wafer_out.text
+- imec_wafer_out.text
 
 Data the reading uses
 - corners_points.text
 - fermilab_ends_points.text
+- imec_wafer_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

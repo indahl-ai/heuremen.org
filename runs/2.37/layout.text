@@ -4,3 +4,5 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.37/fermilab_ends.py	fermilab_ends.py
 ~/repo/papers/findings/recount_2.37/fermilab_ends_points.txt	fermilab_ends_points.text
 ~/repo/papers/findings/recount_2.37/oxford_wafer.py	oxford_wafer.py
+~/repo/papers/findings/recount_2.37/imec_wafer.py	imec_wafer.py
+~/repo/papers/findings/recount_2.37/imec_wafer_points.txt	imec_wafer_points.text

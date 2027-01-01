@@ -1,0 +1,21 @@
+# Taiwan, arXiv:2612.43852, page 23, table 6, 23 November 2026. Error per two-qubit gate, in thousandths, beside IBM's value at submission. Times = ours, the one over the other.
+# processor | qubits | measured | IBM's record | times
+marrakesh | 86 and 87 | 6.5 | 2.0 | 3.3
+marrakesh | 87 and 88 | 3.8 | 1.8 | 2.1
+marrakesh | 87 and 97 | 5.8 | 1.7 | 3.4
+kingston | 57 and 67 | 1.4 | 1.9 | 0.7
+kingston | 66 and 67 | 1.8 | 2.0 | 0.9
+kingston | 67 and 68 | 1.3 | 1.0 | 1.3
+# One-qubit gates, same table, in hundred-thousandths
+marrakesh | 87 | 54 | 44 | 1.2
+marrakesh | 86 | 71 | 43 | 1.7
+marrakesh | 88 | 15 | 27 | 0.6
+marrakesh | 97 | 96 | 69 | 1.4
+kingston | 67 | 19 | 17 | 1.1
+kingston | 68 | 18 | 15 | 1.2
+kingston | 57 | 16 | 22 | 0.7
+kingston | 66 | 36 | 47 | 0.8
+kingston | 59 | 17 | 27 | 0.6
+# Tulane, arXiv:2612.15947, page 4: factor put on the record's two-qubit error so a model matches whole circuits, fitted 1 to 3 November
+kingston | 3.0
+marrakesh | 4.0

@@ -1,0 +1,10 @@
+arXiv:2403.01312, page 3, figure 2a: 32 pieces, middle 75.5 highest 113.0 lowest 42.0
+rank link of lifetime with distance -0.43
+  shuffled 100,000 times, seed 1 : as strong either way 1337 times, 1.3 in 100
+  shuffled 100,000 times, seed 2 : as strong either way 1364 times, 1.4 in 100
+cut at 45 mm: inside 6 pieces, middle 92.5 ; outside 26 pieces, middle 71.5
+cut at 60 mm: inside 9 pieces, middle 92.0 ; outside 23 pieces, middle 69.0
+cut at 75 mm: inside 14 pieces, middle 91.5 ; outside 18 pieces, middle 65.5
+cut at 90 mm: inside 19 pieces, middle 87.0 ; outside 13 pieces, middle 62.0
+cut at 105 mm: inside 21 pieces, middle 85.0 ; outside 11 pieces, middle 62.0
+by distance: 0 mm 85, 24 mm 91, 28 mm 60, 28 mm 113, 36 mm 94, 36 mm 111, 48 mm 92, 55 mm 95, 56 mm 81, 60 mm 78, 60 mm 81, 73 mm 45, 73 mm 92, 73 mm 107, 77 mm 69, 77 mm 87, 84 mm 58, 84 mm 108, 87 mm 68, 96 mm 42, 96 mm 73, 111 mm 51, 111 mm 56, 111 mm 62, 111 mm 63, 112 mm 46, 112 mm 54, 121 mm 51, 121 mm 71, 121 mm 93, 121 mm 108, 123 mm 72

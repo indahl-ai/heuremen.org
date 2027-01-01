@@ -1,6 +1,6 @@
 Run files for finding 2.35: When a qubit's energy lifetime changes, its coherence lifetime often changes with it.
 
-Source: Our data, IBM calibration records and our runs. Princeton: arXiv:2610.34485, pages 2, 3, 8, 12 and 13. Karlsruhe: arXiv:1901.05352, pages 3, 8 and 10. Run files.
+Source: Our data, IBM calibration records and our runs. Princeton: arXiv:2610.34485, pages 2, 3, 8, 12 and 13. Karlsruhe: arXiv:1901.05352, pages 3, 8 and 10. imec: arXiv:2403.01312, page 3, figure 2. Run files.
 
 Scripts
 - t2t1_hold.py
@@ -17,9 +17,14 @@ What they printed
 - second_check.text
 - t2t1_hold_out.text
 
+Data the reading uses
+- imec_jump_points.text
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 93. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - shut_runs.py
