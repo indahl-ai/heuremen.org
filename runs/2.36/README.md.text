@@ -1,24 +1,28 @@
 Run files for finding 2.36: IBM's stated energy lifetimes go out of date between updates.
 
-Source: Our data, 2,762 calibration jobs on eight IBM processors. Maryland: arXiv:2612.48607, pages 9, 10 and 23 to 25. Run files.
+Source: Our data, 2,762 calibration jobs on eight IBM processors. Maryland: arXiv:2612.48607, pages 9, 10 and 23 to 25. Fermilab: arXiv:2409.09926, page 2. San Sebastian: arXiv:2207.06838, pages 16 to 18. Run files.
 
 Scripts
 - peg_crawl.py
 - maryland_hour.py
 - by_age.py
+- spain.py
 
 What they printed
 - rerun.text
 - by_age_out.text
 - maryland_hour_out.text
+- spain_out.text
 - second_check.text
 - peg_crawl_out.text
+
+Data the reading uses
+- fermilab_points.text
+- spain_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 16. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - ibm_records.py

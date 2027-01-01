@@ -1,0 +1,85 @@
+EVERY WAIT, BY OBJECT (milliseconds; minus means the light comes first)
+
+GX 339-4
+  June 2007, visible: 150. about 150; three nights. [1005.4685, p 1, printed]
+  June 2007, red (r): 145 (4; the paper's plus or minus; they say one steady value is not a good fit). same data, faster than 0.4 flickers a second. [1005.4685, p 19, fig 18, printed]
+  June 2007, green (g): 148 (4; the paper's plus or minus; they say one steady value is not a good fit). same data; AGAINST the color order, red is not later than green here. [1005.4685, p 19, fig 18, printed]
+  18 Aug 2008, infrared: 100 (30; the authors' 30 percent, instrument effects included). seen in all three stretches. [1002.1233, p 3, fig 2, printed]
+  28 Mar 2010, infrared: 111 (37; size of one time step, not an error). against X-rays of 2 to 60 keV. [1510.08907, p 5, fig 2, printed]
+  28 Mar 2010, infrared: 148 (37; size of one time step, not an error). same data, against X-rays of 0.3 to 2 keV. [1510.08907, p 5, fig 2, printed]
+  28 Mar 2010, infrared: 153 (3; the paper's plus or minus). same data, middle of the bump, against X-rays of 0.3 to 2 keV. [1510.08907, p 4, printed]
+  28 Mar 2010, infrared: 128 (4; the paper's plus or minus). same data, middle of the bump, against X-rays of 2 to 10 keV. [1510.08907, p 4, printed]
+  28 Mar 2010, infrared: 121 (3; the paper's plus or minus). same data, middle of the bump, against X-rays of 10 to 60 keV. [1510.08907, p 4, printed]
+
+MAXI J1820+070
+  12 Apr 2018, visible: 150. about 150. [2103.09318, p 10, fig 8, printed]
+  17 Apr 2018, visible, five colors: 165. about 165, for 0.5 to 8 flickers a second. [1910.04174, p 3, fig 2, printed]
+  16 Mar to 7 Jun 2018, visible, three to five colors: 200. about 200 in all six runs; one of them is the 17 Apr run above. [2105.11769, p 1 and 8, fig 4, printed]
+
+V404 Cygni
+  25 Jun 2015, second stretch, visible: 130 (40; scatter of 10,000 redrawn curves). while its radio jet brightened. [1710.09838, p 2 and 8, fig 1, printed]
+  25 Jun 2015, first stretch, visible: no number. AGAINST: no wait seen. [1710.09838, p 2, fig 1, printed]
+
+Swift J1727.8-1613
+  9 Sep 2023, deep red (i): 70 (15; not named in the sentence). at its beat, 1.2 to 1.6 a second. [2503.20862, p 5, printed]
+  9 Sep 2023, deep red (i): 110 (40; not named in the sentence). same night, 0.5 to 1 a second. [2503.20862, p 5, printed]
+  9 Sep 2023, deep red (i): 15 (6; not named in the sentence). same night, 2 to 5 a second. [2503.20862, p 5, printed]
+  15 Sep 2023, infrared: -10 (11; one sigma). AGAINST: no wait at its beat, 2.0 to 2.4 a second. [2503.20862, p 5, printed]
+  15 Sep 2023, infrared: 54 (90; not named in the sentence). same night, 0.5 to 1.2 a second; too wide to tell. [2503.20862, p 5, printed]
+
+MAXI J1535-571
+  14 and 15 Sep 2017, infrared: no number. AGAINST: the infrared dips after the X-rays rise; at its beat any wait is under 40 (three-sigma limit). [2102.06710, p 6 and 8, fig 3, printed]
+
+Swift J1753.5-0127
+  15 Aug 2008, infrared: -130 (30; not named in the sentence). AGAINST: the infrared comes first. [2407.00195, p 4, fig 2, printed]
+  10 to 11 Sep 2012, infrared: 720 (160; not named in the sentence). AGAINST a shared size: late, but far later than the others. [2407.00195, p 7, fig 4, printed]
+
+XTE J1118+480
+  4 to 7 Jul 2000, visible: 500. AGAINST a set wait: light starts about 30 after the X-rays and tops out at about 500. [astro-ph/0108199, p 2, fig 1, printed]
+  Jul 2000, flicker faster than 0.1 second, visible: 30. same data; the wait follows the speed of the flicker. [astro-ph/0306256, p 5, fig 4, printed]
+  Jul 2000, flicker of 10 to 100 seconds, visible: 3000. same data. [astro-ph/0306256, p 5, fig 4, printed]
+
+4U 1728-34 (a neutron star)
+  23 Mar 2019, infrared: -41 (11; carried through from the curve's errors). AGAINST: the infrared comes first; not a black hole. [2308.15570, p 4, fig 3, printed]
+
+
+MAXI J1820+070, 17 APR 2018: THE WAIT BY COLOR
+
+peak of the bump, read by eye
+  352.6 nm: 160, error about 3
+  473.2 nm: 164, error about 3
+  619.9 nm: 170, error about 3
+  771.1 nm: 172, error about 3
+  915.6 nm: 178, error about 3
+  bluest to reddest: 18 later, or 6.0 times one point's error
+  each step redder is later: True
+  the paper's own slope over the same colors: 17.7, from 8.9 to 25.8 (16 to 84 percent of 10,000 redraws)
+  that slope is 2.0 of its own errors above zero
+
+middle of the bump, read by eye
+  352.6 nm: 170, error about 7
+  473.2 nm: 173, error about 7
+  619.9 nm: 178, error about 7
+  771.1 nm: 184, error about 7
+  915.6 nm: 188, error about 7
+  bluest to reddest: 18 later, or 2.6 times one point's error
+  each step redder is later: True
+  the paper's own slope over the same colors: 18.9, from 1.8 to 35.9 (not named in the sentence)
+  that slope is 1.1 of its own errors above zero
+
+
+DID THE COLOR ORDER HOLD IN THE SIX RUNS?
+  run 1, 16 Mar 2018, 3 colors: yes
+  run 2, 22 Mar 2018, 3 colors: red after green yes; near-ultraviolet jumps about
+  run 3, 12 Apr 2018, 3 colors: no clear order
+  run 4, 17 Apr 2018, 5 colors: yes; this is the run in the COLOR rows
+  run 5, 17 Apr 2018, 3 colors: red after green yes; near-ultraviolet jumps about
+  run 6, 7 Jun 2018, 5 colors: yes from about 3 to 5; the other way round below 2
+
+
+ONE COLOR AGAINST ANOTHER, NO X-RAYS IN THE COMPARISON
+  Swift J1727.8-1613, 9 Sep 2023, visible and infrared bands against each other: 0 (down 30, up 30). no delay found; 30 is their three-sigma limit. [printed, 2503.20862, p 5]
+  Swift J1727.8-1613, 17 Sep 2023, red (about 620 nm) after green, at its beat: 4.6 (down 1.8, up 1.8). no X-rays were taken that night. [by eye, 2503.20862, p 10, fig 7]
+  Swift J1727.8-1613, 17 Sep 2023, deep red (about 760 nm) after green, at its beat: 3.4 (down 1.6, up 1.6). not in order with the row above. [by eye, 2503.20862, p 10, fig 7]
+  Swift J1727.8-1613, 17 Sep 2023, near-infrared (about 930 nm) after green, at its beat: 9.5 (down 1.7, up 1.7). the authors print about 10. [by eye, 2503.20862, p 10, fig 7]
+  MAXI J1820+070, 12 Apr 2018, infrared (2.2 microns) after visible (0.8 microns): -18 (down 50, up 30). too wide to tell. [printed, 2103.09318, p 11, fig 8]

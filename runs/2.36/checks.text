@@ -5,6 +5,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_2.36/maryland_hour.py	eae5d5cf6b34ee3e4712c4d4d6bca99c86aec80b843484f4890328048bf4322f	
 ~/repo/papers/findings/recount_2.36/maryland_hour_out.txt	f2e0dd45c34675e3068fbdeea04f010e65b5a21af9f7fb9f5d29e37119701c3b	
 ~/repo/papers/findings/recount_2.36/by_age.py	2cefd20b64629822646ff4099379df899f37b5b6a0b7563d049cb8a44fe40de6	
+~/repo/papers/findings/recount_2.36/fermilab_points.txt	f2150620e7e9c5be2edffcd744405d429c90c88b418f80a2f2d60d5f0ee49e73	
+~/repo/papers/findings/recount_2.36/spain.py	acf10d51309d72afbf834b2627a470185d8b533c466e6f467294711705317090	
+~/repo/papers/findings/recount_2.36/spain_points.txt	3d276434af8e36cca076e8c910035ee67b2b71539f44b115ad66ca3da5f9e56b	
+~/repo/papers/findings/recount_2.36/spain_out.txt	ca7ca227d6bd83603baf547fd51984929ca0af3bdb2986bfd4fdac50ad2fc928	
 ~/work/check_f/last_ride/receipts/1c7bbabe.txt	6f0a0c1394a5c4470fb3ca56dc656b164ac95e41901627de5e72ad93efed7ebd	
 ~/repo/checks/reads_seat/peg_crawl_out.txt	6f0a0c1394a5c4470fb3ca56dc656b164ac95e41901627de5e72ad93efed7ebd	
 ~/repo/lib/ibm_records.py	84462e900134ced6447a8d6b229f3b19226fe9e1a06d64cea732bc4ec1460329	

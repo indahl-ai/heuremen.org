@@ -1,0 +1,8 @@
+# Finding 2.70. Read by eye from figure 1c, page 2, of arXiv:2212.05097, by two readers, 1 January 2027. One Google qubit, one pulse of 1 microsecond, 5,000 tries at each brightness.
+# Photons at which half the tries ended outside 0 and 1. The first reader went back to the dots on each side of one half; the last column is that second look.
+# qubit pitch	set to	first reader	second reader	first reader again
+5.59 GHz	1	7	7	7
+5.59 GHz	0	35	37	37
+5.64 GHz	1	18	20	20
+5.64 GHz	0	40	37	37
+# Figure 1d, the same test a minute apart at 5.64 GHz, set to 1: at about 9 photons the share knocked out was about 5% in the run above, and about 25% and 45% in two others.

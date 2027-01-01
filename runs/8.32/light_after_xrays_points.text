@@ -1,0 +1,66 @@
+# How long the fast flicker of visible or infrared light trails the X-rays, in milliseconds.
+# A positive wait means the light comes after the X-rays. A minus sign means the light comes first.
+# Every row was read from the paper named on it. "printed" means the number is in the paper's words or table.
+# "by eye" means it was read off a figure. A dash means the paper gives no number.
+# The list was put together after the results were known.
+#
+# WAIT | object | date | light | wait_ms | error_ms | what the error is | how read | arXiv paper, page, figure | note
+WAIT | GX 339-4 | June 2007 | visible | 150 | - | - | printed | 1005.4685, p 1 | about 150; three nights
+WAIT | GX 339-4 | June 2007 | red (r) | 145 | 4 | the paper's plus or minus; they say one steady value is not a good fit | printed | 1005.4685, p 19, fig 18 | same data, faster than 0.4 flickers a second
+WAIT | GX 339-4 | June 2007 | green (g) | 148 | 4 | the paper's plus or minus; they say one steady value is not a good fit | printed | 1005.4685, p 19, fig 18 | same data; AGAINST the color order, red is not later than green here
+WAIT | GX 339-4 | 18 Aug 2008 | infrared | 100 | 30 | the authors' 30 percent, instrument effects included | printed | 1002.1233, p 3, fig 2 | seen in all three stretches
+WAIT | GX 339-4 | 28 Mar 2010 | infrared | 111 | 37 | size of one time step, not an error | printed | 1510.08907, p 5, fig 2 | against X-rays of 2 to 60 keV
+WAIT | GX 339-4 | 28 Mar 2010 | infrared | 148 | 37 | size of one time step, not an error | printed | 1510.08907, p 5, fig 2 | same data, against X-rays of 0.3 to 2 keV
+WAIT | GX 339-4 | 28 Mar 2010 | infrared | 153 | 3 | the paper's plus or minus | printed | 1510.08907, p 4 | same data, middle of the bump, against X-rays of 0.3 to 2 keV
+WAIT | GX 339-4 | 28 Mar 2010 | infrared | 128 | 4 | the paper's plus or minus | printed | 1510.08907, p 4 | same data, middle of the bump, against X-rays of 2 to 10 keV
+WAIT | GX 339-4 | 28 Mar 2010 | infrared | 121 | 3 | the paper's plus or minus | printed | 1510.08907, p 4 | same data, middle of the bump, against X-rays of 10 to 60 keV
+WAIT | MAXI J1820+070 | 12 Apr 2018 | visible | 150 | - | - | printed | 2103.09318, p 10, fig 8 | about 150
+WAIT | MAXI J1820+070 | 17 Apr 2018 | visible, five colors | 165 | - | - | printed | 1910.04174, p 3, fig 2 | about 165, for 0.5 to 8 flickers a second
+WAIT | MAXI J1820+070 | 16 Mar to 7 Jun 2018 | visible, three to five colors | 200 | - | - | printed | 2105.11769, p 1 and 8, fig 4 | about 200 in all six runs; one of them is the 17 Apr run above
+WAIT | V404 Cygni | 25 Jun 2015, second stretch | visible | 130 | 40 | scatter of 10,000 redrawn curves | printed | 1710.09838, p 2 and 8, fig 1 | while its radio jet brightened
+WAIT | V404 Cygni | 25 Jun 2015, first stretch | visible | - | - | - | printed | 1710.09838, p 2, fig 1 | AGAINST: no wait seen
+WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 70 | 15 | not named in the sentence | printed | 2503.20862, p 5 | at its beat, 1.2 to 1.6 a second
+WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 110 | 40 | not named in the sentence | printed | 2503.20862, p 5 | same night, 0.5 to 1 a second
+WAIT | Swift J1727.8-1613 | 9 Sep 2023 | deep red (i) | 15 | 6 | not named in the sentence | printed | 2503.20862, p 5 | same night, 2 to 5 a second
+WAIT | Swift J1727.8-1613 | 15 Sep 2023 | infrared | -10 | 11 | one sigma | printed | 2503.20862, p 5 | AGAINST: no wait at its beat, 2.0 to 2.4 a second
+WAIT | Swift J1727.8-1613 | 15 Sep 2023 | infrared | 54 | 90 | not named in the sentence | printed | 2503.20862, p 5 | same night, 0.5 to 1.2 a second; too wide to tell
+WAIT | MAXI J1535-571 | 14 and 15 Sep 2017 | infrared | - | - | - | printed | 2102.06710, p 6 and 8, fig 3 | AGAINST: the infrared dips after the X-rays rise; at its beat any wait is under 40 (three-sigma limit)
+WAIT | Swift J1753.5-0127 | 15 Aug 2008 | infrared | -130 | 30 | not named in the sentence | printed | 2407.00195, p 4, fig 2 | AGAINST: the infrared comes first
+WAIT | Swift J1753.5-0127 | 10 to 11 Sep 2012 | infrared | 720 | 160 | not named in the sentence | printed | 2407.00195, p 7, fig 4 | AGAINST a shared size: late, but far later than the others
+WAIT | XTE J1118+480 | 4 to 7 Jul 2000 | visible | 500 | - | - | printed | astro-ph/0108199, p 2, fig 1 | AGAINST a set wait: light starts about 30 after the X-rays and tops out at about 500
+WAIT | XTE J1118+480 | Jul 2000, flicker faster than 0.1 second | visible | 30 | - | - | printed | astro-ph/0306256, p 5, fig 4 | same data; the wait follows the speed of the flicker
+WAIT | XTE J1118+480 | Jul 2000, flicker of 10 to 100 seconds | visible | 3000 | - | - | printed | astro-ph/0306256, p 5, fig 4 | same data
+WAIT | 4U 1728-34 (a neutron star) | 23 Mar 2019 | infrared | -41 | 11 | carried through from the curve's errors | printed | 2308.15570, p 4, fig 3 | AGAINST: the infrared comes first; not a black hole
+#
+# COLOR | measure | wavelength_nm | wait_ms | error_ms | how read | source
+# MAXI J1820+070, 17 Apr 2018, five colors at once through one telescope.
+COLOR | peak | 352.6 | 160 | 3 | by eye | 1910.04174, p 4, fig 3, open circles
+COLOR | peak | 473.2 | 164 | 3 | by eye | 1910.04174, p 4, fig 3, open circles
+COLOR | peak | 619.9 | 170 | 3 | by eye | 1910.04174, p 4, fig 3, open circles
+COLOR | peak | 771.1 | 172 | 3 | by eye | 1910.04174, p 4, fig 3, open circles
+COLOR | peak | 915.6 | 178 | 3 | by eye | 1910.04174, p 4, fig 3, open circles
+COLOR | middle | 352.6 | 170 | 7 | by eye | 1910.04174, p 4, fig 3, filled circles
+COLOR | middle | 473.2 | 173 | 7 | by eye | 1910.04174, p 4, fig 3, filled circles
+COLOR | middle | 619.9 | 178 | 7 | by eye | 1910.04174, p 4, fig 3, filled circles
+COLOR | middle | 771.1 | 184 | 7 | by eye | 1910.04174, p 4, fig 3, filled circles
+COLOR | middle | 915.6 | 188 | 7 | by eye | 1910.04174, p 4, fig 3, filled circles
+#
+# SLOPE | measure | microseconds later per angstrom redder | error down | error up | what the error is | source
+SLOPE | peak | 3.15 | 1.57 | 1.43 | 16 to 84 percent of 10,000 redraws | 1910.04174, p 3
+SLOPE | middle | 3.35 | 3.03 | 3.03 | not named in the sentence | 1910.04174, p 3
+#
+# RUN | run | date | colors timed | is the redder light later, between about 2 and 5 flickers a second? (by eye) | source
+# The authors say the color order is in every run between 1 and 5 flickers a second, except below 2 in run 6 (p 12).
+RUN | 1 | 16 Mar 2018 | 3 | yes | 2105.11769, p 11, fig 8
+RUN | 2 | 22 Mar 2018 | 3 | red after green yes; near-ultraviolet jumps about | 2105.11769, p 11, fig 8
+RUN | 3 | 12 Apr 2018 | 3 | no clear order | 2105.11769, p 11, fig 8
+RUN | 4 | 17 Apr 2018 | 5 | yes; this is the run in the COLOR rows | 2105.11769, p 11, fig 8
+RUN | 5 | 17 Apr 2018 | 3 | red after green yes; near-ultraviolet jumps about | 2105.11769, p 11, fig 8
+RUN | 6 | 7 Jun 2018 | 5 | yes from about 3 to 5; the other way round below 2 | 2105.11769, p 11, fig 8
+#
+# OTHER | object | date | what was compared | wait_ms | error down | error up | how read | source | note
+OTHER | Swift J1727.8-1613 | 9 Sep 2023 | visible and infrared bands against each other | 0 | 30 | 30 | printed | 2503.20862, p 5 | no delay found; 30 is their three-sigma limit
+OTHER | Swift J1727.8-1613 | 17 Sep 2023 | red (about 620 nm) after green, at its beat | 4.6 | 1.8 | 1.8 | by eye | 2503.20862, p 10, fig 7 | no X-rays were taken that night
+OTHER | Swift J1727.8-1613 | 17 Sep 2023 | deep red (about 760 nm) after green, at its beat | 3.4 | 1.6 | 1.6 | by eye | 2503.20862, p 10, fig 7 | not in order with the row above
+OTHER | Swift J1727.8-1613 | 17 Sep 2023 | near-infrared (about 930 nm) after green, at its beat | 9.5 | 1.7 | 1.7 | by eye | 2503.20862, p 10, fig 7 | the authors print about 10
+OTHER | MAXI J1820+070 | 12 Apr 2018 | infrared (2.2 microns) after visible (0.8 microns) | -18 | 50 | 30 | printed | 2103.09318, p 11, fig 8 | too wide to tell

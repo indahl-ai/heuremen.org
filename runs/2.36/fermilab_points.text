@@ -1,0 +1,11 @@
+# One qubit's energy loss at Fermilab, followed for about 72 hours. arXiv:2409.09926, page 2, figure 1a, qubit B at 7 thousandths of a degree.
+# Read by eye off the figure by two readers, 1 January 2027. The loss is in thousands a second. The paper draws no error bars on the dots.
+# what | value
+length of the watch, hours (printed, page 2) | 72
+lowest loss on the plot, by eye | 6
+highest loss on the plot, one dot near hour 23, by eye | 18
+most dots lie between, by eye | 6 to 14
+loss at the start, by eye | 9
+loss at the end, by eye | 9
+minutes to take one dot (printed, page 2) | 6 to 10
+# Qubits A and C were also watched. The paper does not show them hour by hour.

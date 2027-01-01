@@ -1,0 +1,12 @@
+arXiv:2207.06838, page 18: the team's mean against IBM's stated number, in percent, qubits 0 to 4
+  quito S1     15 April   4 hours: +18  -40  -40  +8  -79   middle -40
+  quito S2     27 April  11 hours: -24  -42  -29  -58  -0   middle -29
+  belem S1     8 April   24 hours: -23  -12  -10  +18  -20   middle -12
+  belem S2     26 April   7 hours: -4  -20  -14  -7  -25   middle -14
+  lima S1      15 April  27 hours: -39  -11  -2  -16  -0   middle -11
+  lima S2      25 April   6 hours: -10  +7  -23  -4  -5   middle -5
+  santiago S1  18 April  12 hours: -11  -47  +1  -1  -24   middle -11
+  bogota S1    17 April   4 hours: -19  -29  -5  -18  -15   middle -18
+rows: 40  lower than IBM's: 35  higher: 5
+middle of all rows: -14.3 percent
+qubits: 25  lower on average: 23  middle: -14.8 percent

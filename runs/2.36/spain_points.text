@@ -1,0 +1,44 @@
+# Energy lifetimes of 25 qubits on five IBM processors, in millionths of a second. arXiv:2207.06838, page 18, tables II and III.
+# IBM's stated number and the mean the team measured. The authors say both belong to the same calibration round (page 16). The tables give no year.
+# This comparison was chosen after seeing the data.
+# processor run | date | hours | qubit | IBM stated | team mean | spread of their readings
+quito S1 | 15 April | 4 | 0 | 61.208 | 72.51 | 11.23
+quito S1 | 15 April | 4 | 1 | 92.812 | 56.15 | 11.21
+quito S1 | 15 April | 4 | 2 | 156.228 | 93.63 | 21.02
+quito S1 | 15 April | 4 | 3 | 90.232 | 97.33 | 12.42
+quito S1 | 15 April | 4 | 4 | 119.197 | 24.762 | 1.73
+quito S2 | 27 April | 11 | 0 | 76.5 | 58.37 | 17.63
+quito S2 | 27 April | 11 | 1 | 109.8 | 64.16 | 10.02
+quito S2 | 27 April | 11 | 2 | 93.71 | 66.46 | 16.23
+quito S2 | 27 April | 11 | 3 | 143.49 | 60.02 | 15.61
+quito S2 | 27 April | 11 | 4 | 57.27 | 57.14 | 5.4
+belem S1 | 8 April | 24 | 0 | 120.88 | 93.5 | 12.86
+belem S1 | 8 April | 24 | 1 | 103.85 | 90.87 | 11.2
+belem S1 | 8 April | 24 | 2 | 94.75 | 85.4 | 6.73
+belem S1 | 8 April | 24 | 3 | 88.54 | 104.22 | 12.21
+belem S1 | 8 April | 24 | 4 | 83.65 | 67.23 | 13.54
+belem S2 | 26 April | 7 | 0 | 67.4 | 64.66 | 9.1
+belem S2 | 26 April | 7 | 1 | 77.56 | 62.1 | 9.26
+belem S2 | 26 April | 7 | 2 | 83.35 | 71.78 | 6.38
+belem S2 | 26 April | 7 | 3 | 86.44 | 80.41 | 19.6
+belem S2 | 26 April | 7 | 4 | 64.2 | 48.1 | 22.79
+lima S1 | 15 April | 27 | 0 | 136.87 | 82.94 | 26.26
+lima S1 | 15 April | 27 | 1 | 125.03 | 111.66 | 11.11
+lima S1 | 15 April | 27 | 2 | 108.45 | 105.85 | 27.54
+lima S1 | 15 April | 27 | 3 | 126.02 | 106.33 | 12.81
+lima S1 | 15 April | 27 | 4 | 21.45 | 21.36 | 2.52
+lima S2 | 25 April | 6 | 0 | 122.99 | 111.25 | 13.9
+lima S2 | 25 April | 6 | 1 | 100.58 | 108.06 | 12.93
+lima S2 | 25 April | 6 | 2 | 73.9 | 57.27 | 9.31
+lima S2 | 25 April | 6 | 3 | 97.38 | 93.91 | 18.7
+lima S2 | 25 April | 6 | 4 | 22.74 | 21.52 | 1.1
+santiago S1 | 18 April | 12 | 0 | 157.41 | 140.48 | 21.03
+santiago S1 | 18 April | 12 | 1 | 138.6 | 73.47 | 15.67
+santiago S1 | 18 April | 12 | 2 | 143.18 | 144.93 | 32.85
+santiago S1 | 18 April | 12 | 3 | 118.58 | 117.98 | 13.91
+santiago S1 | 18 April | 12 | 4 | 166.08 | 126.56 | 21.96
+bogota S1 | 17 April | 4 | 0 | 123.06 | 100.1 | 9.71
+bogota S1 | 17 April | 4 | 1 | 187.98 | 133.15 | 17.2
+bogota S1 | 17 April | 4 | 2 | 175.79 | 167.21 | 21.14
+bogota S1 | 17 April | 4 | 3 | 217.003 | 177.76 | 21.26
+bogota S1 | 17 April | 4 | 4 | 168.35 | 143.42 | 15.64

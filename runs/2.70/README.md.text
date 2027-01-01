@@ -1,12 +1,15 @@
 Run files for finding 2.70: At Yale, brighter and shorter readouts knocked a qubit out of place far more often.
 
-Source: arXiv:2407.10934, pages 1 and 5, table I; the two ratios are ours; Grenoble, arXiv:2509.05126, pages 3, 4 and 15. Run files.
+Source: arXiv:2407.10934, pages 1 and 5, table I; the two ratios are ours; Grenoble, arXiv:2509.05126, pages 3, 4 and 15; Google, arXiv:2212.05097, page 2. Run files.
 
 Scripts
 - grenoble_bright.py
 
 What they printed
 - grenoble_bright_out.text
+
+Data the reading uses
+- google_points.text
 
 Numbers on the page that these files do not print as such: 240, 1.2, 100, 7.6, 0.12, 0.48, 2.14, 7.76, 2.6, 65, 99.5. Some are sums, rounded sizes or settings.
 
