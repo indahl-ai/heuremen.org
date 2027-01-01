@@ -1,0 +1,21 @@
+arXiv:2506.24070
+picture 809 by 256 | one pixel = 11.5 MHz
+B' | faintest strength with darkness over 60: 0.256 | at it 6.32 GHz
+    cut 30: 77 rows, zero strength 6.340, full 6.256
+    cut 60: 55 rows, zero strength 6.337, full 6.259
+    cut 100: 43 rows, zero strength 6.338, full 6.259
+    our sum: 6.349
+D' | faintest strength with darkness over 60: 0.068 | at it 6.768 GHz
+    cut 30: 242 rows, zero strength 6.776, full 6.678
+    cut 60: 239 rows, zero strength 6.776, full 6.678
+    cut 100: 235 rows, zero strength 6.776, full 6.678
+    our sum: 6.781
+no label | faintest strength with darkness over 60: 0.389 | at it 8.18 GHz
+    cut 30: 92 rows, zero strength 8.184, full 8.158
+    cut 60: 61 rows, zero strength 8.151, full 8.171
+    cut 100: 34 rows, zero strength 8.176, full 8.159
+I' | faintest strength with darkness over 60: 0.135 | at it 9.777 GHz
+    cut 30: 236 rows, zero strength 9.797, full 9.690
+    cut 60: 221 rows, zero strength 9.797, full 9.690
+    cut 100: 216 rows, zero strength 9.797, full 9.690
+    our sum: 9.799

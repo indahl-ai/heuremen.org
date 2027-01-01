@@ -3,3 +3,6 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_5.13/yale_wander.py	yale_wander.py
 ~/repo/papers/findings/recount_4.46/caltech_pulse.py	caltech_pulse.py
 ~/repo/papers/findings/recount_4.46/maryland_neighbor.py	maryland_neighbor.py
+~/repo/papers/findings/recount_4.46/chalmers_hops.py	chalmers_hops.py
+~/repo/papers/findings/recount_4.46/helsinki_tone.py	helsinki_tone.py
+~/repo/papers/findings/recount_4.46/nist_three_photons.py	nist_three_photons.py

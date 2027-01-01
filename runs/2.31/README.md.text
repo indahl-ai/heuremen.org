@@ -4,16 +4,23 @@ Source: Our data, 152 runs on six IBM processors, October 2026. Run files.
 
 Scripts
 - ibm_tug.py
+- swing_ranges.py
 - b3.py
 
 What they printed
 - rerun2.text
+- swing_ranges_out.text
 - b3_out.text
 - swing_held.text
 - ibm_tug_out.text
 
+Data the reading uses
+- swing_rows.json
+
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 2, 3. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - attack.py
@@ -51,6 +58,10 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Counted again on 31 December 2026, on the corrected layout list
+The numbers on the page are in swing_ranges_out.text. It reads swing_rows.json, which ibm_tug.py writes as ibm_tug_rows.json.
+On 23 December we corrected our layout list. 25 kingston qubits in runs 941 to 943 and 24 in runs 971 to 973 had been set to sit still, and we had counted them as keeping time. b3_out.text, ibm_tug_out.text and swing_held.text were printed before that, so their numbers differ a little.
 
 The finding: https://heuremen.org/findings.html#f-3fcfea72
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

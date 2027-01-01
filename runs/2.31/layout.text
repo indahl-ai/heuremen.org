@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/heat_sound/ibm_tug.py	ibm_tug.py
+~/repo/papers/findings/recount_2.31/swing_ranges.py	swing_ranges.py
+~/repo/papers/findings/recount_2.31/swing_rows.json	swing_rows.json
 ~/work/second check/butwhat/b3.py	b3.py
 ~/repo/checks/reads_seat/look_up_jumps/attack.py	attack.py
 ~/repo/checks/reads_seat/look_up_jumps/equation.py	equation.py

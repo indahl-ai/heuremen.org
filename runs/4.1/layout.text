@@ -1,0 +1,5 @@
+where the scripts look for it	where it is
+~/repo/papers/findings/recount_4.1/yale_split.py	yale_split.py
+~/repo/papers/findings/recount_4.1/yale_lines.py	yale_lines.py
+~/repo/papers/findings/recount_4.46/nist_three_photons.py	nist_three_photons.py
+~/repo/papers/findings/recount_4.1/yale_readout_split.py	yale_readout_split.py

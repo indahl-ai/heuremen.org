@@ -7,3 +7,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_4.46/caltech_pulse_out.txt	a7b2891789ba4665b55cd64bf422df1b0cd8f9f6fa7313441082e36b4237b0a8	
 ~/repo/papers/findings/recount_4.46/maryland_neighbor.py	d8dbc9edb4fdbc681aef6e3b9868fee85e1c281e5f59e9ed128f54233408f39b	
 ~/repo/papers/findings/recount_4.46/maryland_neighbor_out.txt	d62fdb00d4fd94c1436ff01882c54f2043d82f2109044bd3d79faba0f08d0ab8	
+~/repo/papers/findings/recount_4.46/chalmers_hops.py	77385ea599bbf8a51c00df7d654a01fa2f4c90b9ee981e17b9f589f315a2b4da	
+~/repo/papers/findings/recount_4.46/chalmers_hops_out.txt	50417db427773bf2c5ec39d961b564a1ee85e822ddb0dde9b6f0ceb2fe77874c	
+~/repo/papers/findings/recount_4.46/helsinki_tone.py	fdc4f1fa0681ab82689d85b7527c07f1aa309d27a96d23f256ec7730fe9b45a8	
+~/repo/papers/findings/recount_4.46/helsinki_tone_out.txt	c876134c32d708574f78dcd8d888f6d1102752625e97bcc064ea21f70ea5f39d	
+~/repo/papers/findings/recount_4.46/nist_three_photons.py	a005ae11be8b9f2d1b4b10819533309ed476e487ad22a781dd54b754aaccad37	
+~/repo/papers/findings/recount_4.46/nist_three_photons_out.txt	6bad38edb870974e412a15bd7053894ead8c8a7551222714c5bb8e9e75149c57	

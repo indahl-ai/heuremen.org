@@ -1,0 +1,41 @@
+six runs 152
+  10 us, runs 152: swing 8.4, IBM 7.9 | range 6.8 to 9.7, IBM inside | second seed range 6.7 to 9.7, IBM inside | no shared neighbor 1.2
+  20 us, runs 152: swing 16.9, IBM 15.6 | range 15.6 to 18.0, above IBM | second seed range 15.6 to 18.0, above IBM | no shared neighbor 1.6
+  30 us, runs 152: swing 25.1, IBM 23.8 | range 23.4 to 26.7, above IBM | second seed range 23.4 to 26.7, above IBM | no shared neighbor 2.4
+  60 us, runs 146: swing 46.1, IBM 52.0 | range 39.8 to 51.7, below IBM | second seed range 40.1 to 51.6, below IBM | no shared neighbor 4.2
+aachen runs 18
+  10 us, runs 18: swing 9.4, IBM 5.9 | range 4.2 to 13.1, IBM inside | second seed range 3.8 to 12.9, IBM inside | no shared neighbor -0.2
+  20 us, runs 18: swing 13.9, IBM 11.2 | range 10.7 to 16.5, IBM inside | second seed range 10.7 to 16.5, IBM inside | no shared neighbor 1.1
+  30 us, runs 18: swing 21.2, IBM 18.1 | range 18.8 to 23.6, above IBM | second seed range 18.9 to 23.5, above IBM | no shared neighbor 1.9
+  60 us, runs 18: swing 39.1, IBM 40.5 | range 35.5 to 42.8, IBM inside | second seed range 35.2 to 42.8, IBM inside | no shared neighbor 4.1
+boston runs 9
+  10 us, runs 9: swing 7.6, IBM 7.2 | range 4.6 to 9.6, IBM inside | second seed range 4.7 to 9.6, IBM inside | no shared neighbor -0.6
+  20 us, runs 9: swing 13.0, IBM 14.8 | range 10.7 to 14.8, IBM inside | second seed range 10.7 to 14.8, IBM inside | no shared neighbor 1.3
+  30 us, runs 9: swing 21.3, IBM 22.4 | range 19.8 to 22.5, IBM inside | second seed range 19.8 to 22.5, IBM inside | no shared neighbor 1.8
+  60 us, runs 9: swing 51.5, IBM 53.3 | range 48.6 to 54.0, IBM inside | second seed range 48.7 to 54.1, IBM inside | no shared neighbor 4.7
+fez runs 16
+  10 us, runs 16: swing 12.5, IBM 11.0 | range 9.5 to 15.1, IBM inside | second seed range 9.4 to 15.1, IBM inside | no shared neighbor 0.8
+  20 us, runs 16: swing 23.1, IBM 22.7 | range 19.9 to 25.8, IBM inside | second seed range 19.9 to 25.8, IBM inside | no shared neighbor 2.8
+  30 us, runs 16: swing 38.7, IBM 38.2 | range 33.3 to 43.6, IBM inside | second seed range 33.1 to 43.4, IBM inside | no shared neighbor 2.9
+  60 us, runs 16: swing 71.4, IBM 45.0 | range 32.3 to 93.6, IBM inside | second seed range 34.1 to 93.8, above IBM | no shared neighbor 6.2
+kingston runs 40
+  10 us, runs 40: swing 5.2, IBM 7.8 | range -4.2 to 8.5, IBM inside | second seed range -3.9 to 8.3, IBM inside | no shared neighbor 1.1
+  20 us, runs 40: swing 16.4, IBM 15.9 | range 14.3 to 18.3, IBM inside | second seed range 14.3 to 18.3, IBM inside | no shared neighbor 1.8
+  30 us, runs 40: swing 26.2, IBM 24.8 | range 24.4 to 27.9, IBM inside | second seed range 24.3 to 28.0, IBM inside | no shared neighbor 2.7
+  60 us, runs 37: swing 51.8, IBM 63.5 | range 47.3 to 56.1, below IBM | second seed range 47.1 to 56.1, below IBM | no shared neighbor 4.1
+marrakesh runs 26
+  10 us, runs 26: swing 4.9, IBM 7.6 | range -6.9 to 9.8, IBM inside | second seed range -7.0 to 9.9, IBM inside | no shared neighbor 1.7
+  20 us, runs 26: swing 17.5, IBM 15.3 | range 12.3 to 21.0, IBM inside | second seed range 12.3 to 21.2, IBM inside | no shared neighbor -0.5
+  30 us, runs 26: swing 24.8, IBM 24.1 | range 19.7 to 29.4, IBM inside | second seed range 19.3 to 29.2, IBM inside | no shared neighbor 3.4
+  60 us, runs 26: swing 31.7, IBM 59.7 | range -13.6 to 45.8, below IBM | second seed range -13.9 to 45.9, below IBM | no shared neighbor 2.9
+phoenix runs 14
+  10 us, runs 14: swing 29.8, IBM 53.9 | range 28.2 to 31.2, below IBM | second seed range 28.3 to 31.3, below IBM | no shared neighbor 3.8
+  20 us, runs 14: swing 61.0, IBM -66.7 | range 58.4 to 63.5, above IBM | second seed range 58.5 to 63.5, above IBM | no shared neighbor 7.5
+  30 us, runs 14: swing 64.7, IBM 51.5 | range 54.5 to 74.7, IBM inside | second seed range 54.6 to 74.5, above IBM | no shared neighbor 13.5
+  60 us, runs 14: swing 32.6, IBM 48.6 | range 20.9 to 43.1, IBM inside | second seed range 20.6 to 43.0, IBM inside | no shared neighbor 6.0
+pittsburgh runs 43
+  10 us, runs 43: swing 10.0, IBM 7.8 | range 8.2 to 11.5, above IBM | second seed range 8.2 to 11.5, above IBM | no shared neighbor 1.5
+  20 us, runs 43: swing 16.0, IBM 13.7 | range 14.5 to 17.3, above IBM | second seed range 14.5 to 17.3, above IBM | no shared neighbor 1.7
+  30 us, runs 43: swing 19.3, IBM 17.0 | range 17.3 to 20.9, above IBM | second seed range 17.3 to 20.9, above IBM | no shared neighbor 1.4
+  60 us, runs 40: swing 36.2, IBM 40.4 | range 30.1 to 40.7, below IBM | second seed range 30.3 to 40.7, below IBM | no shared neighbor 3.7
+ordinary qubits in the six kingston runs whose list was corrected: {'941': 57, '942': 58, '943': 57, '971': 58, '972': 59, '973': 58}

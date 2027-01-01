@@ -1,0 +1,19 @@
+Run files for finding 2.71: Qubits that share light lose time together.
+
+Source: arXiv:1912.04982, pages 6 to 8, figure 4; the scores are our reading of figure 4(f); Delft, arXiv:1306.4002, pages 1 to 3 and figures S4 and S6.
+
+Scripts
+- delft_pair.py
+
+What they printed
+- delft_pair_out.text
+
+Numbers on the page that these files do not print as such: 0.03, 0.22, 1.18, 0.24. Some are sums, rounded sizes or settings.
+
+Running it
+The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
+  python3 get.py 2.71 SOME_EMPTY_FOLDER
+We have not run this one from the posted files alone, and it may stop on a file we do not post.
+
+The finding: https://heuremen.org/findings.html#f-749f35b1
+Heuremen LLC. Free to use with attribution, see TERMS.txt.

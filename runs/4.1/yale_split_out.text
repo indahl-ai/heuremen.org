@@ -1,0 +1,13 @@
+arXiv:2506.24070
+page 3: = 4.5285 GHz
+page 3: = 9.0342 GHz
+page 3: from 2.8 GHz to 11.8 GHz
+page 3: 1 µs long stimulation drive
+page 8: energy is emitted into the environment in the form of
+page 8: = 15.07 GHz
+page 19: 11.915 GHz and 15.08 GHz
+page 21: TLS at 8.17 GHz
+qubit step 4.53 GHz. Tone = (qubit step + other piece) / 2
+line D', other piece 9.03 GHz (readout cavity): worked out 6.78 GHz
+line I', other piece 15.07 GHz (second wave in the cavity): worked out 9.80 GHz
+line B', other piece 8.17 GHz (defect): worked out 6.35 GHz

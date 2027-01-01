@@ -1,0 +1,12 @@
+arXiv:2506.05306
+page 1: In the dominant mechanism, the energy of an incoming readout photon is partially absorbed by the transmon and partially returned to the transmission line as a photon with lower frequency
+page 2: ωq/2π = 0.758 GHz
+page 2: EC/h = 36 MHz
+page 3: ωin/2π = 9280 MHz
+page 3: grow linearly with the power of the drive, as long as the power is sufficiently low
+page 3: The growth becomes faster than linear at higher powers
+page 3: are roughly power independent
+page 4: We attribute the discrepancy of about 25% between the theory and the experiment
+page 7: splits into a qubit excitation
+page 7: The inelastic scattering process is the dominant source of leakage err
+our arithmetic: 0 to 2 takes about 1.48 GHz (twice 0.758 less 0.036), so a 9.28 GHz photon leaves about 7.80 GHz
