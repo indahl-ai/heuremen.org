@@ -1,0 +1,35 @@
+arXiv:2310.04200, figures 3a and 4c
+axis marks read back (ns): 20 -> 20.00, 22 -> 21.97, 24 -> 23.97, 26 -> 25.96, 28 -> 27.95, 30 -> 30.00
+kind   step  spacing MHz (half bar)  time ns (half bar)  1/spacing  1/step
+train   35    35.9 (3.2)   27.95 (0.70)    27.9   28.6
+train   40    38.4 (3.0)   26.16 (0.83)    26.0   25.0
+train   45    41.6 (3.2)   24.17 (0.83)    24.0   22.2
+train   50    44.7 (3.7)   22.57 (0.89)    22.4   20.0
+first    -    33.2 (6.0)   29.95          30.1   -
+first    -    34.2 (4.8)   28.95          29.3   -
+first    -    35.1 (4.0)   27.95          28.5   -
+first    -    36.0 (3.6)   25.96          27.8   -
+first    -    37.0 (3.2)   24.96          27.0   -
+first    -    38.1 (3.0)   24.96          26.2   -
+first    -    39.3 (3.0)   22.97          25.4   -
+first    -    40.5 (3.0)   22.97          24.7   -
+first    -    41.8 (3.1)   21.97          23.9   -
+first    -    42.9 (3.2)   21.97          23.3   -
+first    -    44.3 (3.4)   20.98          22.6   -
+first    -    45.6 (3.8)   20.98          21.9   -
+first    -    47.0 (4.1)   19.98          21.3   -
+first    -    48.2 (4.5)   19.98          20.8   -
+first    -    49.5 (4.7)   19.98          20.2   -
+strength   0.3  photons   0.1 (drive squared     0.1)  held
+strength   2.5  photons     - (drive squared     6.2)  held
+strength   6.2  photons    38 (drive squared    38.4)  held
+strength  26.3  photons   695 (drive squared   691.7)  distorted
+strength    42  photons  1764 (drive squared  1764.0)  destroyed
+times inside the range that the spacing bars allow: 15 of 19
+largest miss of the four check marks: 0.047 ns, so treat anything out by about that much as on the edge
+outside:
+  first 39.3 MHz 22.97 ns (allowed 23.59 to 27.55), out by 0.622
+  first 40.5 MHz 22.97 ns (allowed 23.03 to 26.67), out by 0.056
+  first 41.8 MHz 21.97 ns (allowed 22.26 to 25.88), out by 0.286
+  first 44.3 MHz 20.98 ns (allowed 20.98 to 24.48), out by 0.000
+first returns sooner than one over the gap by 0.13 to 2.45 ns

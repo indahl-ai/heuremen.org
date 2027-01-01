@@ -1,0 +1,6 @@
+# 2503.14424 table I, page 14. chip, then energy life (us) and quality (millions) for qubits 1 to 4.
+# Figure 1: qubits 1 (top) and 2 (bottom) are the end pair on the wire, 3 (top) and 4 (bottom) are next in. Chips 5a, 5b and 6 list qubits 3 and 4 only.
+1 116 94 109 181 3.44 2.41 2.85 4.77
+2 87 77 120 139 2.83 2.44 3.52 4.10
+3 112 91 154 96 3.38 2.69 4.38 2.65
+4 101 143 127 144 3.20 4.16 3.73 3.97

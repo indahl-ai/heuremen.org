@@ -1,0 +1,44 @@
+# arXiv:2310.04200v1, Institute of Science and Technology Austria and TU Wien.
+# Part A: figure 3a, page 3. Positions read from the drawing's own coordinates in the PDF, not by eye.
+# Across: the axis's own marks at 20, 40 and 60 MHz, x = 98.35, 129.43, 160.52 points.
+# Up: the axis's own marks, listed below as "tick". The scale is the straight line through the marks at 20 and 30 ns.
+# The other four marks are a check, and so is every black dot landing close to a whole nanosecond.
+# kind nanoseconds y
+tick 20 213.87
+tick 22 185.00
+tick 24 155.84
+tick 26 126.69
+tick 28 97.53
+tick 30 67.59
+# kind: train = spacing of the pulse train (page 4: first six peaks, one left out because it overlaps a beat)
+#       first = time from the pulse sent to the first one back (page 3)
+# step = the steps the team set between the qubits, MHz (colored points only; table II, page 9)
+# kind step x y half_width_x half_width_y   (drawing points)
+train 35 123.00 97.53 5.00 10.305
+train 40 126.97 123.77 4.635 12.195
+train 45 131.96 152.93 5.02 12.195
+train 50 136.75 176.25 5.685 13.035
+first - 118.94 68.38 9.34 -
+first - 120.39 82.96 7.455 -
+first - 121.80 97.53 6.29 -
+first - 123.24 126.69 5.59 -
+first - 124.73 141.26 4.99 -
+first - 126.55 141.26 4.605 -
+first - 128.41 170.42 4.735 -
+first - 130.15 170.42 4.615 -
+first - 132.21 185.00 4.88 -
+first - 133.99 185.00 5.035 -
+first - 136.05 199.57 5.305 -
+first - 138.17 199.57 5.835 -
+first - 140.31 214.15 6.34 -
+first - 142.11 214.15 6.975 -
+first - 144.18 214.15 7.29 -
+# Part B: figure 4c and page 4, steps of 50 MHz. drive = strength in the paper's units.
+# photons = what the same drive would put in the empty cavity (page 3); "-" where the page prints none.
+# The qubits take in about 0.04 of the pulse's power (page 10).
+# kind drive photons what_the_paper_says
+strength 0.3 0.1 held
+strength 2.5 - held
+strength 6.2 38 held
+strength 26.3 695 distorted
+strength 42 1764 destroyed

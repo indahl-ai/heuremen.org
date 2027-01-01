@@ -3,17 +3,22 @@
 <p><a href="/findings.html#f-0306b802">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 2.37</h1><pre>Run files for finding 2.37: Qubits at the ends of rows keep coherence about 30% longer on pittsburgh and boston.
 
-Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Oxford, arXiv:2505.22276, figure 3; RIKEN, arXiv:2506.21061, figure S5. Run files.
+Source: Calculated. IBM calibration records, 8 to 12 December 2026; our analysis. Oxford, arXiv:2505.22276, figure 3; RIKEN, arXiv:2506.21061, figure S5. Fermilab: arXiv:2503.14424, page 14. Oxford wafer: arXiv:2602.12773, pages 8 and 13. Run files.
 
 Scripts
 - corners.py
+- fermilab_ends.py
+- oxford_wafer.py
 
 What they printed
 - rowend_0.text
 - corners_out.text
+- fermilab_ends_out.text
+- oxford_wafer_out.text
 
 Data the reading uses
 - corners_points.text
+- fermilab_ends_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -25,10 +30,14 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We have not run this one from the posted files alone, and it may stop on a file we do not post.
 
+What to type after a script&#x27;s name
+- oxford_wafer.py 2602.12773.pdf (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
 The finding: https://heuremen.org/findings.html#f-0306b802
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="corners.py">corners.py</a></li><li><a href="corners_out.text">corners_out.text</a></li><li><a href="corners_points.text">corners_points.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rowend_0.text">rowend_0.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="corners.py">corners.py</a></li><li><a href="corners_out.text">corners_out.text</a></li><li><a href="corners_points.text">corners_points.text</a></li><li><a href="fermilab_ends.py">fermilab_ends.py</a></li><li><a href="fermilab_ends_out.text">fermilab_ends_out.text</a></li><li><a href="fermilab_ends_points.text">fermilab_ends_points.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="oxford_wafer.py">oxford_wafer.py</a></li><li><a href="oxford_wafer_out.text">oxford_wafer_out.text</a></li><li><a href="rowend_0.text">rowend_0.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

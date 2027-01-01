@@ -1,6 +1,6 @@
 Run files for finding 2.28: Some lost coherence is two frequencies averaged together.
 
-Source: Our data, IBM fez and kingston, October 2026, no pulses in the circuits. Tokyo: arXiv:2307.04337. Karlsruhe: arXiv:1901.05352, pages 1 and 2. Chalmers: arXiv:1901.04417, page 3. Delft: arXiv:1212.5459, pages 1 to 4. Diamond: arXiv:2505.05582, page 4. Run files.
+Source: Our data, IBM fez and kingston, October 2026, no pulses in the circuits. Tokyo: arXiv:2307.04337. Karlsruhe: arXiv:1901.05352, pages 1 and 2. Chalmers: arXiv:1901.04417, page 3. Imperial: arXiv:2211.16439, pages 9 and 10. Delft: arXiv:1212.5459, pages 1 to 4. Diamond: arXiv:2505.05582, page 4. Run files.
 
 Scripts
 - census_raw.py
@@ -18,6 +18,7 @@ What they printed
 
 Data the reading uses
 - delft_diamond_points.text
+- imperial_points.text
 
 Helper scripts these call
 - shot_jumps.py

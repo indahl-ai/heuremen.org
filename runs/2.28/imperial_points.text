@@ -1,0 +1,11 @@
+# arXiv:2211.16439, Imperial College London and others, pages 9 and 10, IBM hanoi qubit 16, no drive, 2022.
+# quantity value source
+first_frequency_MHz 0.18 page 9, fit to figure 7
+second_frequency_MHz 0.24 page 9, fit to figure 7
+first_weight 0.48 page 9
+second_weight 0.51 page 9
+fade_time_microseconds 20.2 page 10
+fade_time_IBM_reported_microseconds 209.6 page 10
+repeats_on_another_day 100 page 10, over about 6 hours, figure 8
+purity_revivals_microseconds 20 and 40 page 10, figure 8c
+# The 20.2 is measured with no echo (T2*). IBM's reported number is normally an echo time, so the two are not the same measurement.

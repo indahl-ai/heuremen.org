@@ -1,3 +1,6 @@
 where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.37/corners.py	corners.py
 ~/repo/papers/findings/recount_2.37/corners_points.txt	corners_points.text
+~/repo/papers/findings/recount_2.37/fermilab_ends.py	fermilab_ends.py
+~/repo/papers/findings/recount_2.37/fermilab_ends_points.txt	fermilab_ends_points.text
+~/repo/papers/findings/recount_2.37/oxford_wafer.py	oxford_wafer.py

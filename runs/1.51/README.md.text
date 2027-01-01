@@ -1,6 +1,6 @@
 Run files for finding 1.51: Most pulsed qubits lose more energy than waiting takes, with either pulse length.
 
-Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Lincoln and Sandia: arXiv:2602.03938, pages 7 to 10 and 37, figure 5d and table 9. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
+Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Weizmann: arXiv:2403.02081, table I. Lincoln and Sandia: arXiv:2602.03938, pages 7 to 10 and 37, figure 5d and table 9. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
 
 Scripts
 - both_lengths.py
@@ -21,6 +21,7 @@ What they printed
 
 Data the reading uses
 - outside_reads_points.text
+- weizmann_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

@@ -3,3 +3,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_2.37/corners.py	28723ff1b236cba07d40cf587abed8b39779869d3c71fab0c5f8454fdeb5ee7c	
 ~/repo/papers/findings/recount_2.37/corners_points.txt	8f3fe013dc99a102dcba0a32c1910e59b700b213bd302fec11b305c16a727c16	
 ~/repo/papers/findings/recount_2.37/corners_out.txt	ea52b15dfdf9902e0d73551b4de72f36805f02a614bee9c089977775dec6a0aa	
+~/repo/papers/findings/recount_2.37/fermilab_ends.py	ec32a682c2b53594d9da996f6ff1dab4d2cf6cf5d7f7707a582d9e29b8965ccd	
+~/repo/papers/findings/recount_2.37/fermilab_ends_points.txt	3ff9f9f372152f1e9c93302c343697fb9a5620dfd63b3d605e89779b92fba2db	
+~/repo/papers/findings/recount_2.37/fermilab_ends_out.txt	1476df8e237f5bd609cbd6ad3c654acb6c086cf0a31ac0610dd8a1e60d0eb2bd	
+~/repo/papers/findings/recount_2.37/oxford_wafer.py	31e823cebe4447c3a0aa691f25d0017297936e26f0406d8363e7718cbd6df012	
+~/repo/papers/findings/recount_2.37/oxford_wafer_out.txt	5db5f8d2ee7e0086cae833952aea6e0d793645a16ba97d8848a5c9700bb57795	

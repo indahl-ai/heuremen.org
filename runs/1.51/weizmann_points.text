@@ -1,0 +1,5 @@
+# arXiv:2403.02081, Weizmann Institute, table I page 7 and page 13. One qubit. Energy lifetime in microseconds, the paper's own error beside it.
+# setting lifetime error
+alone 67.0 0.3
+under_repeated_reads 31.5 1.0
+# The second number comes from a model fitted to the reads. There is no wait of the same length beside it.

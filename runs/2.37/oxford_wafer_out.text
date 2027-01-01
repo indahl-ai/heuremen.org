@@ -1,0 +1,13 @@
+arXiv:2602.12773, figure 6, page 8
+energy life 105 middle 98 rank link with distance +0.33
+  shuffles at least this strong, either way: 6 of 10000 (seed 1)
+  shuffles at least this strong, either way: 5 of 10000 (seed 2)
+  0 to 10 mm: 27 qubits, middle 80, from 14 to 138
+  10 to 20 mm: 47 qubits, middle 98, from 16 to 172
+  20 to 30 mm: 31 qubits, middle 108, from 18 to 163
+echo life 104 middle 129 rank link with distance +0.41
+  shuffles at least this strong, either way: 0 of 10000 (seed 1)
+  shuffles at least this strong, either way: 0 of 10000 (seed 2)
+  0 to 10 mm: 26 qubits, middle 78, from 21 to 225
+  10 to 20 mm: 47 qubits, middle 144, from 36 to 253
+  20 to 30 mm: 31 qubits, middle 157, from 37 to 301
