@@ -8,6 +8,9 @@ Scripts
 What they printed
 - clock_swing_out.text
 
+Data the reading uses
+- metronome_points.text
+
 Numbers on the page that these files do not print as such: 160, 184, 30, 0.4935, 0.5003. Some are sums, rounded sizes or settings.
 
 Running it

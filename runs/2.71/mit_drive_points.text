@@ -1,0 +1,5 @@
+# arXiv:1912.04982, page 9, figure 5e and the text below it. Two qubits held under steady drives with the added light on. How closely they move together, where 0 is not at all.
+# Qubit 2 is driven at 2.03 megahertz throughout. Peak and end value for the matched drives are printed in the text; the rest is read by eye.
+# drive_on_qubit_1_MHz highest value_at_100_microseconds
+2.03 0.13 -0.03
+1.83 0.02 0.00

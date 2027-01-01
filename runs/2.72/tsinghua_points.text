@@ -1,0 +1,4 @@
+# arXiv:2111.05597, page 2, figure 2a. Four microwave circuits with no qubits. First pulse back after the one that goes straight through, read by eye by two readers, good to about 0.01 microseconds.
+# spacing_MHz first_return_microseconds one_over_spacing_microseconds
+3.5 0.28 0.286
+6 0.18 0.167

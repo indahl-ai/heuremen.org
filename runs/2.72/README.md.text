@@ -10,6 +10,7 @@ What they printed
 
 Data the reading uses
 - light_train_points.text
+- tsinghua_points.text
 
 Numbers on the page that these files do not print as such: 25, 250. Some are sums, rounded sizes or settings.
 
