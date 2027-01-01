@@ -8,9 +8,11 @@ Source: Our data, 2,762 calibration jobs on eight IBM processors. Maryland: arXi
 Scripts
 - peg_crawl.py
 - maryland_hour.py
+- by_age.py
 
 What they printed
 - rerun.text
+- by_age_out.text
 - maryland_hour_out.text
 - second_check.text
 - peg_crawl_out.text
@@ -28,7 +30,7 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.36 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran peg_crawl.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early.
+We ran peg_crawl.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. On 1 January 2027 we ran by_age.py from the posted files and our public archive. Every line it printed is the same as in our own run. Without the archive files it finds no jobs and prints an empty table.
 
 What to type after a script&#x27;s name
 - maryland_hour.py 2612.48607.pdf      (needs pymupdf)
@@ -46,4 +48,4 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 The finding: https://heuremen.org/findings.html#f-1c7bbabe
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="maryland_hour.py">maryland_hour.py</a></li><li><a href="maryland_hour_out.text">maryland_hour_out.text</a></li><li><a href="peg_crawl.py">peg_crawl.py</a></li><li><a href="peg_crawl_out.text">peg_crawl_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="by_age.py">by_age.py</a></li><li><a href="by_age_out.text">by_age_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="ibm_records.py">ibm_records.py</a></li><li><a href="layout.text">layout.text</a></li><li><a href="maryland_hour.py">maryland_hour.py</a></li><li><a href="maryland_hour_out.text">maryland_hour_out.text</a></li><li><a href="peg_crawl.py">peg_crawl.py</a></li><li><a href="peg_crawl_out.text">peg_crawl_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

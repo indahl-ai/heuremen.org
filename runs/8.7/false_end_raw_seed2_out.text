@@ -1,0 +1,61 @@
+8.7, the 40 dips timed again from raw light: the same false endings. Defined after the data.
+draws 100 seed 2
+columns, middle dip: gain | gain 45 to 6 s left | gain 250 to 45 s left | miss even steps | miss straight | miss 3/7 | share explained | readings
+REAL JUMP, 40 dips   0.66   0.66   0.56   0.24   0.50   0.30   0.95  51.00 | even steps closer than straight 36
+
+A1 random second, bottom to jump, earlier than the jump
+   false ending, middle of 100 draws    0.16   0.08   0.31   0.17   0.16   0.20   0.69  51.00
+   draws, 2.5 and 97.5 in 100          0.12   0.03   0.25   0.15   0.14   0.17   0.60  50.50 |   0.20   0.13   0.36   0.19   0.19   0.22   0.75  51.00
+   real jump, the same dips            0.66   0.66   0.56   0.24   0.50   0.30   0.95  51.00
+   a draw: 40.0 moved this way, 40.0 fit, 0.0 can't; seconds cut off or added, middle 147; even steps closer than straight: false 42 in 100, real on the same 90
+   gain                 real less the dip's own middle false one: middle +0.48, half +0.41 to +0.55; real is bigger in 39 of 40
+   gain 45 to 6 s left  real less the dip's own middle false one: middle +0.54, half +0.38 to +0.68; real is bigger in 37 of 40
+   miss                 real less the dip's own middle false one: middle +0.06, half +0.02 to +0.12; real is bigger in 33 of 40
+
+A1 random second, bottom to jump, later: almost none fit
+
+A2 random second, whole dip, earlier than the jump
+   false ending, middle of 100 draws    0.09   0.03   0.27   0.15   0.14   0.16   0.60  42.00
+   draws, 2.5 and 97.5 in 100          0.04  -0.04   0.21   0.13   0.12   0.14   0.44  25.00 |   0.13   0.08   0.36   0.18   0.16   0.20   0.72  51.00
+   real jump, the same dips            0.66   0.66   0.56   0.24   0.50   0.30   0.95  51.00
+   a draw: 40.0 moved this way, 38.0 fit, 2.0 can't; seconds cut off or added, middle 356; even steps closer than straight: false 41 in 100, real on the same 90
+   gain                 real less the dip's own middle false one: middle +0.53, half +0.49 to +0.62; real is bigger in 38 of 40
+   gain 45 to 6 s left  real less the dip's own middle false one: middle +0.61, half +0.46 to +0.76; real is bigger in 37 of 40
+   miss                 real less the dip's own middle false one: middle +0.08, half +0.04 to +0.14; real is bigger in 36 of 40
+
+A2 random second, whole dip, later: almost none fit
+
+B1 another dip's length, from the start, earlier than the jump
+   false ending, middle of 100 draws    0.07   0.00   0.25   0.15   0.13   0.16   0.57  48.25
+   draws, 2.5 and 97.5 in 100          0.03  -0.08   0.14   0.11   0.11   0.13   0.42  25.00 |   0.12   0.06   0.32   0.18   0.17   0.20   0.71  51.00
+   real jump, the same dips            0.64   0.71   0.53   0.24   0.54   0.29   0.95  51.00
+   a draw: 19.9 moved this way, 19.9 fit, 0.0 can't; seconds cut off or added, middle 565; even steps closer than straight: false 33 in 100, real on the same 95
+   gain                 real less the dip's own middle false one: middle +0.55, half +0.48 to +0.60; real is bigger in 35 of 37
+   gain 45 to 6 s left  real less the dip's own middle false one: middle +0.68, half +0.48 to +0.78; real is bigger in 35 of 37
+   miss                 real less the dip's own middle false one: middle +0.09, half +0.04 to +0.14; real is bigger in 34 of 37
+
+B1 another dip's length, from the start, later than the jump
+   false ending, middle of 100 draws    3.13   1.12   3.15   0.30   0.39   0.27   0.87  41.50
+   draws, 2.5 and 97.5 in 100          1.12  -1.42   1.19   0.22   0.24   0.21   0.50  23.48 |   8.37   4.38   8.37   0.46   0.53   0.44   0.93  49.52
+   real jump, the same dips            0.66   0.58   0.62   0.27   0.49   0.36   0.94  51.00
+   a draw: 20.1 moved this way, 4.7 fit, 15.4 can't; seconds cut off or added, middle 581; even steps closer than straight: false 88 in 100, real on the same 86
+   gain                 real less the dip's own middle false one: middle -2.36, half -4.21 to -1.84; real is bigger in 0 of 31
+   miss                 real less the dip's own middle false one: middle -0.06, half -0.17 to +0.00; real is bigger in 8 of 31
+
+B2 another dip's climb time, from the bottom, earlier than the jump
+   false ending, middle of 100 draws    0.20   0.09   0.34   0.17   0.17   0.21   0.77  51.00
+   draws, 2.5 and 97.5 in 100          0.11   0.03   0.25   0.14   0.14   0.16   0.56  50.74 |   0.29   0.20   0.47   0.22   0.23   0.26   0.85  51.00
+   real jump, the same dips            0.67   0.69   0.55   0.25   0.55   0.30   0.95  51.00
+   a draw: 15.0 moved this way, 15.0 fit, 0.0 can't; seconds cut off or added, middle 132; even steps closer than straight: false 45 in 100, real on the same 92
+   gain                 real less the dip's own middle false one: middle +0.48, half +0.40 to +0.55; real is bigger in 37 of 37
+   gain 45 to 6 s left  real less the dip's own middle false one: middle +0.60, half +0.34 to +0.69; real is bigger in 34 of 37
+   miss                 real less the dip's own middle false one: middle +0.07, half +0.03 to +0.10; real is bigger in 32 of 37
+
+B2 another dip's climb time, from the bottom, later than the jump
+   false ending, middle of 100 draws    1.75   0.88   1.75   0.29   0.43   0.28   0.89  48.00
+   draws, 2.5 and 97.5 in 100          1.24  -0.18   1.15   0.24   0.40   0.23   0.86  44.00 |   2.43   3.80   2.43   0.32   0.47   0.31   0.92  50.00
+   real jump, the same dips            0.63   0.66   0.56   0.23   0.47   0.30   0.95  51.00
+   a draw: 16.3 moved this way, 12.2 fit, 4.2 can't; seconds cut off or added, middle 132; even steps closer than straight: false 96 in 100, real on the same 93
+   gain                 real less the dip's own middle false one: middle -0.56, half -1.92 to -0.00; real is bigger in 0 of 32
+   gain 45 to 6 s left  real less the dip's own middle false one: middle -0.00, half -0.73 to -0.00; real is bigger in 3 of 22
+   miss                 real less the dip's own middle false one: middle -0.00, half -0.06 to +0.00; real is bigger in 14 of 32

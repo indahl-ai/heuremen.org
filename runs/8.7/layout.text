@@ -1,6 +1,8 @@
 where the scripts look for it	where it is
 ~/repo/DISCO/holes/grs1915_countdown.py	grs1915_countdown.py
 ~/repo/DISCO/holes/grs1915_countdown_again.py	grs1915_countdown_again.py
+~/repo/papers/findings/recount_8.7/false_end.py	false_end.py
+~/repo/papers/findings/recount_8.7/false_end_raw.py	false_end_raw.py
 ~/repo/DISCO/holes/fits_lite.py	fits_lite.py
 ~/repo/DISCO/holes/grs1915_dips.py	grs1915_dips.py
 ~/repo/DISCO/holes/grs1915_every.py	grs1915_every.py

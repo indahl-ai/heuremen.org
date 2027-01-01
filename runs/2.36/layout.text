@@ -1,4 +1,5 @@
 where the scripts look for it	where it is
 ~/repo/checks/reads_seat/peg_crawl.py	peg_crawl.py
 ~/repo/papers/findings/recount_2.36/maryland_hour.py	maryland_hour.py
+~/repo/papers/findings/recount_2.36/by_age.py	by_age.py
 ~/repo/lib/ibm_records.py	ibm_records.py

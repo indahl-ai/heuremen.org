@@ -1,3 +1,19 @@
 number on the page	file	line	what the line says (the page may round it, or give a share as a percent), or why there is no line
-0.7			-0.007 and -0.036, in percent
-3.6			-0.007 and -0.036, in percent
+0.4	by_age_out.text	7	kingston -0.4 (350) -13.2 (149) -12.7 7 of 7, -4.5 | 138 of the 149 older jobs share one update
+13.2	by_age_out.text	7	kingston -0.4 (350) -13.2 (149) -12.7 7 of 7, -4.5 | 138 of the 149 older jobs share one update
+1.8	by_age_out.text	6	fez -1.8 (399) -11.7 (153) -9.9 5 of 8, -1.6 | 119 of the 153 older jobs share one update
+11.7	by_age_out.text	6	fez -1.8 (399) -11.7 (153) -9.9 5 of 8, -1.6 | 119 of the 153 older jobs share one update
+4.2	by_age_out.text	8	marrakesh -4.2 (464) -13.6 (124) -9.4 7 of 10, -0.6 | 86 of the 124 older jobs share one update
+13.6	by_age_out.text	8	marrakesh -4.2 (464) -13.6 (124) -9.4 7 of 10, -0.6 | 86 of the 124 older jobs share one update
+2.4	by_age_out.text	10	pittsburgh -2.4 (210) -10.2 ( 40) -7.8 5 of 8, -2.7 | 24 of the 40 older jobs share one update
+10.2	by_age_out.text	10	pittsburgh -2.4 (210) -10.2 ( 40) -7.8 5 of 8, -2.7 | 24 of the 40 older jobs share one update
+0.1	by_age_out.text	4	boston -0.1 (190) -2.8 ( 94) -2.7 5 of 7, -0.9 | 73 of the 94 older jobs share one update
+2.8	by_age_out.text	4	boston -0.1 (190) -2.8 ( 94) -2.7 5 of 7, -0.9 | 73 of the 94 older jobs share one update
+1.3	by_age_out.text	3	aachen 1.1 (164) -0.2 ( 38) -1.3 5 of 10, 0.2 | 17 of the 38 older jobs share one update
+0.6	by_age_out.text	9	phoenix 0.3 (120) -0.2 (108) -0.6 7 of 13, -0.4 | 83 of the 108 older jobs share one update
+1.6	by_age_out.text	5	chicago -0.3 ( 52) 1.3 (107) 1.6 2 of 4, 0.4 | 99 of the 107 older jobs share one update
+138	by_age_out.text	7	kingston -0.4 (350) -13.2 (149) -12.7 7 of 7, -4.5 | 138 of the 149 older jobs share one update
+149	by_age_out.text	7	kingston -0.4 (350) -13.2 (149) -12.7 7 of 7, -4.5 | 138 of the 149 older jobs share one update
+4.5	by_age_out.text	7	kingston -0.4 (350) -13.2 (149) -12.7 7 of 7, -4.5 | 138 of the 149 older jobs share one update
+43	by_age_out.text	11	all eight: lower on 43 of 67 updates; jobs 2762
+67	by_age_out.text	11	all eight: lower on 43 of 67 updates; jobs 2762

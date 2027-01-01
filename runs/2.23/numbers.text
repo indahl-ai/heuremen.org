@@ -1,6 +1,6 @@
 words on the page	where they come from	words in the printout, or the sum
 shrank on 100 of 117 neighbors, to 0.64 (0.59 to 0.68)	everyone_out.txt	everyone: 117 neighbors, 100 smaller, 17 larger, middle 0.644, 95% by neighbor [0.588, 0.684]
-All 68 others that were steady in October shrank	everyone_out.txt	steady, q96 and q113 aside: 68 neighbors, 68 smaller, 0 larger
+The 100 that shrank include all 68 of the others that were steady in October	everyone_out.txt	steady, q96 and q113 aside: 68 neighbors, 68 smaller, 0 larger
 0.61 of full strength (0.29 to 0.85)	strength_need_64_out.txt	to reach 0.64: strength 0.61 of full; 95% (seeds 1, 2; share unreadable) [([0.29, 0.85]
 fell to 0.60 (0.45 to 0.73) of its October size, and 10 of the 11 lost less	main_out.txt	losers from daily alone          n 11 | rate 0.60 (0.45 to 0.73), sum 0.63, lost less 10
 0.43 of their size (0.36 to 0.52)	step_out.txt	all: 156 qubits | middle size after/before 0.43 [[0.36, 0.52]

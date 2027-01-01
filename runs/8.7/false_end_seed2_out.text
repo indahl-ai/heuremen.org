@@ -1,0 +1,130 @@
+8.7: does the countdown need the real jump? Same climbs, same readings, same fit, with the ending moved. Defined after the data.
+draws 100 seed 2
+
+===== THE CLIMBS (sank 2 or more): 733 stretches, 680 with the page's fit, 203 days
+columns, middle day: gain | gain 45 to 8 s left | gain 250 to 45 s left | miss | straight miss | share explained | readings
+REAL JUMP, every one that fits           0.73   0.77   0.61   0.29   0.49   0.92 206.00 | closer than straight 596 of 680
+
+A1 random second, bottom to jump, earlier than the jump
+   false ending, middle of 100 draws        0.16   0.10   0.25   0.19   0.19   0.53 166.50
+   draws, 2.5 and 97.5 in 100              0.13   0.08   0.21   0.18   0.18   0.49 151.61 |   0.18   0.13   0.28   0.20   0.20   0.57 181.41
+   real jump, the same stretches           0.71   0.77   0.61   0.29   0.50   0.92 243.00
+   a draw: 733 moved this way, 503 still fit, 177 can't; readings cut off, middle stretch 111, all 155068 of 411315; false closer than straight 46 in 100, real on the same 90
+   gain                   real less the stretch's own middle false one +0.55 (+0.52 to +0.57, whole moods redrawn, not proven); real is bigger in 648 of 672
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.62 (+0.55 to +0.66, whole moods redrawn, not proven); real is bigger in 623 of 669
+   miss                   real less the stretch's own middle false one +0.08 (+0.06 to +0.10, whole moods redrawn, not proven); real is bigger in 544 of 672
+   share explained        real less the stretch's own middle false one +0.28 (+0.23 to +0.36, whole moods redrawn, not proven); real is bigger in 635 of 672
+
+A2 random second, whole stretch, earlier than the jump
+   false ending, middle of 100 draws        0.15   0.10   0.24   0.19   0.19   0.50 170.75
+   draws, 2.5 and 97.5 in 100              0.12   0.07   0.20   0.18   0.18   0.44 153.69 |   0.18   0.12   0.28   0.20   0.20   0.57 196.38
+   real jump, the same stretches           0.71   0.76   0.59   0.29   0.51   0.92 243.00
+   a draw: 733 moved this way, 388 still fit, 292 can't; readings cut off, middle stretch 165, all 205842 of 411315; false closer than straight 46 in 100, real on the same 91
+   gain                   real less the stretch's own middle false one +0.55 (+0.53 to +0.58, whole moods redrawn, not proven); real is bigger in 635 of 659
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.64 (+0.57 to +0.68, whole moods redrawn, not proven); real is bigger in 607 of 656
+   miss                   real less the stretch's own middle false one +0.08 (+0.07 to +0.10, whole moods redrawn, not proven); real is bigger in 519 of 659
+   share explained        real less the stretch's own middle false one +0.27 (+0.24 to +0.37, whole moods redrawn, not proven); real is bigger in 621 of 659
+
+B1 another length, from the start, earlier than the jump
+   false ending, middle of 100 draws        0.11   0.07   0.20   0.18   0.17   0.42 162.25
+   draws, 2.5 and 97.5 in 100              0.08   0.04   0.15   0.17   0.16   0.34 142.43 |   0.13   0.10   0.25   0.19   0.19   0.50 183.26
+   real jump, the same stretches           0.71   0.77   0.59   0.28   0.51   0.93 243.00
+   a draw: 367 moved this way, 230 still fit, 133 can't; readings cut off, middle stretch 358, all 182428 of 411315; false closer than straight 46 in 100, real on the same 92
+   gain                   real less the stretch's own middle false one +0.57 (+0.55 to +0.59, whole moods redrawn, not proven); real is bigger in 612 of 626
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.64 (+0.60 to +0.70, whole moods redrawn, not proven); real is bigger in 584 of 623
+   miss                   real less the stretch's own middle false one +0.10 (+0.08 to +0.12, whole moods redrawn, not proven); real is bigger in 502 of 626
+   share explained        real less the stretch's own middle false one +0.37 (+0.29 to +0.46, whole moods redrawn, not proven); real is bigger in 595 of 626
+
+B1 another length, from the start, later than the jump
+   false ending, middle of 100 draws        1.32   0.93   1.25   0.36   0.52   0.90 183.00
+   draws, 2.5 and 97.5 in 100              1.05   0.51   0.96   0.31   0.45   0.86 145.47 |   1.53   1.45   1.52   0.41   0.58   0.92 203.00
+   real jump, the same stretches           0.74   0.73   0.73   0.28   0.46   0.92 206.25
+   a draw: 366 moved this way, 33 still fit, 283 can't; readings cut off, middle stretch 0, all 0 of 411315; false closer than straight 87 in 100, real on the same 86
+   gain                   real less the stretch's own middle false one -0.57 (-0.65 to -0.51, whole moods redrawn, not proven); real is bigger in 14 of 364
+   gain 45 to 8 s left    real less the stretch's own middle false one -0.27 (-0.61 to -0.09, whole moods redrawn, not proven); real is bigger in 10 of 39
+   miss                   real less the stretch's own middle false one -0.07 (-0.10 to -0.06, whole moods redrawn, not proven); real is bigger in 71 of 364
+   share explained        real less the stretch's own middle false one +0.03 (+0.02 to +0.04, whole moods redrawn, not proven); real is bigger in 245 of 364
+
+B2 another climb time, from the bottom, earlier than the jump
+   false ending, middle of 100 draws        0.10   0.06   0.20   0.17   0.16   0.42 144.00
+   draws, 2.5 and 97.5 in 100              0.08   0.04   0.16   0.15   0.15   0.34 122.16 |   0.12   0.08   0.25   0.18   0.18   0.47 161.02
+   real jump, the same stretches           0.71   0.76   0.59   0.28   0.51   0.93 243.00
+   a draw: 366 moved this way, 318 still fit, 47 can't; readings cut off, middle stretch 291, all 153453 of 411315; false closer than straight 45 in 100, real on the same 92
+   gain                   real less the stretch's own middle false one +0.60 (+0.57 to +0.62, whole moods redrawn, not proven); real is bigger in 619 of 640
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.65 (+0.61 to +0.70, whole moods redrawn, not proven); real is bigger in 596 of 637
+   miss                   real less the stretch's own middle false one +0.11 (+0.10 to +0.13, whole moods redrawn, not proven); real is bigger in 544 of 640
+   share explained        real less the stretch's own middle false one +0.38 (+0.29 to +0.47, whole moods redrawn, not proven); real is bigger in 612 of 640
+
+B2 another climb time, from the bottom, later than the jump
+   false ending, middle of 100 draws        1.32   0.93   1.25   0.35   0.51   0.90 180.00
+   draws, 2.5 and 97.5 in 100              1.11   0.42   1.01   0.32   0.46   0.87 133.61 |   1.51   1.32   1.58   0.39   0.56   0.92 198.00
+   real jump, the same stretches           0.75   0.73   0.75   0.28   0.46   0.92 188.50
+   a draw: 364 moved this way, 40 still fit, 274 can't; readings cut off, middle stretch 0, all 0 of 411315; false closer than straight 85 in 100, real on the same 85
+   gain                   real less the stretch's own middle false one -0.56 (-0.61 to -0.51, whole moods redrawn, not proven); real is bigger in 22 of 404
+   gain 45 to 8 s left    real less the stretch's own middle false one -0.11 (-0.19 to -0.02, whole moods redrawn, not proven); real is bigger in 30 of 87
+   miss                   real less the stretch's own middle false one -0.07 (-0.08 to -0.05, whole moods redrawn, not proven); real is bigger in 74 of 404
+   share explained        real less the stretch's own middle false one +0.02 (+0.01 to +0.03, whole moods redrawn, not proven); real is bigger in 282 of 404
+
+===== THE SLOW DAYS, no countdown: 71 stretches, 65 with the page's fit, 41 days
+columns, middle day: gain | gain 45 to 8 s left | gain 250 to 45 s left | miss | straight miss | share explained | readings
+REAL JUMP, every one that fits           0.00  -0.00   0.01   0.06   0.06   0.12 229.00 | closer than straight 38 of 65
+
+A1 random second, bottom to jump, earlier than the jump
+   false ending, middle of 100 draws        0.00  -0.00   0.00   0.06   0.06   0.09 164.12
+   draws, 2.5 and 97.5 in 100             -0.01  -0.01  -0.01   0.05   0.05   0.06 132.87 |   0.01   0.01   0.02   0.07   0.07   0.14 211.81
+   real jump, the same stretches           0.00  -0.01   0.01   0.06   0.06   0.12 243.00
+   a draw: 71 moved this way, 52 still fit, 13 can't; readings cut off, middle stretch 131, all 19860 of 83679; false closer than straight 63 in 100, real on the same 62
+   gain                   real less the stretch's own middle false one +0.00 (+0.00 to +0.00, whole moods redrawn, not proven); real is bigger in 39 of 65
+   gain 45 to 8 s left    real less the stretch's own middle false one -0.00 (-0.01 to +0.01, whole moods redrawn, not proven); real is bigger in 31 of 64
+   miss                   real less the stretch's own middle false one +0.00 (+0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 42 of 65
+   share explained        real less the stretch's own middle false one +0.03 (-0.04 to +0.08, whole moods redrawn, not proven); real is bigger in 34 of 65
+
+A2 random second, whole stretch, earlier than the jump
+   false ending, middle of 100 draws        0.00  -0.00   0.00   0.06   0.06   0.09 179.25
+   draws, 2.5 and 97.5 in 100             -0.01  -0.01  -0.01   0.05   0.05   0.06 128.13 |   0.00   0.01   0.01   0.06   0.07   0.14 240.62
+   real jump, the same stretches           0.00  -0.01   0.01   0.06   0.06   0.11 243.00
+   a draw: 71 moved this way, 48 still fit, 17 can't; readings cut off, middle stretch 367, all 41892 of 83679; false closer than straight 64 in 100, real on the same 62
+   gain                   real less the stretch's own middle false one +0.00 (+0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 41 of 65
+   gain 45 to 8 s left    real less the stretch's own middle false one -0.00 (-0.01 to +0.00, whole moods redrawn, not proven); real is bigger in 31 of 64
+   miss                   real less the stretch's own middle false one +0.00 (-0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 39 of 65
+   share explained        real less the stretch's own middle false one +0.05 (-0.03 to +0.11, whole moods redrawn, not proven); real is bigger in 35 of 65
+
+B1 another length, from the start, earlier than the jump
+   false ending, middle of 100 draws       -0.00  -0.00  -0.00   0.06   0.06   0.09 185.25
+   draws, 2.5 and 97.5 in 100             -0.01  -0.02  -0.01   0.05   0.05   0.04 124.60 |   0.01   0.02   0.02   0.07   0.07   0.16 243.00
+   real jump, the same stretches           0.00  -0.01   0.00   0.06   0.06   0.12 243.00
+   a draw: 36 moved this way, 30 still fit, 5 can't; readings cut off, middle stretch 830, all 36818 of 83679; false closer than straight 63 in 100, real on the same 64
+   gain                   real less the stretch's own middle false one +0.00 (-0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 36 of 59
+   gain 45 to 8 s left    real less the stretch's own middle false one -0.01 (-0.02 to +0.00, whole moods redrawn, not proven); real is bigger in 24 of 58
+   miss                   real less the stretch's own middle false one +0.00 (+0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 41 of 59
+   share explained        real less the stretch's own middle false one +0.04 (-0.05 to +0.08, whole moods redrawn, not proven); real is bigger in 29 of 59
+
+B1 another length, from the start, later than the jump
+   false ending, middle of 100 draws        0.01  -0.01   0.01   0.06   0.07   0.08 207.00
+   draws, 2.5 and 97.5 in 100             -0.03  -0.09  -0.03   0.03   0.03   0.00 103.35 |   0.06   0.07   0.08   0.10   0.10   0.25 243.00
+   real jump, the same stretches           0.00  -0.01   0.01   0.06   0.06   0.03 243.00
+   a draw: 35 moved this way, 2 still fit, 28 can't; readings cut off, middle stretch 0, all 0 of 83679; false closer than straight 56 in 100, real on the same 41
+   gain                   real less the stretch's own middle false one -0.01 (-0.02 to +0.01, whole moods redrawn, not proven); real is bigger in 6 of 16
+   gain 45 to 8 s left: under 10 stretches
+   miss                   real less the stretch's own middle false one -0.00 (-0.01 to -0.00, whole moods redrawn, not proven); real is bigger in 4 of 16
+   share explained        real less the stretch's own middle false one -0.02 (-0.10 to +0.01, whole moods redrawn, not proven); real is bigger in 6 of 16
+
+B2 another climb time, from the bottom, earlier than the jump
+   false ending, middle of 100 draws       -0.00  -0.00   0.00   0.06   0.06   0.08 163.75
+   draws, 2.5 and 97.5 in 100             -0.01  -0.02  -0.01   0.05   0.05   0.04 103.00 |   0.01   0.01   0.02   0.06   0.07   0.16 231.62
+   real jump, the same stretches           0.00  -0.01   0.00   0.06   0.06   0.11 243.00
+   a draw: 36 moved this way, 30 still fit, 6 can't; readings cut off, middle stretch 410, all 21213 of 83679; false closer than straight 65 in 100, real on the same 66
+   gain                   real less the stretch's own middle false one +0.00 (+0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 41 of 62
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.00 (-0.02 to +0.01, whole moods redrawn, not proven); real is bigger in 30 of 61
+   miss                   real less the stretch's own middle false one +0.01 (+0.00 to +0.01, whole moods redrawn, not proven); real is bigger in 43 of 62
+   share explained        real less the stretch's own middle false one +0.00 (-0.03 to +0.07, whole moods redrawn, not proven); real is bigger in 30 of 62
+
+B2 another climb time, from the bottom, later than the jump
+   false ending, middle of 100 draws        0.01  -0.01   0.01   0.07   0.07   0.08 193.00
+   draws, 2.5 and 97.5 in 100             -0.03  -0.16  -0.04   0.04   0.05   0.01  86.40 |   0.05   0.09   0.10   0.10   0.09   0.27 232.45
+   real jump, the same stretches           0.01  -0.01   0.01   0.07   0.07   0.06 202.00
+   a draw: 35 moved this way, 4 still fit, 26 can't; readings cut off, middle stretch 0, all 0 of 83679; false closer than straight 65 in 100, real on the same 45
+   gain                   real less the stretch's own middle false one -0.00 (-0.01 to +0.00, whole moods redrawn, not proven); real is bigger in 12 of 30
+   gain 45 to 8 s left    real less the stretch's own middle false one +0.01 (-0.05 to +0.04, whole moods redrawn, not proven); real is bigger in 6 of 10
+   miss                   real less the stretch's own middle false one -0.00 (-0.01 to -0.00, whole moods redrawn, not proven); real is bigger in 9 of 30
+   share explained        real less the stretch's own middle false one -0.01 (-0.06 to +0.02, whole moods redrawn, not proven); real is bigger in 10 of 30

@@ -5,9 +5,15 @@ Source: Our analysis of public RXTE data, 1996 to 2012. Run files.
 Scripts
 - grs1915_countdown.py
 - grs1915_countdown_again.py
+- false_end.py
+- false_end_raw.py
 
 What they printed
 - grs1915_countdown_again_out.text
+- false_end_seed1_out.text
+- false_end_seed2_out.text
+- false_end_raw_seed1_out.text
+- false_end_raw_seed2_out.text
 - grs1915_countdown_read.text
 - grs1915_countdown_apart_out.text
 - grs1915_countdown_light_out.text
@@ -40,7 +46,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 8.7 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-grs1915_countdown.py read can't be rerun from what is posted here. It needs four files of ours, 75 MB in all: whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 107 lines (31 December 2026).
+grs1915_countdown.py read can't be rerun from what is posted here. It needs four files of ours, 75 MB in all: whole.npz (69 MB), whole.json (3.8 MB), energy.npz (2.7 MB) and SHA256SUMS (12 kB). With them it gives our printout, all 107 lines (31 December 2026). false_end.py, false_end_raw.py and grs1915_countdown_again.py can't be rerun from what is posted here either. false_end.py needs whole.npz and whole.json. The other two need 23 more files of ours, 31 MB in all: grs1915_dips.tsv (21 kB) and 22 files of RXTE light, one for each observation. With them all three give our printouts, every line (1 January 2027). The two numbers after false_end.py and false_end_raw.py are the draws and the seed: 100 1, then 100 2.
+
+What to type after a script's name
+- false_end.py 100 1
+- false_end_raw.py 100 1
 
 Raw files not posted
 - ~/repo/DISCO/holes/raw/grs1915/xte/std2: SHA256SUMS, energy.npz, 2.7 MB in all. A table of ours, made from the public data in the finding's source line.

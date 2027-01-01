@@ -29,6 +29,8 @@ Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
+Numbers on the page that these files do not print as such: 57.3. Some are sums, rounded sizes or settings.
+
 Helper scripts these call
 - shut_seats.py
 

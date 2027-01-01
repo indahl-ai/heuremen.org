@@ -2,6 +2,12 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/DISCO/holes/grs1915_countdown.py	01ff7d4d75989fcae835ffee1c2a6b3000336aa4eddc4d46e488cdca27a8b32f	
 ~/repo/DISCO/holes/grs1915_countdown_again.py	daed47a73521fd0b3be71f7dbfe7c7ca8b2b2e56f1acfac6b5ecd697b2cd3e99	
 ~/repo/DISCO/holes/grs1915_countdown_again_out.txt	f194199ffbea6952bbd8a55deaf672dcf3eb8644e8b1c18361caff15f002d8b3	
+~/repo/papers/findings/recount_8.7/false_end.py	e18ec4f5837e810a027686922ec28188f1b25d4994405a0f51d5276fc65d121a	
+~/repo/papers/findings/recount_8.7/false_end_seed1_out.txt	a0a197b47de2058fabbbcceb4fc4309ac4d32a530ac66deec9c1ff6ed77f236f	
+~/repo/papers/findings/recount_8.7/false_end_seed2_out.txt	ef27a9a56d6ef09ca8d7a77ce31213b8d256ab62cfd8478fd5afb95dacb4e615	
+~/repo/papers/findings/recount_8.7/false_end_raw.py	0737cedb1817e85cd9bc1fc65b1c24dc99f881221029bfa9531e078ef85f3b72	
+~/repo/papers/findings/recount_8.7/false_end_raw_seed1_out.txt	cd60d0bb9dad693e590d7b45843a79030edc1b1b5a70fe4e701d811241c94102	
+~/repo/papers/findings/recount_8.7/false_end_raw_seed2_out.txt	232d9ee74f921857ee9dfde4b6c7fdbb8987f4e9f69d0dab8f5b000105b909ca	
 ~/work/second check/last_ride/rr/grs1915_countdown_read.txt	96bdeb9f6ddf355aab83d50e7af452fa092f53179842900eff974f17bbe3913b	
 ~/repo/DISCO/holes/grs1915_countdown_apart_out.txt	1f9e50054ff1249f24d6d6b2fb5c665935950660b64791be4d31594b01e009dc	
 ~/repo/DISCO/holes/grs1915_countdown_light_out.txt	b23003814f4fe51482cb3fda7846d05a01c9710b272d3c6e3aac398fd90f0a09	

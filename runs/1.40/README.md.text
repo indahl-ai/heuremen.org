@@ -1,4 +1,4 @@
-Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing one does not.
+Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing q0 alone does not.
 
 Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Sandia: arXiv:2410.16706, pages 3 and 4. Oxford: arXiv:2412.14853, pages 5 and 6. Run files.
 
