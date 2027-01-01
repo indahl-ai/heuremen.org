@@ -73,10 +73,11 @@ for l in (there('runs/%s/README.md.text'%n) or '').splitlines():
     if l.startswith('What to type after'): on=True
     elif on and l.startswith('- ') and l.count(' ')>1: k,v=l[2:].split(' ',1); SAY[k]=re.sub(r'\s+\([^()]*\)$','',v).strip()
     else: on=False
+full=lambda a:' '.join('"%s"'%(out+w[1:]) if w.startswith('~/') else w for w in a.split())   # a shell would read ~ as your own home folder
 def show(p,a=''):
-    a=' '.join('"%s"'%(out+w[1:]) if w.startswith('~/') else w for w in a.split())   # a shell would read ~ as your own home folder
+    a=full(a)
     print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
-    if not a and os.path.basename(p) in SAY: print('      after %s, type: %s'%(os.path.basename(p),SAY[os.path.basename(p)]))
+    if not a and os.path.basename(p) in SAY: print('      after %s, type: %s'%(os.path.basename(p),full(SAY[os.path.basename(p)])))
 main=[(os.path.normpath(os.path.join(out,c[0][2:])),c[1]) for c in (l.split('\t') for l in (there('runs/%s/commands.text'%n) or '').splitlines()[1:])]; main=[m for m in main if m[0] in first]
 REAL={'numpy':'numpy','scipy':'scipy','astropy':'astropy','matplotlib':'matplotlib','pandas':'pandas','numba':'numba','h5py':'h5py','qiskit':'qiskit','qiskit_ibm_runtime':'qiskit-ibm-runtime','qiskit_aer':'qiskit-aer','braket':'amazon-braket-sdk','boto3':'boto3','botocore':'botocore','iqm':'iqm-client','pypdf':'pypdf','pymupdf':'pymupdf','fitz':'pymupdf','yaml':'PyYAML','requests':'requests'}
 own={os.path.basename(p)[:-3] for p in first}|set(getattr(sys,'stdlib_module_names',()))|{'msvcrt','winreg','winsound'}   # the last three are parts of Python on Windows

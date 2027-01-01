@@ -40,9 +40,10 @@ We ran count81_repro.py from the posted files alone on 30 December 2026. Every n
 
 What to type after a script's name
 - phoenix_second.py 2610.23840.pdf      (needs pymupdf)
-- turn_share.py phoenix_fig18_out.txt
+- turn_share.py ~/repo/papers/findings/recount_1.1/phoenix_fig18_out.txt
 - phoenix_fig18.py 2610.23840.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+~ is the folder you gave get.py, which prints each of these lines with the full place filled in.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

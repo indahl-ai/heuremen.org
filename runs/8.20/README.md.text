@@ -44,10 +44,11 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 Download two papers from arXiv, arXiv:1603.01169 and arXiv:2206.09831. Save them as 1603.01169.pdf and 2206.09831.pdf in repo/papers/findings/holes_butwhat, inside the folder get.py made. Run v404_pictures.py there first, with both file names after it, in the way get.py shows. It takes figure 3 of the first paper and figure 2 of the second out of the PDFs and saves them where the other scripts look: that same folder, work/seat/slow/rr_v4, work/seat/slow/star and work/night_20261230/shipping/v404_second. If you start it without run.py, it makes those folders in your home folder instead. Run near.py before v404_xray.py, and v404_second_figure.py before v404_second_match.py, because each second one reads what the first one writes. v404_slide.py and v404_clock.py run in any order. We ran all of them this way on 31 December 2026 and got our printouts. v404_slide.py prints 33 lines of readings that our saved printout leaves out.
 
 What to type after a script's name
-- by_stretch.py near_out.txt
+- by_stretch.py ~/work/seat/slow/rr_v4/near_out.txt
 - filter_sizes.py filter_out.txt
 - v404_pictures.py 1603.01169.pdf 2206.09831.pdf      (needs pymupdf and numpy)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+~ is the folder you gave get.py, which prints each of these lines with the full place filled in.
 
 Added 31 December 2026: the second team's plain light
 v404_plain_read.py reads the light from 500 to 1000 keV off the lines drawn in figure 6 of arXiv:1811.06391, page 12. Save that paper as 1811.06391.pdf in the folder you run it from. It needs the Python packages pypdf and numpy. v404_plain_match.py has all those readings written in it, beside the first team's readings and the radio, and works out the matches on the page. It needs no other file, only the packages numpy and scipy.

@@ -85,7 +85,7 @@ ah55_joules.py read runs once you add the public files listed below and one tabl
 
 What to type after a script's name
 - outside_beats.py astro-ph_0306626.pdf 1510.08907.pdf 2102.06710.pdf 2111.13642.pdf 1304.3510.pdf
-- one_band.py ah46_ledger_rest.py
+- one_band.py ~/repo/DISCO/holes/ah46_ledger_rest.py
 - radio_back.py 0409092.pdf 1310.5482.pdf     (needs pymupdf)
 - delay.py FOLDER      (the folder that holds the four scripts above and their data; needs numpy)
 - delay_papers.py 2309.00200.pdf 2406.15994.pdf 2605.19473.pdf 2507.00578.pdf      (needs pymupdf)
@@ -104,6 +104,7 @@ What to type after a script's name
 - came_back.py 0909.3283.pdf 1002.3729.pdf
 - quotes.py FOLDER        (needs pymupdf)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+~ is the folder you gave get.py, which prints each of these lines with the full place filled in.
 
 Raw files not posted
 - ~/repo/DISCO/holes: 8 files, 13 kB in all. A plan or note of ours that the script checks before it starts.

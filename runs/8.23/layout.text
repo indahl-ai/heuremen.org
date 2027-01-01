@@ -24,3 +24,5 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/disco_holes/j1820/beats.tsv	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/beats.tsv
 ~/repo/papers/findings/disco_holes/j1820/pick_j1820.tsv	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/pick_j1820.tsv
 ~/repo/papers/findings/disco_holes/j1820/spec_j1820.npz	runs/raw/section8_tables.zip > repo/papers/findings/disco_holes/j1820/spec_j1820.npz
+~/repo/papers/findings/disco_holes/j1820/second/j_beat_128_out.txt	j_beat_128_out.text
+~/repo/papers/findings/recount_8.23/first_beats_out.txt	first_beats_out.text

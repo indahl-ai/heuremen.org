@@ -14,3 +14,5 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/holes_butwhat/v404_slide.py	v404_slide.py
 ~/work/seat/slow/rr_v4/near.py	near.py
 ~/work/seat/slow/star/v404_out.txt	runs/raw/section8_tables.zip > work/seat/slow/star/v404_out.txt
+~/work/seat/slow/rr_v4/near_out.txt	near_out.text
+~/repo/papers/findings/recount_8.20/filter_out.txt	filter_out.text
