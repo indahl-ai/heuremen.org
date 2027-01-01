@@ -1,0 +1,19 @@
+arXiv:1807.06984 table 1, all the X-ray light
+every pair                                   70 pairs  radio on X-rays 0.62, both axes 0.63
+fading                                       35 pairs  radio on X-rays 0.63, both axes 0.65
+growing                                      27 pairs  radio on X-rays 0.87, both axes 0.93
+    pairs redrawn 5,000 times, seed 1, 95% range (not proven): 0.76 to 1.07, 0.82 to 1.15
+    pairs redrawn 5,000 times, seed 2, 95% range (not proven): 0.75 to 1.07, 0.82 to 1.16
+growing without 1997                         24 pairs  radio on X-rays 0.93, both axes 0.97
+growing without 2002                         24 pairs  radio on X-rays 0.90, both axes 0.95
+growing without 2004                         21 pairs  radio on X-rays 0.81, both axes 0.93
+growing without 2007                         26 pairs  radio on X-rays 0.86, both axes 0.93
+growing without 2010                         13 pairs  radio on X-rays 0.72, both axes 0.79
+growing, 2010 alone                          14 pairs  radio on X-rays 1.13, both axes 1.15
+the same growing days, band by band (3 to 9 keV from arXiv:1211.1600 table 1)
+all the X-ray light                          27 pairs  radio on X-rays 0.87, both axes 0.93
+    pairs redrawn 5,000 times, seed 1, 95% range (not proven): 0.76 to 1.07, 0.82 to 1.15
+    pairs redrawn 5,000 times, seed 2, 95% range (not proven): 0.75 to 1.07, 0.82 to 1.16
+3 to 9 keV only                              27 pairs  radio on X-rays 0.73, both axes 0.77
+    pairs redrawn 5,000 times, seed 1, 95% range (not proven): 0.64 to 0.85, 0.69 to 0.90
+    pairs redrawn 5,000 times, seed 2, 95% range (not proven): 0.64 to 0.85, 0.69 to 0.90

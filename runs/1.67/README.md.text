@@ -17,6 +17,7 @@ What they printed
 Data the reading uses
 - lean_21oct.json
 - lean_ibm_record.json
+- shanghai_low_points.text
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

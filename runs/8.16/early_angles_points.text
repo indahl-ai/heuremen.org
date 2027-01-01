@@ -1,0 +1,11 @@
+# arXiv:astro-ph/0611737, page 3, figure 5, lower panel. Sagittarius A*, 31 May 2006, direction of the polarization.
+# Read off the plot by eye, good to about 3 degrees. The first infrared peak is at minute 405.
+# The team says on page 4 that the early difference is only 1 to 1.5 errors strong.
+# minute | degrees
+399 | 111
+402 | 100
+404 | 84
+407 to 429 | 71 to 89, apart from one reading of 54 at minute 414
+# arXiv:1810.12641, page 5, figure 2, read by eye.
+# 27 May 2018: brightest near minute 41. One of the two polarization readings was taken; it fell until minute 14 and was rising again by minute 34.
+# 28 July 2018: peaks near minutes 17 and 54, the second higher. Both readings swing between them.

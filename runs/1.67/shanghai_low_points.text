@@ -1,0 +1,7 @@
+# arXiv:2307.14130, page 4, figure 3d. Where a qubit's energy lifetime was lowest after a nearby circuit stopped switching, at four switching speeds.
+# Every dot read off the plot by two readers.
+# lowest lifetime, microseconds | wait since the circuit stopped, microseconds
+4.13 | 22
+2.23 | 7
+1.23 | 11
+0.51 | 7

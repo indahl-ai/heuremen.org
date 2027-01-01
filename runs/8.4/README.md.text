@@ -1,6 +1,6 @@
 Run files for finding 8.4: On 7 July 2018, about half of the flicker in MAXI J1820+070's low-energy X-rays ran 147 milliseconds behind its higher-energy X-rays.
 
-Source: Our analysis of public NICER data, observations 1200120196 to 1200120198 and the days after. Long delays after the change of state in this source were already reported by others (arXiv:2103.05616, pages 11 and 12, 2205.00928). The jump before the change: arXiv:2102.07811, pages 4, 6 and 12. Run files.
+Source: Our analysis of public NICER data, observations 1200120196 to 1200120198 and the days after. Long delays after the change of state in this source were already reported by others (arXiv:2103.05616, pages 11 and 12, 2205.00928, pages 3 and 10, figure 4). The jump before the change: arXiv:2102.07811, pages 4, 6 and 12. Run files.
 
 Scripts
 - j1820_switch.py
@@ -14,6 +14,10 @@ What they printed
 - before_the_change_out.text
 - zero_crossing_out.text
 - j1820_read.text
+
+Data the reading uses
+- two_more_holes_points.text
+- j1348_our_days_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

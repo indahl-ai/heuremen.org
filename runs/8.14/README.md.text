@@ -12,6 +12,9 @@ What they printed
 - ah73_braid_421_out.text
 - braid_421.text
 
+Data the reading uses
+- fact_charts_points.text
+
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line

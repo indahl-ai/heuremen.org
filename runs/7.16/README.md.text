@@ -15,7 +15,7 @@ Numbers on the page that these files do not print as such: 2, 1.5, 0.25. Some ar
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 7.16 SOME_EMPTY_FOLDER
-We ran npow.py from the posted files alone on 31 December 2026 and got our printout, every line. It needs numpy and downloads nothing.
+On 1 January 2027 we ran npow.py and npow_own.py from the posted files alone. Every line they printed is the same as in our own runs. They need numpy and download nothing.
 
 The finding: https://heuremen.org/findings.html#f-d1dd9309
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,9 @@
+# arXiv:2205.00928, page 10, figure 4. Delay of the low-energy X-rays, in milliseconds, before the change of state (hard state) and from the change on.
+# Read off the plot by two readers, good to about 5 in 100. Each size has the part that comes on time mixed in.
+# hole | when | delays
+MAXI J1348-630 | before | 2.5 1.9 1.8 1.8 1.1 0.9
+MAXI J1348-630 | from the change on | 4 6 27 19 18 21 23
+GX 339-4 | before | 1.5 1.9 1.7 0.8 3.5 0.7
+GX 339-4 | from the change on | 12 23 29
+# The chart has ten holes. Five have no mark from before the change (MAXI J1535-571, MAXI J1631-479, MAXI J1727-203, AT2019wey, GRS 1915+105),
+# one has none from after it (MAXI J1803-298), and EXO 1846-031 has one mark each side, 16 and 87. MAXI J1820+070 is the finding's own source.

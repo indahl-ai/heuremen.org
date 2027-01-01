@@ -1,11 +1,12 @@
-Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light, but by less.
+Run files for finding 8.12: The radio light of GX 339-4 rises with its X-ray light, but by less in the 3 to 9 keV band.
 
-Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. Up and down: the same paper, pages 1 and 10, and arXiv:1807.06984, page 6. The five-year campaign: arXiv:2601.13360, page 12 for what it left out. Run files.
+Source: Our analysis of published measurements, 1997 to 2012, arXiv:1211.1600. Up and down: the same paper, pages 1 and 10, and arXiv:1807.06984, pages 2, 5 and 6. The five-year campaign: arXiv:2601.13360, page 12 for what it left out. Run files.
 
 Scripts
 - ah35.py
 - updown.py
 - quotes.py
+- all_xrays.py
 - their_slope.py
 
 What they printed
@@ -15,10 +16,12 @@ What they printed
 - second_check.text
 - updown_out.text
 - quotes_out.text
+- all_xrays_out.text
 - ah35_out.text
 
 Data the reading uses
 - updown_points.text
+- all_xrays_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from

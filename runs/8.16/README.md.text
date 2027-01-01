@@ -1,6 +1,6 @@
 Run files for finding 8.16: In some flares of our galaxy's black hole, the infrared peaked first and the direction of its polarization turned second.
 
-Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The camera check: arXiv:1010.4708, pages 1 and 13. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165. The later flares: arXiv:1810.12641, page 2, and arXiv:2307.11821, page 3. Run files.
+Source: arXiv:astro-ph/0611737, arXiv:0907.5466. The camera check: arXiv:1010.4708, pages 1 and 13. The older flares: arXiv:astro-ph/0610103, arXiv:0911.4659, arXiv:0712.3165. The later flares: arXiv:1810.12641, pages 2 and 5, and arXiv:2307.11821, page 3. Run files.
 
 Scripts
 - later_flares.py
@@ -10,10 +10,13 @@ What they printed
 - later_flares_out.text
 - plant816_out.text
 
+Data the reading uses
+- early_angles_points.text
+
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 80, 40, 5, 25, 45, 75, 53, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 80, 110, 40, 5, 25, 45, 75, 53, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

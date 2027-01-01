@@ -2,5 +2,7 @@ where the scripts look for it	where it is
 ~/repo/DISCO/holes/j1820_switch.py	j1820_switch.py
 ~/repo/papers/findings/recount_8.4/before_the_change.py	before_the_change.py
 ~/repo/papers/findings/recount_8.4/zero_crossing.py	zero_crossing.py
+~/repo/papers/findings/recount_8.4/two_more_holes_points.txt	two_more_holes_points.text
+~/repo/papers/findings/recount_8.4/j1348_our_days_points.txt	j1348_our_days_points.text
 ~/repo/DISCO/holes/j1820_after.py	j1820_after.py
 ~/repo/DISCO/holes/nodrop.py	nodrop.py

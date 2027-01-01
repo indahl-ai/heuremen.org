@@ -1,6 +1,6 @@
 Run files for finding 8.24: Gamma light from three black holes comes out lined up, as a magnetic field can make it.
 
-Source: arXiv:1505.02786, arXiv:2306.04057, pages 3 and 8, arXiv:1812.09907, page 3, arXiv:2507.23126, page 6, arXiv:2407.05871, arXiv:2210.08561. The hot gas reading: arXiv:1402.0524. Run files.
+Source: arXiv:1505.02786, pages 6 and 7, SPI, arXiv:1210.4783, pages 7 and 8, arXiv:2306.04057, pages 3 and 8, arXiv:1812.09907, page 3, arXiv:2507.23126, page 6, arXiv:2407.05871, arXiv:2210.08561. The hot gas reading: arXiv:1402.0524. Run files.
 
 Scripts
 - outside_lags.py
@@ -10,7 +10,10 @@ What they printed
 - outside_lags_out.text
 - limits_out.text
 
-Numbers on the page that these files do not print as such: 10, 100, 175, 26, 39, 9, 230, 380, 400, 2,000, 75, 32, 2.3, 1613, 54, 81, 630, 571. Some are sums, rounded sizes or settings.
+Data the reading uses
+- integral_points.text
+
+Numbers on the page that these files do not print as such: 100, 175, 26, 39, 380, 2.3, 1613, 54, 81, 630, 571. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

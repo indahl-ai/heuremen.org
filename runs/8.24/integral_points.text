@@ -1,0 +1,7 @@
+# Cygnus X-1, how much of the light is lined up, from the two instruments on the INTEGRAL satellite.
+# instrument | keV | percent | error | kind | source
+SPI | 130-230 | 20 | - | upper limit at three errors | arXiv:1210.4783, page 7
+SPI | 230-370 | 41 | 9 | measured | arXiv:1210.4783, page 7 (page 8 rounds it to 40, error 10)
+SPI | 370-850 | 75 | - | lower limit at two errors | arXiv:1210.4783, page 7
+IBIS | 300-400 | 22 | - | upper limit, no confidence printed, hard state | arXiv:1505.02786, pages 6 and 7
+IBIS | 400-2000 | 75 | 32 | measured | arXiv:1505.02786
