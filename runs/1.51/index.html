@@ -1,15 +1,16 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.51</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-fc967b45">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 1.51</h1><pre>Run files for finding 1.51: Pulsed qubits lose more energy than waiting takes, with either pulse length.
+<h1>Run files for finding 1.51</h1><pre>Run files for finding 1.51: Most pulsed qubits lose more energy than waiting takes, with either pulse length.
 
-Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
+Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Lincoln and Sandia: arXiv:2602.03938, pages 7 to 10 and 37, figure 5d and table 9. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
 
 Scripts
 - both_lengths.py
 - second_reader.py
 - riken_train.py
 - sydney_reads.py
+- outside_reads.py
 - 1.51_both.py
 
 What they printed
@@ -19,22 +20,27 @@ What they printed
 - both_lengths_out.text
 - riken_train_out.text
 - sydney_reads_out.text
+- outside_reads_out.text
+
+Data the reading uses
+- outside_reads_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 61, 38, 56, 5. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 10, 61, 38, 56. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.51 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
+We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run. On 31 December 2026 we ran outside_reads.py with the three papers named below. Every line it printed is the same as in our own run.
 
 What to type after a script&#x27;s name
 - riken_train.py 2608.25484.pdf      (needs pymupdf, numpy, scipy)
 - sydney_reads.py 2504.07258.pdf      (needs pymupdf)
+- outside_reads.py 2602.03938.pdf 2103.03008.pdf 2512.12648.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files in our public archive
@@ -48,4 +54,4 @@ both_lengths.py gives every run we made, three on kingston, two on fez and one o
 
 The finding: https://heuremen.org/findings.html#f-fc967b45
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="1.51_both.py">1.51_both.py</a></li><li><a href="1.51_both_out.text">1.51_both_out.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="both_lengths.py">both_lengths.py</a></li><li><a href="both_lengths_out.text">both_lengths_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="lenE_0.text">lenE_0.text</a></li><li><a href="results_kingston_repeat.text">results_kingston_repeat.text</a></li><li><a href="riken_train.py">riken_train.py</a></li><li><a href="riken_train_out.text">riken_train_out.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="sydney_reads.py">sydney_reads.py</a></li><li><a href="sydney_reads_out.text">sydney_reads_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="1.51_both.py">1.51_both.py</a></li><li><a href="1.51_both_out.text">1.51_both_out.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="both_lengths.py">both_lengths.py</a></li><li><a href="both_lengths_out.text">both_lengths_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="lenE_0.text">lenE_0.text</a></li><li><a href="outside_reads.py">outside_reads.py</a></li><li><a href="outside_reads_out.text">outside_reads_out.text</a></li><li><a href="outside_reads_points.text">outside_reads_points.text</a></li><li><a href="results_kingston_repeat.text">results_kingston_repeat.text</a></li><li><a href="riken_train.py">riken_train.py</a></li><li><a href="riken_train_out.text">riken_train_out.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="sydney_reads.py">sydney_reads.py</a></li><li><a href="sydney_reads_out.text">sydney_reads_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

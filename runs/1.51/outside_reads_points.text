@@ -1,0 +1,5 @@
+# what	value	source
+read, strongest pulse (1.8 times the ordinary voltage), total energy-loss error strength	0.0250	arXiv:2602.03938, page 7, figure 5d, read by eye, two readers
+idle of the same length, same run	0.0122	arXiv:2602.03938, page 7, figure 5d, read by eye, two readers
+read, strongest pulse, suspected jumps above the two states mostly taken out	0.0199	arXiv:2602.03938, page 7, figure 5d, read by eye, two readers
+highest idle anywhere in the sweep	0.017	arXiv:2602.03938, page 7, figure 5d, read by eye, two readers

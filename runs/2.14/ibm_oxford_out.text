@@ -1,0 +1,14 @@
+arXiv:2110.04285, pages 13 to 15
+   FOUND     As an egregious example of this effect
+   FOUND     ~34 MHz apart
+   FOUND     relatively constant, indicating that there was no significant dephasing
+   FOUND     no evidence of dephasing detected in two qubit pairs
+   FOUND     was suppressed by introducing a refocusing sequence
+   10 photons: 15 degrees, 1.5 a photon
+   20 photons: 28 degrees, 1.4 a photon
+   30 photons: 46 degrees, 1.5 a photon
+   40 photons: 61 degrees, 1.5 a photon
+arXiv:2412.14853, pages 1 and 6
+   FOUND     the maximum measurement-induced dephasing observed is less than 0.15 kHz
+   FOUND     within a measurement time of 1
+   0.15 kHz for 1 microsecond: 0.15 parts in 1,000; if the rate is meant per turn, 0.94

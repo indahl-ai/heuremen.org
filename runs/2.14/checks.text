@@ -13,6 +13,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_2.14/delft17.py	b38d2bd023f9460da18bcd117135bc638de8254fb18c6d020657282b2255891f	
 ~/repo/papers/findings/recount_2.14/delft17_points.txt	13d6d1b85cf8b5c74165e44051788a47f19044f3f5d291734d8d00ca4d3bf6eb	
 ~/repo/papers/findings/recount_2.14/delft17_out.txt	d0b849d509c7bae23f23d255ebe82426bc1fd042fc228013e8889746a6ad1a8f	
+~/repo/papers/findings/recount_1.13/ibm_oxford.py	a753ca30290263fcee9eea30a07f2063152028e09fdd22f04e73d998f20e80f6	
+~/repo/papers/findings/recount_1.13/ibm_oxford_points.txt	f62f1d9f500e46152549b010b69db06d179a8df0627183ce0cdc96b1a7a6fb7f	
+~/repo/papers/findings/recount_1.13/ibm_oxford_out.txt	d53bbc79519b3a4fa22596384d13d54805c3de43979d47dc548e8c66d4fbb192	
 ~/repo/DISCO/holes/wait_fill_check.py	6a2c0804bd948ad36c676d0918f5114355c2a973b89babb87fc1dae9a8372ad2	
 ~/repo/checks/reads_seat/tls_spread.py	238495bea00968cd0c4b6d765552494657415cc5ce5175709decbf4eeff91c85	
 ~/repo/DISCO/holes/nodrop.py	44a0732f210ac69d5847e1649ef5cc037ca3ca45f1c5964aca2ac3986a17a8b5	

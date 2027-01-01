@@ -1,0 +1,7 @@
+arXiv:2604.18734, pages 4 to 7 and 17
+   FOUND     24 total MCM-RB experiments
+   FOUND     in all but three qubit pairs
+   FOUND     from 0.060 without DD to 0.021 with our optimized DD sequences
+   FOUND     the mean EPL with GADD is 0.068(5), compared to 0.091(8) with FFDD, 0.11(1) with MDD
+   FOUND     GADD outperforms both the fixed-time MDD and FFDD sequences
+   FOUND     qubit resonator can occupy the resonator of adjacent unitary qubits, leading to unwanted coherent Z-phase errors

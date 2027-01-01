@@ -1,4 +1,4 @@
-Run files for finding 1.17: The shift only appears when pulsed qubits are nearby.
+Run files for finding 1.17: The shift almost always needs a pulsed qubit nearby.
 
 Source: Our data, IBM fez, kingston and marrakesh, October 2026. Atoms: arXiv:2205.14138, page 4 and figure 4. Run files.
 

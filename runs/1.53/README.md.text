@@ -1,4 +1,4 @@
-Run files for finding 1.53: Neighboring qubits shift each other with no pulse at all.
+Run files for finding 1.53: Neighboring qubits can shift each other with no pulse at all.
 
 Source: Our data, 22 October 2026. Phoenix: arXiv:2610.23840, page 4 and figure 18. Delft: arXiv:2012.03895, pages 12, 13 and 16. Run files.
 

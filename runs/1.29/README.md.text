@@ -1,17 +1,21 @@
 Run files for finding 1.29: An echo cancels most of the shift.
 
-Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Silicon: arXiv:2512.12648, pages 2 and 3. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Silicon: arXiv:2512.12648, pages 2 and 3. Kyiv: arXiv:2604.18734, pages 4 to 7 and 17. Run files.
 
 Scripts
 - analyze_dd.py
+- kyiv_echo.py
 
 What they printed
 - rerun.text
+- kyiv_echo_out.text
 - results_dd.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 20. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - analyze.py
@@ -20,7 +24,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.29 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran analyze_dd.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran analyze_dd.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. On 31 December 2026 we ran kyiv_echo.py with the paper named below. Every line it printed is the same as in our own run.
+
+What to type after a script's name
+- kyiv_echo.py 2604.18734.pdf   (needs pymupdf)
+A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).

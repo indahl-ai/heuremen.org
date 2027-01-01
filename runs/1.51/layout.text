@@ -3,6 +3,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/papers/findings/recount_1.48/riken_train.py	riken_train.py
 ~/repo/papers/findings/recount_1.59/sydney/sydney_reads.py	sydney_reads.py
+~/repo/papers/findings/recount_1.51/outside_reads.py	outside_reads.py
+~/repo/papers/findings/recount_1.51/outside_reads_points.txt	outside_reads_points.text
 ~/repo/papers/findings/number_ties/1.51_both.py	1.51_both.py
 ~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
 ~/repo/arxiv_one_readout/length_repeat/job_ibm_kingston.json	experiments/2026-10-22-length-repeat/job_ibm_kingston.json

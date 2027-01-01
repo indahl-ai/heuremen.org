@@ -1,0 +1,25 @@
+arXiv:2612.15947, page 2
+   FOUND     the latest calibration was 0.2-1.3 h old on the IBM devices
+arXiv:2612.43852, page 13, fez qubit 23
+   FOUND     wrongly 24 % of the time at zero depth (calibration data: 0.6 %)
+   FOUND     a control qubit on the same device read 0.998
+arXiv:2612.06168, pages 7 and 8, fez qubit 72
+   FOUND     asymmetry is -0.286 in the previous snapshot and +0.080 in the one in force; its observed bias is -0.214 in both jobs
+   FOUND     is another candidate, which we have not tested
+   FOUND     predicts the bias of the other 134 qubits
+Age of the IBM record at each submission, hours, from the posted table
+   2026-11-01 ibm_kingston 0.37
+   2026-11-01 ibm_marrakesh 1.32
+   2026-11-02 ibm_kingston 0.74
+   2026-11-02 ibm_marrakesh 0.66
+   2026-11-04 ibm_kingston 0.18
+   2026-11-04 ibm_marrakesh 0.30
+   2026-11-05 ibm_kingston 0.44
+   2026-11-05 ibm_marrakesh 0.45
+   2026-11-08 ibm_kingston 0.63
+   2026-11-08 ibm_marrakesh 0.54
+   2026-11-28 ibm_kingston 0.69
+   2026-11-28 ibm_marrakesh 0.53
+   2026-12-05 ibm_kingston 0.68
+   2026-12-05 ibm_marrakesh 0.55
+   days (UTC): 7  youngest 0.18, oldest 1.32 hours

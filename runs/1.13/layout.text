@@ -3,6 +3,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.25/atoms.py	atoms.py
 ~/repo/papers/findings/recount_1.21/readout_reach.py	readout_reach.py
 ~/repo/papers/findings/recount_1.13/delft_per_photon.py	delft_per_photon.py
+~/repo/papers/findings/recount_1.13/ibm_oxford.py	ibm_oxford.py
+~/repo/papers/findings/recount_1.13/ibm_oxford_points.txt	ibm_oxford_points.text
 ~/repo/checks/reads_seat/light_dose/dose.py	dose.py
 ~/repo/experts/rigetti/PAIR_LOOK/p0_floor.py	p0_floor.py
 ~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json

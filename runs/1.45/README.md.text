@@ -1,4 +1,4 @@
-Run files for finding 1.45: Readout pulses damage nearby two-qubit gates, and a barrier prevents it.
+Run files for finding 1.45: On Rigetti Cepheus, readout pulses damage nearby two-qubit gates, and a barrier prevents it.
 
 Source: Our data, Rigetti Cepheus, December 2026. Run files.
 

@@ -1,12 +1,13 @@
-Run files for finding 1.51: Pulsed qubits lose more energy than waiting takes, with either pulse length.
+Run files for finding 1.51: Most pulsed qubits lose more energy than waiting takes, with either pulse length.
 
-Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
+Source: Our readout paper. RIKEN: arXiv:2608.25484, pages 8 and 19. Lincoln and Sandia: arXiv:2602.03938, pages 7 to 10 and 37, figure 5d and table 9. Sydney: arXiv:2504.07258, pages 11 and 12, figure 7a. Run files.
 
 Scripts
 - both_lengths.py
 - second_reader.py
 - riken_train.py
 - sydney_reads.py
+- outside_reads.py
 - 1.51_both.py
 
 What they printed
@@ -16,22 +17,27 @@ What they printed
 - both_lengths_out.text
 - riken_train_out.text
 - sydney_reads_out.text
+- outside_reads_out.text
+
+Data the reading uses
+- outside_reads_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 61, 38, 56, 5. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 10, 61, 38, 56. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.51 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run.
+We ran 1.51_both.py from the posted files and our public archive on 30 December 2026, with nothing else to read. Every number it printed is the same as in our own run. Without the archive files it stops early. We ran both_lengths.py from the posted files and our public archive on 30 December 2026. Every number it printed is the same as in our own run. On 31 December 2026 we ran outside_reads.py with the three papers named below. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - riken_train.py 2608.25484.pdf      (needs pymupdf, numpy, scipy)
 - sydney_reads.py 2504.07258.pdf      (needs pymupdf)
+- outside_reads.py 2602.03938.pdf 2103.03008.pdf 2512.12648.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files in our public archive

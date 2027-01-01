@@ -1,4 +1,4 @@
-Run files for finding 1.50: Reading a qubit drains it faster than waiting does.
+Run files for finding 1.50: Reading a qubit often drains it faster than waiting does.
 
 Source: Our readout paper. IBM, arXiv:2305.10508, page 3; Amazon, arXiv:2603.13857, pages 6, 7 and 8; Berkeley, arXiv:1109.2858, pages 1, 2 and 4. Run files.
 

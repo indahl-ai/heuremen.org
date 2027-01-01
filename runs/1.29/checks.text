@@ -1,6 +1,8 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/arxiv_one_readout/dd_run/analyze_dd.py	7b80231a5e48198a4bf6d1a86a35f1261083387be1d90ba248f005c5c0723261	
 ~/repo/papers/findings/reruns/1.29.txt	2b1028c4f8792235006546629d5f05dc14e4d70d26551cbc7bbd251b1509d31e	
+~/repo/papers/findings/recount_1.29/kyiv_echo.py	c4017c7894e85f215f76d6a8b80f62bec24fc8a5f8b2df30f80a4b63379bda0d	
+~/repo/papers/findings/recount_1.29/kyiv_echo_out.txt	f73cf83efdc6657d3ef328d82aea89d164073a4d9f197ee636b860d8c6e268c0	
 ~/repo/heuremen.org/experiments/2026-10-22-dd-run/results_dd.text	2b1028c4f8792235006546629d5f05dc14e4d70d26551cbc7bbd251b1509d31e	
 ~/repo/arxiv_one_readout/deciding_runs/analyze.py	1d2c8717250dae914fee96421bef8a8f3d13c220d36e2d95c135a98f311d027b	
 ~/repo/arxiv_one_readout/dd_run/job_dd_ibm_fez.json	cc7dfe1f127d446cd3d3671961a4f57f6c2e78655f5bc23517c39ecc3767a9cb	

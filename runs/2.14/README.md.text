@@ -1,6 +1,6 @@
 Run files for finding 2.14: Light costs neighbors more than waiting does, and a few pay most of it.
 
-Source: Our data, six IBM processors, October 2026. IBM: arXiv:2207.04836, pages 8, 13, 27 and 28. Delft: arXiv:2504.17082, PDF pages 91, 119, 124 and 125, our arithmetic. Run files.
+Source: Our data, six IBM processors, October 2026. IBM: arXiv:2207.04836, pages 8, 13, 27 and 28. Delft: arXiv:2504.17082, PDF pages 91, 119, 124 and 125, our arithmetic. Oxford: arXiv:2412.14853, pages 5 and 6. Two pairs: arXiv:2110.04285, page 13. Run files.
 
 Scripts
 - stated_length.py
@@ -9,6 +9,7 @@ Scripts
 - by_name_long.py
 - two_labs.py
 - delft17.py
+- ibm_oxford.py
 
 What they printed
 - rerun.text
@@ -18,9 +19,11 @@ What they printed
 - stated_length_out.text
 - two_labs_out.text
 - delft17_out.text
+- ibm_oxford_out.text
 
 Data the reading uses
 - delft17_points.text
+- ibm_oxford_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -36,10 +39,11 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 2.14 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-On 31 December 2026 we ran seven scripts again. delft17.py needs only the posted files. Type delft17.py delft17_points.txt. by_name.py, by_name_long.py, no_stretch.py, stated_length.py and wait_fill_check.py need the files from our public archive as well, and stop early without them. two_labs.py needs the two papers named below. Every line the seven printed is the same as in our own runs. They need numpy.
+On 31 December 2026 we ran seven scripts again. delft17.py needs only the posted files. Type delft17.py delft17_points.txt. by_name.py, by_name_long.py, no_stretch.py, stated_length.py and wait_fill_check.py need the files from our public archive as well, and stop early without them. two_labs.py needs the two papers named below. Every line the seven printed is the same as in our own runs. They need numpy. On 31 December 2026 we ran ibm_oxford.py with the two papers named below. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - two_labs.py 2512.12648.pdf 2207.04836.pdf      (needs pymupdf)
+- ibm_oxford.py 2110.04285.pdf 2412.14853.pdf   (needs pymupdf; the points file sits beside this script)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 
 Raw files in our public archive

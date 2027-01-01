@@ -1,4 +1,4 @@
-Run files for finding 2.18: The phase shift follows the number of pulses, not the time between them.
+Run files for finding 2.18: On fez, an extra microsecond after each pulse did not change the shift.
 
 Source: Our data, IBM fez, one run. Run files.
 

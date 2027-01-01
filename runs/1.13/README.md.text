@@ -1,12 +1,13 @@
 Run files for finding 1.13: A stronger pulse gives a larger shift.
 
-Source: Our data, Rigetti Cepheus, 4 October 2026, one run. Zurich: arXiv:2112.03708, page 15. Delft: arXiv:1311.5530, pages 2 and 3. Run files.
+Source: Our data, Rigetti Cepheus, 4 October 2026, one run. Zurich: arXiv:2112.03708, page 15. Delft: arXiv:1311.5530, pages 2 and 3. IBM: arXiv:2110.04285, pages 13 to 15, figure S8. Run files.
 
 Scripts
 - dose2.py
 - atoms.py
 - readout_reach.py
 - delft_per_photon.py
+- ibm_oxford.py
 
 What they printed
 - rerun.text
@@ -15,7 +16,11 @@ What they printed
 - atoms_out.text
 - readout_reach_out.text
 - delft_per_photon_out.text
+- ibm_oxford_out.text
 - dose2_out.text
+
+Data the reading uses
+- ibm_oxford_points.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -29,13 +34,18 @@ Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.13 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
-We ran dose2.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+We ran dose2.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run. On 31 December 2026 we ran ibm_oxford.py with the two papers named below. Every line it printed is the same as in our own run.
 
 What to type after a script's name
 - atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
 - readout_reach.py 1311.5530.pdf 2410.16706.pdf 1411.7403.pdf 2412.14853.pdf      (needs pymupdf, numpy, scipy)
 - delft_per_photon.py 1311.5530.pdf   (needs pymupdf and numpy)
+- ibm_oxford.py 2110.04285.pdf 2412.14853.pdf   (needs pymupdf; the points file sits beside this script)
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
+Raw data
+Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
+Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
 The finding: https://heuremen.org/findings.html#f-84522a2f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

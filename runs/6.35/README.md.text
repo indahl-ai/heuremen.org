@@ -1,4 +1,4 @@
-Run files for finding 6.35: The more charge at the center of an atom, the stronger its brightest X-ray light.
+Run files for finding 6.35: The more charge at the center of an atom, the higher the energy of its main X-ray line.
 
 Source: NIST X-ray transition energies, K-L3, experimental column; our comparison. MIT: arXiv:1809.10480, table I on page 9. Stripped iron: arXiv:1306.4348, table I on page 3. Aluminum: arXiv:2409.15639, page 4. Run files.
 

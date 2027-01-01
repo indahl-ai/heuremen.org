@@ -6,6 +6,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_2.9/two_labs.py	two_labs.py
 ~/repo/papers/findings/recount_2.14/delft17.py	delft17.py
 ~/repo/papers/findings/recount_2.14/delft17_points.txt	delft17_points.text
+~/repo/papers/findings/recount_1.13/ibm_oxford.py	ibm_oxford.py
+~/repo/papers/findings/recount_1.13/ibm_oxford_points.txt	ibm_oxford_points.text
 ~/repo/DISCO/holes/wait_fill_check.py	wait_fill_check.py
 ~/repo/checks/reads_seat/tls_spread.py	tls_spread.py
 ~/repo/DISCO/holes/nodrop.py	nodrop.py

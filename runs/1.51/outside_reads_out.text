@@ -1,0 +1,27 @@
+arXiv:2602.03938, pages 7 to 9 and 33, one qubit read at rising strength
+   FOUND     pulse is 2.3 us in duration
+   FOUND     idle operation with the same duration as the measurement
+   FOUND     Instead, they diverge at high V
+   FOUND     smaller rise in pre-
+   FOUND     For the nominal amplitude setting V = V0, we measure n about 1
+arXiv:2103.03008, page 4, one qubit, light left after the pulse
+   FOUND     = 242 ns
+   FOUND     residual photon population in the measurement cavity
+   FOUND     is large at the shortest delay times (37% at td = 500 ns), but is small (< 6%) for td
+   FOUND     1020 ns
+arXiv:2512.12648, page 16, silicon, two watched qubits
+   FOUND     (9.2 error 0.1) kHz
+   FOUND     (-5.4 error 0.3) kHz
+   FOUND     (-2.6 error 0.4) kHz
+   FOUND     (-9.9 error 0.4) kHz
+   FOUND     capacitance of plunger gates P1 and P2
+Read off figure 5d of arXiv:2602.03938
+   0.0250 read, strongest pulse (1.8 times the ordinary voltage), total energy-loss error strength
+   0.0122 idle of the same length, same run
+   0.0199 read, strongest pulse, suspected jumps above the two states mostly taken out
+   0.017 highest idle anywhere in the sweep
+   read over idle at the strongest: 2.0 times; jumps out: 1.6 times; against the highest idle: 1.5 times
+   an error strength is about a quarter of the share lost, so in 100: read 10, idle 5, read with jumps out 8
+Table 9 of arXiv:2602.03938, page 37, ordinary voltage: of 100 started in 1, how many end in 0
+   after the idle 7.35 (from 0.073 and 0.926)
+   after the read 7.35 (from 0.506, 0.491, -0.434 and 0.434)
