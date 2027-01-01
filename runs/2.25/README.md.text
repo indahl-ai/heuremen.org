@@ -1,12 +1,14 @@
 Run files for finding 2.25: Coherence that looks lost can be read back from the neighbor.
 
-Source: Our data, IBM fez and phoenix, 22 October 2026, no pulses in the run. Run files.
+Source: Our data, IBM fez and phoenix, 22 October 2026, no pulses in the run. Tsinghua: arXiv:1608.04908, pages 2 to 4 and 10; the 8 is our arithmetic. Run files.
 
 Scripts
 - three_home.py
+- tsinghua_sort.py
 
 What they printed
 - rerun2.text
+- tsinghua_sort_out.text
 - zz_0.text
 - zz_rerun_out.text
 - three_home_out.text

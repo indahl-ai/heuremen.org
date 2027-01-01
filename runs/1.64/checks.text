@@ -9,8 +9,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.64/berkeley.py	89c322d9c4b32f8dc3cb0fcb119350fb655411564e917912ead660725255c010	
 ~/repo/papers/findings/recount_1.64/berkeley_out.txt	8c1f13f8e2189c8f1397ce5bcfb4dfe46c4667bc23a204360a2c09e4e85edca8	
 ~/repo/papers/findings/recount_1.64/decker_kingston_out.txt	f555b0adca8ceee11115fe064e0e5f8f1c72accc5d93daeeab385e7ead2533cc	
-~/repo/papers/findings/recount_1.64/row_partner.py	0478147dbb1f8bac00facde91b4e49e8bb14908745bf868eafdd77273b6c4613	
-~/repo/papers/findings/recount_1.64/row_partner_out.txt	c059908f9b9194321d3980ae1a9905125885371ee768d7dcde32ef329436272c	
+~/repo/papers/findings/recount_1.64/row_partner.py	57160a88b16f90c9a9874f706492cce36623b465417efe594226e4e07093f42f	
+~/repo/papers/findings/recount_1.64/row_partner_out.txt	5b4cc80705da5c313526ccdd0e2b3e2d1b14e909274e2f44eb4e8b4da68e9ca5	
 ~/repo/papers/findings/recount_1.64/beijing_pitch.py	b06a7c87f0efd99c87815362a958be1c134b50d9474599cd1a55702868f588f6	
 ~/repo/papers/findings/recount_1.64/beijing_pitch_out.txt	258693f626dc89a9835af68f5524ef62588a3250c63c454c2551bc3a30513f67	
 ~/repo/papers/findings/patch_match/tones.json	663999b449bd1e113abb2f5635103da67baa649a69d5842f40a18d18f8a653c6	

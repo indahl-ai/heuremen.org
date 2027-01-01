@@ -1,6 +1,6 @@
 # Comments taken out and folder names shortened for posting. The code is otherwise as we ran it.
 import json,os,numpy as np
-R=json.load(open(os.path.expanduser('~/repo/checks/reads_seat/look_up_jumps/split_rows.json')))
+R=json.load(open(os.path.expanduser('~/repo/papers/findings/recount_2.2/split_rows.json')))
 OLD=lambda r:r['chip'] in('fez','pittsburgh') and str(r['run']) in('901','902','903'); PH=lambda r:r['chip']=='phoenix'
 def ci(x):
     x=np.array(x); o=[np.percentile(np.median(x[np.random.default_rng(s).integers(0,len(x),(4000,len(x)))],1),[2.5,97.5]) for s in(1,2)]; return '%.3f [%.3f, %.3f] seed 2 [%.3f, %.3f]'%(np.median(x),*o[0],*o[1])

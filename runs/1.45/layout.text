@@ -1,5 +1,7 @@
 where the scripts look for it	where it is
 ~/repo/experts/rigetti/kick_test/barrier21/bar21.py	bar21.py
+~/repo/papers/findings/recount_1.45/from_counts.py	from_counts.py
+~/repo/papers/findings/recount_1.45/barrier_counts.json	barrier_counts.json
 ~/repo/experts/rigetti/kick_test/kick_lib.py	kick_lib.py
 ~/repo/experts/rigetti/kick_test/barrier21/tasks.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/barrier21/tasks.json
 ~/repo/experts/rigetti/kick_test/design.json	runs/raw/rigetti.zip > repo/experts/rigetti/kick_test/design.json

@@ -1,14 +1,16 @@
 Run files for finding 2.24: Lost coherence returns from a coupled neighbor.
 
-Source: Our data, IBM fez and phoenix, 22 October 2026. Run files.
+Source: Our data, IBM fez and phoenix, 22 October 2026. Rigetti and NASA: arXiv:2403.07836, pages 5, 6 and 14, with the sizes measured from the dots in figure 8. Run files.
 
 Scripts
 - home.py
 - worked_out.py
+- rigetti_return.py
 
 What they printed
 - rerun2.text
 - worked_out_out.text
+- rigetti_return_out.text
 - home_out.text
 
 Where the numbers come from

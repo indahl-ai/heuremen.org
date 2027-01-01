@@ -1,16 +1,16 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/checks/reads_seat/look_up_jumps/split.py	868987992f4f0953d53238a1a91b8fa2876bfc643b967c48a742089a0d32e12a	
 ~/repo/papers/findings/rerun2/2.2.txt	a5be6cda6108be94af55de3e34f1947a2306d4a0cb674ef349eb5d62937a5342	
-~/repo/papers/findings/gaps/everyone_2_2_out.txt	e14ca8e3d3aeea1dadb7fcc41900cbe21d26a0c6376f4d62a517737bab99acfd	
-~/repo/papers/findings/gaps/everyone_2_2.py	89acead7c094049a0ec804f08320969c4675af9d0467e43edefd6b7ae8ac5ee4	
-~/repo/checks/reads_seat/look_up_jumps/split_rows.json	08ec9b04fe2947c024aeac6013d0bff5e6a2488156a54d8bf83ee2210dd8cfed	
-~/work/second check/untraced/trap_out.txt	7cb8b4a3e0b429ccb9812d8b94ca08dfcfd6388fc7804700892744e045bf794f	
-~/repo/checks/reads_seat/look_up_jumps/split_out.txt	d70663164cd99f418e73724f17173ccf3423c2c1a0f19d85d10cca15b4bb5ddc	
+~/repo/papers/findings/recount_2.2/everyone_2_2_out.txt	6c06510da6580c44c9873b0582cc4fcf00e890701537c4e65fb713cf9b379bf2	
+~/repo/papers/findings/recount_2.2/everyone_2_2.py	5cb39bb44f695cbb38ab95b5ba8cae255d9b19b420183c1e05fb3609c01b45e8	
+~/repo/papers/findings/recount_2.2/split_rows.json	356791f01d106516875b169fecb9c45aeaf8ee3c9f8799242432eba9d2e6caef	
+~/work/second check/untraced/trap_out.txt	e4c1a230ea880e0493708791e9260e00e1928bfc6e0977768572a3e1df97c8f8	
+~/repo/checks/reads_seat/look_up_jumps/split_out.txt	a5be6cda6108be94af55de3e34f1947a2306d4a0cb674ef349eb5d62937a5342	
 ~/work/second check/untraced/trap.py	300a97e3bc7ec6efbd51d2bc1ab1bea08c2fe9a83f6ea828883b54d38502e25c	
 ~/repo/checks/reads_seat/look_up_jumps/attack.py	49e662a93faef2e9bae11ff386b92eb379c8b54134455fdb9452f8f81f3f893c	
 ~/repo/checks/reads_seat/look_up_jumps/equation.py	f93cf285aae09c6fa096c7ccacd6d716ad60af06c0a3b90676c063058fd0eab1	
 ~/repo/checks/reads_seat/look_up_jumps/turn_equation.py	7939ca0f2ff20b75ca4c7aadafdaa574388378907a6f0b9e773f3c2ce3260542	
 ~/repo/checks/tools/true_looks.py	42ff06da2be450635517030f5b383e4499a7159b1a469cfda235e702ec41d84b	
 ~/repo/checks/layout_catalog.json	02025e9a56afa8bb8d57d852e03b8481cca5be4b4baa2eed60fe6bcb50a7df94	
-~/repo/checks/reads_seat/look_up_jumps/turn_equation_rows.json	2b5be81fadf26c21b57895a613e4558440e388a4697b6870e66e0e234c9db3d0	
+~/repo/checks/reads_seat/look_up_jumps/turn_equation_rows.json	0d54633320cb91fdbd7e119f85c7eecb53c64bd09c03063aeb2cb7184563892b	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_ibm_fez.json	dd5b671e9c39bb0dd2e45938898c6e9042b9edd6ac7498354789aebcfbd9211a	

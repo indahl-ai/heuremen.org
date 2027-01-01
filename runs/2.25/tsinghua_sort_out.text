@@ -1,0 +1,21 @@
+arXiv:1608.04908
+page 2: We experimentally generate such states with α = 2 √ 2
+page 3: behavior with a visibility of 0.89
+page 3: shows no dependence on
+page 3: with a fringe contrast of 0.04
+page 4: two complementary interference patterns appear
+page 4: conditional on the detection of even and odd parities of the WPD
+page 4: are 0.53 and 0.48, respectively
+page 4: the qubit shows no interference
+page 4: contrast of 0.07
+page 4: The imperfection of these conditional interference patterns is mainly due to the infidelity of the Hadamard gates
+our arithmetic: the mean number of photons is 2 root 2 squared, 8
+
+every line of the later pages that prints a contrast or visibility
+page 7: een the JPA readout signal and the pump in such a way that |g⟩and |e⟩states can be distinguished with optimal contrast. Figure 10a shows the histogram of the qubit readout. The histogram is clearly bimodal and well separated. A threshold Vth = 0 is
+page 8: e parity of the WPD being even or odd is Pg;± = 1 2 (1∓cosϕ), which exhibits interference fringes with a unit contrast. The results have a simple explanation. Each of the two coherent states |α⟩ and |−α⟩consists of both evenand odd-parity component
+page 8: complementary interference patterns, that is, the maxima in Pg;+ correspond to the minima in Pg;−. The fringe visibilities associated with these two interference patterns are 0.82 and 0.50, respectively. The reduction of the fringe contrast, compare
+page 8:  associated with these two interference patterns are 0.82 and 0.50, respectively. The reduction of the fringe contrast, compared to the ideal case, can be explained as follows. Due to the finite bandwidth of the pulses used to perform the qubit π/2
+page 8: e more effectively for the even parity than for the odd parity, which accounts for the result that the fringe contrast of Pg;+ is higher than that of 
+page 10:  one taking into account the qubit decay: Pg,g,g/(Pg,g,g +Pe,e,e) ≈1/(1+e−1.2×2/9.5) = 0.56. The small fringe contrast mainly comes from the residual vacuum which can be further excluded by performing additional operations D(α) and RY π,0 and then 
+page 10: tate discrimination, the corresponding conditional probability Pg;O,α shows almost no oscillation (the fringe contrast is less than 0.01). The reason is that |α⟩state is nearly perfectly distinguished from |−α⟩and |0⟩in this process. As a result, P

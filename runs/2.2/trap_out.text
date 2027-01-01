@@ -1,4 +1,4 @@
 runs 130
-stretched n 126 runs pooled 0.944 {'aachen': (18, 1.011), 'boston': (9, 1.017), 'fez': (3, 1.098), 'kingston': (34, 0.924), 'marrakesh': (22, 0.936), 'pittsburgh': (40, 0.931)} middle of chip middles 0.974
-exp+gauss n 126 runs pooled 0.974 {'aachen': (18, 0.977), 'boston': (9, 0.975), 'fez': (3, 1.215), 'kingston': (34, 0.96), 'marrakesh': (22, 1.114), 'pittsburgh': (40, 0.948)} middle of chip middles 0.976
-interp n 126 runs pooled 0.914 {'aachen': (18, 0.875), 'boston': (9, 0.856), 'fez': (3, 1.059), 'kingston': (34, 0.926), 'marrakesh': (22, 0.999), 'pittsburgh': (40, 0.912)} middle of chip middles 0.919
+stretched n 126 runs pooled 0.943 {'aachen': (18, 1.005), 'boston': (9, 1.017), 'fez': (3, 1.1), 'kingston': (34, 0.92), 'marrakesh': (22, 0.936), 'pittsburgh': (40, 0.934)} middle of chip middles 0.970
+exp+gauss n 126 runs pooled 0.965 {'aachen': (18, 0.974), 'boston': (9, 0.972), 'fez': (3, 1.176), 'kingston': (34, 0.939), 'marrakesh': (22, 1.109), 'pittsburgh': (40, 0.949)} middle of chip middles 0.973
+interp n 126 runs pooled 0.914 {'aachen': (18, 0.875), 'boston': (9, 0.857), 'fez': (3, 1.066), 'kingston': (34, 0.918), 'marrakesh': (22, 0.999), 'pittsburgh': (40, 0.912)} middle of chip middles 0.915

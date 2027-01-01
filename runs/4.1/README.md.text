@@ -1,6 +1,6 @@
 Run files for finding 4.1: One microwave photon splits into lower-frequency photons at a single Josephson junction.
 
-Source: Fraudet and others, Physical Review Letters 134, 013804, arXiv:2405.00411; Yale’s readout, arXiv:2506.05306, pages 1 to 7; NIST, arXiv:2603.13837, page 4 and figure 3; Maryland, arXiv:2010.02099, pages 1 to 4, and arXiv:2203.17186, pages 3 and 4; Yale, arXiv:2506.24070, pages 3, 8, 19 and 21 and figure A3a, with our arithmetic.
+Source: Fraudet and others, Physical Review Letters 134, 013804, arXiv:2405.00411; Yale’s readout, arXiv:2506.05306, pages 1 to 7; NIST, arXiv:2603.13837, page 4 and figure 3; Maryland, arXiv:2010.02099, pages 1 to 4, and arXiv:2203.17186, pages 3 and 4; Yale, arXiv:2506.24070, pages 3, 8, 19 and 21 and figure A3a, with our arithmetic. Run files.
 
 Scripts
 - yale_split.py
@@ -19,7 +19,7 @@ Numbers on the page that these files do not print as such: 9.13, 3.16, 10, 2.7, 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 4.1 SOME_EMPTY_FOLDER
-We have not run this one from the posted files alone, and it may stop on a file we do not post.
+On 31 December 2026 we ran all four scripts from the posted files, each with the paper it reads. Every line they printed is the same as in our own run. Type yale_split.py 2506.24070.pdf, nist_three_photons.py 2603.13837.pdf and yale_readout_split.py 2506.05306.pdf. Those three need pymupdf. For the fourth, type yale_lines.py 2506.24070.pdf yale_lines_rows.tsv. The second name is the file it writes its rows to. It needs pypdf, numpy and pillow. An older copy of 2506.05306.pdf can store its symbols differently, and then one line says NOT FOUND. The copy we downloaded on 31 December gives every line.
 
 The finding: https://heuremen.org/findings.html#f-4ef2729f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

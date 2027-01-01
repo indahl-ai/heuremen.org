@@ -25,7 +25,7 @@ Numbers on the page that these files do not print as such: 6.5, 10,000, 100,000,
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 4.46 SOME_EMPTY_FOLDER
-On 31 December 2026 we ran all four scripts, each with the paper or thesis it reads. Every line they printed is the same as in our own run. For caltech_pulse.py, type caltech_pulse.py 2111.02587.pdf. maryland_neighbor.py reads a University of Maryland thesis. The thesis isn't posted here. Open https://drum.lib.umd.edu/items/b6e6bf94-3583-48ed-b383-f652885d5842 in a browser, download the PDF yourself, and type its file name after maryland_neighbor.py. Both scripts need pymupdf.
+On 31 December 2026 we ran all seven scripts, each with the paper or thesis it reads. Every line they printed is the same as in our own run. For five of them, type the PDF's name after the script's: caltech_pulse.py 2111.02587.pdf, chalmers_hops.py 2602.01945.pdf, helsinki_tone.py 2102.00484.pdf, nist_three_photons.py 2603.13837.pdf. The fifth, maryland_neighbor.py, reads a University of Maryland thesis. The thesis isn't posted here. Open https://drum.lib.umd.edu/items/b6e6bf94-3583-48ed-b383-f652885d5842 in a browser, download the PDF yourself, and type its file name after maryland_neighbor.py. All five need pymupdf.
 
 What to type after a script's name
 - yale_readout_rate.py 2302.12330.pdf   (needs pymupdf and numpy)

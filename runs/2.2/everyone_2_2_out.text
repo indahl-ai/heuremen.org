@@ -1,46 +1,46 @@
 Finding 2.2. Time under pulses over the same time waiting; middle run, 95% range from redrawing whole runs, 4,000 draws.
 
 every run, seven processors | runs 144
-  stretched with a start cost 0.933 [0.913, 0.957] seed 2 [0.913, 0.957] | without one 1.125 [1.109, 1.153] seed 2 [1.109, 1.154] | plain waits read as pulses 0.947, n 134
-            start cost, microseconds 3.235 [2.849, 3.622] seed 2 [2.849, 3.645] | runs at the edge of the fit (2.0): 7
-  exp+gauss with a start cost 0.937 [0.919, 0.955] seed 2 [0.919, 0.955] | without one 1.154 [1.128, 1.178] seed 2 [1.128, 1.179] | plain waits read as pulses 0.978, n 134
-            start cost, microseconds 3.659 [3.280, 4.253] seed 2 [3.289, 4.267] | runs at the edge of the fit (2.0): 0
-  interp    with a start cost 1.036 [1.021, 1.049] seed 2 [1.023, 1.049] | without one 1.082 [1.065, 1.090] seed 2 [1.069, 1.090] | plain waits read as pulses 0.918, n 134
-            start cost, microseconds 0.705 [0.406, 0.987] seed 2 [0.419, 0.974] | runs at the edge of the fit (2.0): 0
+  stretched with a start cost 0.934 [0.918, 0.957] seed 2 [0.918, 0.958] | without one 1.124 [1.104, 1.158] seed 2 [1.105, 1.158] | plain waits read as pulses 0.949, n 137
+            start cost, microseconds 3.241 [2.828, 3.728] seed 2 [2.828, 3.693] | runs at the edge of the fit (2.0): 7
+  exp+gauss with a start cost 0.939 [0.919, 0.951] seed 2 [0.919, 0.951] | without one 1.146 [1.114, 1.163] seed 2 [1.114, 1.163] | plain waits read as pulses 0.971, n 137
+            start cost, microseconds 3.477 [3.017, 3.974] seed 2 [3.031, 3.985] | runs at the edge of the fit (2.0): 1
+  interp    with a start cost 1.031 [1.010, 1.046] seed 2 [1.010, 1.046] | without one 1.081 [1.065, 1.090] seed 2 [1.067, 1.091] | plain waits read as pulses 0.918, n 137
+            start cost, microseconds 0.760 [0.477, 1.017] seed 2 [0.479, 1.005] | runs at the edge of the fit (2.0): 0
 
 every run, six processors (phoenix beside) | runs 136
-  stretched with a start cost 0.928 [0.910, 0.946] seed 2 [0.910, 0.946] | without one 1.118 [1.106, 1.139] seed 2 [1.106, 1.141] | plain waits read as pulses 0.945, n 131
-            start cost, microseconds 3.421 [3.025, 3.853] seed 2 [2.966, 3.844] | runs at the edge of the fit (2.0): 0
-  exp+gauss with a start cost 0.933 [0.915, 0.950] seed 2 [0.915, 0.950] | without one 1.145 [1.121, 1.164] seed 2 [1.120, 1.164] | plain waits read as pulses 0.975, n 131
-            start cost, microseconds 3.797 [3.413, 4.300] seed 2 [3.411, 4.287] | runs at the edge of the fit (2.0): 0
-  interp    with a start cost 1.041 [1.025, 1.052] seed 2 [1.025, 1.052] | without one 1.084 [1.076, 1.101] seed 2 [1.075, 1.100] | plain waits read as pulses 0.916, n 131
-            start cost, microseconds 0.791 [0.468, 1.048] seed 2 [0.468, 1.054] | runs at the edge of the fit (2.0): 0
+  stretched with a start cost 0.929 [0.911, 0.949] seed 2 [0.910, 0.949] | without one 1.114 [1.101, 1.136] seed 2 [1.101, 1.136] | plain waits read as pulses 0.946, n 132
+            start cost, microseconds 3.327 [3.069, 3.835] seed 2 [3.007, 3.833] | runs at the edge of the fit (2.0): 0
+  exp+gauss with a start cost 0.934 [0.916, 0.946] seed 2 [0.916, 0.946] | without one 1.135 [1.106, 1.155] seed 2 [1.106, 1.155] | plain waits read as pulses 0.968, n 132
+            start cost, microseconds 3.504 [3.118, 4.000] seed 2 [3.112, 3.998] | runs at the edge of the fit (2.0): 0
+  interp    with a start cost 1.035 [1.009, 1.050] seed 2 [1.009, 1.050] | without one 1.085 [1.076, 1.099] seed 2 [1.076, 1.100] | plain waits read as pulses 0.916, n 132
+            start cost, microseconds 0.847 [0.614, 1.050] seed 2 [0.615, 1.062] | runs at the edge of the fit (2.0): 0
 
 as first counted: runs 901 to 903 on fez and pittsburgh out, phoenix out | runs 130
-  stretched with a start cost 0.927 [0.909, 0.944] seed 2 [0.909, 0.944] | without one 1.118 [1.106, 1.139] seed 2 [1.106, 1.139] | plain waits read as pulses 0.944, n 126
-            start cost, microseconds 3.433 [3.027, 3.887] seed 2 [3.027, 3.891] | runs at the edge of the fit (2.0): 0
-  exp+gauss with a start cost 0.932 [0.914, 0.948] seed 2 [0.914, 0.948] | without one 1.145 [1.121, 1.164] seed 2 [1.121, 1.164] | plain waits read as pulses 0.974, n 126
-            start cost, microseconds 3.842 [3.415, 4.314] seed 2 [3.415, 4.320] | runs at the edge of the fit (2.0): 0
-  interp    with a start cost 1.041 [1.024, 1.052] seed 2 [1.024, 1.052] | without one 1.084 [1.076, 1.100] seed 2 [1.076, 1.100] | plain waits read as pulses 0.914, n 126
-            start cost, microseconds 0.799 [0.469, 1.060] seed 2 [0.469, 1.060] | runs at the edge of the fit (2.0): 0
+  stretched with a start cost 0.928 [0.909, 0.947] seed 2 [0.909, 0.947] | without one 1.114 [1.101, 1.136] seed 2 [1.101, 1.134] | plain waits read as pulses 0.943, n 126
+            start cost, microseconds 3.333 [3.075, 3.844] seed 2 [3.075, 3.844] | runs at the edge of the fit (2.0): 0
+  exp+gauss with a start cost 0.932 [0.915, 0.944] seed 2 [0.915, 0.944] | without one 1.135 [1.107, 1.155] seed 2 [1.107, 1.155] | plain waits read as pulses 0.965, n 126
+            start cost, microseconds 3.545 [3.179, 4.004] seed 2 [3.165, 4.003] | runs at the edge of the fit (2.0): 0
+  interp    with a start cost 1.034 [1.008, 1.049] seed 2 [1.007, 1.049] | without one 1.085 [1.077, 1.099] seed 2 [1.077, 1.099] | plain waits read as pulses 0.914, n 126
+            start cost, microseconds 0.867 [0.641, 1.066] seed 2 [0.639, 1.066] | runs at the edge of the fit (2.0): 0
 
 the six runs left out before | runs 6
-  stretched with a start cost 1.041 [0.776, 1.095] seed 2 [0.776, 1.095] | without one 1.128 [1.049, 1.247] seed 2 [1.049, 1.247] | plain waits read as pulses 0.967, n 5
-            start cost, microseconds 1.192 [-1.131, 7.142] seed 2 [-1.131, 7.142] | runs at the edge of the fit (2.0): 0
-  exp+gauss with a start cost 1.007 [0.796, 1.030] seed 2 [0.796, 1.030] | without one 1.131 [1.072, 1.240] seed 2 [1.072, 1.240] | plain waits read as pulses 0.988, n 5
-            start cost, microseconds 2.164 [1.445, 6.724] seed 2 [1.445, 6.724] | runs at the edge of the fit (2.0): 0
-  interp    with a start cost 1.038 [0.965, 1.134] seed 2 [0.965, 1.134] | without one 1.099 [1.044, 1.175] seed 2 [1.044, 1.175] | plain waits read as pulses 0.924, n 5
-            start cost, microseconds 0.160 [-0.828, 3.157] seed 2 [-0.828, 3.157] | runs at the edge of the fit (2.0): 0
+  stretched with a start cost 1.040 [0.771, 1.094] seed 2 [0.771, 1.094] | without one 1.126 [1.051, 1.242] seed 2 [1.051, 1.242] | plain waits read as pulses 0.972, n 6
+            start cost, microseconds 1.243 [-1.125, 7.200] seed 2 [-1.125, 7.200] | runs at the edge of the fit (2.0): 0
+  exp+gauss with a start cost 1.010 [0.793, 1.035] seed 2 [0.793, 1.035] | without one 1.132 [1.072, 1.233] seed 2 [1.072, 1.233] | plain waits read as pulses 1.020, n 6
+            start cost, microseconds 2.187 [1.397, 6.708] seed 2 [1.397, 6.708] | runs at the edge of the fit (2.0): 0
+  interp    with a start cost 1.046 [0.965, 1.133] seed 2 [0.965, 1.133] | without one 1.097 [1.047, 1.171] seed 2 [1.047, 1.171] | plain waits read as pulses 0.968, n 6
+            start cost, microseconds 0.057 [-0.827, 3.163] seed 2 [-0.827, 3.163] | runs at the edge of the fit (2.0): 0
 
 phoenix alone | runs 8
-  stretched with a start cost 2.000 [2.000, 2.000] seed 2 [2.000, 2.000] | without one 1.214 [1.183, 1.372] seed 2 [1.183, 1.330] | plain waits read as pulses 2.000, n 3
-            start cost, microseconds -13.649 [-14.390, -12.976] seed 2 [-14.390, -13.218] | runs at the edge of the fit (2.0): 7
-  exp+gauss with a start cost 1.772 [1.305, 1.872] seed 2 [1.416, 1.872] | without one 1.438 [1.357, 1.543] seed 2 [1.357, 1.518] | plain waits read as pulses 2.000, n 3
-            start cost, microseconds -6.580 [-7.193, 8.131] seed 2 [-7.193, 1.761] | runs at the edge of the fit (2.0): 0
-  interp    with a start cost 1.013 [0.990, 1.048] seed 2 [0.990, 1.048] | without one 0.985 [0.980, 0.990] seed 2 [0.980, 0.990] | plain waits read as pulses 1.091, n 3
-            start cost, microseconds -0.556 [-1.025, -0.140] seed 2 [-1.025, -0.140] | runs at the edge of the fit (2.0): 0
+  stretched with a start cost 2.000 [2.000, 2.000] seed 2 [2.000, 2.000] | without one 1.235 [1.169, 1.271] seed 2 [1.169, 1.271] | plain waits read as pulses 2.000, n 5
+            start cost, microseconds -13.941 [-14.361, -13.580] seed 2 [-14.361, -13.580] | runs at the edge of the fit (2.0): 7
+  exp+gauss with a start cost 1.783 [1.458, 1.962] seed 2 [1.465, 1.962] | without one 1.489 [1.370, 1.626] seed 2 [1.370, 1.624] | plain waits read as pulses 2.000, n 5
+            start cost, microseconds -6.078 [-8.290, 4.207] seed 2 [-8.290, 1.608] | runs at the edge of the fit (2.0): 1
+  interp    with a start cost 1.016 [1.004, 1.025] seed 2 [1.004, 1.025] | without one 0.983 [0.974, 0.992] seed 2 [0.969, 0.992] | plain waits read as pulses 2.000, n 5
+            start cost, microseconds -0.480 [-1.095, -0.312] seed 2 [-1.095, -0.312] | runs at the edge of the fit (2.0): 0
 
 plain waits read as pulses, by processor, every run
-  stretched {'aachen': (18, 1.011), 'boston': (9, 1.017), 'fez': (5, 1.077), 'kingston': (34, 0.924), 'marrakesh': (22, 0.936), 'phoenix': (3, 2.0), 'pittsburgh': (43, 0.936)}
-  exp+gauss {'aachen': (18, 0.977), 'boston': (9, 0.975), 'fez': (5, 1.168), 'kingston': (34, 0.96), 'marrakesh': (22, 1.114), 'phoenix': (3, 2.0), 'pittsburgh': (43, 0.95)}
-  interp {'aachen': (18, 0.875), 'boston': (9, 0.856), 'fez': (5, 1.059), 'kingston': (34, 0.926), 'marrakesh': (22, 0.999), 'phoenix': (3, 1.091), 'pittsburgh': (43, 0.912)}
+  stretched {'aachen': (18, 1.005), 'boston': (9, 1.017), 'fez': (6, 1.026), 'kingston': (34, 0.92), 'marrakesh': (22, 0.936), 'phoenix': (5, 2.0), 'pittsburgh': (43, 0.938)}
+  exp+gauss {'aachen': (18, 0.974), 'boston': (9, 0.972), 'fez': (6, 1.112), 'kingston': (34, 0.939), 'marrakesh': (22, 1.109), 'phoenix': (5, 2.0), 'pittsburgh': (43, 0.951)}
+  interp {'aachen': (18, 0.875), 'boston': (9, 0.857), 'fez': (6, 1.048), 'kingston': (34, 0.918), 'marrakesh': (22, 0.999), 'phoenix': (5, 2.0), 'pittsburgh': (43, 0.913)}

@@ -1,0 +1,15 @@
+arXiv:2612.48607
+page 9: T1 on 24 of 154 qubits, T2 on 14 of 153
+page 9: on 68 of the 133 inside its range
+page 9: Independent noise in two tools cannot correlate; a shared change can
+page 9: for these either an error bar is too small or the parameter moved between the tools’ measurements
+page 10: is not calibrated on hardware
+page 23: (about one hour)
+page 23: QE default mean(C1,C2) −QE1 154 16.0 [12.1, 19.8]
+page 23: QE default mean(C2,C3) −QE2 154 16.1 [12.1, 20.1]
+page 23: QE, floor fixed mean(C1,C2) −QE1 154 −0.118 [−2.87, 2.63]
+page 23: QE, floor fixed mean(C2,C3) −QE2 154 −1.57 [−4.10, 0.949]
+page 24: Repeatability of each method between repeats about 20 minutes apart (real drift included)
+page 24: −2.10 [−5.23, 1.03]
+page 25: +0.26 [+0.10, +0.40]
+the -2.10 above is the mean change in T1, percent, from the first check to the second, about 20 minutes apart (table H3); no mean for the whole hour was found

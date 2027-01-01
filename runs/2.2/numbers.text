@@ -1,14 +1,14 @@
 words on the page	where they come from	words in the printout, or the sum
 144 runs on seven processors	everyone_2_2_out.txt	every run, seven processors | runs 144
-between 0.93 and 1.04	everyone_2_2_out.txt	stretched with a start cost 0.933
-between 0.93 and 1.04	everyone_2_2_out.txt	interp    with a start cost 1.036
-0.7 to 3.7 microseconds	everyone_2_2_out.txt	start cost, microseconds 3.659
-0.7 to 3.7 microseconds	everyone_2_2_out.txt	start cost, microseconds 0.705
-1.08 to 1.15	everyone_2_2_out.txt	without one 1.082
-1.08 to 1.15	everyone_2_2_out.txt	without one 1.154
-by 2% to 8%		sum: (1-0.978)*100==2.2
-by 2% to 8%		sum: (1-0.918)*100==8.2
-17% on any single processor	everyone_2_2_out.txt	'fez': (5, 1.168)
-gave 1.01, 1.77 and 2.00	everyone_2_2_out.txt	with a start cost 1.013
-gave 1.01, 1.77 and 2.00	everyone_2_2_out.txt	with a start cost 1.772
-gave 1.01, 1.77 and 2.00	everyone_2_2_out.txt	with a start cost 2.000
+between 0.93 and 1.03	everyone_2_2_out.txt	stretched with a start cost 0.934
+between 0.93 and 1.03	everyone_2_2_out.txt	interp    with a start cost 1.031
+0.8 to 3.5 microseconds	everyone_2_2_out.txt	start cost, microseconds 3.477
+0.8 to 3.5 microseconds	everyone_2_2_out.txt	start cost, microseconds 0.760
+1.08 to 1.15	everyone_2_2_out.txt	without one 1.081
+1.08 to 1.15	everyone_2_2_out.txt	without one 1.146
+by 3% to 8%		sum: (1-0.971)*100==2.9
+by 3% to 8%		sum: (1-0.918)*100==8.2
+14% on any single processor	everyone_2_2_out.txt	'boston': (9, 0.857)
+gave 1.02, 1.78 and 2.00	everyone_2_2_out.txt	with a start cost 1.016
+gave 1.02, 1.78 and 2.00	everyone_2_2_out.txt	with a start cost 1.783
+gave 1.02, 1.78 and 2.00	everyone_2_2_out.txt	with a start cost 2.000

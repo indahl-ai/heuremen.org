@@ -1,0 +1,57 @@
+arXiv:2403.07836
+page 5: The ZZ crosstalk between the qubit pair manifests as a beating in the Ramsey measurement, at a frequency proportional to the crosstalk magnitude
+page 5: the system undergoes a rapid loss of fidelity far exceeding the simple dephasing rate
+page 6: 35.6give or take 1.8 kHz
+page 6: 39.1 give or take 0.3 kHz
+page 6: The slightly higher measurement uncertainty on the beating frequency is attributed to the larger number of fit parameters in the model, and reduced signal strength over the time frame
+
+neighbor in 1: 158 dots
+   0.0 to  3.3 microseconds: 0.96 (12 dots)
+   3.3 to  6.7 microseconds: 0.96 (13 dots)
+   6.7 to 10.0 microseconds: 0.89 (14 dots)
+  10.0 to 13.3 microseconds: 0.78 (13 dots)
+  13.3 to 16.7 microseconds: 0.78 (13 dots)
+  16.7 to 20.0 microseconds: 0.66 (13 dots)
+  20.0 to 23.3 microseconds: 0.57 (14 dots)
+  23.3 to 26.7 microseconds: 0.56 (13 dots)
+  26.7 to 30.0 microseconds: 0.52 (13 dots)
+  30.0 to 33.3 microseconds: 0.49 (14 dots)
+  33.3 to 36.7 microseconds: 0.51 (13 dots)
+  36.7 to 40.0 microseconds: 0.58 (13 dots)
+  a step of the same width centered on 14: 0.78
+  a step of the same width centered on 25: 0.56
+  a step of the same width centered on 38: 0.58
+
+neighbor in both: 158 dots
+   0.0 to  3.3 microseconds: 0.98 (12 dots)
+   3.3 to  6.7 microseconds: 0.94 (13 dots)
+   6.7 to 10.0 microseconds: 0.84 (13 dots)
+  10.0 to 13.3 microseconds: 0.53 (14 dots)
+  13.3 to 16.7 microseconds: 0.37 (13 dots)
+  16.7 to 20.0 microseconds: 0.46 (13 dots)
+  20.0 to 23.3 microseconds: 0.56 (14 dots)
+  23.3 to 26.7 microseconds: 0.59 (13 dots)
+  26.7 to 30.0 microseconds: 0.57 (13 dots)
+  30.0 to 33.3 microseconds: 0.33 (14 dots)
+  33.3 to 36.7 microseconds: 0.20 (13 dots)
+  36.7 to 40.0 microseconds: 0.16 (13 dots)
+  a step of the same width centered on 14: 0.27
+  a step of the same width centered on 25: 0.59
+  a step of the same width centered on 38: 0.16
+
+neighbor in 0: 158 dots
+   0.0 to  3.3 microseconds: 0.98 (12 dots)
+   3.3 to  6.7 microseconds: 0.98 (13 dots)
+   6.7 to 10.0 microseconds: 0.94 (13 dots)
+  10.0 to 13.3 microseconds: 0.83 (14 dots)
+  13.3 to 16.7 microseconds: 0.85 (13 dots)
+  16.7 to 20.0 microseconds: 0.77 (14 dots)
+  20.0 to 23.3 microseconds: 0.64 (13 dots)
+  23.3 to 26.7 microseconds: 0.58 (13 dots)
+  26.7 to 30.0 microseconds: 0.53 (14 dots)
+  30.0 to 33.3 microseconds: 0.44 (13 dots)
+  33.3 to 36.7 microseconds: 0.40 (13 dots)
+  36.7 to 40.0 microseconds: 0.36 (13 dots)
+  a step of the same width centered on 14: 0.85
+  a step of the same width centered on 25: 0.58
+  a step of the same width centered on 38: 0.36

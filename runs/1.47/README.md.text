@@ -1,4 +1,4 @@
-Run files for finding 1.47: The energy equation holds through 32 pulses on kingston and fez.
+Run files for finding 1.47: The energy a pulsed qubit keeps can be calculated from its first 16 pulses, out to 32, on kingston and fez.
 
 Source: Our data, IBM kingston and fez, October 2026, three runs on each. RIKEN: arXiv:2608.25484, page 8. Run files.
 

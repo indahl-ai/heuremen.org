@@ -43,6 +43,7 @@ for t,runs in(('TWO RUNS, 21 and 22 October, six layouts a processor',OLD),('A T
     for o in(True,False):
         for b in(True,False): W=[r for r in V if r['own'] is o and bool(r['on'])==b]; print('  own patch %s, row partner %s: turned %s | lost %s'%('pulsed' if o else 'dark  ','pulsed' if b else 'dark  ',f(W,'turned'),f(W)))
 V=[r for r in R if r['run']=='distance' and r['lay']=='ball' and r['on']]; print('  the layout in it that was new: lost with the row partner pulsed',f(V))
+print('  by name, kept:',' | '.join('%s q%d %.3f'%(r['c'],r['q'],r['k']) for r in sorted(V,key=lambda r:r['k']) if r['lost']))
 print('\nPITCH GAP between the neighbor and its pulsed row partner, two runs')
 for c in('fez','marrakesh'):
     g=lambda r:min(1000*abs(T[c][str(m)]-T[c][str(r['q'])]) for m in r['on'])
