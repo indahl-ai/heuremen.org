@@ -37,7 +37,7 @@ We once held some qubits back for later tests. These printouts leave them out or
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
   python3 get.py 1.5 SOME_EMPTY_FOLDER
-On 31 December 2026 we ran b1_5.py, overlap.py, signs.py, patch.py, suspects.py and dots.py from the posted files alone. Every line they printed is the same as in our own runs. After dots.py, type ibm_fez or ibm_kingston. lineup.py printed 31 of its 34 lines. The other three need calibration records that IBM gives to account holders. dots.py and lineup.py need scipy.
+On 31 December 2026 we ran b1_5.py, overlap.py, signs.py, patch.py, suspects.py and dots.py from the posted files alone. Every line they printed is the same as in our own runs. After dots.py, type ibm_fez or ibm_kingston. lineup.py printed the first 31 of our 46 lines, not counting blank ones. The other 15 need calibration records that IBM gives to account holders, and without them it says no record found. dots.py and lineup.py need scipy.
 
 What to type after a script's name
 - dots.py CHIP

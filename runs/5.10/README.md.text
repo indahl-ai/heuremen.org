@@ -10,6 +10,9 @@ What they printed
 - niobium_sound_out.text
 - two_films_out.text
 
+Data the reading uses
+- cooling_points.text
+
 Numbers on the page that these files do not print as such: 50, 2.35, 86, 4.2. Some are sums, rounded sizes or settings.
 
 Running it

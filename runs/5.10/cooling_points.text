@@ -1,0 +1,14 @@
+# arXiv:1104.3242, page 8, figure 6a. Voltage from sound as a share of its value just above the temperature where the metal turns superconducting. Read by eye off a scanned plot by two readers, good to about 0.02.
+# metal  temperature_as_a_share_of_the_superconducting_one  share_of_voltage
+aluminum 0.997 0.90
+aluminum 0.98 0.54
+aluminum 0.973 0.27
+aluminum 0.964 0.37
+aluminum 0.954 0.12
+gallium 0.997 0.27
+# The plot stops near 0.95, which is 5% below.
+# arXiv:2008.09948, page 21, figure 2B, niobium selenide, strongest sound (30 microwatts). Voltage in millionths of a volt against current in milliamps, read by eye by two readers.
+# current voltage
+0.01 -1.0
+0.03 0.4
+# The voltage points against the current up to about 0.02 milliamps and with it from there to about 0.05.

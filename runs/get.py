@@ -4,6 +4,7 @@ Some raw files are too large for this site and sit in our public archive on Zeno
 Download and unpack those parts yourself, then add the folder you unpacked them in: python3 get.py 1.24 my_empty_folder --archive UNPACKED_FOLDER
 Then run a script with HOME set to that folder. get.py prints the command, and names any Python package you still need."""
 import ast,hashlib,io,os,re,sys,zipfile,urllib.request,urllib.error,importlib.util
+from site import ENABLE_USER_SITE,getuserbase,getusersitepackages
 ARC=None
 if '--archive' in sys.argv[1:-1]: i=sys.argv.index('--archive'); ARC=os.path.abspath(sys.argv[i+1]); del sys.argv[i:i+2]
 if len(sys.argv)<3: sys.exit(__doc__)
@@ -74,9 +75,10 @@ for l in (there('runs/%s/README.md.text'%n) or '').splitlines():
     elif on and l.startswith('- ') and l.count(' ')>1: k,v=l[2:].split(' ',1); SAY[k]=re.sub(r'\s+\([^()]*\)$','',v).strip()
     else: on=False
 full=lambda a:' '.join('"%s"'%(out+w[1:]) if w.startswith('~/') else w for w in a.split())   # a shell would read ~ as your own home folder
+OWN=' PYTHONUSERBASE="%s"'%getuserbase() if ENABLE_USER_SITE and os.path.isdir(getusersitepackages()) else ''   # Python looks for your own packages under HOME, and the line below moves HOME
 def show(p,a=''):
     a=full(a)
-    print('  cd "%s" && HOME="%s" python3 "%s" %s'%(os.path.dirname(p),out,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
+    print('  cd "%s" && HOME="%s"%s python3 "%s" %s'%(os.path.dirname(p),out,OWN,os.path.join(out,'run.py'),(os.path.basename(p)+' '+a).strip()))
     if not a and os.path.basename(p) in SAY: print('      after %s, type: %s'%(os.path.basename(p),full(SAY[os.path.basename(p)])))
 main=[(os.path.normpath(os.path.join(out,c[0][2:])),c[1]) for c in (l.split('\t') for l in (there('runs/%s/commands.text'%n) or '').splitlines()[1:])]; main=[m for m in main if m[0] in first]
 REAL={'numpy':'numpy','scipy':'scipy','astropy':'astropy','matplotlib':'matplotlib','pandas':'pandas','numba':'numba','h5py':'h5py','qiskit':'qiskit','qiskit_ibm_runtime':'qiskit-ibm-runtime','qiskit_aer':'qiskit-aer','braket':'amazon-braket-sdk','boto3':'boto3','botocore':'botocore','iqm':'iqm-client','pypdf':'pypdf','pymupdf':'pymupdf','fitz':'pymupdf','yaml':'PyYAML','requests':'requests'}
