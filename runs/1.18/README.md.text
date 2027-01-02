@@ -47,6 +47,10 @@ Added 30 December 2026
 - bridges_out.text
 - checks.text
 - commands.text
+- far_pairs.py
+- far_pairs_out.text
+- four_pairs_24oct.py
+- four_pairs_24oct_out.text
 - gap_power.py
 - gap_power_out.text
 - hs_2.py
@@ -71,6 +75,9 @@ Added 30 December 2026
 - tones.py
 - tones_out.text
 - where.text
+- which_light.py
+- which_light_arms.text
+- which_light_out.text
 own87_2.py is our own copy of own87.py, set up for get.py. The two are not identical.
 same_qubit_2.py is the same program as same_qubit.py with its notes taken out, set up for get.py.
 hs_2.py is our own copy of hs.py, set up for get.py. The two are not identical.
@@ -102,3 +109,9 @@ How the turn falls with the tone gap, and near tones in another patch (2 January
 - To run it: python3 gap_power.py tones.json reach_run.zip. The zip is in runs/raw. It needs numpy.
 - At eight pulses a turn past 22.5 degrees a pulse comes round and reads as something else. 14 of the 468 readings that also have 2 and 4 pulses had, all with the patch pulsed, and they are undone here. The other layouts have eight pulses only, so there the sizes of the biggest turns cannot be checked. The printout gives the powers with the two backward marrakesh readings brought round, beside the powers as counted.
 - Marrakesh q56 with q57 pulsed reads 15.8 degrees with an error of 7.3, because almost none of its signal was left. It is in the 108 and not in the 12.
+
+Four far pairs, and which light turns them (2 January 2027)
+- far_pairs.py: every pair in a patch 400 MHz or more apart, at three ways of falling with the gap. Put gap_power.py and tones.json beside it, then python3 far_pairs.py tones.json reach_run.zip (from runs/raw).
+- which_light.py counts from which_light_arms.text: python3 which_light.py, that table, tones.json. The raw runs are too large to post, and the script also holds the code that made the table.
+- four_pairs_24oct.py: how far away the near-tone qubits were, and the fez run of 24 October with q32 dark. Put gap_power.py beside it, then python3 four_pairs_24oct.py tones.json reach_run.zip after_light_out.text (the last is 2.18's printout).
+- Fez runs 1081 to 1083 had q22 pulsed and q11 dark, and test nothing for q30, because q30 sat at 0 there and had no turn to show.

@@ -1,8 +1,11 @@
 where the scripts look for it	where it is
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/analyze_hebrew.py	analyze_hebrew.py
 ~/repo/papers/findings/recount_2.18/after_light.py	after_light.py
+~/repo/papers/findings/recount_2.18/q131_halfway.py	q131_halfway.py
+~/repo/papers/findings/recount_2.18/dark_wait_kingston.py	dark_wait_kingston.py
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/hebrew.py	hebrew.py
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/job_hebrew.json	runs/raw/ball_run.zip > repo/the_show/runs/2026-10-24-hebrew-ball/job_hebrew.json
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/raw_hebrew_J0.npz	runs/raw/ball_run.zip > repo/the_show/runs/2026-10-24-hebrew-ball/raw_hebrew_J0.npz
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/raw_hebrew_J1.npz	runs/raw/ball_run.zip > repo/the_show/runs/2026-10-24-hebrew-ball/raw_hebrew_J1.npz
+~/repo/papers/findings/recount_2.18/dark_wait_kingston_arms.txt	dark_wait_kingston_arms.text

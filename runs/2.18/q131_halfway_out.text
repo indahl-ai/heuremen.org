@@ -1,0 +1,38 @@
+q131 on kingston with the pulsed qubits halfway: did the dark change it? 7 October 2026 runs 1201 to 1203, counted 2 January 2027, defined after seeing the data.
+
+1. q131, turn against its own wait, degrees (signal with pulses, signal in the wait)
+   pulsed at 0, 2 pulses back to back -100 (0.83, 0.77) |  -82 (0.82, 0.75) | -107 (0.71, 0.75)
+   pulsed at 0, 2 pulses with dark    -100 (0.67, 0.76) |  -99 (0.70, 0.64) |  -94 (0.70, 0.70)
+   pulsed at 0, 4 pulses back to back  162 (0.71, 0.57) |  178 (0.74, 0.79) |  166 (0.75, 0.67)
+   pulsed at 0, 4 pulses with dark    -177 (0.42, 0.53) | -177 (0.64, 0.55) |  166 (0.62, 0.50)
+   pulsed at 1, 2 pulses back to back   86 (0.56, 0.70) |   91 (0.69, 0.73) |   85 (0.54, 0.80)
+   pulsed at 1, 2 pulses with dark      66 (0.54, 0.73) |   81 (0.62, 0.83) |   45 (0.55, 0.72)
+   pulsed at 1, 4 pulses back to back  144 (0.51, 0.61) |  167 (0.52, 0.69) |  166 (0.54, 0.75)
+   pulsed at 1, 4 pulses with dark     152 (0.25, 0.62) |  158 (0.31, 0.50) |  149 (0.42, 0.59)
+   pulsed at half, 2 pulses back to back  -17 (0.46, 0.50) |   -4 (0.54, 0.54) |  -19 (0.43, 0.45)
+   pulsed at half, 2 pulses with dark     156 (0.57, 0.13) |  144 (0.65, 0.13) | -171 (0.71, 0.10)
+   pulsed at half, 4 pulses back to back  164 (0.27, 0.46) | -170 (0.34, 0.48) |  163 (0.36, 0.38)
+   pulsed at half, 4 pulses with dark     179 (0.35, 0.41) |  173 (0.31, 0.45) |  169 (0.50, 0.53)
+
+2. q131 halfway against the average of 0 and 1, X and Y, average of three runs
+   back to back  1: read +0.60 +0.40 | average of 0 and 1 +0.56 +0.48 | error of the reading 0.03 0.03 | 0 alone +0.54 +0.49 | 1 alone +0.59 +0.47
+   back to back  2: read +0.34 +0.32 | average of 0 and 1 +0.32 +0.38 | error of the reading 0.03 0.03 | 0 alone +0.04 +0.78 | 1 alone +0.59 -0.02
+   back to back  4: read -0.27 -0.17 | average of 0 and 1 -0.29 -0.16 | error of the reading 0.03 0.04 | 0 alone -0.71 +0.18 | 1 alone +0.13 -0.50
+   with dark     2: read +0.01 +0.64 | average of 0 and 1 -0.04 +0.59 | error of the reading 0.04 0.03 | 0 alone +0.16 +0.67 | 1 alone -0.23 +0.52
+   with dark     4: read -0.38 +0.03 | average of 0 and 1 -0.30 +0.04 | error of the reading 0.03 0.04 | 0 alone -0.42 +0.36 | 1 alone -0.17 -0.28
+   wait, short   1: read +0.21 -0.56 | average of 0 and 1 +0.23 -0.54 | error of the reading 0.03 0.03 | 0 alone +0.74 -0.20 | 1 alone -0.28 -0.89
+   wait, short   2: read +0.43 +0.25 | average of 0 and 1 +0.41 +0.31 | error of the reading 0.03 0.04 | 0 alone +0.75 -0.12 | 1 alone +0.06 +0.74
+   wait, short   4: read +0.39 +0.19 | average of 0 and 1 +0.34 +0.20 | error of the reading 0.03 0.04 | 0 alone +0.61 -0.28 | 1 alone +0.08 +0.67
+   wait, long    2: read -0.04 -0.10 | average of 0 and 1 -0.05 -0.12 | error of the reading 0.04 0.04 | 0 alone +0.66 -0.24 | 1 alone -0.76 +0.01
+   wait, long    4: read +0.45 -0.08 | average of 0 and 1 +0.43 -0.02 | error of the reading 0.03 0.04 | 0 alone +0.39 -0.36 | 1 alone +0.48 +0.31
+   all arms: squared misses in errors, added up, 57 over 60 readings
+   pulses back to back: squared misses in errors, added up, 14 over 18 readings
+   pulses with dark: squared misses in errors, added up, 17 over 12 readings
+   waits: squared misses in errors, added up, 25 over 30 readings
+   share of 0 that fits best: 0.51 (0.48 to 0.53 at 95%)
+   turn against the wait with two pulses, straight from the average of 0 and 1: ['back to back [-22, -1, -17]', 'with dark [171, 144, 144]']
+
+3. every neighbor watched: squared misses over readings, 1 is what the shot errors allow
+   half and half        q131 0.94 | middle of 61 neighbors 0.99 | largest 1.47 | past 1.5: 
+   as if all were at 0  q131 17.97 | middle of 61 neighbors 1.08 | largest 17.97 | past 1.5: q131 18.0, q69 9.3, q57 5.8, q134 5.1, q43 4.7, q102 4.2, q150 3.2, q105 3.0, q24 2.5, q46 1.9, q1 1.6
+   as if all were at 1  q131 18.66 | middle of 61 neighbors 1.06 | largest 18.66 | past 1.5: q131 18.7, q69 9.1, q43 5.4, q134 4.5, q57 4.5, q150 3.0, q102 2.9, q105 2.8, q24 2.6, q46 2.6, q37 1.7, q125 1.6

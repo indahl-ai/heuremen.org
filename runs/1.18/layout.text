@@ -8,6 +8,9 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/patch_match/matched.py	matched.py
 ~/repo/papers/findings/recount_1.18/row_ends_all.py	row_ends_all.py
 ~/repo/papers/findings/recount_1.18/gap_power.py	gap_power.py
+~/repo/papers/findings/recount_1.18/far_pairs.py	far_pairs.py
+~/repo/papers/findings/recount_1.18/which_light.py	which_light.py
+~/repo/papers/findings/recount_1.18/four_pairs_24oct.py	four_pairs_24oct.py
 ~/work/reader_check/post_1.18/same_qubit.py	same_qubit_2.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/check_f/last_ride/ll88/after.py	after.py

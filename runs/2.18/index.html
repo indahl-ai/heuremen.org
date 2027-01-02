@@ -3,22 +3,29 @@
 <p><a href="/findings.html#f-48fcdb92">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
 <h1>Run files for finding 2.18</h1><pre>Run files for finding 2.18: On fez, an extra microsecond after each pulse did not change the shift.
 
-Source: Our data, IBM fez, one run. Run files.
+Source: Our data, IBM fez, one run of 24 October 2026, and IBM kingston, three runs of 7 October 2026. Run files.
 
 Scripts
 - analyze_hebrew.py
 - after_light.py
+- q131_halfway.py
+- dark_wait_kingston.py
 
 What they printed
 - rerun.text
 - rerun2.text
 - after_light_out.text
+- q131_halfway_out.text
+- dark_wait_kingston_out.text
+- dark_wait_kingston_arms.text
 - hebrew_out.text
 - second_check.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 38, 64. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - hebrew.py
@@ -29,6 +36,9 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran analyze_hebrew.py from the posted files alone on 30 December 2026. Every reading it printed is the same as in our own run. The seconds each job took are left out of the posted files, so those two figures are blank.
 
+What to type after a script&#x27;s name
+- q131_halfway.py dark_wait_kingston_arms.txt
+
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
@@ -38,6 +48,14 @@ Does a neighbor keep turning once the light is off? (2 January 2027)
 - To run it: unpack ball_run.zip from runs/raw, then python3 after_light.py and the folder that holds job_hebrew.json. It needs numpy.
 - The signal of q27 was nearly gone after 13 pulses with the dark microsecond. It stays in, with its wide error. Without it the answer for the rest is -3%.
 
+The same question on kingston with 3 microseconds of dark (2 January 2027)
+- dark_wait_kingston.py counts from dark_wait_kingston_arms.text, a table of the average signal and its error for each run, arm and neighbor. The raw runs are too large to post, and the script also holds the code that made the table.
+- To run it: python3 dark_wait_kingston.py dark_wait_kingston_arms.text. It needs numpy. Defined after the data.
+- q131_halfway.py uses the same table: python3 q131_halfway.py dark_wait_kingston_arms.text. It asks whether a reading with the pulsed qubits halfway is the average of the readings at 0 and at 1.
+- To run after_light.py from the fez count above: python3 after_light.py FOLDER, where FOLDER is the unpacked one that holds job_hebrew.json.
+- Corrected before posting: the first count tried only 60 degrees a pulse either way and gave q131 the wrong sign with the pulsed qubits at 1. It now tries the whole circle.
+- A planted dark rate of 100 percent reads short with the pulsed qubits at 1, because q131 turns so fast that it wraps. Planted rates of 10 and 50 percent read back right.
+
 The finding: https://heuremen.org/findings.html#f-48fcdb92
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="after_light.py">after_light.py</a></li><li><a href="after_light_out.text">after_light_out.text</a></li><li><a href="analyze_hebrew.py">analyze_hebrew.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="hebrew.py">hebrew.py</a></li><li><a href="hebrew_out.text">hebrew_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="after_light.py">after_light.py</a></li><li><a href="after_light_out.text">after_light_out.text</a></li><li><a href="analyze_hebrew.py">analyze_hebrew.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="dark_wait_kingston.py">dark_wait_kingston.py</a></li><li><a href="dark_wait_kingston_arms.text">dark_wait_kingston_arms.text</a></li><li><a href="dark_wait_kingston_out.text">dark_wait_kingston_out.text</a></li><li><a href="hebrew.py">hebrew.py</a></li><li><a href="hebrew_out.text">hebrew_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="q131_halfway.py">q131_halfway.py</a></li><li><a href="q131_halfway_out.text">q131_halfway_out.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

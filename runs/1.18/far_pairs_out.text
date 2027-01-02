@@ -1,0 +1,83 @@
+Neighbors far off in tone from the one pulsed qubit in their patch, against what the same pulsed qubit does to its closer neighbors. 2 January 2027, defined after seeing the data.
+The size is set by the pulsed qubit's own neighbors under 350 MHz away (middle of turn x gap^power), then carried out to the far neighbor at powers 2, 1.6 and 1. Every far pair is counted, 400 MHz or more apart.
+Needs gap_power.py beside it, numpy, tones.json (argument 1) and reach_run.zip (argument 2).
+
+far pairs 27 | on all three processors 27
+  over by three errors and turned 1 degree or more, power 2: {3: ['q19 by q33', 'q28 by q11', 'q30 by q11', 'q34 by q33'], 2: ['q18 by q11'], 1: ['q10 by q11', 'q14 by q12', 'q14 by q33']}
+  over by three errors and turned 1 degree or more, power 1.6: {3: ['q19 by q33', 'q28 by q11', 'q30 by q11', 'q34 by q33'], 2: ['q18 by q11'], 1: ['q10 by q11', 'q14 by q12', 'q14 by q33']}
+  over by three errors and turned 1 degree or more, power 1: {3: ['q28 by q11', 'q30 by q11', 'q34 by q33'], 2: ['q18 by q11'], 1: ['q10 by q11', 'q14 by q12']}
+
+every far pair, turn a pulse (error) and what is expected at powers 2 / 1.6 / 1
+  q34 by q33 fez 462 MHz: 3.90 (0.15) against 0.25 / 0.39 / 0.88, from 5 near neighbors| marrakesh 477 MHz: 9.33 (0.15) against 0.92 / 1.36 / 3.33, from 5 near neighbors| kingston 462 MHz: 3.94 (0.14) against 0.45 / 0.71 / 1.42, from 5 near neighbors
+  q28 by q11 fez 455 MHz: 2.39 (0.19) against 0.08 / 0.11 / 0.18, from 4 near neighbors| marrakesh 462 MHz: 4.63 (0.36) against 0.47 / 0.82 / 1.25, from 4 near neighbors| kingston 455 MHz: 3.58 (0.35) against 0.33 / 0.54 / 0.82, from 4 near neighbors
+  q30 by q11 fez 615 MHz: 1.89 (0.17) against 0.04 / 0.07 / 0.14, from 4 near neighbors| marrakesh 618 MHz: 3.53 (0.24) against 0.26 / 0.52 / 0.93, from 4 near neighbors| kingston 615 MHz: 3.02 (0.17) against 0.18 / 0.33 / 0.61, from 4 near neighbors
+  q19 by q33 fez 553 MHz: 1.19 (0.25) against 0.17 / 0.29 / 0.74, from 5 near neighbors| marrakesh 546 MHz: 3.37 (0.27) against 0.70 / 1.10 / 2.91, from 5 near neighbors| kingston 553 MHz: 1.43 (0.14) against 0.31 / 0.54 / 1.19, from 5 near neighbors
+  q10 by q11 fez 766 MHz: 0.97 (0.32) against 0.03 / 0.05 / 0.11, from 4 near neighbors| marrakesh 769 MHz: 2.23 (0.17) against 0.17 / 0.36 / 0.75, from 4 near neighbors| kingston 766 MHz: 0.71 (0.46) against 0.12 / 0.23 / 0.49, from 4 near neighbors
+  q14 by q33 fez 615 MHz: 0.97 (0.17) against 0.14 / 0.25 / 0.67, from 5 near neighbors| marrakesh 630 MHz: 1.93 (0.19) against 0.53 / 0.87 / 2.52, from 5 near neighbors| kingston 615 MHz: 0.53 (0.13) against 0.25 / 0.45 / 1.07, from 5 near neighbors
+  q18 by q11 fez 698 MHz: 0.16 (0.20) against 0.03 / 0.06 / 0.12, from 4 near neighbors| marrakesh 681 MHz: 1.70 (0.21) against 0.22 / 0.44 / 0.85, from 4 near neighbors| kingston 698 MHz: 1.29 (0.17) against 0.14 / 0.27 / 0.53, from 4 near neighbors
+  q49 by q70 fez 547 MHz: 0.16 (0.24) against 0.10 / 0.19 / 0.41, from 4 near neighbors| marrakesh 543 MHz: 0.46 (0.22) against -0.00 / -0.00 / 0.01, from 4 near neighbors| kingston 547 MHz: 0.35 (0.18) against 0.29 / 0.44 / 0.77, from 4 near neighbors
+  q14 by q12 fez 457 MHz: 0.11 (0.23) against 0.12 / 0.18 / 0.31, from 6 near neighbors| marrakesh 453 MHz: 1.51 (0.20) against 0.26 / 0.39 / 0.70, from 6 near neighbors| kingston 457 MHz: 0.26 (0.14) against 0.45 / 0.65 / 1.19, from 6 near neighbors
+  q69 by q70 fez 463 MHz: 0.11 (0.22) against 0.14 / 0.25 / 0.49, from 4 near neighbors| marrakesh 458 MHz: 0.22 (0.19) against -0.00 / -0.00 / 0.01, from 4 near neighbors| kingston 463 MHz: 0.10 (0.16) against 0.41 / 0.57 / 0.91, from 4 near neighbors
+  q104 by q87 fez 465 MHz: 0.24 (0.14) against 0.03 / 0.04 / 0.08, from 4 near neighbors| marrakesh 459 MHz: 0.80 (0.20) against 0.67 / 0.98 / 1.41, from 4 near neighbors| kingston 465 MHz: 0.08 (0.14) against 0.32 / 0.39 / 0.54, from 4 near neighbors
+  q136 by q123 fez 695 MHz: 0.22 (0.20) against 0.02 / 0.02 / 0.09, from 3 near neighbors| marrakesh 685 MHz: 1.50 (0.78) against 0.29 / 0.54 / 1.04, from 3 near neighbors| kingston 695 MHz: 0.06 (0.29) against 0.09 / 0.13 / 0.25, from 3 near neighbors
+  q59 by q53 fez 619 MHz: 0.59 (0.30) against 0.01 / 0.02 / 0.05, from 4 near neighbors| marrakesh 617 MHz: 0.23 (0.32) against 0.11 / 0.20 / 0.43, from 4 near neighbors| kingston 619 MHz: 0.06 (0.33) against 0.13 / 0.23 / 0.60, from 4 near neighbors
+  q140 by q123 fez 461 MHz: 0.05 (0.18) against 0.04 / 0.05 / 0.13, from 3 near neighbors| marrakesh 460 MHz: 0.64 (0.39) against 0.65 / 1.02 / 1.55, from 3 near neighbors| kingston 461 MHz: 0.28 (0.25) against 0.19 / 0.25 / 0.38, from 3 near neighbors
+  q2 by q0 fez 453 MHz: -0.02 (0.13) against 0.03 / 0.04 / 0.06, from 5 near neighbors| marrakesh 456 MHz: 0.49 (0.25) against 0.50 / 0.82 / 1.62, from 5 near neighbors| kingston 453 MHz: 0.57 (0.21) against 0.61 / 1.20 / 1.68, from 5 near neighbors
+  q50 by q48 fez 450 MHz: -0.03 (0.14) against 0.10 / 0.17 / 0.31, from 6 near neighbors| marrakesh 455 MHz: 0.02 (0.20) against 0.09 / 0.15 / 0.30, from 6 near neighbors| kingston 450 MHz: 0.03 (0.19) against 0.46 / 0.78 / 1.40, from 6 near neighbors
+  q54 by q53 fez 687 MHz: 0.19 (0.19) against 0.01 / 0.02 / 0.05, from 4 near neighbors| marrakesh 695 MHz: -0.04 (0.27) against 0.09 / 0.17 / 0.38, from 4 near neighbors| kingston 687 MHz: 0.79 (0.27) against 0.10 / 0.19 / 0.54, from 4 near neighbors
+  q90 by q89 fez 691 MHz: -0.04 (0.19) against 0.02 / 0.04 / 0.16, from 3 near neighbors| marrakesh 697 MHz: 0.34 (0.38) against 0.06 / 0.10 / 0.28, from 3 near neighbors| kingston 691 MHz: 0.61 (0.28) against 0.07 / 0.16 / 0.60, from 3 near neighbors
+  q110 by q89 fez 538 MHz: 0.13 (0.20) against 0.03 / 0.07 / 0.21, from 3 near neighbors| marrakesh 550 MHz: -0.11 (0.29) against 0.10 / 0.14 / 0.36, from 3 near neighbors| kingston 538 MHz: 0.00 (0.29) against 0.11 / 0.24 / 0.77, from 3 near neighbors
+  q86 by q87 fez 769 MHz: -0.20 (0.23) against 0.01 / 0.02 / 0.05, from 4 near neighbors| marrakesh 769 MHz: 0.80 (0.44) against 0.24 / 0.43 / 0.84, from 4 near neighbors| kingston 769 MHz: 0.23 (0.32) against 0.12 / 0.18 / 0.33, from 4 near neighbors
+  q51 by q70 fez 623 MHz: -0.27 (0.27) against 0.08 / 0.15 / 0.36, from 4 near neighbors| marrakesh 613 MHz: -0.23 (0.17) against -0.00 / -0.00 / 0.01, from 4 near neighbors| kingston 623 MHz: 0.12 (0.17) against 0.23 / 0.35 / 0.68, from 4 near neighbors
+  q97 by q87 fez 697 MHz: -0.27 (0.18) against 0.01 / 0.02 / 0.05, from 4 near neighbors| marrakesh 673 MHz: 0.28 (0.21) against 0.31 / 0.53 / 0.96, from 4 near neighbors| kingston 697 MHz: 0.09 (0.15) against 0.14 / 0.21 / 0.36, from 4 near neighbors
+  q122 by q123 fez 756 MHz: 0.36 (0.22) against 0.01 / 0.02 / 0.08, from 3 near neighbors| marrakesh 772 MHz: -0.28 (0.70) against 0.23 / 0.44 / 0.93, from 3 near neighbors| kingston 756 MHz: 0.19 (0.31) against 0.07 / 0.12 / 0.23, from 3 near neighbors
+  q42 by q63 fez 532 MHz: 0.43 (0.18) against 0.07 / 0.11 / 0.23, from 5 near neighbors| marrakesh 536 MHz: 0.30 (0.28) against 0.46 / 0.94 / 2.42, from 5 near neighbors| kingston 532 MHz: -0.31 (0.15) against 0.36 / 0.67 / 1.89, from 5 near neighbors
+  q106 by q87 fez 624 MHz: -0.45 (0.25) against 0.02 / 0.03 / 0.06, from 4 near neighbors| marrakesh 614 MHz: 0.39 (0.29) against 0.37 / 0.62 / 1.05, from 4 near neighbors| kingston 624 MHz: 0.51 (0.19) against 0.18 / 0.24 / 0.40, from 4 near neighbors
+  q98 by q89 fez 621 MHz: -0.51 (0.57) against 0.02 / 0.05 / 0.18, from 3 near neighbors| marrakesh 618 MHz: -0.13 (0.35) against 0.08 / 0.12 / 0.32, from 3 near neighbors| kingston 621 MHz: -0.12 (0.33) against 0.09 / 0.19 / 0.67, from 3 near neighbors
+  q56 by q63 fez 466 MHz: 0.30 (0.15) against 0.09 / 0.14 / 0.26, from 5 near neighbors| marrakesh 465 MHz: -4.51 (2.40) against 0.61 / 1.18 / 2.79, from 5 near neighbors| kingston 466 MHz: 0.48 (0.19) against 0.46 / 0.83 / 2.16, from 5 near neighbors
+
+a harder test, power 2: the far turn against the closer neighbor that calls for the most, not the middle one
+  q19 by q33 fez 1.19 (0.25) against 2.18, not over by three errors| marrakesh 3.37 (0.27) against 2.60, not over by three errors| kingston 1.43 (0.14) against 0.78, over by three errors
+  q28 by q11 fez 2.39 (0.19) against 0.20, over by three errors| marrakesh 4.63 (0.36) against 0.98, over by three errors| kingston 3.58 (0.35) against 0.51, over by three errors
+  q30 by q11 fez 1.89 (0.17) against 0.11, over by three errors| marrakesh 3.53 (0.24) against 0.55, over by three errors| kingston 3.02 (0.17) against 0.28, over by three errors
+  q34 by q33 fez 3.90 (0.15) against 3.12, over by three errors| marrakesh 9.33 (0.15) against 3.41, over by three errors| kingston 3.94 (0.14) against 1.11, over by three errors
+
+the same four neighbors with nothing pulsed in their own patch and a qubit within 10 MHz of their tone pulsed in another patch
+  q28: 7 readings
+     fez, around q69: 0.06 (0.21) | near in tone: q64 9 MHz, q68 8 MHz, q72 6 MHz | with q11 pulsed it was 2.39
+     fez, around q90: -0.17 (0.20) | near in tone: q68 8 MHz, q72 6 MHz, q108 10 MHz | with q11 pulsed it was 2.39
+     marrakesh, around q69: -0.05 (0.23) | near in tone: q64 4 MHz, q68 6 MHz, q72 3 MHz | with q11 pulsed it was 4.63
+     marrakesh, around q90: 0.06 (0.23) | near in tone: q68 6 MHz, q72 3 MHz, q108 2 MHz, q112 9 MHz | with q11 pulsed it was 4.63
+     marrakesh, control-run ten: 0.70 (0.58) | near in tone: q100 8 MHz | with q11 pulsed it was 4.63
+     kingston, around q69: -0.04 (0.14) | near in tone: q64 9 MHz, q68 8 MHz, q72 6 MHz | with q11 pulsed it was 3.58
+     kingston, around q90: 0.24 (0.14) | near in tone: q68 8 MHz, q72 6 MHz, q108 10 MHz | with q11 pulsed it was 3.58
+  q30: 6 readings
+     fez, around q69: 0.28 (0.16) | near in tone: q66 6 MHz, q70 9 MHz, q74 6 MHz | with q11 pulsed it was 1.89
+     fez, around q90: -0.26 (0.16) | near in tone: q66 6 MHz, q70 9 MHz, q74 6 MHz, q110 5 MHz | with q11 pulsed it was 1.89
+     marrakesh, around q69: -0.20 (0.21) | near in tone: q66 3 MHz, q70 9 MHz, q74 5 MHz | with q11 pulsed it was 3.53
+     marrakesh, around q90: -0.14 (0.21) | near in tone: q66 3 MHz, q70 9 MHz, q74 5 MHz, q106 6 MHz, q110 2 MHz, q114 6 MHz | with q11 pulsed it was 3.53
+     kingston, around q69: -0.21 (0.15) | near in tone: q66 6 MHz, q70 9 MHz, q74 6 MHz | with q11 pulsed it was 3.02
+     kingston, around q90: -0.06 (0.15) | near in tone: q66 6 MHz, q70 9 MHz, q74 6 MHz, q110 5 MHz | with q11 pulsed it was 3.02
+  q34: 6 readings
+     fez, around q69: -0.01 (0.16) | near in tone: q66 10 MHz, q74 10 MHz | with q33 pulsed it was 3.90
+     fez, around q90: 0.31 (0.15) | near in tone: q66 10 MHz, q74 10 MHz, q110 9 MHz | with q33 pulsed it was 3.90
+     marrakesh, around q69: 0.09 (0.15) | near in tone: q66 4 MHz, q70 10 MHz, q74 6 MHz | with q33 pulsed it was 9.33
+     marrakesh, around q90: -0.11 (0.15) | near in tone: q66 4 MHz, q70 10 MHz, q74 6 MHz, q106 7 MHz, q110 3 MHz, q114 5 MHz | with q33 pulsed it was 9.33
+     kingston, around q69: -0.02 (0.15) | near in tone: q66 10 MHz, q74 10 MHz | with q33 pulsed it was 3.94
+     kingston, around q90: 0.13 (0.15) | near in tone: q66 10 MHz, q74 10 MHz, q110 9 MHz | with q33 pulsed it was 3.94
+  q19: 9 readings
+     fez, around q69: -0.08 (0.24) | near in tone: q57 2 MHz, q58 3 MHz, q97 1 MHz, q98 1 MHz | with q33 pulsed it was 1.19
+     fez, around q90: 0.07 (0.25) | near in tone: q57 2 MHz, q58 3 MHz, q97 1 MHz, q98 1 MHz, q99 5 MHz | with q33 pulsed it was 1.19
+     fez, control-run ten: -0.58 (0.49) | near in tone: q138 8 MHz | with q33 pulsed it was 1.19
+     fez, dose-repeat ten: 0.97 (0.50) | near in tone: q138 8 MHz | with q33 pulsed it was 1.19
+     marrakesh, around q69: -0.08 (0.26) | near in tone: q57 3 MHz, q58 1 MHz, q98 4 MHz | with q33 pulsed it was 3.37
+     marrakesh, around q90: -0.03 (0.26) | near in tone: q57 3 MHz, q58 1 MHz, q98 4 MHz, q99 9 MHz | with q33 pulsed it was 3.37
+     kingston, around q69: -0.13 (0.13) | near in tone: q57 2 MHz, q58 3 MHz, q97 1 MHz, q98 1 MHz | with q33 pulsed it was 1.43
+     kingston, around q90: 0.13 (0.14) | near in tone: q57 2 MHz, q58 3 MHz, q97 1 MHz, q98 1 MHz, q99 5 MHz | with q33 pulsed it was 1.43
+     kingston, control-run ten: -0.29 (0.27) | near in tone: q138 8 MHz | with q33 pulsed it was 1.43
+
+run by run
+  q28 by q11 {'fez': [('third run, spread', 1.7), ('control-run 39', 2.4), ('dose-repeat 39', 2.4)], 'marrakesh': [('third run, spread', 5.1), ('control-run 39', 4.2)], 'kingston': [('third run, spread', 2.8), ('control-run 39', 4.3)]}
+  q30 by q11 {'fez': [('third run, spread', 1.4), ('control-run 39', 2.1), ('dose-repeat 39', 1.9)], 'marrakesh': [('third run, spread', 4.8), ('control-run 39', 2.3)], 'kingston': [('third run, spread', 3.1), ('control-run 39', 2.9)]}
+  q34 by q33 {'fez': [('around q71', 3.9)], 'marrakesh': [('around q71', 9.3)], 'kingston': [('around q71', 3.9)]}
+  q19 by q33 {'fez': [('around q71', 1.2)], 'marrakesh': [('around q71', 3.4)], 'kingston': [('around q71', 1.4)]}

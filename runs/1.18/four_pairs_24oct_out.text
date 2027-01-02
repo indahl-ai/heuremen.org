@@ -1,0 +1,20 @@
+Two checks on the four far pairs. 2 January 2027, defined after seeing the data.
+1: how many links away the near-tone qubit was. 2: fez, 24 October, q0 to q19 pulsed and q22 and q32 dark: each neighbor's turn a pulse against one over the gap squared, added over every pulsed qubit in its patch. One scale: the middle of the other neighbors, leaving out q28, q30, q34 and the neighbor itself.
+python3 four_pairs_24oct.py tones.json reach_run.zip after_light_out.txt, with gap_power.py beside it. Needs numpy.
+q28: partner q32 is 4 links away | the 7 own-patch-dark readings had their nearest close tone at links [8, 8, 8, 8, 8, 8, 18]
+q30: partner q22 is 8 links away | the 6 own-patch-dark readings had their nearest close tone at links [8, 8, 8, 8, 8, 8]
+q34: partner q70 is 8 links away | the 6 own-patch-dark readings had their nearest close tone at links [8, 8, 8, 8, 8, 8]
+q19: partner q59 is 8 links away | the 9 own-patch-dark readings had their nearest close tone at links [8, 8, 8, 8, 8, 8, 24, 24, 24]
+
+fez, 24 October, q0 to q19 pulsed, q22 and q32 dark. turn a pulse = my rate x 1.66 us
+  q22 6.27 | formula sum 2.38, scale from the others 0.57 to 2.30, middle 1.14 | pulsed in its patch [(0, 300), (1, 539), (2, 153), (3, 612), (16, 82)]
+  q23 1.20 | formula sum 2.41, scale from the others 0.95 to 2.99, middle 1.15 | pulsed in its patch [(0, 84), (1, 155), (2, 538), (3, 228), (16, 466)]
+  q24 0.96 | formula sum 0.94, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(4, 153), (5, 390), (6, 303), (7, 458), (17, 237)]
+  q26 2.37 | formula sum 2.46, scale from the others 0.57 to 2.99, middle 1.15 | pulsed in its patch [(4, 309), (5, 546), (6, 147), (7, 614), (17, 81)]
+  q27 2.74 | formula sum 2.71, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(4, 76), (5, 161), (6, 532), (7, 229), (17, 466)]
+  q28 1.15 | formula sum 0.93, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(8, 153), (9, 388), (10, 310), (11, 456), (18, 242)]
+  q30 4.63 | formula sum 2.37, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(8, 313), (9, 548), (10, 151), (11, 616), (18, 82)]
+  q31 2.27 | formula sum 2.75, scale from the others 0.57 to 2.99, middle 1.15 | pulsed in its patch [(8, 76), (9, 159), (10, 540), (11, 227), (18, 471)]
+  q32 1.86 | formula sum 0.92, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(12, 156), (13, 392), (14, 302), (15, 460), (19, 240)]
+  q34 5.79 | formula sum 2.06, scale from the others 0.57 to 2.99, middle 1.14 | pulsed in its patch [(12, 305), (13, 541), (14, 153), (15, 609), (19, 91)]
+  q35 2.64 | formula sum 2.67, scale from the others 0.57 to 2.99, middle 1.15 | pulsed in its patch [(12, 78), (13, 158), (14, 535), (15, 226), (19, 474)]

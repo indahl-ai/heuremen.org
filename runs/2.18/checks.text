@@ -4,6 +4,11 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/rerun2/2.18.txt	801db03f8402e036ac70ce89e1918e5acb625326c6ba33ca2b03b167d74c7dcf	
 ~/repo/papers/findings/recount_2.18/after_light.py	a2589130886acd0924279e943f0852a3450189a1fcce32a4ec07bd2f3e39bada	
 ~/repo/papers/findings/recount_2.18/after_light_out.txt	a55245b4daacd3eeaecac07ff16c4f95922144751ab7054a4d892aeb7cf21ff3	
+~/repo/papers/findings/recount_2.18/q131_halfway.py	88484f42884040354ddb405aa36996a718f5b6d6b189d6f49ad0c9c60e5b9fed	
+~/repo/papers/findings/recount_2.18/q131_halfway_out.txt	88223ad51334eb1c6e8bee42b7700431f9a6042479cbc8f6c6f4b83257d2a74e	
+~/repo/papers/findings/recount_2.18/dark_wait_kingston.py	ac7747f7b9e719d091f3f440ade11fd1d7d21e0cb7bb6f4a86b5f7b5040ed043	
+~/repo/papers/findings/recount_2.18/dark_wait_kingston_out.txt	b3f42f7f00cea4d4d110ae236e9fd16e14235009406bdba968829e599669bc7a	
+~/repo/papers/findings/recount_2.18/dark_wait_kingston_arms.txt	10fc47b323d6e2b51be5554e66430f49d291ac3152b408c8eacaeb56eebdafa9	
 ~/work/clock/last_ride/s5/hebrew_out.txt	801db03f8402e036ac70ce89e1918e5acb625326c6ba33ca2b03b167d74c7dcf	
 ~/work/check_l/ride/r/48fcdb92.txt	3ed11106e9607b6e83734937930bab543869428753d47c05d1bdc789d7203586	
 ~/repo/the_show/runs/2026-10-24-hebrew-ball/hebrew.py	2204e0e16f4c43d5b59c7f918d18be15ed9f894bbe0763b3079ae721803cfb51	
