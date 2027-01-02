@@ -13,6 +13,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.26/first_count_by_size_without_901_to_903_out.txt	e9cdec836f37310673e223369665d1b1157d6d34b4ada217474b1c3a4e53b6ed	
 ~/repo/papers/findings/recount_1.26/split_out.txt	b7cb9eb5bba28ecfd6b8bbc3b14e37d809b1e3bfdd42f00e7f7acc28f360dace	
 ~/repo/papers/findings/recount_1.26/worlds_noheld_out.txt	1a2ea1565f6384424228baf078a3551f2b8bbda25df8f2189ce1d76c39fb934a	
+~/repo/papers/findings/recount_1.26/reread_first.py	db045af75742651637f6e38b229dbe26419a0849edb7a0c91df4cb800cf0c0a5	
+~/repo/papers/findings/recount_1.26/reread_first_out.txt	9abeda879ff390cc2298919ca81ff791fcc70e3dcc38bc48b4057765b288cdba	
+~/work/second check/left_out_s1/reread_second.py	b946e0b6d188c8acf6094a7fd4b30303f3a7f72dce4a7c7da69f9c9637dfcd9b	
+~/work/second check/left_out_s1/reread_second_out.txt	587b78b4bdfd68666fd3b8667b14b50f2cf6a69cb4914b0d0fa63ddf00518ccc	
 ~/work/second check/held_back_in/repeats_everyone_out.txt	edc332abb751d9d33cfb06bdbd2b9b8e23e6f161682c53c1bc13baf680227439	
 ~/repo/DISCO/receipts/F660/repeats_out.txt	f1679fe6c227b03ec381f7d410642b5c688353e85e5765f6f7fa79865bb81a88	
 ~/work/second check/left_out_s1/repeats_all_runs_out.txt	22ba0c8eba379cd1e72ce265f096b7035b89589ce974707ba5e95c6582d358b3	

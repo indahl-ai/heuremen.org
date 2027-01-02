@@ -29,6 +29,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.18/four_pairs_24oct.py	9268629496f5e0c80e00acdc45c12edefec4afa91dc19cf9ce3242b24df9f2de	
 ~/repo/papers/findings/recount_1.18/four_pairs_24oct_out.txt	656732da88296d71c94d9917191e3d4e7585ef22ec1c8ecdd65ebd392d88e193	
 ~/repo/papers/findings/recount_1.18/which_light_arms.txt	98528715d3bbd0779a9e1c6ce040318ff5bc1150c6e4357eac889b072cc1dd1a	
+~/repo/papers/findings/recount_1.18/patch_of_ten.py	b31f109a6b6e5cf944697e08da65031219e3a06754010405de0a253e28ea0967	
+~/repo/papers/findings/recount_1.18/patch_of_ten_out.txt	a995b7cf49357f7d83702f57dec62952225cad0ee7ddd269b6b69fc35c6943c4	
+~/repo/papers/findings/recount_1.18/other_layouts.py	dd56d03138d7b6ba7f91802e7215fa21afb891be73526bc0c68fabf51f4276f4	
+~/repo/papers/findings/recount_1.18/other_layouts_out.txt	3ddb6d6b0ffe6fca0fe1a3fd132a289d87ab447fd563ee904289f6e595bc2099	
 ~/work/check_f/last_ride/ll88/after_out.txt	69394dad2cf55f64b1b8f90debe6fba1383ed039bb8d3745a144d9ddfbc7399c	
 ~/work/reader_check/post_1.18/same_qubit.py	97bd621df5840ee8fe37486db2defc533ea8bc5b875635230fc1b6ac1c188214	
 ~/work/second check/butwhat/b7.py	d4403d65a5bb29f0982bdef8b8f5295a0a3222d3cadd2e3a4844297a5a31fe2c	

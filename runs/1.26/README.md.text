@@ -8,6 +8,8 @@ Scripts
 - repeats_all_runs.py
 - first_count.py
 - first_count_by_size.py
+- reread_first.py
+- reread_second.py
 - repeats_everyone.py
 - repeats.py
 
@@ -20,6 +22,8 @@ What they printed
 - first_count_by_size_without_901_to_903_out.text
 - split_out.text
 - worlds_noheld_out.text
+- reread_first_out.text
+- reread_second_out.text
 - repeats_everyone_out.text
 - repeats_out.text
 - repeats_all_runs_out.text
@@ -68,6 +72,10 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The waits read the other way (2 January 2027)
+- reread_first.py: put first_count.py, first_count_by_size.py and first_count_arrows.npz beside it (all in this folder), then python3 reread_first.py near. first_count.py follows the waits from one to the next. This takes the circle that gives each reading the smallest turn, which moves 470 of 8,362 readings.
+- reread_second.py: python3 reread_second.py, beside who_alone.py and repeats_all_runs.py. who_alone.py starts the waits from where the pulses point. This follows the waits on their own. It needs the same raw files as who_alone.py.
 
 The finding: https://heuremen.org/findings.html#f-4b9ec5f5
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

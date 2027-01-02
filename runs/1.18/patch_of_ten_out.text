@@ -1,0 +1,43 @@
+Which patch do the 12 qubits between patches belong to: the one above or the one below? 2 January 2027, defined after seeing the data.
+The 12 are q36 to q39, q76 to q79 and q116 to q119. Each is wired to one qubit in the patch above it and one in the patch below. Turned means more than 1 degree a pulse and more than three errors, at eight pulses against an equal wait in the same job.
+With the 12 joined above, a patch is ten qubits, and nine in the bottom four: 156 in all. Near tone: a qubit pulsed in another patch, eight links away or less, within 10 MHz. Kingston is read with fez's tones, an assumption.
+python3 patch_of_ten.py tones.json reach_run.zip, with gap_power.py beside it. Needs numpy.
+patch sizes with the 12 joined above: {10: 12, 9: 4}
+
+1. THE 12, by which of their two patches had a qubit pulsed
+only above: turned 20 of 47 | fez 4 of 17, marrakesh 6 of 15, kingston 10 of 15 | wired straight to a pulsed qubit there 3, tone within 110 MHz there 6, of those turned 6
+only below: turned 0 of 32 | fez 0 of 12, marrakesh 0 of 10, kingston 0 of 10 | wired straight to a pulsed qubit there 17, tone within 110 MHz there 21, of those turned 0
+both: turned 59 of 82 | fez 24 of 36, marrakesh 16 of 23, kingston 19 of 23 | wired straight to a pulsed qubit there 10, tone within 110 MHz there 56, of those turned 53
+neither: turned 0 of 76 | fez 0 of 32, marrakesh 0 of 22, kingston 0 of 22 | wired straight to a pulsed qubit there 0, tone within 110 MHz there 0, of those turned 0
+by name, only above / only below / both / neither: q36 1 of 4 / 0 of 3 / 7 of 11 / 0 of 6; q37 0 of 0 / 0 of 9 / 3 of 7 / 0 of 8; q38 0 of 0 / 0 of 6 / 0 of 0 / 0 of 0; q39 1 of 3 / 0 of 10 / 6 of 7 / 0 of 4; q76 3 of 6 / 0 of 0 / 7 of 11 / 0 of 10; q77 1 of 3 / 0 of 0 / 10 of 10 / 0 of 8; q78 1 of 3 / 0 of 4 / 6 of 7 / 0 of 4; q79 0 of 4 / 0 of 0 / 7 of 7 / 0 of 7; q116 0 of 0 / 0 of 0 / 11 of 11 / 0 of 16; q117 5 of 9 / 0 of 0 / 0 of 0 / 0 of 3; q118 3 of 6 / 0 of 0 / 2 of 11 / 0 of 7; q119 5 of 9 / 0 of 0 / 0 of 0 / 0 of 3
+names that turned with the patch below dark: 8 [36, 39, 76, 77, 78, 117, 118, 119] | with the patch above dark: 0
+read both ways: [36, 39, 78] only above 3 of 10 , only below 0 of 17
+
+2. OWN PATCH DARK, AND A QUBIT PULSED ONE LINK AWAY: past 1 degree, and turned
+the 12 in no patch: 33 of 83 past 1 degree, 32 of them on the 12; turned 31, [('marrakesh', 'control-run ten', 'q104', 2.4)]
+the 12 joined above: 2 of 38 past 1 degree, 1 of them on the 12; turned 1, [('marrakesh', 'control-run ten', 'q104', 2.4)]
+the 12 joined below: 4 of 21 past 1 degree, 3 of them on the 12; turned 4, [('marrakesh', 'control-run ten', 'q104', 2.4)]
+
+3. RANK OF THE SIZE OF THE TURN WITH THE CLOSEST TONE PULSED IN THAT PATCH (minus: a closer tone, a bigger turn)
+above, every reading: fez -0.85 (53 readings), marrakesh -0.46 (38 readings), kingston -0.79 (38 readings)
+above, both patches lit: fez -0.70 (36 readings), marrakesh -0.14 (23 readings), kingston -0.68 (23 readings)
+below, every reading: fez -0.17 (48 readings), marrakesh 0.09 (33 readings), kingston 0.31 (33 readings)
+below, both patches lit: fez -0.37 (36 readings), marrakesh -0.11 (23 readings), kingston 0.23 (23 readings)
+
+4. EVERY QUBIT, PATCHES OF TEN AND NINE
+own patch lit: turned 918 of 1423; own patch dark: turned 19 of 1736
+own patch dark, a tone within 10 MHz pulsed somewhere on the chip: 19 of 1002; no tone that close: 0 of 734
+the 16 that join the two rows inside a patch: lit 90 of 151, dark 1 of 176
+closest two tones inside a patch, joined above: fez 50 MHz, marrakesh 53 MHz
+closest two tones inside a patch, joined below: fez 50 MHz, marrakesh 53 MHz
+
+5. THE LOSS COUNT OF 1.40 WITH PATCHES OF TEN AND NINE, all 156 in
+at most one pulsed in the patch, near tone: lost clearly 44 of 746
+at most one pulsed in the patch, no near tone: lost clearly 1 of 1,341
+two or more pulsed in the patch, near tone: lost clearly 105 of 856
+two or more pulsed in the patch, no near tone: lost clearly 11 of 216
+
+6. WHAT EIGHT PULSES ALONE CAN HIDE. A turn near 45 degrees a pulse, or a multiple of it, comes round after eight pulses and reads as none. The 39-qubit layouts also have two and four pulses, which undo that. The rest have eight only.
+readings with two and four pulses too: 468 of 3,159, all with their own patch lit: True
+of those, turned: 304; seen with eight pulses alone: 302; hidden: 2, kingston q87 88.9 a pulse, error 0.4, kingston q146 39.2 a pulse, error 9.8
+of the 12 among them: turned 27, hidden 0, largest turn 9.7

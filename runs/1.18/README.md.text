@@ -61,8 +61,12 @@ Added 30 December 2026
 - near_light.py
 - near_light_out.text
 - numbers.text
+- other_layouts.py
+- other_layouts_out.text
 - own87_2.py
 - own87_held0.text
+- patch_of_ten.py
+- patch_of_ten_out.text
 - patch_own.py
 - patch_reconcile.py
 - patch_reconcile_out.text
@@ -115,3 +119,11 @@ Four far pairs, and which light turns them (2 January 2027)
 - which_light.py counts from which_light_arms.text: python3 which_light.py, that table, tones.json. The raw runs are too large to post, and the script also holds the code that made the table.
 - four_pairs_24oct.py: how far away the near-tone qubits were, and the fez run of 24 October with q32 dark. Put gap_power.py beside it, then python3 four_pairs_24oct.py tones.json reach_run.zip after_light_out.text (the last is 2.18's printout).
 - Fez runs 1081 to 1083 had q22 pulsed and q11 dark, and test nothing for q30, because q30 sat at 0 there and had no turn to show.
+
+Which patch the 12 qubits between patches belong to (2 January 2027)
+- patch_of_ten.py: put gap_power.py and tones.json beside it (both in this folder) and reach_run.zip from runs/raw. Then python3 patch_of_ten.py tones.json reach_run.zip. It needs numpy. Defined after the data.
+- It prints every one of the 12 by name, the same count with the 12 joined to the patch below, and the loss count of 1.40 with all 156 qubits in: 44 of 746 with a near tone and 1 of 1,341 without.
+- Part 6 of its printout says what eight pulses alone can hide, from the 39-qubit layouts that have two and four pulses too.
+- other_layouts.py: python3 other_layouts.py other_layouts.zip. The zip is in runs/raw. It has where every neighbor's arrow pointed in all 155 runs, and the list of pulsed qubits for each layout. None of those layouts is in the count above. Phoenix is not in it, because it is wired differently.
+- ll88_everyone.text and after.py are the older count, 152 of 775 and 14 of 498. They are kept as they were. They miss whole circles between waits, use 2.584 microseconds for the aachen pulse where IBM's record says 2.18, and leave out faint and fast qubits without saying so. other_layouts.py replaces them.
+- Two more readers counted from the single shots with their own code, patches of ten, 3 degrees or more in every run, layouts run more than once. With all 155 runs: 164 of 835 lit and 1 of 541 dark. With 112 of the runs: 168 of 825 lit and 6 of 540 dark. other_layouts.py gives 155 or 158 of 835 and 2 or 3 of 541. They differ in how the wait is drawn and how a faint row is weighed. Against the runs' own dark waits, the reader with all 155 got 23 of 70 lit and 1 of 292 dark, where other_layouts.py gives 23 and 2.

@@ -34,6 +34,8 @@ Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
 
+Numbers on the page that these files do not print as such: 746, 1,341, 856. Some are sums, rounded sizes or settings.
+
 Counts with qubits left out
 - held_out.text
 We once held some qubits back for later tests. These printouts leave them out or show both counts. The page uses the count with every qubit in, unless it says otherwise.
@@ -72,6 +74,9 @@ Who loses signal, by readout tone (2 January 2027)
 - near_tone_without_ones.py: the same, with close_tone_loss.py beside it too. It asks whether the near-tone losses come from pulsed qubits that read 1.
 - thirty_days.py: do the losses come back over 30 daily runs? To run it: python3 thirty_days.py tones.json reach_run.zip thirty_days.zip, with gap_power.py and close_tone_loss.py beside it. tones.json is from 1.18 and both zips are in runs/raw. It prints the count and writes thirty_days_names.text, one line for each neighbor on each processor.
 - The 12 qubits that sit between patches are counted apart: 5 of 137 with a near tone, 0 of 100 without.
+
+With patches of ten (2 January 2027)
+- The counts with all 156 qubits in are printed by patch_of_ten.py, part 5. It is in the run files of 1.18, with how to run it.
 
 The finding: https://heuremen.org/findings.html#f-836a4776
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
