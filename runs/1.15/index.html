@@ -20,11 +20,14 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- allcounts.py
 - archive.text
 - checks.text
 - joint_fit.py
 - joint_fit_out.text
 - layout.text
+- length_1_15.py
+- length_1_15_out.text
 - lenrep_0.text
 - numbers.text
 - pulse_length.py
@@ -37,4 +40,8 @@ We ran pulse_length.py from the posted files alone on 30 December 2026. Every nu
 
 The count neighbor by neighbor
 pulse_length.py compares the two pulses on the same qubits in the same job, and pulse_length_out.text is what it printed. The qubits are picked from the 21 October control run, not from these runs: a turn past three errors after two pulses. It leaves out readings with an error over 12 degrees and turns expected past 150 degrees, and prints every qubit in beside it. On marrakesh the typical qubit went 0.39 and 0.38 times as far with the shorter pulse. The marrakesh raw file is the one in our public archive; without it the script says so and does the rest.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="joint_fit.py">joint_fit.py</a></li><li><a href="joint_fit_out.text">joint_fit_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="len2_0.text">len2_0.text</a></li><li><a href="len2_1.text">len2_1.text</a></li><li><a href="len_0.text">len_0.text</a></li><li><a href="len_1.text">len_1.text</a></li><li><a href="lenr2_0.text">lenr2_0.text</a></li><li><a href="lenr2_1.text">lenr2_1.text</a></li><li><a href="lenrep_0.text">lenrep_0.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="pulse_length.py">pulse_length.py</a></li><li><a href="pulse_length_out.text">pulse_length_out.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+
+Every pulse count in one fit (2 January 2027)
+- python3 length_1_15.py. allcounts.py beside it holds the fit, and it needs numpy.
+- Raw data: put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run. Put https://heuremen.org/experiments/2026-10-22-length-run/ in length_run beside it, with https://heuremen.org/runs/raw/length_run.zip for fez and kingston and part 5 of our public archive for marrakesh. Put https://heuremen.org/experiments/2026-10-22-length-repeat/job_ibm_kingston.json and raw_ibm_kingston.npz beside it in length_repeat. In the same place are job_ibm_fez_r2.json, raw_ibm_fez_r2.npz, job_ibm_kingston_r2.json and raw_ibm_kingston_r2.npz. Those go in length_repeat/r2/fez and length_repeat/r2/kingston, without the _r2.
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="allcounts.py">allcounts.py</a></li><li><a href="archive.text">archive.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="joint_fit.py">joint_fit.py</a></li><li><a href="joint_fit_out.text">joint_fit_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="len2_0.text">len2_0.text</a></li><li><a href="len2_1.text">len2_1.text</a></li><li><a href="len_0.text">len_0.text</a></li><li><a href="len_1.text">len_1.text</a></li><li><a href="length_1_15.py">length_1_15.py</a></li><li><a href="length_1_15_out.text">length_1_15_out.text</a></li><li><a href="lenr2_0.text">lenr2_0.text</a></li><li><a href="lenr2_1.text">lenr2_1.text</a></li><li><a href="lenrep_0.text">lenrep_0.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="pulse_length.py">pulse_length.py</a></li><li><a href="pulse_length_out.text">pulse_length_out.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

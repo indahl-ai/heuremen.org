@@ -1,20 +1,25 @@
-Run files for finding 1.12: On marrakesh, and slightly on fez, the pulsed qubit's starting state changes the size of the shift.
+Run files for finding 1.12: On marrakesh, the pulsed qubit's starting state changes the size of the shift.
 
 Source: Our data, 22 October 2026. Run files.
 
 Scripts
 - analyze_excitation.py
+- start_state_1_12.py
+- allcounts.py
 - audit.py
 
 What they printed
 - rerun.text
 - b61_out.text
 - audit_out.text
+- start_state_1_12_out.text
 - results_excitation.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 39, 33, 57. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - analyze.py
@@ -24,6 +29,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
   python3 get.py 1.12 SOME_EMPTY_FOLDER
 get.py prints the command to start with, and names any Python package you are missing.
 We ran analyze_excitation.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
+
+Every pulse count in one fit (2 January 2027)
+- python3 start_state_1_12.py. allcounts.py beside it holds the fit, and it needs numpy.
+- Raw data: put https://heuremen.org/experiments/2026-10-22-deciding-runs/ in ~/repo/arxiv_one_readout/deciding_runs. Then put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, and https://heuremen.org/experiments/2026-10-21-readout-vs-idle in ~/repo/heuremen.org/experiments/2026-10-21-readout-vs-idle.
 
 The finding: https://heuremen.org/findings.html#f-335cbd41
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

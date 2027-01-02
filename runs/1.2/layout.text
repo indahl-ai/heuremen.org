@@ -4,6 +4,8 @@ where the scripts look for it	where it is
 ~/work/check_c/last_ride/logic/sweep/hs.py	hs.py
 ~/repo/papers/findings/section1_second_read/joint_fit.py	joint_fit.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
+~/repo/papers/findings/recount_1.1/direction_1_2.py	direction_1_2.py
+~/repo/papers/findings/recount_1.1/allcounts.py	allcounts.py
 ~/work/second check/number_ties/two_pulses.py	two_pulses.py
 ~/work/second check/butwhat/b11.py	b11.py
 ~/repo/arxiv_one_readout/deciding_run/job_ibm_fez.json	experiments/2026-10-21-readout-vs-idle/job_ibm_fez.json

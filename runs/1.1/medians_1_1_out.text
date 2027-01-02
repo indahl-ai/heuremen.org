@@ -1,0 +1,84 @@
+
+fez, control run, 21 October: 117 neighbors
+   2, 4 and 8 together    1.66 (1.09 to 2.01; second seed 1.04 to 2.01)
+   counting error alone   1.65 (1.10 to 1.91; second seed 1.09 to 1.91)
+   eight pulses alone     1.62 (1.20 to 2.08; second seed 1.18 to 2.08)
+   if every unclear neighbor (1: q148) went all one way or all the other: 1.54 to 1.66 | with them out 1.60 on 116
+
+kingston, control run, 21 October: 117 neighbors
+   2, 4 and 8 together    3.31 (2.24 to 4.08; second seed 2.24 to 4.08)
+   counting error alone   3.31 (2.25 to 4.09; second seed 2.25 to 4.09)
+   eight pulses alone     2.86 (2.06 to 3.44; second seed 2.06 to 3.44)
+   if every unclear neighbor (5: q87, q121, q125, q146, q147) went all one way or all the other: 2.99 to 3.34 | with them out 3.23 on 112
+   past 22.5: q87 89.2 a pulse, error 0.4, eight alone reads -1.1 | misfit 0.9, held under 22.5 it is 3380.6 | signal after eight pulses 0.55
+   past 22.5: q146 51.9 a pulse, error 9.4, eight alone reads 5.8 | misfit 0.4, held under 22.5 it is 0.6 | signal after eight pulses 0.02  NOT CLEAR
+   past 22.5: q133 32.2 a pulse, error 0.4, eight alone reads -12.7 | misfit 0.3, held under 22.5 it is 758.2 | signal after eight pulses 0.70
+   past 22.5: q105 32.1 a pulse, error 0.3, eight alone reads -13.0 | misfit 1.3, held under 22.5 it is 842.8 | signal after eight pulses 0.76
+   past 22.5: q5 30.6 a pulse, error 0.3, eight alone reads -14.4 | misfit 0.7, held under 22.5 it is 593.4 | signal after eight pulses 0.76
+   past 22.5: q125 28.6 a pulse, error 0.5, eight alone reads -20.4 | misfit 171.0, held under 22.5 it is 318.9 | signal after eight pulses 0.89  NOT CLEAR
+   past 22.5: q147 24.8 a pulse, error 0.4, eight alone reads -21.0 | misfit 13.7, held under 22.5 it is 43.0 | signal after eight pulses 0.68  NOT CLEAR
+   past 22.5: q131 24.0 a pulse, error 1.0, eight alone reads 20.8 | misfit 5.7, held under 22.5 it is 7.8 | signal after eight pulses 0.12  NOT CLEAR
+   past 22.5: q91 23.4 a pulse, error 0.4, eight alone reads -21.7 | misfit 1.0, held under 22.5 it is 7.7 | signal after eight pulses 0.67  just past the line
+
+marrakesh, control run, 21 October: 117 neighbors
+   2, 4 and 8 together    2.85 (2.16 to 3.66; second seed 2.15 to 3.63)
+   counting error alone   2.87 (2.17 to 3.66; second seed 2.19 to 3.63)
+   eight pulses alone     2.39 (1.72 to 3.00; second seed 1.72 to 3.05)
+   if every unclear neighbor (5: q9, q17, q94, q96, q125) went all one way or all the other: 2.40 to 2.92 | with them out 2.83 on 112
+   past 22.5: q5 67.9 a pulse, error 0.3, eight alone reads -22.0 | misfit 0.6, held under 22.5 it is 3782.9 | signal after eight pulses 0.74
+   past 22.5: q131 52.5 a pulse, error 0.4, eight alone reads 7.7 | misfit 1.1, held under 22.5 it is 2719.9 | signal after eight pulses 0.49
+   past 22.5: q121 42.8 a pulse, error 0.3, eight alone reads -2.4 | misfit 1.2, held under 22.5 it is 3382.2 | signal after eight pulses 0.69
+   past 22.5: q133 29.9 a pulse, error 0.4, eight alone reads -15.0 | misfit 0.8, held under 22.5 it is 350.1 | signal after eight pulses 0.47
+   past 22.5: q45 27.1 a pulse, error 0.4, eight alone reads -17.8 | misfit 0.1, held under 22.5 it is 136.3 | signal after eight pulses 0.52
+
+pittsburgh, readout against idle, 21 October: 117 neighbors
+   2, 4 and 8 together    2.04 (1.48 to 3.39; second seed 1.41 to 3.27)
+   counting error alone   2.03 (1.47 to 3.39; second seed 1.40 to 3.27)
+   eight pulses alone     2.08 (1.48 to 3.31; second seed 1.48 to 3.07)
+   2, 4, 8 and 16 together 1.99 (1.41 to 3.31; second seed 1.38 to 3.14)
+   if every unclear neighbor (3: q31, q36, q57) went all one way or all the other: 1.66 to 2.19 | with them out 1.91 on 114
+   past 22.5: q16 44.9 a pulse, error 0.3, eight alone reads -0.2 | misfit 1.0, held under 22.5 it is 3406.9 | signal after eight pulses 0.67
+   past 22.5: q114 27.4 a pulse, error 0.3, eight alone reads -17.5 | misfit 0.9, held under 22.5 it is 257.4 | signal after eight pulses 0.91
+
+fez, readout against idle, 21 October: 117 neighbors
+   2, 4 and 8 together    1.54 (1.06 to 1.97; second seed 1.06 to 1.97)
+   counting error alone   1.55 (1.07 to 1.97; second seed 1.03 to 1.97)
+   eight pulses alone     1.56 (1.04 to 1.97; second seed 1.04 to 1.94)
+   2, 4, 8 and 16 together 1.49 (1.05 to 1.95; second seed 1.00 to 1.95)
+   if every unclear neighbor (1: q72) went all one way or all the other: 1.54 to 1.65 | with them out 1.60 on 116
+
+kingston, readout against idle, 21 October: 117 neighbors
+   2, 4 and 8 together    3.24 (2.41 to 3.90; second seed 2.43 to 3.89)
+   counting error alone   3.23 (2.42 to 3.90; second seed 2.42 to 3.89)
+   eight pulses alone     2.74 (1.89 to 3.58; second seed 1.89 to 3.52)
+   2, 4, 8 and 16 together 3.35 (2.26 to 4.07; second seed 2.32 to 4.07)
+   if every unclear neighbor (6: q87, q121, q125, q131, q146, q147) went all one way or all the other: 2.94 to 3.42 | with them out 3.19 on 111
+   past 22.5: q87 -89.3 a pulse, error 0.4, eight alone reads 1.2 | misfit 5.9, held under 22.5 it is 3304.4 | signal after eight pulses 0.54
+   past 22.5: q121 88.3 a pulse, error 0.9, eight alone reads 1.1 | misfit 88.7, held under 22.5 it is 168.3 | signal after eight pulses 0.23  NOT CLEAR
+   past 22.5: q146 76.2 a pulse, error 9.7, eight alone reads -15.7 | misfit 0.2, held under 22.5 it is 4.1 | signal after eight pulses 0.02  NOT CLEAR
+   past 22.5: q105 32.4 a pulse, error 0.3, eight alone reads -12.6 | misfit 1.1, held under 22.5 it is 909.4 | signal after eight pulses 0.79
+   past 22.5: q133 31.9 a pulse, error 0.3, eight alone reads -13.0 | misfit 0.5, held under 22.5 it is 760.4 | signal after eight pulses 0.73
+   past 22.5: q5 30.4 a pulse, error 0.3, eight alone reads -14.5 | misfit 0.6, held under 22.5 it is 558.0 | signal after eight pulses 0.76
+   past 22.5: q125 29.0 a pulse, error 0.4, eight alone reads -18.5 | misfit 87.9, held under 22.5 it is 323.9 | signal after eight pulses 0.86  NOT CLEAR
+   past 22.5: q131 25.8 a pulse, error 1.2, eight alone reads 13.1 | misfit 25.1, held under 22.5 it is 32.2 | signal after eight pulses 0.09  NOT CLEAR
+   past 22.5: q147 23.5 a pulse, error 0.5, eight alone reads 21.3 | misfit 61.9, held under 22.5 it is 66.2 | signal after eight pulses 0.83  NOT CLEAR
+   past 22.5: q91 23.0 a pulse, error 0.3, eight alone reads -22.3 | misfit 1.5, held under 22.5 it is 3.3 | signal after eight pulses 0.72  NOT CLEAR
+
+marrakesh, readout against idle, 21 October: 117 neighbors
+   2, 4 and 8 together    3.19 (2.24 to 3.67; second seed 2.24 to 3.67)
+   counting error alone   3.23 (2.22 to 3.73; second seed 2.22 to 3.68)
+   eight pulses alone     2.92 (2.03 to 3.32; second seed 2.07 to 3.32)
+   2, 4, 8 and 16 together 2.92 (2.18 to 3.77; second seed 2.23 to 3.77)
+   if every unclear neighbor (3: q17, q96, q113) went all one way or all the other: 2.88 to 3.28 | with them out 3.23 on 114
+   past 22.5: q113 -81.5 a pulse, error 2.2, eight alone reads 6.8 | misfit 3.2, held under 22.5 it is 100.4 | signal after eight pulses 0.07  NOT CLEAR
+   past 22.5: q5 65.3 a pulse, error 0.3, eight alone reads 20.3 | misfit 0.1, held under 22.5 it is 3769.3 | signal after eight pulses 0.72
+   past 22.5: q131 53.3 a pulse, error 0.9, eight alone reads 5.6 | misfit 3.5, held under 22.5 it is 942.1 | signal after eight pulses 0.13
+   past 22.5: q121 42.8 a pulse, error 0.4, eight alone reads -2.2 | misfit 0.2, held under 22.5 it is 2666.8 | signal after eight pulses 0.57
+   past 22.5: q133 29.6 a pulse, error 0.4, eight alone reads -15.3 | misfit 0.3, held under 22.5 it is 270.1 | signal after eight pulses 0.37
+   past 22.5: q45 26.7 a pulse, error 0.4, eight alone reads -18.4 | misfit 0.9, held under 22.5 it is 118.6 | signal after eight pulses 0.58
+
+fez, repeat, 22 October: 117 neighbors
+   2, 4 and 8 together    1.48 (1.19 to 2.01; second seed 1.14 to 2.01)
+   counting error alone   1.49 (1.19 to 2.02; second seed 1.13 to 2.02)
+   eight pulses alone     1.47 (1.24 to 1.89; second seed 1.23 to 1.89)
+   if every unclear neighbor (0: ) went all one way or all the other: 1.48 to 1.48 | with them out 1.48 on 117

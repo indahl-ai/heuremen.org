@@ -23,6 +23,7 @@ The page: https://heuremen.org/findings.html
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
 
 Added 30 December 2026
+- allcounts.py
 - atom_computing_points.text
 - atoms.py
 - atoms_out.text
@@ -31,10 +32,13 @@ Added 30 December 2026
 - ibm_2022_out.text
 - idle.text
 - layout_2.text
+- medians_1_1.py
+- medians_1_1_out.text
 - meds.text
 - numbers.text
 - phoenix_fig18.py
 - phoenix_fig18_out.text
+- pittsburgh_names.text
 - where.text
 - zurich_2019.py
 - zurich_2019_out.text
@@ -51,3 +55,8 @@ What to type after a script's name
 - atoms.py 2606.24869.pdf 2305.19119.pdf 2205.14138.pdf 2112.03708.pdf
 - zurich_2019.py 1902.06946.pdf
 A name like 2606.24869.pdf is that arXiv paper, saved under its number.
+
+Every pulse count in one fit (2 January 2027)
+- python3 medians_1_1.py prints the medians now on the page, the second job, and every neighbor past 22.5 degrees by name. allcounts.py beside it holds the fit, and it needs numpy. pittsburgh_names.txt lists the neighbors the older pittsburgh count put on the wrong circle.
+- kick_1_1.py and out.text are the older count, the one in our papers. It reads eight pulses alone on three processors.
+- Raw data: put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, https://heuremen.org/experiments/2026-10-22-dose-repeat/job_ibm_fez.json and raw_ibm_fez.npz beside it in ~/repo/arxiv_one_readout/dose_repeat, and https://heuremen.org/experiments/2026-10-21-readout-vs-idle in ~/repo/heuremen.org/experiments/2026-10-21-readout-vs-idle.

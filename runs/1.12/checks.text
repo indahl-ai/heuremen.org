@@ -3,6 +3,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/reruns/1.12.txt	3e1083a1864e4e633222db4fa280176e096ea300492cc1eb3a1c71ce3f74b4a1	
 ~/work/second check/butwhat_second/b61_out.txt	351fe6f8131d12758cf4a520675c4268eba164a606363db935dde5f7b8d77f5d	
 ~/work/second check/turn_loss/audit_out.txt	58ce034dacaa7f1830d8dd897879094c0e3bc56d5e913c905f7fb331523a50a0	
+~/repo/papers/findings/recount_1.1/start_state_1_12.py	1c5cd2742c0f7c31fe7e426a417320a1ccbada88418ba6a32aee6506937b8b0a	
+~/repo/papers/findings/recount_1.1/start_state_1_12_out.txt	fdc7be56cf9edb3f4482b03e966b8858659fa01a8ad2334e63835aefcd2e60e1	
+~/repo/papers/findings/recount_1.1/allcounts.py	b3027fd23ee707b24b1166ba059bdf445362ccb5179a441546763e8b13b8d05d	
 ~/repo/arxiv_one_readout/deciding_runs/results_excitation.txt	3e1083a1864e4e633222db4fa280176e096ea300492cc1eb3a1c71ce3f74b4a1	
 ~/work/second check/turn_loss/audit.py	f3123720675b26956766b41a23c866b43f556d2f2f76ab14241fb9d0ce926d10	
 ~/repo/arxiv_one_readout/deciding_runs/analyze.py	1d2c8717250dae914fee96421bef8a8f3d13c220d36e2d95c135a98f311d027b	

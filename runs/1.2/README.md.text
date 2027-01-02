@@ -7,6 +7,8 @@ Scripts
 - hs.py
 - joint_fit.py
 - second_reader.py
+- direction_1_2.py
+- allcounts.py
 - two_pulses.py
 - b11.py
 
@@ -15,6 +17,7 @@ What they printed
 - three_held.text
 - two_pulses_out.text
 - 2nd_two.text
+- direction_1_2_out.text
 - b11_out.text
 
 Data the reading uses
@@ -50,6 +53,11 @@ joint_fit.py fits one turn per pulse to the readings at two, four and eight puls
 
 What a credit means
 A credit is for the check named. It doesn't mean the person agrees with our interpretation.
+
+Every pulse count in one fit (2 January 2027)
+- python3 direction_1_2.py prints the share turning the usual way and every clear turn the other way. allcounts.py beside it holds the fit, and it needs numpy.
+- Raw data: put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, and https://heuremen.org/experiments/2026-10-21-readout-vs-idle in ~/repo/heuremen.org/experiments/2026-10-21-readout-vs-idle.
+- This script counts 230 of 231 clear turns in the control run and 236 of 237 in the other job going the usual way. The page says 238 of 239, from joint_fit.py, which calls a few more turns clear. Fez q64 is the one going the other way each time.
 
 The finding: https://heuremen.org/findings.html#f-c77b0357
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

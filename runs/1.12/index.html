@@ -1,23 +1,28 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run files, finding 1.12</title>
 <style>body{font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;color:#18202B;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.5}a{color:#0F7173}pre{white-space:pre-wrap;background:#f4f4f2;padding:12px;border-radius:6px}</style></head><body>
 <p><a href="/findings.html#f-335cbd41">&larr; Findings</a> &middot; <a href="/runs/">All run files</a></p>
-<h1>Run files for finding 1.12</h1><pre>Run files for finding 1.12: On marrakesh, and slightly on fez, the pulsed qubit&#x27;s starting state changes the size of the shift.
+<h1>Run files for finding 1.12</h1><pre>Run files for finding 1.12: On marrakesh, the pulsed qubit&#x27;s starting state changes the size of the shift.
 
 Source: Our data, 22 October 2026. Run files.
 
 Scripts
 - analyze_excitation.py
+- start_state_1_12.py
+- allcounts.py
 - audit.py
 
 What they printed
 - rerun.text
 - b61_out.text
 - audit_out.text
+- start_state_1_12_out.text
 - results_excitation.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 39, 33, 57. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - analyze.py
@@ -28,6 +33,10 @@ The scripts look for files in fixed folders. layout.text lists each one and wher
 get.py prints the command to start with, and names any Python package you are missing.
 We ran analyze_excitation.py from the posted files alone on 30 December 2026. Every number it printed is the same as in our own run.
 
+Every pulse count in one fit (2 January 2027)
+- python3 start_state_1_12.py. allcounts.py beside it holds the fit, and it needs numpy.
+- Raw data: put https://heuremen.org/experiments/2026-10-22-deciding-runs/ in ~/repo/arxiv_one_readout/deciding_runs. Then put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, and https://heuremen.org/experiments/2026-10-21-readout-vs-idle in ~/repo/heuremen.org/experiments/2026-10-21-readout-vs-idle.
+
 The finding: https://heuremen.org/findings.html#f-335cbd41
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="analyze_excitation.py">analyze_excitation.py</a></li><li><a href="audit.py">audit.py</a></li><li><a href="audit_out.text">audit_out.text</a></li><li><a href="b61_out.text">b61_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="results_excitation.text">results_excitation.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="allcounts.py">allcounts.py</a></li><li><a href="analyze.py">analyze.py</a></li><li><a href="analyze_excitation.py">analyze_excitation.py</a></li><li><a href="audit.py">audit.py</a></li><li><a href="audit_out.text">audit_out.text</a></li><li><a href="b61_out.text">b61_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="results_excitation.text">results_excitation.text</a></li><li><a href="start_state_1_12.py">start_state_1_12.py</a></li><li><a href="start_state_1_12_out.text">start_state_1_12_out.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

@@ -1,0 +1,9 @@
+as filed: signal .12 or more everywhere, and no step of 90 degrees between pulse counts, in one fit: 47 of 92 | 0.40, 1.65, 2.25 | own change, weakest to strongest 1.75 (0.80 to 2.10; second seed 0.80 to 2.10), more on 37
+as filed: signal .12 or more everywhere, and no step of 90 degrees between pulse counts, step by step: 47 of 92 | 0.79, 1.53, 1.77 | own change, weakest to strongest 1.33 (0.24 to 2.06; second seed 0.24 to 2.06), more on 31
+the 90 degree limit off, in one fit: 50 of 92 | 0.63, 1.78, 2.48 | own change, weakest to strongest 1.77 (0.85 to 2.10; second seed 0.82 to 2.10), more on 40
+the 90 degree limit off, step by step: 50 of 92 | 0.92, 1.65, 1.70 | own change, weakest to strongest 1.18 (0.08 to 2.03; second seed 0.11 to 2.03), more on 32
+signal .12 needed only with no pulse, in one fit: 70 of 92 | 0.38, 1.70, 2.33 | own change, weakest to strongest 1.77 (0.90 to 2.12; second seed 0.90 to 2.12), more on 53
+signal .12 needed only with no pulse, step by step: 70 of 92 | 0.70, 1.46, 1.48 | own change, weakest to strongest 0.70 (-0.03 to 1.72; second seed -0.03 to 1.72), more on 42
+all neighbors in, in one fit: 92 of 92 | 0.38, 1.78, 2.33 | own change, weakest to strongest 1.72 (0.87 to 2.15; second seed 0.85 to 2.12), more on 66
+all neighbors in, step by step: 92 of 92 | 0.74, 1.46, 1.29 | own change, weakest to strongest 0.65 (-0.26 to 1.72; second seed -0.26 to 1.72), more on 52
+left out by the 90 degree limit alone: q16 [5.1, 11.5, 27.4], q21 [2.4, 6.0, 4.6], q25 [2.3, 2.2, 3.2]

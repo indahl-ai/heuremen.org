@@ -1,0 +1,16 @@
+>> LIMITS on: starting signal over 0.15 of full, and 0 and 1 apart by more than 3
+>> aachen 1091 limits on, n 73: kept long 1.006 short 1.020 | turn step by step -0.32 -0.49, at once +0.00 +0.00 || every row, n 80: kept 1.006 1.019 | at once +0.00 +0.00 | left out: ['q19', 'q34', 'q127', 'q131', 'q144', 'q146', 'q147'] | short miss if it cost the long time 1.036
+>> aachen 1092 limits on, n 73: kept long 1.001 short 1.006 | turn step by step -0.14 -0.14, at once +0.00 +0.00 || every row, n 80: kept 1.005 1.006 | at once +0.00 +0.00 | left out: ['q19', 'q34', 'q127', 'q131', 'q144', 'q146', 'q147'] | short miss if it cost the long time 1.036
+>> aachen 861 limits on, n 79: kept long 0.987 short 0.992 | turn step by step +0.24 -0.16, at once +0.75 +0.50 || every row, n 86: kept 0.986 1.000 | at once +0.75 +0.50 | left out: ['q19', 'q34', 'q127', 'q131', 'q144', 'q146', 'q147'] | short miss if it cost the long time 1.044
+>> aachen 862 limits on, n 79: kept long 0.975 short 0.976 | turn step by step +0.56 -0.16, at once +1.00 +0.25 || every row, n 86: kept 0.973 0.977 | at once +1.00 +0.25 | left out: ['q19', 'q34', 'q127', 'q131', 'q144', 'q146', 'q147'] | short miss if it cost the long time 1.037
+>> aachen 863 limits on, n 79: kept long 0.982 short 0.988 | turn step by step +0.27 -0.19, at once +1.00 +0.50 || every row, n 86: kept 0.974 0.991 | at once +1.00 +0.50 | left out: ['q19', 'q34', 'q127', 'q131', 'q144', 'q146', 'q147'] | short miss if it cost the long time 1.043
+>> fez 1081 limits on, n 76: kept long 0.985 short 1.009 | turn step by step +1.69 +1.36, at once -0.25 -0.38 || every row, n 80: kept 0.985 1.009 | at once -0.25 -0.38 | left out: ['q19', 'q34', 'q83', 'q131'] | short miss if it cost the long time 1.074
+>> fez 1082 limits on, n 78: kept long 0.982 short 0.984 | turn step by step +1.18 +1.13, at once +0.00 -0.25 || every row, n 80: kept 0.989 0.992 | at once +0.00 -0.25 | left out: ['q31', 'q83'] | short miss if it cost the long time 1.061
+>> fez 1083 limits on, n 77: kept long 0.977 short 0.987 | turn step by step +0.97 +1.12, at once +0.00 +0.00 || every row, n 80: kept 0.988 0.985 | at once +0.00 +0.00 | left out: ['q31', 'q83', 'q131'] | short miss if it cost the long time 1.070
+>> marrakesh 621 limits on, n 80: kept long 0.945 short 0.944 | turn step by step +1.73 +0.73, at once +1.38 +0.75 || every row, n 86: kept 0.957 0.963 | at once +1.50 +0.75 | left out: ['q37', 'q81', 'q83', 'q113', 'q130', 'q133'] | short miss if it cost the long time 1.190
+>> marrakesh 622 limits on, n 80: kept long 1.024 short 0.988 | turn step by step +0.90 +0.45, at once +1.25 +0.75 || every row, n 86: kept 1.021 0.979 | at once +1.25 +0.75 | left out: ['q37', 'q81', 'q83', 'q113', 'q130', 'q133'] | short miss if it cost the long time 1.185
+>> marrakesh 623 limits on, n 78: kept long 0.983 short 0.986 | turn step by step +0.91 +0.21, at once +1.00 +0.50 || every row, n 86: kept 0.970 0.987 | at once +1.00 +0.50 | left out: ['q23', 'q37', 'q81', 'q83', 'q84', 'q113', 'q130', 'q133'] | short miss if it cost the long time 1.154
+>> all neighbors in: kept with the longer pulse 0.957 to 1.021
+>> all neighbors in: kept with the shorter pulse 0.963 to 1.019
+>> limits on: kept with the longer pulse 0.945 to 1.024
+>> limits on: kept with the shorter pulse 0.944 to 1.020

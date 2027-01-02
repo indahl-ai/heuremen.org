@@ -6,6 +6,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/section1_second_read/pulse_length.py	45bcbd9d0acf7968ee87f68dfe4f4903b9446d6404f543280880b65a3473d35d	
 ~/repo/papers/findings/section1_second_read/second_reader.py	24879dfa6d93575fc66877b94c1abfba9dddf744d1e405c53536f87235531432	
 ~/repo/papers/findings/section1_second_read/joint_fit.py	6072ad2744505e6200c9a82c403f63e2756c6a2fce9912c9d1803a0843fac27b	
+~/repo/papers/findings/recount_1.1/length_1_15.py	dc12aad52d0d928254f6ececc52d2b0b56ed8545e186439ec3840f4cedc63883	
+~/repo/papers/findings/recount_1.1/length_1_15_out.txt	dde0bda627c4556c307a556f31d3c434bc23b2e4ddb2e44cea012bb11705a7bd	
+~/repo/papers/findings/recount_1.1/allcounts.py	b3027fd23ee707b24b1166ba059bdf445362ccb5179a441546763e8b13b8d05d	
 ~/work/second check/second/76d3a180.txt	3e43e8dee5df8d2b9c82f463135d2d4ff77a78c463c5ed1918ca09e8212bff32	
 ~/repo/papers/findings/section1_second_read/joint_fit_out.txt	757656a32bba859a21bf59103f4d395be48ac3b9e9a33ca9f42f51a5c1b966be	
 ~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	01a8a34a59f4eebc9472f2871b27f9e9629d5f9d28f175cb2df4c1fd73c867d3	

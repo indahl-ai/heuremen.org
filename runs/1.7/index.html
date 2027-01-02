@@ -8,10 +8,13 @@ Source: A Readout&#x27;s Kick Is a Turn. Run files.
 Scripts
 - over_ten.py
 - second_reader.py
+- past_ten_1_7.py
+- allcounts.py
 
 What they printed
 - over_ten_out.text
 - three_held.text
+- past_ten_1_7_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -29,6 +32,10 @@ We ran over_ten.py from the posted files alone on 30 December 2026. Every number
 Added 30 December 2026: the script and the raw data
 over_ten.py counts the qubits from the raw files of the 31 October run and names them, and over_ten_out.text is what it printed. The raw files are in https://heuremen.org/runs/raw/clock_run.zip. The first job alone gives 23 and 13, the second 24 and 16, both together 23 and 15.
 
+Every pulse count in one fit (2 January 2027)
+- python3 past_ten_1_7.py prints both days and every name. allcounts.py beside it holds the fit, and it needs numpy.
+- Raw data: https://heuremen.org/runs/raw/clock_run.zip unpacks to the folders this script reads. Then put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run.
+
 The finding: https://heuremen.org/findings.html#f-a60d39d6
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="over_ten.py">over_ten.py</a></li><li><a href="over_ten_out.text">over_ten_out.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="three_held.text">three_held.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="allcounts.py">allcounts.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="over_ten.py">over_ten.py</a></li><li><a href="over_ten_out.text">over_ten_out.text</a></li><li><a href="past_ten_1_7.py">past_ten_1_7.py</a></li><li><a href="past_ten_1_7_out.text">past_ten_1_7_out.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="three_held.text">three_held.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

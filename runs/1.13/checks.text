@@ -13,6 +13,8 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.13/ibm_oxford_points.txt	f62f1d9f500e46152549b010b69db06d179a8df0627183ce0cdc96b1a7a6fb7f	
 ~/repo/papers/findings/recount_1.13/ibm_oxford_out.txt	d53bbc79519b3a4fa22596384d13d54805c3de43979d47dc548e8c66d4fbb192	
 ~/repo/papers/findings/recount_1.13/ibm_flips_points.txt	1a24075fcf2658a8ca2fa6dd58f42b68117246258687a1f904f8cecafa041a38	
+~/repo/papers/findings/recount_1.1/strength_1_13.py	e1d3db044eb949996ea29e17bea5a5b5c33a20b9bbfdf78a3b952ca4f376ba0d	
+~/repo/papers/findings/recount_1.1/strength_1_13_out.txt	3d18fb1432eb9d4900d7707f49291c8c4fa8b06d256626223cf81f9fbe69bb0e	
 ~/repo/checks/reads_seat/light_dose/dose2_out.txt	f2253e2eae3b2ca8596b3d1909ed5930ce85c7b5505d3b39b8d1e91373eb0144	
 ~/repo/checks/reads_seat/light_dose/dose.py	8014454f65659dff1349337e0fe72f6aacd17d0f82aa80f61c569777fdc6152a	
 ~/repo/experts/rigetti/PAIR_LOOK/p0_floor.py	5b392c3f0c472a7ca4fdcc3fe7ddf696eae3669c323b3b488275e62b4301aedb	

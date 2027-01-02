@@ -9,6 +9,7 @@ Scripts
 - empty_all.py
 - start_low.py
 - second_reader.py
+- limits_1_11.py
 
 What they printed
 - hit_state_out.text
@@ -16,6 +17,7 @@ What they printed
 - empty_all_out.text
 - second_check.text
 - full_empty_out_31_december.text
+- limits_1_11_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -53,6 +55,9 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 Added 30 December 2026: neighbors of pulsed qubits that stay low
 start_low.py reads all 39 pulsed qubits at each of eight pulses in the 22 October run, and start_low_out.text is what it printed. It names the pulsed qubits that read excited over 5 times in 100, such as kingston q0 at 76. Many of those may simply be read badly. It then takes only the neighbors whose pulsed qubits all stay under 1 in 100. In a repeat on kingston with more shots, 50 of 54 turn by more than three errors and 49 of them the usual way.
 
+The limits taken off (2 January 2027)
+- python3 limits_1_11.py none, then with sig_sep_pul_ten, then with sig_sep_four_pul_ten. The printout is the three in that order.
+
 The finding: https://heuremen.org/findings.html#f-f548bd5f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="attack.py">attack.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="empty_all.py">empty_all.py</a></li><li><a href="empty_all_out.text">empty_all_out.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="full_empty.py">full_empty.py</a></li><li><a href="full_empty_out_31_december.text">full_empty_out_31_december.text</a></li><li><a href="hit_state_out.text">hit_state_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="start_low.py">start_low.py</a></li><li><a href="start_low_out.text">start_low_out.text</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation.py">turn_equation.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="attack.py">attack.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="empty_all.py">empty_all.py</a></li><li><a href="empty_all_out.text">empty_all_out.text</a></li><li><a href="equation.py">equation.py</a></li><li><a href="full_empty.py">full_empty.py</a></li><li><a href="full_empty_out_31_december.text">full_empty_out_31_december.text</a></li><li><a href="hit_state_out.text">hit_state_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="limits_1_11.py">limits_1_11.py</a></li><li><a href="limits_1_11_out.text">limits_1_11_out.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="second_reader.py">second_reader.py</a></li><li><a href="start_low.py">start_low.py</a></li><li><a href="start_low_out.text">start_low_out.text</a></li><li><a href="true_looks.py">true_looks.py</a></li><li><a href="turn_equation.py">turn_equation.py</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

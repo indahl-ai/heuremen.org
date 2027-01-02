@@ -6,6 +6,7 @@ Scripts
 - empty_all.py
 - start_low.py
 - second_reader.py
+- limits_1_11.py
 
 What they printed
 - hit_state_out.text
@@ -13,6 +14,7 @@ What they printed
 - empty_all_out.text
 - second_check.text
 - full_empty_out_31_december.text
+- limits_1_11_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -49,6 +51,9 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 Added 30 December 2026: neighbors of pulsed qubits that stay low
 start_low.py reads all 39 pulsed qubits at each of eight pulses in the 22 October run, and start_low_out.text is what it printed. It names the pulsed qubits that read excited over 5 times in 100, such as kingston q0 at 76. Many of those may simply be read badly. It then takes only the neighbors whose pulsed qubits all stay under 1 in 100. In a repeat on kingston with more shots, 50 of 54 turn by more than three errors and 49 of them the usual way.
+
+The limits taken off (2 January 2027)
+- python3 limits_1_11.py none, then with sig_sep_pul_ten, then with sig_sep_four_pul_ten. The printout is the three in that order.
 
 The finding: https://heuremen.org/findings.html#f-f548bd5f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,24 @@
+
+kingston length_run, pulses 2.180 and 1.380 microseconds, 0.63 as long: middle turn 3.29 and 3.01, ratio 0.91 (0.77 to 1.19; second seed 0.77 to 1.19)
+   4 pulses alone: ratio of the middle turns 0.93 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.82 on 55, less on 39; those back in 0.82 on 57, less on 41; all 117 0.91 on 117, less on 73
+   8 pulses alone: ratio of the middle turns 0.95 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.78 on 44, less on 30; those back in 0.78 on 56, less on 39; all 117 0.87 on 117, less on 74
+
+kingston length_repeat, pulses 2.180 and 1.380 microseconds, 0.63 as long: middle turn 3.34 and 2.94, ratio 0.88 (0.79 to 1.19; second seed 0.79 to 1.19)
+   4 pulses alone: ratio of the middle turns 1.01 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.82 on 54, less on 34; those back in 0.81 on 56, less on 36; all 117 0.89 on 117, less on 66
+   8 pulses alone: ratio of the middle turns 1.03 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.82 on 43, less on 29; those back in 0.81 on 55, less on 39; all 117 0.88 on 117, less on 69
+
+kingston length_repeat/r2/kingston, pulses 2.180 and 1.380 microseconds, 0.63 as long: middle turn 3.20 and 2.98, ratio 0.93 (0.76 to 1.20; second seed 0.75 to 1.19)
+   4 pulses alone: ratio of the middle turns 0.95 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.80 on 54, less on 38; those back in 0.80 on 56, less on 40; all 117 0.82 on 117, less on 74
+   8 pulses alone: ratio of the middle turns 0.99 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.82 on 43, less on 30; those back in 0.82 on 54, less on 39; all 117 0.87 on 117, less on 73
+
+marrakesh length_run, pulses 2.684 and 1.884 microseconds, 0.70 as long: middle turn 2.17 and 1.22, ratio 0.56 (0.41 to 0.68; second seed 0.41 to 0.68)
+   4 pulses alone: ratio of the middle turns 0.58 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.39 on 43, less on 39; those back in 0.39 on 46, less on 42; all 117 0.43 on 117, less on 94
+   8 pulses alone: ratio of the middle turns 0.50 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.38 on 38, less on 34; those back in 0.39 on 45, less on 40; all 117 0.42 on 117, less on 97
+
+fez length_run, pulses 1.660 and 1.340 microseconds, 0.81 as long: middle turn 1.52 and 1.26, ratio 0.83 (0.72 to 1.10; second seed 0.72 to 1.09)
+   4 pulses alone: ratio of the middle turns 0.85 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.96 on 31, less on 17; those back in 0.96 on 31, less on 17; all 117 0.85 on 117, less on 64
+   8 pulses alone: ratio of the middle turns 0.78 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.92 on 31, less on 19; those back in 0.92 on 31, less on 19; all 117 0.93 on 117, less on 66
+
+fez length_repeat/r2/fez, pulses 1.660 and 1.340 microseconds, 0.81 as long: middle turn 1.51 and 1.35, ratio 0.89 (0.74 to 1.13; second seed 0.73 to 1.12)
+   4 pulses alone: ratio of the middle turns 0.94 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.95 on 31, less on 17; those back in 0.95 on 31, less on 17; all 117 0.91 on 117, less on 63
+   8 pulses alone: ratio of the middle turns 0.87 | neighbor by neighbor: as filed, turns called past 150 degrees left out 0.89 on 31, less on 19; those back in 0.89 on 31, less on 19; all 117 0.88 on 117, less on 66

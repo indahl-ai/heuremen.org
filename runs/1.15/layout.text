@@ -2,6 +2,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/section1_second_read/pulse_length.py	pulse_length.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/papers/findings/section1_second_read/joint_fit.py	joint_fit.py
+~/repo/papers/findings/recount_1.1/length_1_15.py	length_1_15.py
+~/repo/papers/findings/recount_1.1/allcounts.py	allcounts.py
 ~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	experiments/2026-10-21-control-run/job_ibm_fez.json
 ~/repo/arxiv_one_readout/control_run/raw_ibm_fez.npz	experiments/2026-10-21-control-run/raw_ibm_fez.npz
