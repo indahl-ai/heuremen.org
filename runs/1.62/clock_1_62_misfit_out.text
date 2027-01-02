@@ -1,0 +1,24 @@
+Finding 1.62, kingston q131: the misfit of every possible link frequency, waits alone, then waits and pulses together, runs 1201 to 1203. 2 January 2027, after seeing the data. Each angle carries its counting error and 3 degrees. One frequency and one turn a pulse for all three runs, each run with its own starting angles.
+
+waits alone, 15 angles, 4 numbers fitted (11 left):
+   -227.0 kHz misfit 20.8
+   2087.0 kHz misfit 32.1
+   -1579.0 kHz misfit 112.7
+   -2541.0 kHz misfit 141.0
+   1125.0 kHz misfit 295.0
+   735.0 kHz misfit 344.7
+   -247.0 kHz misfit 365.5
+   -207.0 kHz misfit 365.7
+   nearest IBM's -996.5: -989.5 kHz misfit 693.7
+   nearest IBM's 996.5: 987.5 kHz misfit 2038.1
+waits and pulses, 30 angles, 8 numbers fitted (22 left):
+   -227.0 kHz misfit 43.6 | one wait -178, one pulse -80, change 98 | to be timing alone the pulse must differ by [-1.197, 3.208] microseconds, [-54.9, 147.2]%
+   2089.0 kHz misfit 82.3 | one wait -164, one pulse -76, change 88 | to be timing alone the pulse must differ by [0.116, -0.362] microseconds, [5.3, -16.6]%
+   -2543.0 kHz misfit 185.4 | one wait 168, one pulse -84, change 108 | to be timing alone the pulse must differ by [-0.118, 0.275] microseconds, [-5.4, 12.6]%
+   -1575.0 kHz misfit 208.1 | one wait -154, one pulse -74, change 80 | to be timing alone the pulse must differ by [-0.141, 0.494] microseconds, [-6.5, 22.7]%
+   1121.5 kHz misfit 381.1 | one wait 159, one pulse -86, change 115 | to be timing alone the pulse must differ by [0.286, -0.606] microseconds, [13.1, -27.8]%
+   -207.0 kHz misfit 450.0 | one wait -162, one pulse -86, change 76 | to be timing alone the pulse must differ by [-1.022, 3.809] microseconds, [-46.9, 174.7]%
+   -247.0 kHz misfit 460.7 | one wait 167, one pulse -74, change 119 | to be timing alone the pulse must differ by [-1.344, 2.705] microseconds, [-61.6, 124.1]%
+   2109.0 kHz misfit 484.0 | one wait -148, one pulse -82, change 66 | to be timing alone the pulse must differ by [0.087, -0.387] microseconds, [4.0, -17.8]%
+   nearest IBM's -996.5: -987.5 kHz misfit 1252.0
+   nearest IBM's 996.5: 992.0 kHz misfit 2708.1

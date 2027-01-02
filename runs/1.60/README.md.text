@@ -7,11 +7,15 @@ Scripts
 - dark.py
 - fall.py
 - recount.py
+- start_1_60.py
+- link_1_62.py
 
 What they printed
 - dark_two_out.text
+- start_1_60_out.text
 - dark_out.text
 - fall_out.text
+- link_1_62_out.text
 
 Data the reading uses
 - layout_156_family.json
@@ -19,6 +23,8 @@ Data the reading uses
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 92, 52. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
@@ -36,6 +42,11 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Every neighbor in (2 January 2027)
+- python3 start_1_60.py, with link_1_62.py beside it.
+- The single shots are in our public archive, doi 10.5281/zenodo.25262742. Put the run files in ~/repo/parallax/out/qubit_fifth_run/data/fire.
+- Put https://heuremen.org/experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json in ~/repo/arxiv_one_readout/control_run.
 
 The finding: https://heuremen.org/findings.html#f-bc9a394d
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

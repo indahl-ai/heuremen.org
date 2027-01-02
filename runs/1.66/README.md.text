@@ -10,6 +10,9 @@ Scripts
 - cut.py
 - matched_2.py
 - episode.py
+- starts_1_66.py
+- q43_1_66.py
+- link_1_62.py
 - repeat3.py
 
 What they printed
@@ -20,7 +23,10 @@ What they printed
 - ladder_out.text
 - repeat3_out.text
 - matched_out_2.text
+- starts_1_66_out.text
+- q43_1_66_out.text
 - episode_out.text
+- link_1_62_out.text
 
 Data the reading uses
 - lookwide_roles_ibm_kingston.json
@@ -45,6 +51,11 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+How the qubits were set (2 January 2027)
+- python3 starts_1_66.py lists the 33 set to 1, the 60 set halfway and the 37 set to 0. python3 q43_1_66.py shows why a qubit set halfway can't be read as energy. Both need link_1_62.py beside them.
+- The single shots are in our public archive, doi 10.5281/zenodo.25262742. Put the run files in ~/repo/parallax/out/qubit_fifth_run/data/fire.
+- Put https://heuremen.org/experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json in ~/repo/arxiv_one_readout/control_run.
 
 The finding: https://heuremen.org/findings.html#f-348f8e7a
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,6 @@
+VERDICT kingston R0 N=6: NOT DECIDED (known-good failed) | spectators 67 | known-good FAIL T20=0.964 T30=0.961 T60=0.987 | predicted coherence 0.69
+     call (all elapsed time counts)   seen/predicted 0.947 [0.828, 1.013] seed2 [0.840, 1.012] straddles
+     reset time is free               seen/predicted 0.805 [0.735, 0.831] seed2 [0.737, 0.831] OUTSIDE
+     light costs no time              seen/predicted 0.655 [0.599, 0.698] seed2 [0.594, 0.699] OUTSIDE
+     pulse costs double               seen/predicted 1.276 [1.062, 1.529] seed2 [1.071, 1.527] OUTSIDE
+     call reading: CANNOT_TELL TOO_WIDE_TO_RESOLVE | per run [0.614, 1.027] [0.972, 1.030] [0.894, 1.010]  overlap

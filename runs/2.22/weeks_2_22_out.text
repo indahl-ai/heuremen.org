@@ -1,0 +1,73 @@
+Finding 2.22: does each kingston neighbor's turn on 21 October say where it lands on 20 later days? All 117 neighbors, written new on 2 January 2027 after seeing the data, because the script that printed the page's 102 of 108 isn't among the run files.
+Called: the angle after eight pulses on 21 October (control run), light less an equal wait. Landed: the same angle on each day. Both are on the whole circle, so no rate is divided out and no circle can be lost. Miss: the middle size of the daily gaps.
+Cuts of build.py line 13, which made 110: starting signal .7, separation 3, wait signal after eight pulses .15. The page then asked for a daily signal over .25, which made 108.
+20 days, pulse counts [8]
+pulses compared 8 | all 117: within 5 degrees 95 | over 5 22 over 10 15 over 20 11 | middle miss 2.61 | if the pulse did nothing 25.8
+cut before the page's count: 10 -> {'starting signal under .7': [112, 121, 125, 127, 131, 146, 147], 'separation under 3': [95, 113, 121, 146], 'wait signal under .15': [115, 146]}
+then daily signal under .25: [10, 81, 86, 88, 130, 139]
+kept 101: within 5 degrees 92
+  q146  called   -46.2 miss  75.6 middle gap  -31.4 daily gaps [58, 163, -76, 173, -21, -98, -135, -4, -28, 105, 75, -143, -94, -51, 61, 8, -87, -55, 87, 21] | signal 0.01 sep 0.0 start 0.03  LEFT OUT BEFORE
+  q127  called   -10.2 miss  67.2 middle gap  -66.5 daily gaps [-66, -65, -67, -67, -64, -60, -63, -69, -65, -64, -67, -70, -69, -65, -68, -68, -66, -69, -68, -69] | signal 0.74 sep 3.6 start 0.64  LEFT OUT BEFORE
+  q131  called  -166.3 miss  48.8 middle gap  +22.3 daily gaps [-10, 127, -81, -155, -25, -43, 110, -44, -168, 18, 24, -1, -8, 30, -156, 57, 33, 111, 54, 56] | signal 0.06 sep 3.2 start 0.48  LEFT OUT BEFORE
+  q9    called  -114.4 miss  45.1 middle gap  +46.0 daily gaps [46, 45, 45, 45, 52, 43, 47, 43, 51, 44, 44, 48, 49, 46, 47, 43, 44, 44, 44, 48] | signal 0.53 sep 6.1 start 0.96
+  q147  called   167.6 miss  28.0 middle gap  +27.5 daily gaps [43, 43, 27, 27, 31, 28, 30, 15, 39, 21, 34, 29, 8, 21, 26, 30, 28, 22, 35, 10] | signal 0.55 sep 8.5 start 0.55  LEFT OUT BEFORE
+  q130  called    -2.4 miss  27.9 middle gap  -11.4 daily gaps [-39, -33, -49, 31, -31, -31, -34, -24, -25, 20, 52, -1, 19, 5, -41, 0, 18, -46, 6, -13] | signal 0.08 sep 5.9 start 0.80  LEFT OUT BEFORE
+  q113  called     2.1 miss  27.4 middle gap  -26.1 daily gaps [-38, -20, 8, -30, -19, -28, -33, -27, -35, -22, -30, -93, 10, -31, 1, -26, -3, -16, -44, -55] | signal 0.16 sep 1.3 start 0.74  LEFT OUT BEFORE
+  q112  called   -55.2 miss  25.0 middle gap  +10.4 daily gaps [11, 12, -2, 33, 19, 36, -29, 35, 90, -42, 25, 4, 13, 25, -16, -6, 18, -108, 76, -30] | signal 0.09 sep 4.2 start 0.42  LEFT OUT BEFORE
+  q36   called   -57.8 miss  24.7 middle gap  +24.6 daily gaps [27, 24, 25, 25, 26, 25, 22, 24, 23, 24, 25, 23, 23, 25, 26, 27, 25, 24, 22, 26] | signal 0.79 sep 5.5 start 0.85
+  q125  called   163.3 miss  23.8 middle gap  -25.4 daily gaps [-24, -22, -24, -24, -19, -23, -25, -22, -22, -22, -24, -27, -28, -33, -24, -23, -24, -27, -42, -30] | signal 0.76 sep 4.5 start 0.59  LEFT OUT BEFORE
+  q115  called  -113.4 miss  22.2 middle gap  -14.7 daily gaps [-28, 43, -41, -9, 37, -24, 13, -42, -9, -19, -22, -8, -11, -2, -81, 22, -68, -44, -9, 1] | signal 0.06 sep 5.0 start 0.95  LEFT OUT BEFORE
+  q88   called  -105.9 miss  16.2 middle gap  +16.7 daily gaps [29, 15, 20, 16, 8, 21, 13, 12, 15, 18, 5, 19, 18, 17, 24, 8, 23, 27, 11, 15] | signal 0.12 sep 7.1 start 0.97  LEFT OUT BEFORE
+  q87   called     8.5 miss  11.7 middle gap  -13.4 daily gaps [-8, 1, -8, -6, -8, -30, -16, -16, -8, -12, 11, -10, -8, -14, -8, -13, -16, -17, -77, -17] | signal 0.55 sep 5.0 start 0.96
+  q121  called    -0.5 miss  11.5 middle gap   +1.8 daily gaps [-5, 11, -1, -137, 13, 10, -3, 1, 12, 10, 21, -66, 33, 11, -134, 14, 18, 20, 6, -7] | signal 0.12 sep 0.6 start 0.47  LEFT OUT BEFORE
+  q28   called   -34.7 miss  11.1 middle gap  +11.3 daily gaps [14, 13, 14, 10, 10, 10, 11, 11, 11, 11, 13, 11, 10, 10, 11, 13, 10, 10, 11, 12] | signal 0.83 sep 6.7 start 0.95
+  q116  called   -43.5 miss   9.8 middle gap   +9.7 daily gaps [10, 5, 10, 11, 8, 7, 11, 10, 7, 14, 10, 11, 11, 12, 10, 12, 8, 10, 10, 8] | signal 0.56 sep 3.9 start 0.86
+  q139  called   -90.0 miss   8.5 middle gap   -5.1 daily gaps [-5, 43, -9, -6, -2, -9, -12, -9, -8, -2, -6, -9, -13, -3, -6, -9, -8, 1, -10, -15] | signal 0.21 sep 4.3 start 0.95  LEFT OUT BEFORE
+  q76   called   -39.8 miss   8.3 middle gap   +7.9 daily gaps [6, 4, 7, 9, 8, 12, 5, 9, 11, 12, 8, 7, 12, 3, 11, 10, 5, 3, 9, 6] | signal 0.63 sep 4.1 start 0.95
+  q101  called   -71.6 miss   6.8 middle gap   -7.0 daily gaps [-12, 1, -8, -5, -5, -5, -5, -5, -4, -6, -11, -9, -29, -13, -7, -7, -8, -7, 10, -6] | signal 0.81 sep 4.9 start 0.96
+  q51   called     2.1 miss   6.3 middle gap   -6.0 daily gaps [-7, -4, -5, -8, -4, -7, -7, -6, -6, -4, -8, -7, -6, -7, -6, -8, -6, -7, -6, -4] | signal 0.75 sep 4.1 start 0.94
+  q10   called    -5.4 miss   5.6 middle gap   -0.7 daily gaps [-63, -3, -6, 6, 12, 7, 3, -6, 0, 7, 12, -3, -5, 3, 4, -1, -5, 6, 2, 7] | signal 0.24 sep 6.9 start 0.99  LEFT OUT BEFORE
+  q31   called   -18.7 miss   5.1 middle gap   +5.1 daily gaps [3, 7, 5, 6, 7, 8, 8, 3, 6, 2, 3, 5, 6, 6, 4, 5, 4, 3, 7, 4] | signal 0.75 sep 5.0 start 0.96
+  q81   called   -69.1 miss   4.1 middle gap   +0.9 daily gaps [6, -8, 3, -6, -2, 3, 4, -6, 2, 3, 2, 3, -4, 14, 5, 7, 3, 7, 0, -17] | signal 0.22 sep 5.7 start 0.98  LEFT OUT BEFORE
+  q86   called   -19.4 miss   4.0 middle gap   -0.7 daily gaps [1, -4, 0, -1, -3, -4, -2, -5, -9, -16, -7, 61, 11, 0, -1, -3, 4, 5, -16, -13] | signal 0.20 sep 6.9 start 0.99  LEFT OUT BEFORE
+  q95   called   -17.2 miss   3.7 middle gap   -3.7 daily gaps [-5, -4, -5, -5, -2, -3, 1, -3, -1, -3, -3, -3, -4, -4, -4, -7, -6, -4, -6, -3] | signal 0.78 sep 0.6 start 0.86  LEFT OUT BEFORE
+
+THE OTHER JOB THAT DAY. cut by build.py: 7, [(95, 'start 0.23', 'sep 0.6', 'wait signal 0.06'), (112, 'start 0.40', 'sep 4.2', 'wait signal 0.23'), (113, 'start 0.26', 'sep 1.3', 'wait signal 0.05'), (115, 'start 0.97', 'sep 5.0', 'wait signal 0.08'), (121, 'start 0.14', 'sep 0.6', 'wait signal 0.39'), (131, 'start 0.49', 'sep 3.2', 'wait signal 0.06'), (146, 'start 0.01', 'sep 0.0', 'wait signal 0.02')]
+  control job, eight pulses  all 117: within 5 95, over 5 22, over 10 15, over 20 11 | build.py's 110: within 5 94, over 10 9 | middle miss 2.61
+  control job, 2 4 8 fitted  all 117: within 5 96, over 5 21, over 10 13, over 20 9 | build.py's 110: within 5 96, over 10 7 | middle miss 2.08
+  other job, eight pulses    all 117: within 5 102, over 5 15, over 10 10, over 20 5 | build.py's 110: within 5 102, over 10 3 | middle miss 1.92
+  other job, 2 4 8 fitted    all 117: within 5 101, over 5 16, over 10 9, over 20 5 | build.py's 110: within 5 100, over 10 3 | middle miss 1.65
+BY NAME, over 5 in any call; daily spread is how far apart the 20 days are from each other
+  q146  miss [75.6, 73.9, 72.8, 78.2] | daily spread 101 signal 0.01 sep 0.0  cut by build.py
+  q9    miss [45.1, 45.9, 51.6, 50.2] | daily spread 3 signal 0.53 sep 6.1
+  q131  miss [48.8, 56.9, 41.3, 70.9] | daily spread 82 signal 0.06 sep 3.2  cut by build.py
+  q130  miss [27.9, 34.9, 39.6, 38.3] | daily spread 28 signal 0.08 sep 5.9
+  q112  miss [25.0, 22.5, 23.5, 25.4] | daily spread 40 signal 0.09 sep 4.2  cut by build.py
+  q115  miss [22.2, 27.5, 14.7, 18.8] | daily spread 31 signal 0.06 sep 5.0  cut by build.py
+  q113  miss [27.4, 27.5, 14.7, 11.0] | daily spread 22 signal 0.16 sep 1.3  cut by build.py
+  q121  miss [11.5, 15.6, 10.0, 11.8] | daily spread 41 signal 0.12 sep 0.6  cut by build.py
+  q116  miss [9.8, 10.1, 10.1, 10.9] | daily spread 2 signal 0.56 sep 3.9
+  q87   miss [11.7, 10.7, 6.6, 5.9] | daily spread 16 signal 0.55 sep 5.0
+  q147  miss [28.0, 34.1, 5.3, 6.0] | daily spread 9 signal 0.55 sep 8.5
+  q10   miss [5.6, 4.2, 4.9, 5.2] | daily spread 15 signal 0.24 sep 6.9
+  q91   miss [4.9, 4.2, 6.6, 6.6] | daily spread 6 signal 0.71 sep 7.1
+  q86   miss [4.0, 5.9, 9.5, 8.3] | daily spread 15 signal 0.20 sep 6.9
+  q88   miss [16.2, 8.2, 3.7, 6.5] | daily spread 6 signal 0.12 sep 7.1
+  q29   miss [4.2, 3.6, 4.9, 6.6] | daily spread 3 signal 0.48 sep 6.8
+  q31   miss [5.1, 3.5, 3.3, 3.9] | daily spread 2 signal 0.75 sep 5.0
+  q139  miss [8.5, 4.2, 3.7, 2.8] | daily spread 11 signal 0.21 sep 4.3
+  q101  miss [6.8, 3.8, 2.5, 3.0] | daily spread 7 signal 0.81 sep 4.9
+  q76   miss [8.3, 5.9, 2.5, 2.6] | daily spread 3 signal 0.63 sep 4.1
+  q102  miss [4.8, 5.1, 2.8, 2.2] | daily spread 2 signal 0.73 sep 6.1
+  q125  miss [23.8, 8.6, 2.7, 2.2] | daily spread 5 signal 0.76 sep 4.5
+  q48   miss [2.1, 4.0, 8.9, 3.4] | daily spread 6 signal 0.27 sep 7.4
+  q28   miss [11.1, 7.4, 1.9, 2.5] | daily spread 1 signal 0.83 sep 6.7
+  q127  miss [67.2, 68.6, 1.4, 1.7] | daily spread 2 signal 0.74 sep 3.6
+  q36   miss [24.7, 16.3, 2.2, 1.4] | daily spread 1 signal 0.79 sep 5.5
+  q51   miss [6.3, 5.1, 2.0, 1.3] | daily spread 1 signal 0.75 sep 4.1
+  q95   miss [3.7, 5.0, 14.5, 1.0] | daily spread 2 signal 0.78 sep 0.6  cut by build.py
+
+TWO JOBS ON 21 OCTOBER, 19:01 and 21:11 EDT, angle after eight pulses, light less wait. Everyone whose two angles differ by more than 5 errors; then where the 20 later days sit
+  middle size of the gap, all 117: 2.3; over 5 errors: 2
+  q127  first -10.2 second -76.9 gap -66.8 error 2.7 | 20 days -76.7, spread 2 | light 34.3 to 91.8, wait alone 44.4 to 168.8
+  q147  first 167.6 second -160.7 gap +31.7 error 3.8 | 20 days -164.9, spread 9 | light 111.8 to 109.5, wait alone -55.9 to -89.8

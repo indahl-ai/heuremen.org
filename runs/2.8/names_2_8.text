@@ -1,0 +1,37 @@
+pittsburgh R0 pittsburgh (1061, 1062, 1063) R0
+['witnesses 67, lit 0, dropped by T0/separation gate 1, kept 66', 'witnesses 67, lit 0, dropped by T0/separation gate 1, kept 66', 'witnesses 67, lit 0, dropped by T0/separation gate 1, kept 66']
+  run 1061 q147 start 0.994 waits {10: 0.807, 20: 0.611, 30: 0.345, 60: 0.002, 120: -0.005} six pulses 0.491
+  run 1062 q147 start 1.028 waits {10: 0.818, 20: 0.635, 30: 0.394, 60: 0.004, 120: 0.004} six pulses 0.331
+  run 1063 q147 start 0.978 waits {10: 0.773, 20: 0.628, 30: 0.474, 60: 0.028, 120: -0.004} six pulses 0.594
+  all in 0.972 | one out at a time: without q147 0.971
+    1 cycles: as filed 0.949, every neighbor 0.949
+    2 cycles: as filed 0.957, every neighbor 0.958
+    3 cycles: as filed 0.956, every neighbor 0.957
+    4 cycles: as filed 0.960, every neighbor 0.961
+    6 cycles: as filed 0.971, every neighbor 0.972
+    9 cycles: as filed 0.974, every neighbor 0.973
+    12 cycles: as filed 0.977, every neighbor 0.974
+    16 cycles: as filed 0.936, every neighbor 0.935
+kingston R0 kingston (1071, 1072, 1073) R0
+['witnesses 67, lit 0, dropped by T0/separation gate 4, kept 63', 'witnesses 67, lit 0, dropped by T0/separation gate 4, kept 63', 'witnesses 67, lit 0, dropped by T0/separation gate 4, kept 63']
+  run 1071 q113 start 1.169 waits {10: 0.275, 20: 0.219, 30: 0.31, 60: 0.234, 120: 0.421} six pulses 0.250
+  run 1071 q121 start 1.067 waits {10: -0.013, 20: 0.005, 30: -0.009, 60: 0.006, 120: 0.034} six pulses 0.001
+  run 1071 q131 start 0.749 waits {10: 0.519, 20: 0.461, 30: 0.347, 60: 0.198, 120: 0.249} six pulses 0.146
+  run 1071 q146 start 0.000 waits {10: 21.109, 20: -5.899, 30: -8.881, 60: 12.926, 120: 2.593} six pulses -5.397
+  run 1072 q113 start 1.128 waits {10: 0.239, 20: 0.039, 30: 0.227, 60: 0.018, 120: 0.086} six pulses 0.003
+  run 1072 q121 start 1.238 waits {10: 0.049, 20: -0.016, 30: -0.012, 60: -0.02, 120: 0.016} six pulses -0.014
+  run 1072 q131 start 0.834 waits {10: 0.365, 20: 0.524, 30: 0.3, 60: 0.314, 120: 0.097} six pulses 0.139
+  run 1072 q146 start 0.000 waits {10: 1.428, 20: -0.142, 30: 2.169, 60: -1.331, 120: 11.044} six pulses 1.270
+  run 1073 q113 start 1.158 waits {10: 0.041, 20: 0.085, 30: 0.206, 60: 0.11, 120: 0.064} six pulses 0.113
+  run 1073 q121 start 1.118 waits {10: 0.019, 20: 0.002, 30: -0.015, 60: 0.026, 120: -0.002} six pulses -0.010
+  run 1073 q131 start 0.832 waits {10: 0.258, 20: 0.383, 30: 0.293, 60: 0.043, 120: 0.159} six pulses 0.209
+  run 1073 q146 start 1.252 waits {10: -0.537, 20: 0.966, 30: 4.28, 60: -0.481, 120: -0.354} six pulses -0.293
+  all in 0.947 | one out at a time: without q113 0.947, without q121 0.946, without q131 0.949, without q146 1.000
+    1 cycles: as filed 0.968, every neighbor 0.989
+    2 cycles: as filed 0.967, every neighbor 0.962
+    3 cycles: as filed 0.978, every neighbor 0.989
+    4 cycles: as filed 0.988, every neighbor 0.947
+    6 cycles: as filed 1.001, every neighbor 0.947
+    9 cycles: as filed 1.013, every neighbor 0.915
+    12 cycles: as filed 1.005, every neighbor 0.908
+    16 cycles: as filed 0.942, every neighbor 1.016

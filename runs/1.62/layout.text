@@ -7,6 +7,13 @@ where the scripts look for it	where it is
 ~/repo/parallax/out/qubit_fifth_run/data/reads/layout_156_family.json	layout_156_family.json
 ~/repo/papers/findings/disco_901/dark.py	dark.py
 ~/repo/papers/findings/recount_1.62/berkeley_link.py	berkeley_link.py
+~/repo/papers/findings/recount_1.62/link_1_62.py	link_1_62.py
+~/repo/papers/findings/recount_1.62/q131_look.py	q131_look.py
+~/repo/papers/findings/recount_1.62/q131_alone.py	q131_alone.py
+~/repo/papers/findings/recount_1.62/link_130_131.py	link_130_131.py
+~/repo/papers/findings/recount_1.62/clock_1_62.py	clock_1_62.py
+~/repo/papers/findings/recount_1.62/clock_1_62_misfit.py	clock_1_62_misfit.py
+~/repo/papers/findings/recount_1.62/circles_1_62.py	circles_1_62.py
 ~/repo/darkwave_daily/day_20261102_0212_ibm_kingston/raw.npz	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261102_0212_ibm_kingston/raw.npz
 ~/repo/darkwave_daily/day_20261103_1318_ibm_kingston/raw.npz	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261103_1318_ibm_kingston/raw.npz
 ~/repo/darkwave_daily/day_20261106_1836_ibm_kingston/raw.npz	runs/raw/daily_table_kingston.zip > repo/darkwave_daily/day_20261106_1836_ibm_kingston/raw.npz

@@ -24,6 +24,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.59/sydney_pairs_points.txt	1e0480dbb3973a5bcb14495fe673ae247b391662437981af3ef24f874f91d636	
 ~/repo/papers/findings/recount_1.59/sydney_squares.py	1dca0d6a1a47837aaa88d1d2961403383953422c4ee54a7d19b1574ccf992ab8	
 ~/repo/papers/findings/recount_1.59/sydney_squares_out.txt	664b3536afa0b8c3c1554af64b1da139bc5ee69248bd99ee414bd02bcb831932	
+~/repo/papers/findings/recount_1.62/every_neighbor/every_1_59.txt	60ec2704de95c484cca79f88a29b6b6e7f3245953dba477e11f841646f0ac0b8	
 ~/repo/papers/findings/disco_901/fall_out.txt	13fd73cde0515d2a2129a51ff74536da4b0e7c1c363bdbfdce08db838f6304e8	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_reach_ibm_pittsburgh.json	25e0fcc44f01e8afa4f915cbbb7f67006a5c0e97ac3e6c5f9052a71ea2716ebd	
 ~/repo/parallax/out/qubit_fifth_run/data/reads/lookwide_roles_wirepaint_ibm_kingston.json	5ab5fa4ad72f9f11e46c0d1b2d06761fef4a877f6f4712bc78ea0624fbca407a	

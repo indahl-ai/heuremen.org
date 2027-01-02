@@ -1,0 +1,33 @@
+Finding 1.18 and the 12 two-patch qubits, 7 October runs with one, two and four pulses (and more) and a matched wait for each, full circle. 2 January 2027, after seeing the data.
+
+kingston pulsed [23, 41, 44, 45, 49, 56, 63, 67, 68, 71, 78, 82, 89, 96, 100, 101, 104, 111, 116, 122, 129, 130, 132, 133, 151]
+  dark patch, 3 degrees and 3 errors: [(1201, 'q146', 152.1, 11.4, 'separation 0.0'), (1203, 'q146', -170.7, 15.6, 'separation 0.1'), (1291, 'q75', 3.4, 0.9, 'separation 3.8'), (1292, 'q115', 6.7, 2.2, 'separation 3.9'), (1292, 'q146', -170.5, 37.3, 'separation 0.1'), (1293, 'q146', -69.3, 12.0, 'separation 0.1')]
+  q75 own patch lit: False separation 3.8: ['2.1 (0.4)', '1.3 (0.4)', '1.9 (0.4)', '1.4 (0.8)', '1.4 (0.9)', '2.1 (0.8)', '3.4 (0.9)', '1.4 (0.9)', '0.1 (0.9)']
+  q36 ['above patch (by q21) lit', 'below patch (by q41) lit'] separation 5.3: ['-0.9 (0.2)', '-0.9 (0.2)', '-0.7 (0.2)', '-0.5 (0.4)', '-0.7 (0.4)', '-0.7 (0.4)', '-0.2 (0.4)', '-0.4 (0.4)', '-1.2 (0.4)']
+  q37 ['above patch (by q25) dark', 'below patch (by q45) lit'] separation 5.7: ['-0.2 (0.6)', '0.9 (0.5)', '-0.4 (0.5)', '-0.7 (1.0)', '-1.0 (1.0)', '1.4 (1.1)', '-1.1 (1.0)', '-0.7 (1.1)', '1.1 (1.0)']
+  q38 ['above patch (by q29) dark', 'below patch (by q49) lit'] separation 4.9: ['0.1 (0.2)', '0.1 (0.2)', '0.0 (0.2)', '-0.2 (0.4)', '0.2 (0.4)', '-0.4 (0.4)', '-0.1 (0.7)', '0.0 (0.5)', '-1.1 (0.6)']
+  q39 ['above patch (by q33) dark', 'below patch (by q53) dark'] separation 4.4: ['0.0 (0.4)', '0.3 (0.4)', '0.3 (0.3)', '-0.1 (0.8)', '-1.0 (0.8)', '0.7 (0.9)', '0.0 (0.9)', '-1.0 (0.8)', '-1.7 (0.9)']
+  q76 ['above patch (by q61) lit', 'below patch (by q81) lit'] separation 2.5: ['0.0 (0.2)', '-0.1 (0.2)', '0.1 (0.2)', '0.3 (0.4)', '0.0 (0.4)', '-0.3 (0.4)', '-0.3 (0.4)', '0.4 (0.4)', '0.2 (0.4)']
+  q77 ['above patch (by q65) lit', 'below patch (by q85) lit'] separation 6.3: ['1.4 (0.4)', '0.9 (0.3)', '0.3 (0.3)', '1.9 (0.7)', '0.5 (0.7)', '1.7 (0.8)', '1.6 (0.8)', '1.1 (0.8)', '-0.3 (0.8)']
+  q78 is pulsed
+  q79 ['above patch (by q73) dark', 'below patch (by q93) dark'] separation 5.2: ['-0.1 (0.2)', '0.0 (0.2)', '0.0 (0.2)', '-0.5 (0.4)', '0.1 (0.4)', '0.0 (0.4)', '0.1 (0.4)', '0.1 (0.4)', '0.2 (0.4)']
+  q116 is pulsed
+  q117 ['above patch (by q105) lit', 'below patch (by q125) dark'] separation 5.3: ['-0.1 (0.2)', '-0.3 (0.2)', '-0.1 (0.2)', '0.1 (0.4)', '0.0 (0.4)', '-0.7 (0.4)', '-0.2 (0.5)', '-0.6 (0.6)', '-0.1 (0.4)']
+  q118 ['above patch (by q109) lit', 'below patch (by q129) lit'] separation 5.9: ['0.1 (0.2)', '0.1 (0.2)', '0.0 (0.2)', '0.2 (0.4)', '0.0 (0.4)', '-0.1 (0.4)', '-0.2 (0.4)', '0.2 (0.4)', '0.3 (0.4)']
+  q119 ['above patch (by q113) dark', 'below patch (by q133) lit'] separation 4.3: ['-0.1 (0.2)', '0.3 (0.2)', '0.1 (0.2)', '-0.1 (0.4)', '-0.4 (0.4)', '-0.4 (0.5)', '0.7 (0.4)', '-0.1 (0.5)', '0.1 (0.4)']
+
+pittsburgh pulsed [23, 41, 44, 45, 49, 56, 63, 67, 68, 71, 78, 82, 89, 96, 100, 101, 104, 111, 116, 122, 129, 130, 132, 133, 151]
+  dark patch, 3 degrees and 3 errors: []
+  q75 own patch lit: False separation 6.8: ['0.7 (0.7)', '-0.8 (0.7)', '-0.1 (0.8)']
+  q36 ['above patch (by q21) lit', 'below patch (by q41) lit'] separation 3.8: ['-0.2 (0.4)', '0.6 (0.4)', '0.0 (0.4)']
+  q37 ['above patch (by q25) dark', 'below patch (by q45) lit'] separation 3.4: ['-0.6 (1.2)', '-0.5 (0.9)', '-1.3 (0.9)']
+  q38 ['above patch (by q29) dark', 'below patch (by q49) lit'] separation 4.0: ['0.1 (0.5)', '-0.3 (0.5)', '0.9 (0.5)']
+  q39 ['above patch (by q33) dark', 'below patch (by q53) dark'] separation 7.1: ['1.4 (0.7)', '1.0 (0.7)', '0.5 (0.8)']
+  q76 ['above patch (by q61) lit', 'below patch (by q81) lit'] separation 6.3: ['0.1 (0.4)', '0.3 (0.4)', '0.1 (0.4)']
+  q77 ['above patch (by q65) lit', 'below patch (by q85) lit'] separation 8.1: ['2.0 (0.7)', '1.4 (0.7)', '0.3 (0.7)']
+  q78 is pulsed
+  q79 ['above patch (by q73) dark', 'below patch (by q93) dark'] separation 7.2: ['0.0 (0.4)', '0.0 (0.4)', '-0.1 (0.4)']
+  q116 is pulsed
+  q117 ['above patch (by q105) lit', 'below patch (by q125) dark'] separation 6.0: ['0.2 (0.4)', '0.3 (0.4)', '0.5 (0.4)']
+  q118 ['above patch (by q109) lit', 'below patch (by q129) lit'] separation 6.9: ['0.1 (0.4)', '0.0 (0.4)', '0.0 (0.4)']
+  q119 ['above patch (by q113) dark', 'below patch (by q133) lit'] separation 6.6: ['-0.1 (0.4)', '0.0 (0.4)', '-0.1 (0.4)']

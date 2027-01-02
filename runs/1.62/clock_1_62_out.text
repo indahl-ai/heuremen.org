@@ -1,0 +1,71 @@
+Finding 1.62, kingston q131: is the change under pulses only a pulse that lasts longer or shorter than the wait set against it? 2 January 2027, after seeing the data.
+A. The link itself, from plain waits with the pulsed qubits in 1 and in 0. Runs 1201 to 1203 hold waits of 2.176, 4.352, 7.36, 8.704 and 17.728 microseconds. They are not all multiples of one pulse, so whole circles can be counted. One frequency and one starting angle, searched from -3,000 to 3,000 kHz.
+B. The same search under pulses: 1, 2 and 4 pulses back to back, and 2 and 4 pulses with 3.008 microseconds of dark between them. The dark between pulses must turn at the rate of A, so what is left is the turn in one pulse.
+C. Every wired neighbor as a clock: 1 less 0 per pulse length, lit over dark, with its error.
+
+A. q131, waits only
+  run 1201 waits [2.176, 4.352, 8.704, 7.36, 17.728] angle 1 less 0 [-92.0, 88.0, 116.0, -157.0, 80.0] error [5.2, 6.1, 7.9, 5.9, 8.2]
+  run 1202 waits [2.176, 4.352, 8.704, 7.36, 17.728] angle 1 less 0 [-96.0, 95.0, 112.0, -153.0, 75.0] error [5.5, 6.2, 6.4, 6.6, 9.3]
+  run 1203 waits [2.176, 4.352, 8.704, 7.36, 17.728] angle 1 less 0 [-89.0, 99.0, 99.0, -172.0, 70.0] error [5.0, 5.7, 6.6, 6.4, 8.7]
+  all three runs, best frequencies in kHz and how well they line up (1 is perfect): [(-227.0, 0.9898), (2086.5, 0.9841), (-1579.0, 0.9459), (-2540.5, 0.9334), (1125.0, 0.8665), (-207.0, 0.848), (735.0, 0.8455), (2066.5, 0.8452)]
+  run 1201 alone: [(-225.5, 0.9917), (2088.5, 0.9907), (-1576.5, 0.9601), (-2540.0, 0.9406), (1125.0, 0.8837)]
+  run 1202 alone: [(-225.5, 0.9914), (2087.5, 0.9886), (-1578.5, 0.9476), (-2539.0, 0.9243), (-205.5, 0.8589)]
+  run 1203 alone: [(-229.5, 0.99), (2084.0, 0.9784), (-2543.0, 0.9378), (-1582.0, 0.9363), (1123.0, 0.8713)]
+  nearest to IBM's -996.5 kHz: best -993.0 lines up 0.7037
+  nearest to IBM's 996.5 kHz: best 990.5 lines up 0.3214
+
+B. q131, pulses
+  run 1201 pulses [1, 2, 4, 2, 4] dark between [0.0, 0.0, 0.0, 3.008, 9.024] angle 1 less 0 [-9.0, -98.0, 135.0, 37.0, 112.0] error [5.9, 7.0, 8.0, 7.7, 15.8]
+  run 1202 pulses [1, 2, 4, 2, 4] dark between [0.0, 0.0, 0.0, 3.008, 9.024] angle 1 less 0 [1.0, -78.0, 123.0, 28.0, 100.0] error [6.8, 6.2, 8.0, 7.2, 12.8]
+  run 1203 pulses [1, 2, 4, 2, 4] dark between [0.0, 0.0, 0.0, 3.008, 9.024] angle 1 less 0 [-2.0, -93.0, 98.0, 49.0, 86.0] error [6.2, 7.7, 7.7, 7.7, 9.8]
+  dark between pulses, its own best frequencies: [(1768.5, 0.9849), (-1223.5, 0.9849), (-1556.0, 0.9849), (2101.0, 0.9849), (1436.0, 0.9849), (-891.0, 0.9849), (-1888.5, 0.9849), (2433.5, 0.9849)]
+  if the link is -227.0 kHz: one wait -177.8, one pulse -80.0, change 97.8, lines up 0.9848 | as time alone: [3.208, -1.197, -5.602] microseconds
+  if the link is 2086.5 kHz: one wait -165.5, one pulse -75.5, change 90.0, lines up 0.9629 | as time alone: [-0.359, 0.12, 0.599] microseconds
+  if the link is -1579.0 kHz: one wait -156.9, one pulse -73.5, change 83.4, lines up 0.9302 | as time alone: [0.487, -0.147, -0.78] microseconds
+  if the link is -2540.5 kHz: one wait 169.9, one pulse -84.0, change 106.1, lines up 0.9679 | as time alone: [0.278, -0.116, -0.51] microseconds
+
+C. every wired neighbor as a clock, all six runs
+  q131  wait -165.66 (0.57)  pulse  -75.51 (0.77)  ratio 0.46 (0.00) separation 2.6
+  q121  wait   45.43 (1.82)  pulse   61.51 (1.84)  ratio 1.35 (0.07) separation 1.3
+  q69   wait    7.63 (0.34)  pulse    7.28 (0.35)  ratio 0.95 (0.06) separation 3.9
+  q43   wait    6.24 (0.39)  pulse    5.39 (0.38)  ratio 0.86 (0.08) separation 5.0
+  q134  wait    5.91 (0.34)  pulse    5.65 (0.37)  ratio 0.96 (0.08) separation 6.6
+  q24   wait    4.58 (0.38)  pulse    3.57 (0.37)  ratio 0.78 (0.10) separation 4.2
+  q57   wait    4.58 (0.29)  pulse    4.64 (0.29)  ratio 1.01 (0.09) separation 5.3
+  q150  wait    3.55 (0.30)  pulse    3.78 (0.30)  ratio 1.07 (0.12) separation 5.4
+  q105  wait    3.47 (0.31)  pulse    3.07 (0.31)  ratio 0.88 (0.12) separation 5.8
+  q37   wait    3.34 (0.43)  pulse    3.86 (0.44)  ratio 1.15 (0.20) separation 5.7
+  q46   wait    2.85 (0.35)  pulse    2.81 (0.35)  ratio 0.98 (0.17) separation 5.5
+  q48   wait    2.62 (0.55)  pulse    3.38 (0.54)  ratio 1.29 (0.34) separation 6.7
+  q102  wait    2.52 (0.32)  pulse    8.01 (0.33)  ratio 3.18 (0.43) separation 5.0
+  q119  wait    0.25 (0.24)  pulse   -0.05 (0.24)  too small to be a clock separation 4.3
+  q66   wait    0.24 (0.27)  pulse   -0.16 (0.28)  too small to be a clock separation 5.9
+  q22   wait    0.24 (0.29)  pulse   -0.24 (0.29)  too small to be a clock separation 4.4
+  q103  wait   -0.19 (0.24)  pulse   -0.20 (0.24)  too small to be a clock separation 4.9
+  q138  wait    0.15 (0.25)  pulse   -0.01 (0.25)  too small to be a clock separation 3.3
+  q98   wait    0.13 (0.24)  pulse   -0.09 (0.24)  too small to be a clock separation 5.6
+  q64   wait    0.10 (0.24)  pulse   -0.05 (0.24)  too small to be a clock separation 6.6
+  q36   wait    0.10 (0.24)  pulse    0.05 (0.24)  too small to be a clock separation 5.7
+  q110  wait   -0.09 (0.24)  pulse    0.01 (0.24)  too small to be a clock separation 5.9
+  q128  wait    0.09 (0.24)  pulse    0.06 (0.24)  too small to be a clock separation 6.3
+  q90   wait    0.09 (0.24)  pulse   -0.03 (0.24)  too small to be a clock separation 4.1
+  q16   wait    0.08 (0.24)  pulse    0.03 (0.24)  too small to be a clock separation 4.8
+  q70   wait   -0.08 (0.24)  pulse   -0.17 (0.24)  too small to be a clock separation 4.1
+  q152  wait   -0.08 (0.24)  pulse    0.16 (0.24)  too small to be a clock separation 4.9
+  q81   wait   -0.07 (0.24)  pulse    0.12 (0.24)  too small to be a clock separation 4.8
+  q58   wait   -0.07 (0.24)  pulse   -0.04 (0.24)  too small to be a clock separation 7.4
+  q112  wait    0.07 (0.24)  pulse   -0.29 (0.24)  too small to be a clock separation 3.2
+  q38   wait    0.07 (0.24)  pulse   -0.06 (0.24)  too small to be a clock separation 4.9
+  q50   wait    0.05 (0.24)  pulse   -0.05 (0.24)  too small to be a clock separation 7.0
+  q83   wait   -0.03 (0.24)  pulse    0.03 (0.24)  too small to be a clock separation 3.8
+  q118  wait   -0.02 (0.24)  pulse    0.07 (0.24)  too small to be a clock separation 5.9
+  q62   wait   -0.02 (0.24)  pulse   -0.03 (0.24)  too small to be a clock separation 7.1
+  q40   wait    0.01 (0.24)  pulse   -0.03 (0.24)  too small to be a clock separation 5.8
+  q88   wait   -0.01 (0.24)  pulse   -0.04 (0.24)  too small to be a clock separation 6.6
+  q42   wait    0.01 (0.24)  pulse   -0.02 (0.24)  too small to be a clock separation 6.6
+  q72   wait    0.00 (0.24)  pulse    0.15 (0.24)  too small to be a clock separation 2.8
+  q123  wait   -0.00 (0.24)  pulse   -0.15 (0.24)  too small to be a clock separation 4.6
+  all but q131, one ratio: 1.175 (error 0.066), misfit 163 on 39
+  readable and under 15: 1.104 (error 0.073), misfit 151 on 37
+  the same without q102: 0.955 (error 0.032), misfit 15 on 36
+  the same without q46: 1.109 (error 0.075), misfit 150 on 36

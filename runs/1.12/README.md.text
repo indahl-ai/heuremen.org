@@ -6,6 +6,7 @@ Scripts
 - analyze_excitation.py
 - start_state_1_12.py
 - allcounts.py
+- q33_1_12.py
 - audit.py
 
 What they printed
@@ -13,6 +14,7 @@ What they printed
 - b61_out.text
 - audit_out.text
 - start_state_1_12_out.text
+- q33_1_12_out.text
 - results_excitation.text
 
 Where the numbers come from
@@ -33,6 +35,10 @@ We ran analyze_excitation.py from the posted files alone on 30 December 2026. Ev
 Every pulse count in one fit (2 January 2027)
 - python3 start_state_1_12.py. allcounts.py beside it holds the fit, and it needs numpy.
 - Raw data: put https://heuremen.org/experiments/2026-10-22-deciding-runs/ in ~/repo/arxiv_one_readout/deciding_runs. Then put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, and https://heuremen.org/experiments/2026-10-21-readout-vs-idle in ~/repo/heuremen.org/experiments/2026-10-21-readout-vs-idle.
+
+Fez q33 from a second job (2 January 2027)
+- python3 q33_1_12.py, with allcounts.py beside it. It reads the start-state run, the 21 October run with two and 16 pulses, and the drift without light.
+- Raw data: https://heuremen.org/experiments/2026-10-22-deciding-runs/ and https://heuremen.org/experiments/2026-10-21-readout-vs-idle/, in the folders named above.
 
 The finding: https://heuremen.org/findings.html#f-335cbd41
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

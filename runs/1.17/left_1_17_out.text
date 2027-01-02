@@ -1,0 +1,44 @@
+
+fez control_run, pulse counts in the ten-pulsed arm: eight
+  none within 4 sites    as filed, eight alone past 6  n 10, nearest full 0.11, nearest none 0.11 | faint out n  9, -0.02, -0.02
+  none within 4 sites    circles back, past 6          n 11, nearest full 0.09, nearest none 0.09 | faint out n 10, -0.04, -0.04
+     changed: q9 full -8 (eight alone -0), ten 4
+  more than two thirds   as filed, eight alone past 6  n  4, nearest full 0.84, nearest none 0.84 | faint out n  3, 0.98, 0.98
+  more than two thirds   circles back, past 6          n  4, nearest full 0.74, nearest none 0.74 | faint out n  3, 0.96, 0.96
+     changed: none
+  exactly two thirds     as filed, eight alone past 6  n  3, nearest full 0.60, nearest none 0.60 | faint out n  3, 0.60, 0.60
+  exactly two thirds     circles back, past 6          n  3, nearest full 0.62, nearest none 0.62 | faint out n  3, 0.62, 0.62
+     changed: none
+
+kingston control_run, pulse counts in the ten-pulsed arm: eight
+  none within 4 sites    as filed, eight alone past 6  n 16, nearest full -0.04, nearest none -0.04 | faint out n 15, -0.02, -0.02
+  none within 4 sites    circles back, past 6          n 17, nearest full 0.34, nearest none -0.03 | faint out n 16, 0.40, -0.02
+     changed: q5 full -245 (eight alone 115), ten 1, q8 full -6 (eight alone -3), ten 0
+  more than two thirds   as filed, eight alone past 6  n  4, nearest full 0.89, nearest none 0.89 | faint out n  4, 0.89, 0.89
+  more than two thirds   circles back, past 6          n  5, nearest full 0.91, nearest none 0.91 | faint out n  5, 0.91, 0.91
+     changed: q130 full 8 (eight alone -2), ten 10
+  exactly two thirds     as filed, eight alone past 6  n  3, nearest full 0.87, nearest none -0.40 | faint out n  2, 0.51, 0.51
+  exactly two thirds     circles back, past 6          n  3, nearest full 0.80, nearest none -0.37 | faint out n  2, 0.51, 0.51
+     changed: none
+
+marrakesh control_run, pulse counts in the ten-pulsed arm: eight
+  none within 4 sites    as filed, eight alone past 6  n 17, nearest full 0.06, nearest none 0.06 | faint out n 14, -0.02, -0.02
+  none within 4 sites    circles back, past 6          n 19, nearest full 0.42, nearest none -0.13 | faint out n 15, 0.56, -0.01
+     changed: q5 full -543 (eight alone 176), ten -2, q6 full -6 (eight alone -6), ten -3, q9 full -121 (eight alone 151), ten -5, q94 full -13 (eight alone -6), ten 35
+  more than two thirds   as filed, eight alone past 6  n  5, nearest full 0.87, nearest none 0.87 | faint out n  5, 0.87, 0.87
+  more than two thirds   circles back, past 6          n  5, nearest full 0.88, nearest none 0.88 | faint out n  5, 0.88, 0.88
+     changed: none
+  exactly two thirds     as filed, eight alone past 6  n  2, nearest full 0.47, nearest none 0.47 | faint out n  2, 0.47, 0.47
+  exactly two thirds     circles back, past 6          n  2, nearest full 0.86, nearest none 0.13 | faint out n  2, 0.86, 0.13
+     changed: q131 full -420 (eight alone -62), ten -41
+
+fez dose_repeat, pulse counts in the ten-pulsed arm: eight
+  none within 4 sites    as filed, eight alone past 6  n 11, nearest full -0.01, nearest none -0.01 | faint out n 11, -0.01, -0.01
+  none within 4 sites    circles back, past 6          n  9, nearest full -0.01, nearest none -0.01 | faint out n  9, -0.01, -0.01
+     changed: q10 full -5 (eight alone -8), ten 2, q24 full -5 (eight alone -6), ten -3
+  more than two thirds   as filed, eight alone past 6  n  4, nearest full 0.80, nearest none 0.80 | faint out n  3, 0.99, 0.99
+  more than two thirds   circles back, past 6          n  4, nearest full 0.94, nearest none 0.94 | faint out n  3, 0.95, 0.95
+     changed: none
+  exactly two thirds     as filed, eight alone past 6  n  3, nearest full 0.66, nearest none 0.66 | faint out n  3, 0.66, 0.66
+  exactly two thirds     circles back, past 6          n  3, nearest full 0.68, nearest none 0.68 | faint out n  3, 0.68, 0.68
+     changed: none

@@ -13,12 +13,26 @@ Scripts
 - recount.py
 - dark.py
 - berkeley_link.py
+- link_1_62.py
+- q131_look.py
+- q131_alone.py
+- link_130_131.py
+- clock_1_62.py
+- clock_1_62_misfit.py
+- circles_1_62.py
 
 What they printed
 - link_out.text
 - links_daily_out.text
 - together_out.text
 - berkeley_link_out.text
+- link_1_62_out.text
+- q131_look_out.text
+- q131_alone_out.text
+- link_130_131_out.text
+- clock_1_62_out.text
+- clock_1_62_misfit_out.text
+- circles_1_62_out.text
 - fall_out.text
 - dark_out.text
 
@@ -27,6 +41,8 @@ Data the reading uses
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
+
+Numbers on the page that these files do not print as such: 77. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:
@@ -50,6 +66,12 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+Every neighbor in (2 January 2027)
+- python3 link_1_62.py fits each drift on the full circle, with a free starting angle. python3 q131_alone.py reads the nine runs with q130 pulsed and q132 not. python3 clock_1_62.py and clock_1_62_misfit.py measure the link from waits of five lengths and use every wired neighbor as a clock for the pulse. python3 link_130_131.py prints IBM&#x27;s records for that link. Those records are IBM&#x27;s own and aren&#x27;t in our data packs, so the printout gives each value and its day. python3 q131_look.py prints what q131 reads at the start and what IBM lists for its links.
+- link.py is the first count. It draws a straight line through the angles, which reads a fast turn like q131&#x27;s as a slow one. Its other numbers stand.
+- The single shots are in our public archive, doi 10.5281/zenodo.25262742. Put the run files in ~/repo/parallax/out/qubit_fifth_run/data/fire.
+- Put https://heuremen.org/experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json in ~/repo/arxiv_one_readout/control_run.
+
 The finding: https://heuremen.org/findings.html#f-f9fa1307
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="berkeley_link.py">berkeley_link.py</a></li><li><a href="berkeley_link_out.text">berkeley_link_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="dark.py">dark.py</a></li><li><a href="dark_out.text">dark_out.text</a></li><li><a href="fall.py">fall.py</a></li><li><a href="fall_out.text">fall_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="layout_156_family.json">layout_156_family.json</a></li><li><a href="link.py">link.py</a></li><li><a href="link_out.text">link_out.text</a></li><li><a href="links_daily.py">links_daily.py</a></li><li><a href="links_daily_out.text">links_daily_out.text</a></li><li><a href="recount.py">recount.py</a></li><li><a href="together.py">together.py</a></li><li><a href="together_out.text">together_out.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="archive.text">archive.text</a></li><li><a href="berkeley_link.py">berkeley_link.py</a></li><li><a href="berkeley_link_out.text">berkeley_link_out.text</a></li><li><a href="checks.text">checks.text</a></li><li><a href="circles_1_62.py">circles_1_62.py</a></li><li><a href="circles_1_62_out.text">circles_1_62_out.text</a></li><li><a href="clock_1_62.py">clock_1_62.py</a></li><li><a href="clock_1_62_misfit.py">clock_1_62_misfit.py</a></li><li><a href="clock_1_62_misfit_out.text">clock_1_62_misfit_out.text</a></li><li><a href="clock_1_62_out.text">clock_1_62_out.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="dark.py">dark.py</a></li><li><a href="dark_out.text">dark_out.text</a></li><li><a href="fall.py">fall.py</a></li><li><a href="fall_out.text">fall_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="layout_156_family.json">layout_156_family.json</a></li><li><a href="link.py">link.py</a></li><li><a href="link_130_131.py">link_130_131.py</a></li><li><a href="link_130_131_out.text">link_130_131_out.text</a></li><li><a href="link_1_62.py">link_1_62.py</a></li><li><a href="link_1_62_out.text">link_1_62_out.text</a></li><li><a href="link_out.text">link_out.text</a></li><li><a href="links_daily.py">links_daily.py</a></li><li><a href="links_daily_out.text">links_daily_out.text</a></li><li><a href="q131_alone.py">q131_alone.py</a></li><li><a href="q131_alone_out.text">q131_alone_out.text</a></li><li><a href="q131_look.py">q131_look.py</a></li><li><a href="q131_look_out.text">q131_look_out.text</a></li><li><a href="recount.py">recount.py</a></li><li><a href="together.py">together.py</a></li><li><a href="together_out.text">together_out.text</a></li></ul></body></html>

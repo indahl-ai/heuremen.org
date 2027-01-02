@@ -9,12 +9,15 @@ Scripts
 - atoms.py
 - own87.py
 - hs.py
+- left_1_17.py
+- allcounts.py
 - b10.py
 
 What they printed
 - rerun.text
 - share_left_out.text
 - atoms_out.text
+- left_1_17_out.text
 - b10_out.text
 - beam_out.text
 
@@ -46,6 +49,10 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 Added 30 December 2026: every qubit by name
 share_left.py counts the shares again from the raw files, and share_left_out.text is what it printed, with each qubit named. The first count had no group for exactly two thirds, because its line was .67. Faint here means an error over 12 degrees in either layout. Two faint qubits carry most of the far-away 0.11 and 0.06: fez q155, error 21 degrees, and marrakesh q17, error 107. On kingston q131 goes from 166 degrees to 186, past half a circle, and is read on the nearest side.
+
+The full shift from every pulse count (2 January 2027)
+- python3 left_1_17.py, with allcounts.py beside it. It prints every limit on and off, and the names that change.
+- Raw data: put https://heuremen.org/experiments/2026-10-21-control-run/ in ~/repo/arxiv_one_readout/control_run, and https://heuremen.org/experiments/2026-10-22-dose-repeat/job_ibm_fez.json and raw_ibm_fez.npz beside it in ~/repo/arxiv_one_readout/dose_repeat.
 
 The finding: https://heuremen.org/findings.html#f-718164fb
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

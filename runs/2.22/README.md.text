@@ -4,16 +4,21 @@ Source: Our data, IBM kingston and marrakesh, October to December 2026. Run file
 
 Scripts
 - run3.py
+- weeks_2_22.py
+- allcounts.py
 
 What they printed
 - rerun.text
 - a22_out.text
+- weeks_2_22_out.text
 - second_check.text
 - shut_out_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
+
+Numbers on the page that these files do not print as such: 96, 67. Some are sums, rounded sizes or settings.
 
 Helper scripts these call
 - score3_lamp.py
@@ -38,6 +43,9 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+Every neighbor in (2 January 2027)
+- python3 weeks_2_22.py, with allcounts.py beside it, reads both jobs of 21 October against the 20 later days and names every miss. It is a new script. The one that first printed 102 of 108 is not among these files.
 
 The finding: https://heuremen.org/findings.html#f-00f619b0
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

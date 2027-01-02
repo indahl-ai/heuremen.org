@@ -13,6 +13,10 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.18/four_pairs_24oct.py	four_pairs_24oct.py
 ~/repo/papers/findings/recount_1.18/patch_of_ten.py	patch_of_ten.py
 ~/repo/papers/findings/recount_1.18/other_layouts.py	other_layouts.py
+~/repo/papers/findings/recount_1.18/dark_patch_1_18.py	dark_patch_1_18.py
+~/repo/papers/findings/recount_1.18/dark_twelve_1_18.py	dark_twelve_1_18.py
+~/repo/papers/findings/recount_1.18/allcounts.py	allcounts.py
+~/repo/papers/findings/recount_1.18/link_1_62.py	link_1_62.py
 ~/work/reader_check/post_1.18/same_qubit.py	same_qubit_2.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/check_f/last_ride/ll88/after.py	after.py

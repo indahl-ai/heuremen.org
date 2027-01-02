@@ -12,6 +12,7 @@ What they printed
 - rerun2.text
 - long_trains_out.text
 - riken_train_out.text
+- every_1_47.text
 - second_check.text
 - f448_out.text
 - energy_equation_out.text
@@ -52,6 +53,9 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 Added 30 December 2026: fez, and the trains of 129
 The fez row in energy_equation_out.text allows a pulse to lift a dropped qubit back up at the rate it fitted. long_trains.py is a second reading that does not. On fez it comes out low past 32 pulses where the first comes out high. long_trains_out.text is what it printed.
+
+Every neighbor in (2 January 2027)
+- every_1_47 is the fez fit with the limit on separation taken off.
 
 The finding: https://heuremen.org/findings.html#f-2a14e5d8
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
