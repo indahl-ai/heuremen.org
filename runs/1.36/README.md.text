@@ -6,6 +6,8 @@ Scripts
 - ck5.py
 - weaker_qubit.py
 - same_job.py
+- sweep_1_36.py
+- allcounts.py
 - pairs.py
 - pair_names.py
 
@@ -16,6 +18,7 @@ What they printed
 - pair_names_out.text
 - weaker_qubit_out.text
 - same_job_out.text
+- sweep_1_36_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -48,6 +51,9 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The full-circle count (2 January 2027)
+- python3 sweep_1_36.py fits every pulse count together on the full circle, with allcounts.py beside it. It was written on 2 January 2027, after seeing the data. It reads the same runs as the first script, from the same folders.
 
 The finding: https://heuremen.org/findings.html#f-d658aaa1
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

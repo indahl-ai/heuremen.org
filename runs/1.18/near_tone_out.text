@@ -1,0 +1,202 @@
+What separates the dark-patch neighbors that turn beside a nearly matching lit tone from those that don't? Every reading in, three processors, 27 layouts (20 have such a reading). 2 January 2027, after seeing the data.
+For each reading: patch of ten dark, at least one lit qubit within 10 MHz. The partner is the fewest-links one of those; ties go to the closer tone. Turned = past 1 degree a pulse and three errors, eight pulses. Kept = signal after eight pulses over signal after the equal wait.
+Each feature is scored by names, not readings: how often a turned name has a bigger value than one that never turned (0.5 = no help), with shuffled names for chance. Kingston is read with fez's tones.
+all: 19 of 1002 turned, 39 lost signal, 408 names | layouts 20
+
+by place of the partner
+  4 links: 11 of 92 turned, 23 lost signal, 63 names
+  6 links: 1 of 22 turned, 11 lost signal, 15 names
+  8 links: 6 of 456 turned, 3 lost signal, 270 names
+  10 links: 0 of 57 turned, 0 lost signal, 39 names
+  12 links: 1 of 101 turned, 1 lost signal, 74 names
+  16 links: 0 of 221 turned, 1 lost signal, 176 names
+  18 links: 0 of 20 turned, 0 lost signal, 13 names
+  20 links: 0 of 2 turned, 0 lost signal, 2 names
+  24 links: 0 of 29 turned, 0 lost signal, 27 names
+  26 links: 0 of 2 turned, 0 lost signal, 2 names
+  same row 12 of 187 turned, 34 lost signal, 118 names
+  other row 7 of 815 turned, 5 lost signal, 371 names
+  next along the row (four columns): 12 of 114 turned, 34 lost signal, 78 names
+  six links or fewer, not next along the row: 0 of 0 turned, 0 lost signal, 0 names
+
+within "next along the row", by feature: names that ever turned against names that never did
+  next along the row
+    gap        turned middle    2.131, not    3.321 | score 0.37, chance 0.190 | names 10 and 68
+    higher     turned middle   -0.283, not    1.007 | score 0.45, chance 0.616 | names 10 and 68
+    right      turned middle   -4.000, not    4.000 | score 0.35, chance 0.079 | names 10 and 68
+    col        turned middle    8.000, not    3.500 | score 0.64, chance 0.167 | names 10 and 68
+    down       turned middle    0.000, not    0.000 | score 0.50, chance 1.000 | names 10 and 68
+    adf        turned middle   79.783, not   65.853 | score 0.52, chance 0.863 | names 7 and 44
+    df         turned middle   -4.575, not  -11.380 | score 0.54, chance 0.722 | names 7 and 44
+    f          turned middle 4523.657, not 4591.232 | score 0.47, chance 0.840 | names 7 and 44
+    fx         turned middle 4603.550, not 4549.752 | score 0.49, chance 0.951 | names 7 and 44
+    q_to_tone  turned middle 2379.129, not 2381.593 | score 0.52, chance 0.863 | names 7 and 44
+    T1         turned middle  138.752, not  171.763 | score 0.46, chance 0.667 | names 10 and 68
+    T2         turned middle  105.119, not   94.420 | score 0.52, chance 0.810 | names 10 and 67
+    err        turned middle    0.011, not    0.024 | score 0.35, chance 0.121 | names 10 and 68
+    many       turned middle    2.500, not    3.000 | score 0.41, chance 0.372 | names 10 and 68
+    lit        turned middle   24.500, not   39.000 | score 0.43, chance 0.478 | names 10 and 68
+    between    turned middle    0.000, not    0.000 | score 0.45, chance 0.672 | names 10 and 68
+    wait       turned middle    0.712, not    0.629 | score 0.61, chance 0.278 | names 10 and 68
+    kept       turned middle    0.779, not    0.971 | score 0.04, chance 0.000 | names 10 and 68
+  all 1,002
+    gap        turned middle    3.461, not    4.344 | score 0.42, chance 0.305 | names 15 and 393
+    higher     turned middle    2.144, not    1.145 | score 0.57, chance 0.353 | names 15 and 393
+    right      turned middle    0.000, not    0.000 | score 0.48, chance 0.849 | names 15 and 393
+    col        turned middle    6.000, not    7.000 | score 0.49, chance 0.910 | names 15 and 393
+    down       turned middle    4.000, not    4.000 | score 0.34, chance 0.016 | names 15 and 393
+    adf        turned middle   75.023, not   52.577 | score 0.59, chance 0.341 | names 10 and 264
+    df         turned middle    1.640, not  -14.006 | score 0.54, chance 0.708 | names 10 and 264
+    f          turned middle 4537.525, not 4805.021 | score 0.39, chance 0.246 | names 10 and 264
+    fx         turned middle 4525.946, not 4804.792 | score 0.38, chance 0.190 | names 10 and 264
+    q_to_tone  turned middle 2325.546, not 2300.843 | score 0.51, chance 0.932 | names 10 and 264
+    T1         turned middle  145.423, not  176.348 | score 0.45, chance 0.506 | names 15 and 391
+    T2         turned middle   86.547, not  109.384 | score 0.45, chance 0.566 | names 15 and 387
+    err        turned middle    0.009, not    0.014 | score 0.43, chance 0.336 | names 15 and 393
+    many       turned middle    3.000, not    3.000 | score 0.57, chance 0.383 | names 15 and 393
+    lit        turned middle   39.000, not   39.000 | score 0.50, chance 0.941 | names 15 and 393
+    between    turned middle    0.000, not    0.000 | score 0.44, chance 0.326 | names 15 and 393
+    wait       turned middle    0.667, not    0.660 | score 0.51, chance 0.897 | names 15 and 393
+    kept       turned middle    0.888, not    0.999 | score 0.08, chance 0.000 | names 15 and 393
+
+next along the row, gap and turned, by processor
+   fez 0 to 1 MHz: 0 of 3 turned, 0 lost signal, 2 names
+   fez 1 to 2 MHz: 1 of 12 turned, 1 lost signal, 7 names
+   fez 2 to 3 MHz: 2 of 12 turned, 6 lost signal, 6 names
+   fez 3 to 5 MHz: 0 of 10 turned, 0 lost signal, 6 names
+   fez 5 to 10 MHz: 0 of 9 turned, 0 lost signal, 6 names
+   kingston 0 to 1 MHz: 2 of 3 turned, 2 lost signal, 2 names
+   kingston 1 to 2 MHz: 1 of 8 turned, 4 lost signal, 7 names
+   kingston 2 to 3 MHz: 0 of 10 turned, 7 lost signal, 6 names
+   kingston 3 to 5 MHz: 0 of 7 turned, 1 lost signal, 6 names
+   kingston 5 to 10 MHz: 1 of 8 turned, 3 lost signal, 6 names
+   marrakesh 0 to 1 MHz: 1 of 5 turned, 3 lost signal, 4 names
+   marrakesh 1 to 2 MHz: 0 of 3 turned, 1 lost signal, 3 names
+   marrakesh 2 to 3 MHz: 2 of 3 turned, 2 lost signal, 3 names
+   marrakesh 3 to 5 MHz: 2 of 5 turned, 4 lost signal, 4 names
+   marrakesh 5 to 10 MHz: 0 of 16 turned, 0 lost signal, 10 names
+
+every name next along the row, every reading
+  fez reach69 q81 by q85 |  | gap 0.0, lit tone higher | partner to the right, row 4 col 1 | qubit 4603 MHz, partner -67 | turn -0.5 (0.3) | kept 0.97 (0.04)
+  fez reach90 q81 by q85 |  | gap 0.0, lit tone higher | partner to the right, row 4 col 1 | qubit 4603 MHz, partner -67 | turn -0.6 (0.3) | kept 0.95 (0.04)
+  fez reach71 q37 by q38 |  | gap 1.0, lit tone lower | partner to the right, row 1 col 5 | qubit 4935 MHz, partner -70 | turn -0.0 (0.2) | kept 0.99 (0.02)
+  fez reach71 q25 by q29 |  | gap 1.0, lit tone lower | partner to the right, row 1 col 5 | qubit 4558 MHz, partner -21 | turn -0.0 (0.2) | kept 0.99 (0.02)
+  fez reach71 q56 by q57 |  | gap 1.1, lit tone higher | partner to the right, row 2 col 3 | qubit 4938 MHz, partner -37 | turn 0.1 (0.1) | kept 0.98 (0.02)
+  fez reach90 q56 by q57 |  | gap 1.1, lit tone higher | partner to the right, row 2 col 3 | qubit 4938 MHz, partner -37 | turn 0.0 (0.1) | kept 0.97 (0.02)
+  fez control10 q104 by q100 |  | gap 1.2, lit tone lower | partner to the left, row 5 col 4 | qubit 4872 MHz, partner -15 | turn -0.5 (0.3) | kept 1.03 (0.04)
+  fez dose10 q104 by q100 |  | gap 1.2, lit tone lower | partner to the left, row 5 col 4 | qubit 4872 MHz, partner -15 | turn -0.3 (0.3) | kept 0.93 (0.04)
+  fez control10 q93 by q89 |  | gap 1.3, lit tone higher | partner to the left, row 4 col 13 | qubit 4501 MHz, partner +32 | turn -0.2 (0.7) | kept 0.95 (0.09)
+  fez dose10 q93 by q89 |  | gap 1.3, lit tone higher | partner to the left, row 4 col 13 | qubit 4501 MHz, partner +32 | turn 0.4 (0.4) | kept 0.86 (0.05)
+  fez reach90 q76 by q77 |  | gap 1.3, lit tone higher | partner to the right, row 3 col 1 | qubit 4928 MHz, partner -8 | turn 0.2 (0.2) | kept 1.00 (0.02)
+  fez control10 q153 by q149 | LOST | gap 1.9, lit tone lower | partner to the left, row 7 col 13 | qubit 4491 MHz, partner -5 | turn 0.5 (0.4) | kept 0.83 (0.05)
+  fez dose10 q153 by q149 | TURNED  | gap 1.9, lit tone lower | partner to the left, row 7 col 13 | qubit 4491 MHz, partner -5 | turn 1.1 (0.4) | kept 0.89 (0.04)
+  fez control10 q49 by q53 |  | gap 1.9, lit tone lower | partner to the right, row 2 col 9 | qubit 4495 MHz, partner -64 | turn 0.4 (0.4) | kept 0.95 (0.05)
+  fez dose10 q49 by q53 |  | gap 1.9, lit tone lower | partner to the right, row 2 col 9 | qubit 4495 MHz, partner -64 | turn -0.7 (0.6) | kept 0.92 (0.08)
+  fez reach69 q103 by q107 | TURNED LOST | gap 2.1, lit tone higher | partner to the right, row 5 col 3 | qubit 4524 MHz, partner +80 | turn 1.8 (0.2) | kept 0.82 (0.02)
+  fez reach90 q103 by q107 | TURNED LOST | gap 2.1, lit tone higher | partner to the right, row 5 col 3 | qubit 4524 MHz, partner +80 | turn 1.8 (0.2) | kept 0.77 (0.02)
+  fez control10 q107 by q103 |  | gap 2.1, lit tone lower | partner to the left, row 5 col 7 | qubit 4604 MHz, partner -80 | turn 0.4 (0.5) | kept 0.89 (0.06)
+  fez dose10 q107 by q103 |  | gap 2.1, lit tone lower | partner to the left, row 5 col 7 | qubit 4604 MHz, partner -80 | turn 0.6 (0.5) | kept 0.92 (0.06)
+  fez reach69 q82 by q86 | LOST | gap 2.4, lit tone lower | partner to the right, row 4 col 2 | qubit 4992 MHz, partner -57 | turn -0.1 (0.3) | kept 0.81 (0.03)
+  fez reach90 q82 by q86 | LOST | gap 2.4, lit tone lower | partner to the right, row 4 col 2 | qubit 4992 MHz, partner -57 | turn 0.1 (0.3) | kept 0.85 (0.04)
+  fez reach71 q62 by q66 |  | gap 2.4, lit tone lower | partner to the right, row 3 col 2 | qubit 4977 MHz, partner -166 | turn 0.0 (0.2) | kept 0.98 (0.03)
+  fez reach90 q62 by q66 |  | gap 2.4, lit tone lower | partner to the right, row 3 col 2 | qubit 4977 MHz, partner -166 | turn -0.1 (0.2) | kept 1.01 (0.03)
+  fez reach69 q96 by q97 | LOST | gap 2.5, lit tone higher | partner to the right, row 4 col 3 | qubit 4866 MHz, partner +68 | turn 0.3 (0.1) | kept 0.93 (0.02)
+  fez reach90 q96 by q97 | LOST | gap 2.5, lit tone higher | partner to the right, row 4 col 3 | qubit 4866 MHz, partner +68 | turn 0.4 (0.2) | kept 0.91 (0.02)
+  fez control10 q133 by q129 |  | gap 2.9, lit tone lower | partner to the left, row 6 col 13 | qubit 4402 MHz, partner +83 | turn -0.4 (0.6) | kept 0.94 (0.07)
+  fez dose10 q133 by q129 |  | gap 2.9, lit tone lower | partner to the left, row 6 col 13 | qubit 4402 MHz, partner +83 | turn 0.5 (0.5) | kept 0.95 (0.07)
+  fez reach90 q102 by q106 |  | gap 3.5, lit tone lower | partner to the right, row 5 col 2 | qubit 4961 MHz, partner -247 | turn 0.2 (0.2) | kept 1.03 (0.04)
+  fez reach71 q63 by q67 |  | gap 3.8, lit tone lower | partner to the right, row 3 col 3 | qubit 4470 MHz, partner -105 | turn 0.2 (0.3) | kept 1.05 (0.04)
+  fez reach90 q63 by q67 |  | gap 3.8, lit tone lower | partner to the right, row 3 col 3 | qubit 4470 MHz, partner -105 | turn -0.1 (0.3) | kept 1.04 (0.04)
+  fez control10 q67 by q63 |  | gap 3.8, lit tone higher | partner to the left, row 3 col 7 | qubit 4366 MHz, partner +105 | turn 0.7 (0.6) | kept 0.93 (0.08)
+  fez dose10 q67 by q63 |  | gap 3.8, lit tone higher | partner to the left, row 3 col 7 | qubit 4366 MHz, partner +105 | turn -0.7 (0.6) | kept 0.89 (0.08)
+  fez reach71 q24 by q28 |  | gap 3.8, lit tone higher | partner to the right, row 1 col 4 | qubit 4970 MHz, partner -63 | turn -0.1 (0.1) | kept 0.99 (0.02)
+  fez control10 q125 by q129 |  | gap 3.9, lit tone higher | partner to the right, row 6 col 5 | qubit 4564 MHz, partner -79 | turn -0.2 (0.4) | kept 0.99 (0.05)
+  fez dose10 q125 by q129 |  | gap 3.9, lit tone higher | partner to the right, row 6 col 5 | qubit 4564 MHz, partner -79 | turn -0.4 (0.4) | kept 1.08 (0.06)
+  fez control10 q127 by q123 |  | gap 4.8, lit tone higher | partner to the left, row 6 col 7 | qubit 4549 MHz, partner -96 | turn 0.2 (0.3) | kept 0.99 (0.04)
+  fez dose10 q127 by q123 |  | gap 4.8, lit tone higher | partner to the left, row 6 col 7 | qubit 4549 MHz, partner -96 | turn 0.6 (0.3) | kept 0.96 (0.04)
+  fez reach90 q80 by q84 |  | gap 5.5, lit tone higher | partner to the right, row 4 col 0 | qubit 4716 MHz, partner +204 | turn 0.4 (0.1) | kept 1.00 (0.02)
+  fez ball q52 by q48 |  | gap 6.0, lit tone lower | partner to the left, row 2 col 12 | qubit 4848 MHz, partner +67 | turn 0.8 (0.1) | kept 0.98 (0.02)
+  fez reach71 q43 by q47 |  | gap 6.8, lit tone higher | partner to the right, row 2 col 3 | qubit 4538 MHz, partner +69 | turn 0.8 (0.2) | kept 0.99 (0.02)
+  fez reach71 q61 by q65 |  | gap 7.0, lit tone higher | partner to the right, row 3 col 1 | qubit 4579 MHz, partner -97 | turn 0.3 (0.2) | kept 0.97 (0.02)
+  fez control10 q139 by q138 |  | gap 7.1, lit tone lower | partner to the left, row 6 col 15 | qubit 4820 MHz, partner +141 | turn 0.6 (0.9) | kept 0.86 (0.11)
+  fez dose10 q139 by q138 |  | gap 7.1, lit tone lower | partner to the left, row 6 col 15 | qubit 4820 MHz, partner +141 | turn 0.0 (0.8) | kept 0.89 (0.10)
+  fez reach69 q83 by q87 |  | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit 4518 MHz, partner +45 | turn -0.3 (0.3) | kept 1.09 (0.04)
+  fez reach71 q83 by q87 |  | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit 4518 MHz, partner +45 | turn -0.1 (0.3) | kept 1.03 (0.04)
+  fez reach90 q83 by q87 |  | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit 4518 MHz, partner +45 | turn -0.2 (0.3) | kept 0.99 (0.04)
+  kingston reach69 q81 by q85 | TURNED LOST | gap 0.0, lit tone higher | partner to the right, row 4 col 1 | qubit nan MHz, partner +nan | turn 2.6 (0.4) | kept 0.26 (0.01)
+  kingston reach90 q81 by q85 | TURNED LOST | gap 0.0, lit tone higher | partner to the right, row 4 col 1 | qubit nan MHz, partner +nan | turn 2.1 (0.4) | kept 0.29 (0.01)
+  kingston reach71 q37 by q38 |  | gap 1.0, lit tone lower | partner to the right, row 1 col 5 | qubit nan MHz, partner +nan | turn -0.2 (0.2) | kept 1.01 (0.03)
+  kingston reach71 q25 by q29 |  | gap 1.0, lit tone lower | partner to the right, row 1 col 5 | qubit nan MHz, partner +nan | turn -0.1 (0.2) | kept 0.98 (0.03)
+  kingston reach71 q56 by q57 | LOST | gap 1.1, lit tone higher | partner to the right, row 2 col 3 | qubit nan MHz, partner +nan | turn -0.2 (0.2) | kept 0.89 (0.02)
+  kingston reach90 q56 by q57 | LOST | gap 1.1, lit tone higher | partner to the right, row 2 col 3 | qubit nan MHz, partner +nan | turn -0.2 (0.2) | kept 0.89 (0.02)
+  kingston control10 q104 by q100 | LOST | gap 1.2, lit tone lower | partner to the left, row 5 col 4 | qubit nan MHz, partner +nan | turn 0.6 (0.3) | kept 0.88 (0.04)
+  kingston control10 q93 by q89 | TURNED LOST | gap 1.3, lit tone higher | partner to the left, row 4 col 13 | qubit nan MHz, partner +nan | turn 1.2 (0.3) | kept 0.78 (0.03)
+  kingston reach90 q76 by q77 |  | gap 1.3, lit tone higher | partner to the right, row 3 col 1 | qubit nan MHz, partner +nan | turn -0.3 (0.2) | kept 1.03 (0.02)
+  kingston control10 q153 by q149 |  | gap 1.9, lit tone lower | partner to the left, row 7 col 13 | qubit nan MHz, partner +nan | turn -0.1 (0.3) | kept 0.96 (0.04)
+  kingston control10 q49 by q53 |  | gap 1.9, lit tone lower | partner to the right, row 2 col 9 | qubit nan MHz, partner +nan | turn -0.1 (0.4) | kept 0.96 (0.05)
+  kingston reach69 q103 by q107 | LOST | gap 2.1, lit tone higher | partner to the right, row 5 col 3 | qubit nan MHz, partner +nan | turn 0.9 (0.2) | kept 0.93 (0.02)
+  kingston reach90 q103 by q107 | LOST | gap 2.1, lit tone higher | partner to the right, row 5 col 3 | qubit nan MHz, partner +nan | turn 0.8 (0.2) | kept 0.94 (0.02)
+  kingston control10 q107 by q103 | LOST | gap 2.1, lit tone lower | partner to the left, row 5 col 7 | qubit nan MHz, partner +nan | turn 0.7 (0.3) | kept 0.87 (0.04)
+  kingston reach69 q82 by q86 | LOST | gap 2.4, lit tone lower | partner to the right, row 4 col 2 | qubit nan MHz, partner +nan | turn 0.7 (0.1) | kept 0.91 (0.02)
+  kingston reach90 q82 by q86 | LOST | gap 2.4, lit tone lower | partner to the right, row 4 col 2 | qubit nan MHz, partner +nan | turn 1.0 (0.1) | kept 0.87 (0.02)
+  kingston reach71 q62 by q66 |  | gap 2.4, lit tone lower | partner to the right, row 3 col 2 | qubit nan MHz, partner +nan | turn -0.1 (0.1) | kept 1.00 (0.02)
+  kingston reach90 q62 by q66 |  | gap 2.4, lit tone lower | partner to the right, row 3 col 2 | qubit nan MHz, partner +nan | turn 0.1 (0.1) | kept 1.02 (0.02)
+  kingston reach69 q96 by q97 | LOST | gap 2.5, lit tone higher | partner to the right, row 4 col 3 | qubit nan MHz, partner +nan | turn 0.0 (0.2) | kept 0.81 (0.02)
+  kingston reach90 q96 by q97 | LOST | gap 2.5, lit tone higher | partner to the right, row 4 col 3 | qubit nan MHz, partner +nan | turn -0.1 (0.1) | kept 0.86 (0.02)
+  kingston control10 q133 by q129 |  | gap 2.9, lit tone lower | partner to the left, row 6 col 13 | qubit nan MHz, partner +nan | turn 0.2 (0.3) | kept 0.96 (0.04)
+  kingston reach90 q102 by q106 |  | gap 3.5, lit tone lower | partner to the right, row 5 col 2 | qubit nan MHz, partner +nan | turn -0.3 (0.1) | kept 0.98 (0.02)
+  kingston reach71 q63 by q67 |  | gap 3.8, lit tone lower | partner to the right, row 3 col 3 | qubit nan MHz, partner +nan | turn 0.4 (0.2) | kept 0.96 (0.02)
+  kingston reach90 q63 by q67 |  | gap 3.8, lit tone lower | partner to the right, row 3 col 3 | qubit nan MHz, partner +nan | turn 0.4 (0.2) | kept 0.97 (0.02)
+  kingston control10 q67 by q63 | LOST | gap 3.8, lit tone higher | partner to the left, row 3 col 7 | qubit nan MHz, partner +nan | turn 0.8 (0.3) | kept 0.89 (0.04)
+  kingston reach71 q24 by q28 |  | gap 3.8, lit tone higher | partner to the right, row 1 col 4 | qubit nan MHz, partner +nan | turn 0.1 (0.2) | kept 0.99 (0.02)
+  kingston control10 q125 by q129 |  | gap 3.9, lit tone higher | partner to the right, row 6 col 5 | qubit nan MHz, partner +nan | turn 1.7 (0.8) | kept 0.94 (0.11)
+  kingston control10 q127 by q123 |  | gap 4.8, lit tone higher | partner to the left, row 6 col 7 | qubit nan MHz, partner +nan | turn 0.2 (0.2) | kept 1.00 (0.03)
+  kingston reach90 q80 by q84 |  | gap 5.5, lit tone higher | partner to the right, row 4 col 0 | qubit nan MHz, partner +nan | turn 0.2 (0.1) | kept 0.96 (0.02)
+  kingston ball q52 by q48 |  | gap 6.0, lit tone lower | partner to the left, row 2 col 12 | qubit nan MHz, partner +nan | turn 0.4 (0.5) | kept 0.89 (0.06)
+  kingston reach71 q43 by q47 |  | gap 6.8, lit tone higher | partner to the right, row 2 col 3 | qubit nan MHz, partner +nan | turn 0.3 (0.2) | kept 0.99 (0.02)
+  kingston reach71 q61 by q65 |  | gap 7.0, lit tone higher | partner to the right, row 3 col 1 | qubit nan MHz, partner +nan | turn 0.1 (0.2) | kept 1.01 (0.02)
+  kingston control10 q139 by q138 |  | gap 7.1, lit tone lower | partner to the left, row 6 col 15 | qubit nan MHz, partner +nan | turn 1.0 (0.8) | kept 0.78 (0.09)
+  kingston reach69 q83 by q87 | LOST | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit nan MHz, partner +nan | turn 0.4 (0.2) | kept 0.80 (0.02)
+  kingston reach71 q83 by q87 | TURNED LOST | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit nan MHz, partner +nan | turn 1.0 (0.2) | kept 0.81 (0.02)
+  kingston reach90 q83 by q87 | LOST | gap 7.6, lit tone higher | partner to the right, row 4 col 3 | qubit nan MHz, partner +nan | turn 0.6 (0.2) | kept 0.79 (0.02)
+  marrakesh control10 q139 by q138 | LOST | gap 0.3, lit tone lower | partner to the left, row 6 col 15 | qubit 4702 MHz, partner +180 | turn -0.2 (0.3) | kept 0.88 (0.04)
+  marrakesh reach69 q96 by q97 | LOST | gap 0.6, lit tone lower | partner to the right, row 4 col 3 | qubit 4862 MHz, partner -91 | turn 4.9 (17.4) | kept 0.02 (0.04)
+  marrakesh reach90 q96 by q97 | TURNED LOST | gap 0.6, lit tone lower | partner to the right, row 4 col 3 | qubit 4862 MHz, partner -91 | turn -18.0 (5.6) | kept 0.05 (0.04)
+  marrakesh reach90 q76 by q77 |  | gap 0.8, lit tone higher | partner to the right, row 3 col 1 | qubit 4809 MHz, partner +54 | turn -0.3 (0.4) | kept 1.04 (0.05)
+  marrakesh control10 q93 by q89 |  | gap 0.9, lit tone higher | partner to the left, row 4 col 13 | qubit 4413 MHz, partner +84 | turn 0.8 (0.4) | kept 0.92 (0.05)
+  marrakesh control10 q125 by q129 |  | gap 1.3, lit tone lower | partner to the right, row 6 col 5 | qubit 4457 MHz, partner -47 | turn -0.0 (0.8) | kept 1.19 (0.13)
+  marrakesh reach90 q80 by q84 | LOST | gap 1.7, lit tone higher | partner to the right, row 4 col 0 | qubit 4909 MHz, partner +17 | turn -6.6 (18.3) | kept 0.01 (0.02)
+  marrakesh control10 q127 by q123 |  | gap 1.9, lit tone lower | partner to the left, row 6 col 7 | qubit 4405 MHz, partner +72 | turn 1.2 (2.1) | kept 1.38 (0.41) FAINT
+  marrakesh reach71 q37 by q38 |  | gap 2.1, lit tone higher | partner to the right, row 1 col 5 | qubit 4805 MHz, partner +79 | turn 0.1 (0.3) | kept 0.94 (0.03)
+  marrakesh control10 q104 by q100 | TURNED LOST | gap 2.1, lit tone lower | partner to the left, row 5 col 4 | qubit 4723 MHz, partner +153 | turn 2.4 (0.7) | kept 0.39 (0.04)
+  marrakesh ball q52 by q48 | TURNED LOST | gap 2.4, lit tone higher | partner to the left, row 2 col 12 | qubit 4863 MHz, partner -25 | turn 1.5 (0.3) | kept 0.58 (0.02)
+  marrakesh reach71 q56 by q57 | LOST | gap 3.1, lit tone higher | partner to the right, row 2 col 3 | qubit 4827 MHz, partner -44 | turn 1.4 (4.8) | kept 0.05 (0.03)
+  marrakesh reach90 q56 by q57 | LOST | gap 3.1, lit tone higher | partner to the right, row 2 col 3 | qubit 4827 MHz, partner -44 | turn 15.8 (7.3) | kept 0.03 (0.03)
+  marrakesh control10 q153 by q149 | TURNED LOST | gap 3.5, lit tone lower | partner to the left, row 7 col 13 | qubit 4455 MHz, partner +58 | turn 1.6 (0.3) | kept 0.84 (0.04)
+  marrakesh reach71 q25 by q29 |  | gap 4.2, lit tone higher | partner to the right, row 1 col 5 | qubit 4371 MHz, partner +24 | turn -0.1 (0.2) | kept 1.06 (0.04)
+  marrakesh control10 q133 by q129 | TURNED LOST | gap 4.3, lit tone lower | partner to the left, row 6 col 13 | qubit 4489 MHz, partner -80 | turn 3.4 (0.4) | kept 0.78 (0.04)
+  marrakesh reach71 q62 by q66 |  | gap 5.4, lit tone higher | partner to the right, row 3 col 2 | qubit 4870 MHz, partner -65 | turn 0.4 (0.3) | kept 1.02 (0.05)
+  marrakesh reach90 q62 by q66 |  | gap 5.4, lit tone higher | partner to the right, row 3 col 2 | qubit 4870 MHz, partner -65 | turn 0.5 (0.3) | kept 0.97 (0.05)
+  marrakesh reach69 q81 by q85 |  | gap 5.6, lit tone lower | partner to the right, row 4 col 1 | qubit 4450 MHz, partner -6 | turn -0.2 (0.7) | kept 0.82 (0.08)
+  marrakesh reach90 q81 by q85 |  | gap 5.6, lit tone lower | partner to the right, row 4 col 1 | qubit 4450 MHz, partner -6 | turn -1.1 (0.8) | kept 0.95 (0.10)
+  marrakesh control10 q49 by q53 |  | gap 6.0, lit tone higher | partner to the right, row 2 col 9 | qubit 4447 MHz, partner -26 | turn -0.3 (0.4) | kept 1.08 (0.06)
+  marrakesh reach90 q102 by q106 |  | gap 6.5, lit tone lower | partner to the right, row 5 col 2 | qubit 4681 MHz, partner +60 | turn 0.0 (0.2) | kept 0.96 (0.03)
+  marrakesh reach69 q83 by q87 |  | gap 6.9, lit tone higher | partner to the right, row 4 col 3 | qubit 4443 MHz, partner +6 | turn 0.2 (0.2) | kept 1.00 (0.03)
+  marrakesh reach71 q83 by q87 |  | gap 6.9, lit tone higher | partner to the right, row 4 col 3 | qubit 4443 MHz, partner +6 | turn 0.6 (0.2) | kept 0.96 (0.03)
+  marrakesh reach90 q83 by q87 |  | gap 6.9, lit tone higher | partner to the right, row 4 col 3 | qubit 4443 MHz, partner +6 | turn 0.1 (0.2) | kept 0.95 (0.03)
+  marrakesh reach71 q43 by q47 |  | gap 6.9, lit tone higher | partner to the right, row 2 col 3 | qubit 4435 MHz, partner -30 | turn 0.5 (0.2) | kept 0.97 (0.03)
+  marrakesh reach69 q82 by q86 |  | gap 7.4, lit tone higher | partner to the right, row 4 col 2 | qubit 4868 MHz, partner -35 | turn 0.0 (0.2) | kept 0.98 (0.03)
+  marrakesh reach90 q82 by q86 |  | gap 7.4, lit tone higher | partner to the right, row 4 col 2 | qubit 4868 MHz, partner -35 | turn 0.5 (0.2) | kept 1.03 (0.03)
+  marrakesh reach71 q63 by q67 |  | gap 8.4, lit tone higher | partner to the right, row 3 col 3 | qubit 4460 MHz, partner -119 | turn 0.5 (0.2) | kept 0.99 (0.02)
+  marrakesh reach90 q63 by q67 |  | gap 8.4, lit tone higher | partner to the right, row 3 col 3 | qubit 4460 MHz, partner -119 | turn 0.9 (0.2) | kept 0.94 (0.02)
+  marrakesh control10 q67 by q63 |  | gap 8.4, lit tone lower | partner to the left, row 3 col 7 | qubit 4341 MHz, partner +119 | turn -0.1 (0.3) | kept 0.98 (0.05)
+  marrakesh reach71 q61 by q65 |  | gap 9.0, lit tone higher | partner to the right, row 3 col 1 | qubit 4472 MHz, partner -2 | turn 0.0 (0.3) | kept 0.97 (0.04)
+
+turned, partner anywhere else
+  fez ball q86 by q46, 8 links, gap 5.0 | turn 1.0 (0.3) | kept 0.81 (0.03)
+  kingston reach90 q42 by q86, 8 links, gap 5.2 | turn -1.4 (0.1) | kept 0.90 (0.02)
+  kingston ball q86 by q46, 8 links, gap 5.0 | turn -2.3 (0.4) | kept 0.83 (0.04)
+  marrakesh reach69 q103 by q67, 8 links, gap 1.4 | turn 2.5 (0.3) | kept 0.96 (0.04)
+  marrakesh reach69 q135 by q87, 12 links, gap 6.7 | turn 1.2 (0.2) | kept 0.91 (0.02)
+  marrakesh reach71 q135 by q95, 8 links, gap 7.0 | turn 2.1 (0.2) | kept 0.94 (0.02)
+  marrakesh reach90 q103 by q67, 8 links, gap 1.4 | turn 3.1 (0.3) | kept 0.94 (0.04)

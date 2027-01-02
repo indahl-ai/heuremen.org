@@ -39,6 +39,15 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.18/dark_twelve_1_18_out.txt	13ddf0214af00d1e29caf6840c9c2ab33c69e12400ac51c40df5a2914c3caa3f	
 ~/repo/papers/findings/recount_1.18/allcounts.py	b3027fd23ee707b24b1166ba059bdf445362ccb5179a441546763e8b13b8d05d	
 ~/repo/papers/findings/recount_1.18/link_1_62.py	0cdfd986ab103cb5c32990a1aa3f3c1239bbeb28637bfa195a79bc7b95889ded	
+~/repo/papers/findings/recount_1.18/tallies_1_18.py	f3c3bd47649afe9709c0e70192bb2697c15dae8239cc6f7989ea4f987a559e2d	
+~/repo/papers/findings/recount_1.18/tallies_1_18_out.txt	6e3a43ce9d79653d5dbfe511a36b905dee74af4156ae1b2f143c4c2fae1a489d	
+~/repo/papers/findings/recount_1.18/q75.py	06a78f85957bfbf8be93254e90265004c394e6d6d8060e635ccdb1667f80a4ad	
+~/repo/papers/findings/recount_1.18/q75_out.txt	1994a2a49cc90c56aab5d7a3934278a32e028197bdf42635362b46c9ae56f597	
+~/repo/papers/findings/recount_1.18/near_tone_2.py	ee202280aea9248e3988f6b42a53ed5bbc7d93484f36134f7f485ce295d657c0	
+~/repo/papers/findings/recount_1.18/near_tone_2_out.txt	b37e010bdd9dec88146bff718a7c200f5454cbeb7cdd970994979e1761d1c521	
+~/repo/papers/findings/recount_1.18/near_tone.py	a5b31c65fa5b50a049b2088aac00001fc5ff85aba0c32d91428dcd7de4cb1d07	
+~/repo/papers/findings/recount_1.18/near_tone_out.txt	b4b3aad2894fe3e5485c347a9dfb71dafbc4ba4c2af27140169ee4e4fa0b8972	
+~/repo/papers/findings/recount_1.18/qubit_freq.json	14250a11a9acc13fa2b8938daef0d5369a7fd1d8959e83c434db1da7746e12cf	
 ~/work/check_f/last_ride/ll88/after_out.txt	69394dad2cf55f64b1b8f90debe6fba1383ed039bb8d3745a144d9ddfbc7399c	
 ~/work/reader_check/post_1.18/same_qubit.py	97bd621df5840ee8fe37486db2defc533ea8bc5b875635230fc1b6ac1c188214	
 ~/work/second check/butwhat/b7.py	d4403d65a5bb29f0982bdef8b8f5295a0a3222d3cadd2e3a4844297a5a31fe2c	

@@ -11,6 +11,8 @@ Scripts
 - other_sets.py
 - delft_gaps.py
 - place_or_tone.py
+- near_tone_3.py
+- tallies_1_18.py
 - mine.py
 - mine2.py
 - mine3.py
@@ -28,6 +30,8 @@ What they printed
 - other_sets_out.text
 - delft_gaps_out.text
 - place_or_tone_out.text
+- near_tone_3_out.text
+- tallies_1_18_out.text
 
 Data the reading uses
 - tones.json
@@ -64,6 +68,9 @@ A matching pitch in the row or anywhere else (2 January 2027)
 - place_or_tone.py and place_or_tone_out.text: who lost more than half the signal, split by whether the row partner was pulsed and whether a pulsed pitch matched. Every reading is in one group only. It prints the counts for matches within 2, 3.5, 5 and 10 MHz, the faint readings apart, and every loss by name.
 - To run it: python3 place_or_tone.py tones.json reach_run.zip. The zip is in runs/raw. It needs numpy.
 - Defined after the data. Kingston is read with fez's pitches, which is an assumption. A second reader with its own code got the same counts.
+
+Small turns and the row partner (2 January 2027)
+- python3 near_tone_3.py, with tallies_1_18.py beside it, counts every dark-patch reading by whether the next qubit along the row was pulsed. It reads reach_run.zip, the raw file posted for 1.18: https://heuremen.org/runs/raw/reach_run.zip, in ~/repo/heuremen.org/runs/raw.
 
 The finding: https://heuremen.org/findings.html#f-2f4d10cf
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

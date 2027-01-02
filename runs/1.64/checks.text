@@ -21,6 +21,10 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.64/berkeley_echo_points.txt	0dd73fa425155fe81625dd2d2f73a16d601973fa2a3f21273c141cde3e8bf4f6	
 ~/repo/papers/findings/recount_1.64/place_or_tone.py	74dad361c77640f95fdcaeb366f5d74cb2c2ac68b4b978754e187d4ea93af99e	
 ~/repo/papers/findings/recount_1.64/place_or_tone_out.txt	40dc852c71d3f443b7d29daea519d7a7eac71a37c3ae80401f94e142efbfe489	
+~/repo/papers/findings/recount_1.18/near_tone_3.py	0c0dc4dfe34098b557b9fd8291b174703f9d131895038699b2357d4461d2ba9d	
+~/repo/papers/findings/recount_1.18/near_tone_3_out.txt	b64476568491b7de92428563e69540539f2c38161547339fdb14a04323a00176	
+~/repo/papers/findings/recount_1.18/tallies_1_18.py	f3c3bd47649afe9709c0e70192bb2697c15dae8239cc6f7989ea4f987a559e2d	
+~/repo/papers/findings/recount_1.18/tallies_1_18_out.txt	6e3a43ce9d79653d5dbfe511a36b905dee74af4156ae1b2f143c4c2fae1a489d	
 ~/repo/papers/findings/named_loss/second/mine.py	8cb4c701a2aef8aed41c9dc6e52d376bc689c6e4b75958b183b0f0af41f45ccd	
 ~/repo/papers/findings/named_loss/second/mine2.py	0083c5f49bcf27fc4ab2e5a74307cb83b877292085ddcdb0d4dd1a4554a42a9e	
 ~/repo/papers/findings/named_loss/second/mine3.py	d5190fb40ffaada60687ba8cd1be3012bfb5d865240dd4648ba53b6ad023b57b	

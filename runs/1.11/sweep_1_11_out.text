@@ -1,0 +1,3 @@
+Findings 1.11 and 2.31, the turn a pulse from the early counts (turn_equation.py). Posted: a line through angles each folded into half a circle either way. Here: the one turn that fits every early count on the full circle. Same runs, same neighbors. 2 January 2027, after seeing the data.
+runs under 5 in 100 with a turn: 151 | usual way, posted 149, full circle 151 | the others, full circle: []
+middle turn of a run: posted -0.95, full circle -1.00 | runs that move by over 1 degree: [('marrakesh', '1121', 0.2, -0.9), ('marrakesh', '1123', -0.86, -3.0), ('marrakesh', '1231', -0.96, -2.0), ('marrakesh', '1232', -0.16, -1.55), ('marrakesh', '951', -0.76, -2.55), ('marrakesh', '952', -0.17, -2.3), ('pittsburgh', '1063', 0.47, -1.35)]

@@ -2,6 +2,8 @@ where the scripts look for it	where it is
 ~/repo/checks/claims_stack/rescued_holes_code_20261222/ck5.py	ck5.py
 ~/repo/papers/findings/recount_1.36/weaker_qubit.py	weaker_qubit.py
 ~/repo/papers/findings/recount_1.36/same_job.py	same_job.py
+~/repo/papers/findings/recount_full_circle/sweep_1_36.py	sweep_1_36.py
+~/repo/papers/findings/recount_full_circle/allcounts.py	allcounts.py
 ~/work/clock/last_ride/s2/pairs.py	pairs.py
 ~/work/second check/held_back_in/pair_names.py	pair_names.py
 ~/repo/arxiv_one_readout/control_run/analyze.py	analyze.py

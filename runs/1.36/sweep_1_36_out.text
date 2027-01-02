@@ -1,0 +1,8 @@
+Finding 1.36: a pair's turn a pulse, read at four pulses only, so a turn past 45 degrees a pulse is read one circle (90) out. The sum of its two qubits' own turns (21 October, two, four and eight pulses, full circle) picks the circle. Marrakesh's turns had shrunk to 0.64 by 31 October (finding 2.23), so its sums are used whole and at 0.64. 2 January 2027, after seeing the data.
+
+kingston, 48 pairs. As posted: -12.33 (-14.02 to -7.36; second seed -14.02 to -7.36)
+   circle from the sums times 1.00: -12.62 (-15.34 to -8.08; second seed -15.15 to -8.08) | moved: ['q86 q87 -1 to -91, sum -91, no-light signal 0.29', 'q146 q147 3 to -87, sum -77, no-light signal 0.00']
+
+marrakesh, 48 pairs. As posted: -5.15 (-8.12 to -3.97; second seed -8.12 to -3.97)
+   circle from the sums times 1.00: -5.62 (-8.73 to -4.46; second seed -8.73 to -4.46) | moved: ['q112 q113 39 to -51, sum -16, no-light signal 0.34', 'q130 q131 5 to -85, sum -53, no-light signal 0.00']
+   circle from the sums times 0.64: -5.35 (-8.24 to -4.22; second seed -8.30 to -4.35) | moved: ['q112 q113 39 to -51, sum -10, no-light signal 0.34']

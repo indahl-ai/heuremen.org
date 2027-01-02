@@ -7,6 +7,8 @@ Scripts
 - start_low.py
 - second_reader.py
 - limits_1_11.py
+- sweep_1_11.py
+- allcounts.py
 
 What they printed
 - hit_state_out.text
@@ -15,6 +17,7 @@ What they printed
 - second_check.text
 - full_empty_out_31_december.text
 - limits_1_11_out.text
+- sweep_1_11_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
@@ -54,6 +57,9 @@ start_low.py reads all 39 pulsed qubits at each of eight pulses in the 22 Octobe
 
 The limits taken off (2 January 2027)
 - python3 limits_1_11.py none, then with sig_sep_pul_ten, then with sig_sep_four_pul_ten. The printout is the three in that order.
+
+The full-circle count (2 January 2027)
+- python3 sweep_1_11.py fits every pulse count together on the full circle, with allcounts.py beside it. It was written on 2 January 2027, after seeing the data. It reads the same runs as the first script, from the same folders.
 
 The finding: https://heuremen.org/findings.html#f-f548bd5f
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

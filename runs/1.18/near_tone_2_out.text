@@ -1,0 +1,76 @@
+Second half of near_tone.py: signal lost as the outcome, the tone gap where tones are published, and the seven kingston names of 7 October. 2 January 2027, after seeing the data.
+next along the row: turned 12 of 114, lost 34 of 114 | every other place: turned 7 of 888, lost 5 of 888
+   up seen 12 | shuffled within layouts: middle 2, most 7
+   lost seen 34 | shuffled within layouts: middle 5, most 13
+next along the row, turned: where signal was lost 11 of 34, where it was not 1 of 80 [('fez', 153, 0.89, 0.04)]
+
+gap, next along the row, fez and marrakesh (published tones), then kingston on fez tones
+  fez and marrakesh, 0 to 5 MHz: turned 8 of 53, lost 17 of 53, names 35
+  fez and marrakesh, 5 to 10 MHz: turned 0 of 25, lost 0 of 25, names 16
+   fez and marrakesh with signal lost as the outcome, by names:
+      gap    lost middle 2.25, not 3.81 | score 0.31, chance 0.049 | names 12 and 39
+      right  lost middle 0.00, not 4.00 | score 0.39, chance 0.292 | names 12 and 39
+      col    lost middle 3.50, not 4.00 | score 0.59, chance 0.372 | names 12 and 39
+      df     lost middle 6.00, not -14.72 | score 0.58, chance 0.432 | names 12 and 39
+      adf    lost middle 63.10, not 67.03 | score 0.49, chance 0.948 | names 12 and 39
+      T1     lost middle 138.15, not 142.90 | score 0.49, chance 0.889 | names 12 and 39
+      err    lost middle 0.01, not 0.03 | score 0.26, chance 0.013 | names 12 and 39
+      wait   lost middle 0.65, not 0.49 | score 0.60, chance 0.306 | names 12 and 39
+      lit    lost middle 39.00, not 39.00 | score 0.47, chance 0.751 | names 12 and 39
+  kingston, 0 to 5 MHz: turned 3 of 28, lost 14 of 28, names 21
+  kingston, 5 to 10 MHz: turned 1 of 8, lost 3 of 8, names 6
+   kingston with signal lost as the outcome, by names:
+      gap    lost middle 2.14, not 3.78 | score 0.31, chance 0.105 | names 10 and 17
+      right  lost middle 4.00, not 4.00 | score 0.45, chance 0.679 | names 10 and 17
+      col    lost middle 3.00, not 5.00 | score 0.44, chance 0.638 | names 10 and 17
+      df     lost middle nan, not nan | score nan, chance 0.000 | names 0 and 0
+      adf    lost middle nan, not nan | score nan, chance 0.000 | names 0 and 0
+      T1     lost middle 297.15, not 275.22 | score 0.64, chance 0.277 | names 10 and 17
+      err    lost middle 0.01, not 0.02 | score 0.43, chance 0.571 | names 10 and 17
+      wait   lost middle 0.81, not 0.71 | score 0.72, chance 0.074 | names 10 and 17
+      lit    lost middle 39.00, not 39.00 | score 0.48, chance 1.000 | names 10 and 17
+
+partner to the left or right, next along the row
+   left fez turned 1 of 17, lost 1 of 17
+   right fez turned 2 of 29, lost 6 of 29
+   left kingston turned 1 of 9, lost 4 of 9
+   right kingston turned 3 of 27, lost 13 of 27
+   left marrakesh turned 4 of 8, lost 5 of 8
+   right marrakesh turned 1 of 24, lost 5 of 24
+
+same place on all three chips: turn and kept
+  q52 by q48, ball: fez 6.0 MHz, 0.8 (0.1), kept 0.98 | kingston 6.0 MHz, 0.4 (0.5), kept 0.89 | marrakesh 2.4 MHz, 1.5 (0.3), kept 0.58
+  q56 by q57, reach71: fez 1.1 MHz, 0.1 (0.1), kept 0.98 | kingston 1.1 MHz, -0.2 (0.2), kept 0.89 | marrakesh 3.1 MHz, 1.4 (4.8), kept 0.05
+  q56 by q57, reach90: fez 1.1 MHz, 0.0 (0.1), kept 0.97 | kingston 1.1 MHz, -0.2 (0.2), kept 0.89 | marrakesh 3.1 MHz, 15.8 (7.3), kept 0.03
+  q67 by q63, control10: fez 3.8 MHz, 0.7 (0.6), kept 0.93 | kingston 3.8 MHz, 0.8 (0.3), kept 0.89 | marrakesh 8.4 MHz, -0.1 (0.3), kept 0.98
+  q80 by q84, reach90: fez 5.5 MHz, 0.4 (0.1), kept 1.00 | kingston 5.5 MHz, 0.2 (0.1), kept 0.96 | marrakesh 1.7 MHz, -6.6 (18.3), kept 0.01
+  q81 by q85, reach69: fez 0.0 MHz, -0.5 (0.3), kept 0.97 | kingston 0.0 MHz, 2.6 (0.4), kept 0.26 | marrakesh 5.6 MHz, -0.2 (0.7), kept 0.82
+  q81 by q85, reach90: fez 0.0 MHz, -0.6 (0.3), kept 0.95 | kingston 0.0 MHz, 2.1 (0.4), kept 0.29 | marrakesh 5.6 MHz, -1.1 (0.8), kept 0.95
+  q82 by q86, reach69: fez 2.4 MHz, -0.1 (0.3), kept 0.81 | kingston 2.4 MHz, 0.7 (0.1), kept 0.91 | marrakesh 7.4 MHz, 0.0 (0.2), kept 0.98
+  q82 by q86, reach90: fez 2.4 MHz, 0.1 (0.3), kept 0.85 | kingston 2.4 MHz, 1.0 (0.1), kept 0.87 | marrakesh 7.4 MHz, 0.5 (0.2), kept 1.03
+  q83 by q87, reach69: fez 7.6 MHz, -0.3 (0.3), kept 1.09 | kingston 7.6 MHz, 0.4 (0.2), kept 0.80 | marrakesh 6.9 MHz, 0.2 (0.2), kept 1.00
+  q83 by q87, reach71: fez 7.6 MHz, -0.1 (0.3), kept 1.03 | kingston 7.6 MHz, 1.0 (0.2), kept 0.81 | marrakesh 6.9 MHz, 0.6 (0.2), kept 0.96
+  q83 by q87, reach90: fez 7.6 MHz, -0.2 (0.3), kept 0.99 | kingston 7.6 MHz, 0.6 (0.2), kept 0.79 | marrakesh 6.9 MHz, 0.1 (0.2), kept 0.95
+  q93 by q89, control10: fez 1.3 MHz, -0.2 (0.7), kept 0.95 | kingston 1.3 MHz, 1.2 (0.3), kept 0.78 | marrakesh 0.9 MHz, 0.8 (0.4), kept 0.92
+  q96 by q97, reach69: fez 2.5 MHz, 0.3 (0.1), kept 0.93 | kingston 2.5 MHz, 0.0 (0.2), kept 0.81 | marrakesh 0.6 MHz, 4.9 (17.4), kept 0.02
+  q96 by q97, reach90: fez 2.5 MHz, 0.4 (0.2), kept 0.91 | kingston 2.5 MHz, -0.1 (0.1), kept 0.86 | marrakesh 0.6 MHz, -18.0 (5.6), kept 0.05
+  q103 by q107, reach69: fez 2.1 MHz, 1.8 (0.2), kept 0.82 | kingston 2.1 MHz, 0.9 (0.2), kept 0.93
+  q103 by q107, reach90: fez 2.1 MHz, 1.8 (0.2), kept 0.77 | kingston 2.1 MHz, 0.8 (0.2), kept 0.94
+  q104 by q100, control10: fez 1.2 MHz, -0.5 (0.3), kept 1.03 | kingston 1.2 MHz, 0.6 (0.3), kept 0.88 | marrakesh 2.1 MHz, 2.4 (0.7), kept 0.39
+  q107 by q103, control10: fez 2.1 MHz, 0.4 (0.5), kept 0.89 | kingston 2.1 MHz, 0.7 (0.3), kept 0.87
+  q133 by q129, control10: fez 2.9 MHz, -0.4 (0.6), kept 0.94 | kingston 2.9 MHz, 0.2 (0.3), kept 0.96 | marrakesh 4.3 MHz, 3.4 (0.4), kept 0.78
+  q139 by q138, control10: fez 7.1 MHz, 0.6 (0.9), kept 0.86 | kingston 7.1 MHz, 1.0 (0.8), kept 0.78 | marrakesh 0.3 MHz, -0.2 (0.3), kept 0.88
+  q153 by q149, control10: fez 1.9 MHz, 0.5 (0.4), kept 0.83 | kingston 1.9 MHz, -0.1 (0.3), kept 0.96 | marrakesh 3.5 MHz, 1.6 (0.3), kept 0.84
+
+kingston, 7 October, nine runs: neighbors with the next one along the row pulsed and their own patch of ten dark
+  q27 by q23: left, row 1 col 7, gap 3.6 MHz on fez tones, lit tone higher | turn 0.05 (0.08) | kept after nine pulses [1.0, 0.98, 1.0], errors [0.02, 0.02, 0.02]
+  q53 by q49: left, row 2 col 13, gap 1.9 MHz on fez tones, lit tone higher | turn -0.00 (0.12) | kept after nine pulses [1.13, 1.22, 1.12], errors [0.08, 0.08, 0.08]
+  q72 by q68: left, row 3 col 12, gap 1.7 MHz on fez tones, lit tone lower | turn -0.10 (0.08) | kept after nine pulses [1.0, 1.02, 1.01], errors [0.03, 0.03, 0.03]
+  q75 by q71: left, row 3 col 15, gap 0.3 MHz on fez tones, lit tone lower | turn 1.73 (0.19) | kept after nine pulses [0.8, 0.8, 0.79], errors [0.09, 0.1, 0.09]
+  q79 by q78: left, row 3 col 13, gap 0.3 MHz on fez tones, lit tone higher | turn -0.03 (0.08) | kept after nine pulses [1.01, 1.0, 1.01], errors [0.02, 0.02, 0.02]
+  q93 by q89: left, row 4 col 13, gap 1.3 MHz on fez tones, lit tone higher | turn 0.60 (0.20) | kept after nine pulses [0.8, 0.7, 0.72], errors [0.1, 0.1, 0.09]
+  q115 by q111: left, row 5 col 15, gap 6.8 MHz on fez tones, lit tone higher | turn 2.12 (0.66) | kept after nine pulses [0.13, 0.94, 0.74], errors [6.89, 0.59, 0.88]
+  q125 by q129: right, row 6 col 5, gap 3.9 MHz on fez tones, lit tone higher | turn 0.08 (0.18) | kept after nine pulses [1.1, 0.95, 1.03], errors [0.09, 0.07, 0.08]
+  q126 by q122: left, row 6 col 6, gap 6.6 MHz on fez tones, lit tone higher | turn -0.01 (0.08) | kept after nine pulses [1.02, 1.0, 1.0], errors [0.01, 0.01, 0.01]
+  q126 by q130: right, row 6 col 6, gap 2.5 MHz on fez tones, lit tone higher | turn -0.01 (0.08) | kept after nine pulses [1.02, 1.0, 1.0], errors [0.01, 0.01, 0.01]
+  q147 by q151: right, row 7 col 7, gap 2.6 MHz on fez tones, lit tone higher | turn 0.05 (0.16) | kept after nine pulses [1.0, 1.06, 0.9], errors [0.07, 0.07, 0.07]

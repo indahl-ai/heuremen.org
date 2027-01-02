@@ -3,6 +3,8 @@ where the scripts look for it	where it is
 ~/work/second check/number_ties/s1/b42.py	b42.py
 ~/repo/papers/findings/section1_second_read/december_cepheus.py	december_cepheus.py
 ~/repo/papers/findings/recount_1.42/moved_state.py	moved_state.py
+~/repo/papers/findings/recount_full_circle/sweep_1_42.py	sweep_1_42.py
+~/repo/papers/findings/recount_full_circle/allcounts.py	allcounts.py
 ~/work/second check/untraced/cepheus22.py	cepheus22.py
 ~/repo/experts/rigetti/PAIR_LOOK/p0_floor.py	p0_floor.py
 ~/repo/experts/rigetti/grow32/tone8/tone8.py	tone8.py

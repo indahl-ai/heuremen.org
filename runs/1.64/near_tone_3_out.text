@@ -1,0 +1,8 @@
+Every dark reading, near tone or not: was the next qubit along the row (four columns over) pulsed? 2 January 2027, after seeing the data.
+next along the row pulsed: 118 readings, turned 14, lost signal 34 | not pulsed: 1618 readings, turned 5, lost signal 5
+  gap 0 to 5 MHz: 81 readings, turned 11, lost signal 31 | fez and marrakesh only: 53 readings, turned 8, lost signal 17
+  gap 5 to 10 MHz: 33 readings, turned 1, lost signal 3 | fez and marrakesh only: 25 readings, turned 0, lost signal 0
+  gap 10 to 20 MHz: 4 readings, turned 2, lost signal 0 | fez and marrakesh only: 4 readings, turned 2, lost signal 0
+  gap 20 to 900 MHz: 0 readings, turned 0, lost signal 0 | fez and marrakesh only: 0 readings, turned 0, lost signal 0
+turned, next along the row not pulsed: [('fez', 'ball', 'q86', 1.0, 0.81), ('kingston', 'reach90', 'q42', -1.4, 0.9), ('kingston', 'ball', 'q86', -2.3, 0.83), ('marrakesh', 'reach69', 'q135', 1.2, 0.91), ('marrakesh', 'reach71', 'q135', 2.1, 0.94)]
+turned or lost with it pulsed and over 5 MHz away: [('kingston', 'reach69', 'q83 by [87]', 7.6, 0.4, 0.8), ('kingston', 'reach71', 'q83 by [87]', 7.6, 1.0, 0.81), ('kingston', 'reach90', 'q83 by [87]', 7.6, 0.6, 0.79), ('marrakesh', 'reach69', 'q103 by [107]', 11.5, 2.5, 0.96), ('marrakesh', 'reach90', 'q103 by [107]', 11.5, 3.1, 0.94)]

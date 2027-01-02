@@ -1,0 +1,84 @@
+Kingston q75, 7 October runs: its own patch dark, yet it turns. Which lit qubit is closest in tone? And does every dark-patch neighbor with a tone that close do the same? 2 January 2027, after seeing the data. Kingston's tones aren't published; fez's are used.
+run 1191 pulsed set same as the first q75 2.1 (0.4)
+run 1192 pulsed set same as the first q75 1.3 (0.4)
+run 1193 pulsed set same as the first q75 1.9 (0.4)
+run 1201 pulsed set same as the first q75 1.4 (0.8)
+run 1202 pulsed set same as the first q75 1.4 (0.9)
+run 1203 pulsed set same as the first q75 2.1 (0.8)
+run 1291 pulsed set same as the first q75 3.4 (0.9)
+run 1292 pulsed set same as the first q75 1.4 (0.9)
+run 1293 pulsed set same as the first q75 0.1 (0.9)
+patch of ten pulsed: []
+closest lit tones to q75: [('q71', 0.3, 'MHz', 4, 'links'), ('q63', 1.6, 'MHz', 12, 'links'), ('q111', 4.1, 'MHz', 8, 'links'), ('q67', 5.4, 'MHz', 8, 'links'), ('q23', 6.5, 'MHz', 16, 'links')]
+
+every neighbor with its patch of ten dark, by closest lit tone; nine runs joined by weight
+  q79: closest q78 0.3 MHz, 6 links | nine runs joined -0.03 (0.08) | same sign in 4 of 9 | separation 5.5
+  q75: closest q71 0.3 MHz, 4 links | nine runs joined 1.73 (0.19)  <-- past 1 and 3 errors | same sign in 9 of 9 | separation 4.4
+  q119: closest q78 0.3 MHz, 8 links | nine runs joined 0.07 (0.09) | same sign in 5 of 9 | separation 4.7
+  q145: closest q101 0.3 MHz, 8 links | nine runs joined -0.04 (0.10) | same sign in 5 of 9 | separation 5.7
+  q32: closest q68 0.4 MHz, 10 links | nine runs joined -0.01 (0.09) | same sign in 4 of 9 | separation 4.4
+  q112: closest q104 0.4 MHz, 8 links | nine runs joined 0.02 (0.08) | same sign in 4 of 9 | separation 3.3
+  q19: closest q56 0.6 MHz, 16 links | nine runs joined 0.13 (0.16) | same sign in 4 of 9 | separation 4.8
+  q31: closest q23 0.7 MHz, 8 links | nine runs joined -0.11 (0.17) | same sign in 5 of 9 | separation 5.0
+  q93: closest q89 1.3 MHz, 4 links | nine runs joined 0.60 (0.20) | same sign in 8 of 9 | separation 6.2
+  q38: closest q78 1.4 MHz, 8 links | nine runs joined 0.01 (0.09) | same sign in 4 of 9 | separation 6.0
+  q94: closest q130 1.6 MHz, 10 links | nine runs joined 0.01 (0.08) | same sign in 4 of 9 | separation 4.9
+  q53: closest q41 1.6 MHz, 12 links | nine runs joined -0.00 (0.12) | same sign in 5 of 9 | separation 6.2
+  q72: closest q68 1.7 MHz, 4 links | nine runs joined -0.10 (0.08) | same sign in 5 of 9 | separation 3.0
+  q35: closest q23 2.0 MHz, 12 links | nine runs joined -0.07 (0.10) | same sign in 4 of 9 | separation 4.1
+  q37: closest q78 2.3 MHz, 8 links | nine runs joined 0.04 (0.25) | same sign in 6 of 9 | separation 5.7
+  q124: closest q132 2.3 MHz, 8 links | nine runs joined 0.36 (0.17) | same sign in 5 of 9 | separation 4.6
+  q115: closest q151 2.4 MHz, 8 links | nine runs joined 2.12 (0.66)  <-- past 1 and 3 errors | same sign in 6 of 9 | separation 4.8
+  q126: closest q130 2.5 MHz, 4 links | nine runs joined -0.01 (0.08) | same sign in 3 of 9 | separation 6.7
+  q147: closest q151 2.6 MHz, 4 links | nine runs joined 0.05 (0.16) | same sign in 5 of 9 | separation 7.4
+  q27: closest q71 3.2 MHz, 8 links | nine runs joined 0.05 (0.08) | same sign in 6 of 9 | separation 4.5
+  q52: closest q44 3.2 MHz, 8 links | nine runs joined 0.14 (0.23) | same sign in 4 of 9 | separation 4.8
+  q99: closest q96 3.5 MHz, 14 links | nine runs joined -0.01 (0.12) | same sign in 4 of 9 | separation 4.2
+  q59: closest q56 3.6 MHz, 14 links | nine runs joined 0.08 (0.08) | same sign in 6 of 9 | separation 6.6
+  q92: closest q44 3.6 MHz, 12 links | nine runs joined -0.00 (0.09) | same sign in 4 of 9 | separation 4.3
+  q24: closest q68 3.8 MHz, 8 links | nine runs joined -0.24 (0.20) | same sign in 6 of 9 | separation 4.8
+  q54: closest q82 3.8 MHz, 16 links | nine runs joined 0.20 (0.17) | same sign in 6 of 9 | separation 4.0
+  q125: closest q129 3.9 MHz, 4 links | nine runs joined 0.08 (0.18) | same sign in 5 of 9 | separation 3.3
+  q39: closest q78 4.1 MHz, 8 links | nine runs joined 0.02 (0.17) | same sign in 4 of 9 | separation 5.0
+  q18: closest q56 4.4 MHz, 12 links | nine runs joined 0.01 (0.18) | same sign in 6 of 9 | separation 6.0
+  q10: closest q82 4.7 MHz, 18 links | nine runs joined -0.10 (0.36) | same sign in 5 of 9 | separation 6.4
+  q113: closest q101 5.3 MHz, 12 links | nine runs joined 0.30 (0.29) | same sign in 6 of 9 | separation 1.6
+  q17: closest q56 5.3 MHz, 8 links | nine runs joined 0.00 (0.16) | same sign in 5 of 9 | separation 7.1
+  q137: closest q96 5.5 MHz, 8 links | nine runs joined -0.00 (0.08) | same sign in 5 of 9 | separation 5.2
+  q14: closest q82 6.2 MHz, 20 links | nine runs joined 0.03 (0.09) | same sign in 4 of 9 | separation 4.0
+  q13: closest q49 6.4 MHz, 8 links | nine runs joined 0.03 (0.15) | same sign in 6 of 9 | separation 5.9
+  q144: closest q100 7.6 MHz, 8 links | nine runs joined -0.05 (0.22) | same sign in 5 of 9 | separation 5.9
+  q28: closest q68 7.6 MHz, 8 links | nine runs joined -0.01 (0.08) | same sign in 4 of 9 | separation 6.6
+  q12: closest q44 7.7 MHz, 12 links | nine runs joined 0.11 (0.18) | same sign in 5 of 9 | separation 3.1
+  q5: closest q49 7.8 MHz, 8 links | nine runs joined -0.25 (0.20) | same sign in 6 of 9 | separation 6.9
+  q4: closest q44 7.9 MHz, 8 links | nine runs joined 0.08 (0.10) | same sign in 5 of 9 | separation 5.3
+  q6: closest q82 8.2 MHz, 16 links | nine runs joined 0.01 (0.19) | same sign in 5 of 9 | separation 5.6
+  q9: closest q49 9.8 MHz, 8 links | nine runs joined -0.02 (0.08) | same sign in 4 of 9 | separation 5.3
+  q8: closest q44 12.0 MHz, 8 links | nine runs joined -0.32 (0.20) | same sign in 6 of 9 | separation 5.1
+  q73: closest q101 14.7 MHz, 16 links | nine runs joined 0.13 (0.16) | same sign in 5 of 9 | separation 4.8
+  q29: closest q101 16.3 MHz, 16 links | nine runs joined -0.37 (0.23) | same sign in 5 of 9 | separation 5.3
+  q25: closest q101 17.3 MHz, 16 links | nine runs joined -0.06 (0.12) | same sign in 5 of 9 | separation 5.6
+  q33: closest q101 19.3 MHz, 20 links | nine runs joined -0.03 (0.16) | same sign in 5 of 9 | separation 4.8
+  q146: closest q56 56.0 MHz, 18 links | nine runs joined -1.95 (2.24) | same sign in 7 of 9 | separation 0.1
+  q127: closest q49 57.2 MHz, 18 links | nine runs joined 0.01 (0.17) | same sign in 5 of 9 | separation 3.5
+  q34: closest q116 63.7 MHz, 22 links | nine runs joined 0.21 (0.17) | same sign in 6 of 9 | separation 4.8
+  q30: closest q116 67.2 MHz, 18 links | nine runs joined 0.01 (0.08) | same sign in 3 of 9 | separation 6.5
+  q26: closest q116 67.4 MHz, 18 links | nine runs joined 0.24 (0.17) | same sign in 5 of 9 | separation 5.2
+  q95: closest q49 70.1 MHz, 10 links | nine runs joined -0.18 (0.16) | same sign in 5 of 9 | separation 6.4
+  q74: closest q116 73.3 MHz, 18 links | nine runs joined -0.04 (0.09) | same sign in 6 of 9 | separation 6.6
+  q114: closest q56 74.1 MHz, 16 links | nine runs joined -0.04 (0.08) | same sign in 4 of 9 | separation 4.5
+  q15: closest q49 74.2 MHz, 10 links | nine runs joined 0.12 (0.15) | same sign in 4 of 9 | separation 6.0
+  q7: closest q49 76.0 MHz, 6 links | nine runs joined -0.03 (0.10) | same sign in 5 of 9 | separation 4.4
+  q11: closest q49 77.6 MHz, 6 links | nine runs joined 0.13 (0.09) | same sign in 4 of 9 | separation 6.4
+  q55: closest q49 82.5 MHz, 6 links | nine runs joined -0.01 (0.08) | same sign in 5 of 9 | separation 5.1
+
+q75, signal under pulses over signal after the equal wait, by number of pulses; and which way the lit-patch neighbors turn in the same run
+  run 1191 {1: '1.02 (0.06)', 2: '1.04 (0.06)', 3: '0.95 (0.06)', 4: '0.98 (0.07)', 6: '0.98 (0.08)', 9: '0.80 (0.08)'} | angle by count [12, 14, 9, -1, 11, 19] | lit-patch neighbors past 3: 0 negative, 12 positive
+  run 1192 {1: '1.02 (0.06)', 2: '0.93 (0.06)', 3: '0.94 (0.07)', 4: '0.92 (0.06)', 6: '0.76 (0.06)', 9: '0.80 (0.08)'} | angle by count [2, 1, 11, 8, 7, 6] | lit-patch neighbors past 3: 0 negative, 13 positive
+  run 1193 {1: '1.05 (0.06)', 2: '1.04 (0.06)', 3: '0.98 (0.06)', 4: '1.00 (0.07)', 6: '0.90 (0.07)', 9: '0.79 (0.07)'} | angle by count [3, 5, 0, 9, 15, 16] | lit-patch neighbors past 3: 0 negative, 13 positive
+  run 1201 {1: '1.03 (0.06)', 2: '0.95 (0.06)', 4: '0.98 (0.06)'} | angle by count [2, 5, 4] | lit-patch neighbors past 3: 0 negative, 12 positive
+  run 1202 {1: '0.98 (0.06)', 2: '0.97 (0.07)', 4: '0.88 (0.06)'} | angle by count [3, 3, 5] | lit-patch neighbors past 3: 0 negative, 12 positive
+  run 1203 {1: '0.99 (0.06)', 2: '1.04 (0.07)', 4: '0.94 (0.06)'} | angle by count [6, 11, 3] | lit-patch neighbors past 3: 0 negative, 13 positive
+  run 1291 {1: '0.94 (0.06)', 2: '1.03 (0.07)', 4: '1.02 (0.07)'} | angle by count [12, 7, 11] | lit-patch neighbors past 3: 0 negative, 13 positive
+  run 1292 {1: '0.97 (0.07)', 2: '0.96 (0.06)', 4: '1.03 (0.07)'} | angle by count [3, 3, 5] | lit-patch neighbors past 3: 0 negative, 13 positive
+  run 1293 {1: '0.93 (0.06)', 2: '0.98 (0.06)', 4: '0.98 (0.07)'} | angle by count [-5, -8, 7] | lit-patch neighbors past 3: 0 negative, 12 positive

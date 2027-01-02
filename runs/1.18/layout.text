@@ -17,6 +17,11 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.18/dark_twelve_1_18.py	dark_twelve_1_18.py
 ~/repo/papers/findings/recount_1.18/allcounts.py	allcounts.py
 ~/repo/papers/findings/recount_1.18/link_1_62.py	link_1_62.py
+~/repo/papers/findings/recount_1.18/tallies_1_18.py	tallies_1_18.py
+~/repo/papers/findings/recount_1.18/q75.py	q75.py
+~/repo/papers/findings/recount_1.18/near_tone_2.py	near_tone_2.py
+~/repo/papers/findings/recount_1.18/near_tone.py	near_tone.py
+~/repo/papers/findings/recount_1.18/qubit_freq.json	qubit_freq.json
 ~/work/reader_check/post_1.18/same_qubit.py	same_qubit_2.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/check_f/last_ride/ll88/after.py	after.py

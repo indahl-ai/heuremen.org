@@ -8,6 +8,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.36/weaker_qubit_out.txt	eeb387e8ab2b10202ac7189de031f356e8c949ecaf3a8ae6adbab81f55597f32	
 ~/repo/papers/findings/recount_1.36/same_job.py	0bfd3a202043d5892297911955df4b409c127d3dd042759d3fcfaed99a66f186	
 ~/repo/papers/findings/recount_1.36/same_job_out.txt	e62a1be051d25e6863d19ece1790b917ac4742aa1a75fa78133ac54250c64357	
+~/repo/papers/findings/recount_full_circle/sweep_1_36.py	e20b9e54aeea5aeea39adff899f77921a0635d1960d4743c6b195ec419e77547	
+~/repo/papers/findings/recount_full_circle/sweep_1_36_out.txt	b10f87e443d4dd5dd1fd031f045726b5d0f8c4d69e3f61fe85849b7ef5972ff6	
+~/repo/papers/findings/recount_full_circle/allcounts.py	b3027fd23ee707b24b1166ba059bdf445362ccb5179a441546763e8b13b8d05d	
 ~/work/clock/last_ride/s2/pairs.py	dd121f9f786d19a99d6c9faeb4781bdc1f7a3a0cd549a871a4590bee31bed5e8	
 ~/work/second check/held_back_in/pair_names.py	36a688a3ceabf2b33cb754f2c5cc53b1bce37b2107ba5432b979b526512fb670	
 ~/repo/arxiv_one_readout/control_run/analyze.py	30cba29aeb128f363119e3c0f2b838c590a3f9c763f0a83fd9b1a79165c920e6	

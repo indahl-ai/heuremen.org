@@ -9,6 +9,9 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.11/full_empty_out_31_december.txt	b54ec2bef8a8662ebbd01d56289867b9f2425400179482ab430a6ee8d6fa37e4	
 ~/repo/checks/reads_seat/look_up_jumps/limits_1_11.py	fa6fe715ef8dbe81383ffe616a8ae1e55921faddb3c331a43f110bf0b59ddfb2	
 ~/repo/checks/reads_seat/look_up_jumps/limits_1_11_out.txt	9e84a1eaa274db0e93bf58146d72a8388c8f0de16ece3787b866350f6e8ab256	
+~/repo/papers/findings/recount_full_circle/sweep_1_11.py	e9604f899f3e5fb7b9c7287559fead0d2797c34a8361206645b6c08017ff9260	
+~/repo/papers/findings/recount_full_circle/sweep_1_11_out.txt	fa341daedfaaeb4a3b62ba9fc61231693bc7b55b58878faeebc5ede641929b45	
+~/repo/papers/findings/recount_full_circle/allcounts.py	b3027fd23ee707b24b1166ba059bdf445362ccb5179a441546763e8b13b8d05d	
 ~/repo/checks/reads_seat/look_up_jumps/full_empty.py	1c206bb50a74d068aea5ed50006300bf5830c44db4bc9cea41d198484f77f49c	
 ~/repo/checks/reads_seat/look_up_jumps/attack.py	49e662a93faef2e9bae11ff386b92eb379c8b54134455fdb9452f8f81f3f893c	
 ~/repo/checks/reads_seat/look_up_jumps/equation.py	f93cf285aae09c6fa096c7ccacd6d716ad60af06c0a3b90676c063058fd0eab1	

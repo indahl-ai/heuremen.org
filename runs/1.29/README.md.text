@@ -5,10 +5,13 @@ Source: Our data, IBM fez, kingston and marrakesh, 22 October 2026. Silicon: arX
 Scripts
 - analyze_dd.py
 - kyiv_echo.py
+- sweep_1_29.py
+- allcounts.py
 
 What they printed
 - rerun.text
 - kyiv_echo_out.text
+- sweep_1_29_out.text
 - results_dd.text
 
 Data the reading uses
@@ -36,6 +39,9 @@ A name like 2606.24869.pdf is that arXiv paper, saved under its number.
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+The full-circle count (2 January 2027)
+- python3 sweep_1_29.py fits every pulse count together on the full circle, with allcounts.py beside it. It was written on 2 January 2027, after seeing the data. It reads the same runs as the first script, from the same folders.
 
 The finding: https://heuremen.org/findings.html#f-128d9719
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

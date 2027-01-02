@@ -7,6 +7,8 @@ Scripts
 - b42.py
 - december_cepheus.py
 - moved_state.py
+- sweep_1_42.py
+- allcounts.py
 - cepheus22.py
 
 What they printed
@@ -16,6 +18,7 @@ What they printed
 - b42_out.text
 - lean18_moves_out.text
 - moved_state_out.text
+- sweep_1_42_out.text
 - RESULT.text
 - cepheus22_out.text
 
@@ -39,6 +42,9 @@ What to type after a script's name
 
 Added 30 December 2026: each neighbor against itself
 december_cepheus.py gives all three ways to say it at 4, 6 and 8 pulses: the neighbors taken together, each neighbor against its own signal with the pulse off, and the middle signal on over the middle signal off. The last one is the 1.046 this page used to give. It compares two different neighbors. december_cepheus_out.text is what it printed.
+
+The full-circle count (2 January 2027)
+- python3 sweep_1_42.py fits every pulse count together on the full circle, with allcounts.py beside it. It was written on 2 January 2027, after seeing the data. It reads the same runs as the first script, from the same folders.
 
 The finding: https://heuremen.org/findings.html#f-dcb0a3ab
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

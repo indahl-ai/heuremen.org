@@ -3,6 +3,8 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/section1_second_read/start_low.py	start_low.py
 ~/repo/papers/findings/section1_second_read/second_reader.py	second_reader.py
 ~/repo/checks/reads_seat/look_up_jumps/limits_1_11.py	limits_1_11.py
+~/repo/papers/findings/recount_full_circle/sweep_1_11.py	sweep_1_11.py
+~/repo/papers/findings/recount_full_circle/allcounts.py	allcounts.py
 ~/repo/checks/reads_seat/look_up_jumps/full_empty.py	full_empty.py
 ~/repo/checks/reads_seat/look_up_jumps/attack.py	attack.py
 ~/repo/checks/reads_seat/look_up_jumps/equation.py	equation.py

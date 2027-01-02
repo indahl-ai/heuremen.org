@@ -1,0 +1,12 @@
+
+fez CHECK, echo off: 116 of 117 within 2 degrees a pulse of their own control-run turn
+fez       echo off all 117: middle 1.50 (0.97 to 1.87; second seed 0.91 to 1.87) | without 16 pulses 1.46 | alive in every arm 108: 1.57 | past 22.5: []
+fez       echo on  all 117: middle 0.04 (0.02 to 0.12; second seed 0.02 to 0.12) | without 16 pulses 0.05 | alive in every arm 116: 0.04 | past 22.5: []
+
+kingston CHECK, echo off: 109 of 117 within 2 degrees a pulse of their own control-run turn
+kingston  echo off all 117: middle 3.32 (2.18 to 4.20; second seed 2.29 to 4.01) | without 16 pulses 3.29 | alive in every arm 110: 3.31 | past 22.5: ['q5 30', 'q87 90', 'q105 32', 'q121 44', 'q125 27', 'q131 24', 'q133 32', 'q146 -71']
+kingston  echo on  all 117: middle -0.42 (-0.56 to -0.30; second seed -0.56 to -0.30) | without 16 pulses -0.42 | alive in every arm 114: -0.42 | past 22.5: ['q146 48']
+
+marrakesh CHECK, echo off: 105 of 117 within 2 degrees a pulse of their own control-run turn
+marrakesh echo off all 117: middle 2.61 (1.91 to 3.60; second seed 1.91 to 3.60) | without 16 pulses 2.72 | alive in every arm 106: 2.68 | past 22.5: ['q5 71', 'q27 23', 'q45 25', 'q96 -80', 'q121 43', 'q131 52', 'q133 29']
+marrakesh echo on  all 117: middle 0.18 (0.14 to 0.26; second seed 0.14 to 0.25) | without 16 pulses 0.12 | alive in every arm 114: 0.18 | past 22.5: ['q96 -59']
