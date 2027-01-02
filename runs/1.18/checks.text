@@ -5,16 +5,18 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/patch_match/near_light_out.txt	bbc170582f5a113d78307c8bc54aff810f87b25407778854c0f9cff76eb63efa	
 ~/repo/papers/findings/patch_match/tones_out.txt	f50922b5b4df78ac49a294b428e307d505dd00d23d4d4fb5042afbce433f41f2	
 ~/repo/papers/findings/recount_1.18/gap_power_out.txt	8395fc4e6b966fe93078c953d9f797ded3c62a61cb680335994f1278497b79e0	
+~/repo/papers/findings/recount_1.18/other_layouts_out.txt	3ddb6d6b0ffe6fca0fe1a3fd132a289d87ab447fd563ee904289f6e595bc2099	
+~/repo/papers/findings/recount_1.18/patch_of_ten_out.txt	a995b7cf49357f7d83702f57dec62952225cad0ee7ddd269b6b69fc35c6943c4	
 ~/work/reader_check/post_1.18/same_qubit_out.text	8a764f44b48aed46e7beec1c475e95df72fe767b793a9b39f4d5c106761daeaf	
 ~/work/second check/butwhat/b7_out.txt	e80a36b8266c3f9434886c6951335284b33072e6f3766d6592356db5cf6eed97	
 ~/work/second check/butwhat/own87_held0.txt	607c38dd073af8b304da33dd73f365c37d1c18c4120ba05cd510bfee169560cd	
 ~/work/second check/held_back_in/twelve/ball87_everyone.txt	4a6618aa056acee197898cd736076961ac987f244f637c698b85d58b332a683c	
 ~/work/second check/held_back_in/twelve/ll88_everyone.txt	026581e8f9b02fa76e7c19a09db94f1a9d2ef2d7efdb21ee8decc5384375fd1d	
 ~/work/second check/held_back_in/twelve/q0far_everyone.txt	980532cde4fb8995ca7656bda4e8fcda276eabedfea68cf84c6caef89d6e973b	
-~/work/second check/left_out_s1/bridges_out.txt	a4213353cae7b4a2db9eaac41d38729b9cc08296acc75394d941541d5a03bbad	
-~/work/second check/left_out_s1/patch_all/patch_reconcile_out.txt	9312515aa5c55dc07045e96ab48e23f94ad224303c74c607d1846e68ed956893	
 ~/work/second check/left_out_s1/bridges.py	24908b991e34a48c1ce981306f13de070a89ff685eaa581dc284144f876b81df	
+~/work/second check/left_out_s1/bridges_out.txt	a4213353cae7b4a2db9eaac41d38729b9cc08296acc75394d941541d5a03bbad	
 ~/work/second check/left_out_s1/patch_all/patch_reconcile.py	a4ed0ddb0afbf6017f11b622d9174ba6b0bddbb5dceb5611f1f4b81c5d0c5204	
+~/work/second check/left_out_s1/patch_all/patch_reconcile_out.txt	9312515aa5c55dc07045e96ab48e23f94ad224303c74c607d1846e68ed956893	
 ~/repo/papers/findings/patch_match/near_light.py	c2abc0742b4ab18dc11859fa09c36ecbc4f58d4d91ff756987ed09c5d11188dc	
 ~/repo/papers/findings/patch_match/tones.py	bf7269a1c50d670b42f2596ab7d81d16a670e7a9a8bd84d19504145425b69cc7	
 ~/repo/papers/findings/patch_match/tones.json	663999b449bd1e113abb2f5635103da67baa649a69d5842f40a18d18f8a653c6	
@@ -30,9 +32,7 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.18/four_pairs_24oct_out.txt	656732da88296d71c94d9917191e3d4e7585ef22ec1c8ecdd65ebd392d88e193	
 ~/repo/papers/findings/recount_1.18/which_light_arms.txt	98528715d3bbd0779a9e1c6ce040318ff5bc1150c6e4357eac889b072cc1dd1a	
 ~/repo/papers/findings/recount_1.18/patch_of_ten.py	b31f109a6b6e5cf944697e08da65031219e3a06754010405de0a253e28ea0967	
-~/repo/papers/findings/recount_1.18/patch_of_ten_out.txt	a995b7cf49357f7d83702f57dec62952225cad0ee7ddd269b6b69fc35c6943c4	
 ~/repo/papers/findings/recount_1.18/other_layouts.py	dd56d03138d7b6ba7f91802e7215fa21afb891be73526bc0c68fabf51f4276f4	
-~/repo/papers/findings/recount_1.18/other_layouts_out.txt	3ddb6d6b0ffe6fca0fe1a3fd132a289d87ab447fd563ee904289f6e595bc2099	
 ~/repo/papers/findings/recount_1.18/dark_patch_1_18.py	fa9f466b373fe245a8e4a2efa1270a107687b147c019006bee58930b67827d7d	
 ~/repo/papers/findings/recount_1.18/dark_patch_1_18_out.txt	e51967ed2c0738ba7d3b88c99d3e047b219871c661099fd926de7abfa0379b06	
 ~/repo/papers/findings/recount_1.18/dark_twelve_1_18.py	d814080a64373ebf6ea1af8f5c306630a2705fa46fcf337bb3efe7bc2ed37c05	
@@ -48,6 +48,14 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.18/near_tone.py	a5b31c65fa5b50a049b2088aac00001fc5ff85aba0c32d91428dcd7de4cb1d07	
 ~/repo/papers/findings/recount_1.18/near_tone_out.txt	b4b3aad2894fe3e5485c347a9dfb71dafbc4ba4c2af27140169ee4e4fa0b8972	
 ~/repo/papers/findings/recount_1.18/qubit_freq.json	14250a11a9acc13fa2b8938daef0d5369a7fd1d8959e83c434db1da7746e12cf	
+~/repo/papers/findings/recount_1.18/both_ways_1_18.py	cabce1073e02e193780efd4fd38c4b69a49c3b19202c10a571b9af09f6e8908b	
+~/repo/papers/findings/recount_1.18/both_ways_1_18_out.txt	5da1862abe6563c0577c3bb61fd28748b28594c34d9c326f9c624b977169d0ed	
+~/repo/papers/findings/recount_1.18/live_check_1_18.py	6ee9292837e9d67ca43350e4ca7269db150e17ab40fa543b660c64f8f62b35e3	
+~/repo/papers/findings/recount_1.18/live_check_1_18_out.txt	25ed3de8cdd6f528a78c4d6a6bae2eec95160904bd92a2cd4e1eada71334e737	
+~/repo/papers/findings/recount_1.18/six_names.py	9c74c2c3cfeaa7d56e2950867eaab06bb5d50a352e300f3a8b17e14131c84b27	
+~/repo/papers/findings/recount_1.18/six_names_out.txt	35aa453930ee214b9268537df40cdfad61d81e26f03748066b2f2865ec183962	
+~/repo/papers/findings/recount_1.18/six_floor.py	b9ea95834ed49d9503485afa19ee41e35e405a4da46898d2243aff43cb32d0b3	
+~/repo/papers/findings/recount_1.18/six_floor_out.txt	e99ab80593dc8db3cb2ae13101d58c0483a769c86f09b9f659cd76621535c07e	
 ~/work/check_f/last_ride/ll88/after_out.txt	69394dad2cf55f64b1b8f90debe6fba1383ed039bb8d3745a144d9ddfbc7399c	
 ~/work/reader_check/post_1.18/same_qubit.py	97bd621df5840ee8fe37486db2defc533ea8bc5b875635230fc1b6ac1c188214	
 ~/work/second check/butwhat/b7.py	d4403d65a5bb29f0982bdef8b8f5295a0a3222d3cadd2e3a4844297a5a31fe2c	

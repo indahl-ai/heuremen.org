@@ -7,6 +7,7 @@ One folder per day. In each:
 
 Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
 Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+m0_i to m7_i are the mid-circuit readings of the pulsed qubits in circuit i, one array per pulse, from the same shots as fin_i. Circuits 0 to 3 have four pulses (m0 to m3) and circuits 4 to 7 have eight (m0 to m7). Read them the same way, with [:, :39] at the end. Column j is pulsed qubit E[j]. In the wait circuits (0, 2, 4 and 6) nothing was measured mid-circuit, so their m arrays are all 0 and aren't readings.
 Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
 
 The jobs came from one processor with the same 39 measured qubits as the 21 October control run.
@@ -23,6 +24,7 @@ One folder per day. In each:
 
 Circuits fin_0 to fin_7 are in this order: N = 4 then 8; within each, setting X then Y; within each, D (wait) then M (readout).
 Bits are packed. Read them with numpy.unpackbits(a, axis=1)[:, ::-1][:, :117]. Column i is neighbor S[i].
+m0_i to m7_i are the mid-circuit readings of the pulsed qubits in circuit i, one array per pulse, from the same shots as fin_i. Circuits 0 to 3 have four pulses (m0 to m3) and circuits 4 to 7 have eight (m0 to m7). Read them the same way, with [:, :39] at the end. Column j is pulsed qubit E[j]. In the wait circuits (0, 2, 4 and 6) nothing was measured mid-circuit, so their m arrays are all 0 and aren't readings.
 Signal = length of (X, Y), where X and Y are the averages of 1 - 2*bit.
 
 The jobs came from one processor with the same 39 measured qubits as the 21 October control run.

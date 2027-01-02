@@ -155,3 +155,4 @@ where the scripts look for it	where it is
 ~/repo/arxiv_one_readout/reach_run/job_reach_ibm_marrakesh.json	experiments/2026-10-22-reach-run/job_reach_ibm_marrakesh.json
 ~/repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
 ~/repo/papers/findings/named_loss/names_out.txt	runs/1.64/names_out.text
+~/repo/heuremen.org/runs/raw/reach_run.zip	runs/raw/reach_run.zip

@@ -66,3 +66,5 @@ where the scripts look for it	where it is
 ~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_fez_C.npz
 ~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_kingston_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_kingston_C.npz
 ~/repo/yo_school/research/kick_today/code/raw_keystone_ibm_marrakesh_C.npz	runs/raw/single_shots.zip > repo/yo_school/research/kick_today/code/raw_keystone_ibm_marrakesh_C.npz
+~/repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_kingston.json	runs/2.20/committed_kicks_ibm_kingston.json
+~/repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_marrakesh.json	runs/raw/clock_run.zip > repo/the_show/runs/2026-10-31-keystone/committed_kicks_ibm_marrakesh.json

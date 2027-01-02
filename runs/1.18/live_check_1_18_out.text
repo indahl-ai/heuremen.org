@@ -1,0 +1,16 @@
+Checks for a read of the live 1.18. 2 January 2027, after seeing the data.
+39-qubit layouts, 468 readings, line 1: turned on the full circle 299 | of those, still at eight 9 [('fez', 'control39', 'q45', -1.0, -1.0, 0.3), ('fez', 'control39', 'q64', 1.1, 1.3, 0.4), ('fez', 'control39', 'q107', -1.3, -1.5, 0.5), ('fez', 'control39', 'q121', -0.9, -1.0, 0.3), ('fez', 'dose39', 'q106', -1.5, -1.6, 0.5), ('kingston', 'control39', 'q87', 1.1, -89.2, 0.4), ('kingston', 'control39', 'q146', -5.8, -51.9, 9.8), ('kingston', 'control39', 'q152', -1.1, -1.3, 0.4), ('marrakesh', 'control39', 'q75', -0.9, -1.1, 0.3)] | turned at eight but not on the full circle [('fez', 'q43', -1.2, -0.9), ('fez', 'q65', -1.3, -1.0), ('fez', 'q68', -1.4, -1.1), ('fez', 'q140', -1.0, -1.0), ('fez', 'q150', -8.3, -4.8), ('kingston', 'q37', -1.2, -1.0), ('kingston', 'q52', -1.2, -1.0), ('kingston', 'q54', -1.1, -0.9), ('kingston', 'q86', -2.4, -2.1), ('marrakesh', 'q34', -1.4, -1.2), ('marrakesh', 'q73', -5.2, -4.2), ('marrakesh', 'q98', -1.1, -0.9)]
+39-qubit layouts, 468 readings, line 3: turned on the full circle 181 | of those, still at eight 8 [('fez', 'control39', 'q34', -2.9, -3.0, 0.3), ('fez', 'dose39', 'q39', -3.0, -3.1, 0.3), ('fez', 'dose39', 'q105', -2.8, -3.0, 0.5), ('fez', 'dose39', 'q126', -2.8, -3.6, 0.5), ('kingston', 'control39', 'q87', 1.1, -89.2, 0.4), ('kingston', 'control39', 'q146', -5.8, -51.9, 9.8), ('marrakesh', 'control39', 'q56', -3.0, -3.1, 0.5), ('marrakesh', 'control39', 'q121', 2.4, -42.8, 0.3)] | turned at eight but not on the full circle [('fez', 'q150', -8.3, -4.8), ('kingston', 'q77', -3.1, -3.0), ('marrakesh', 'q55', -3.0, -2.9), ('marrakesh', 'q73', -5.2, -4.2)]
+own patch of ten dark in those layouts: 0
+marrakesh q121 in the patch with [120, 121, 122, 123, 136, 140, 141, 142, 143]
+    spread pulsed in its patch [(120, 237.0), (123, -77.2), (142, 540.2)] eight alone 2.1 (0.2) 
+    control39 pulsed in its patch [(120, 237.0), (123, -77.2), (142, 540.2)] eight alone 2.4 (0.3) full circle -42.8
+    control10 pulsed in its patch [(123, -77.2)] eight alone 4.5 (0.3) 
+    angles at 2, 4, 8: [(2, -88, 2), (4, -173, 2), (8, 19, 3)] fit -42.8 misfit 1.2, best held under 22.5 3382.2
+marrakesh q85 in the patch with [84, 85, 86, 87, 97, 104, 105, 106, 107, 117]
+    reach71 pulsed in its patch [(87, -63.6)] eight alone 12.2 (0.2) 
+marrakesh q87 in the patch with [84, 85, 86, 87, 97, 104, 105, 106, 107, 117]
+    spread pulsed in its patch [(85, 63.6), (97, 673.9), (117, 540.3)] eight alone -18.3 (0.2) 
+    control39 pulsed in its patch [(85, 63.6), (97, 673.9), (117, 540.3)] eight alone -17.3 (0.3) full circle -17.6
+    angles at 2, 4, 8: [(2, -36, 2), (4, -73, 2), (8, -139, 3)] fit -17.6 misfit 1.4, best held under 22.5 1.4
+dark readings, 1 degree and three errors, the 12 left out: 1628 19

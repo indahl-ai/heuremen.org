@@ -2,8 +2,8 @@ words on the page	where they come from	words in the printout, or the sum
 and marrakesh, 319 of 729 readings	own87_held0.txt	all                    lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dar
 319 of 729 readings shifted by	own87_held0.txt	all                    lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of
 shifted by 3° or more	own87_held0.txt	lit: 319 of 729 loud (43.8 in 100), middle 2.46 | dark: 3 of 1221 loud (0.2 in 100), middle 0.17
-positions lets 30 to 152 dark	own87_held0.txt	ws+0          lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
-30 to 152 dark readings through,	own87_held0.txt	ws+1          lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
+positions, and 30 to 152 dark	own87_held0.txt	ws+0          lit: 292 of 708 loud (41.2 in 100), middle 2.26 | dark: 30 of 1242 loud (2.4 in 100), middle 0.18
+30 to 152 dark readings get through	own87_held0.txt	ws+1          lit: 164 of 612 loud (26.8 in 100), middle 0.99 | dark: 152 of 1278 loud (11.9 in 100), middle 0.24
 it is 36% to 52%	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
 36% to 52% with the	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
 at most 0.7% with it	b7_out.txt	resampled by run (18): lit [0.36  0.521] dark [0.     0.0066]
@@ -11,32 +11,32 @@ it was 28 of 81 against	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 o
 28 of 81 against 0 of	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
 81 against 0 of 243. Nearly	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
 0 of 243. Nearly all	ball87_everyone.txt	REAL PATCH | lit 28 of 81 | dark 0 of 243 | dark and loud: []
-30 to 152 dark readings through,	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
-152 of 775 with the patch	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
-lit, and 14 of 498 with	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
-14 of 498 with it dark,	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
-angle alone, 21 of the 1,221	q0far_everyone.txt	dark 1221 at 3 degrees or more 21 past three errors too 3 | bridge qubits 12
+gave 152 of 775 lit	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+152 of 775 lit and	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+lit and 14 of 498 dark	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+14 of 498 dark, from a reader	ll88_everyone.txt	all: lit 152 of 775, dark 14 of 498
+angle alone, 21 of the dark ones	q0far_everyone.txt	dark 1221 at 3 degrees or more 21 past three errors too 3
 3 of 1,221	own87_held0.txt	3 of 1221 loud
-8 of 112 comparisons	patch_reconcile_out.txt	pairs 112 dark as many or more 8
+27 of 70 neighbors	other_layouts_out.txt	past 1 degree and three errors in every run: lit 27 of 70, dark 0 of 292
 on 24 of 57 comparisons with	same_qubit_out.text	comparisons 57 | turned with the patch lit 24 | turned with it dark 0
 none of the 57 with it	same_qubit_out.text	comparisons 57 | turned with the patch lit 24 | turned with it dark 0
-169 of 390 readings shifted with their own patch lit, and 3 of 414 with it dark	near_light_out.txt	own patch lit, turned 169 of 390 | dark 3 of 414
-64 of 82 readings shifted	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
-patch dark, 0 of 48 did	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
-fez 24 of 41	matched_out.txt	fez       inside turned 24 of 41 | outside turned 0 of 24
-marrakesh 40 of 41	matched_out.txt	marrakesh inside turned 40 of 41 | outside turned 0 of 24
+169 of 390 readings turned with their patch lit, and 3 of 414 with it dark	near_light_out.txt	own patch lit, turned 169 of 390 | dark 3 of 414
+64 of 82 readings turned	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
+0 of 48 with the outside one	matched_out.txt	fez and marrakesh: inside turned 64 of 82 | outside turned 0 of 48
+(24 of 41 and	matched_out.txt	fez       inside turned 24 of 41 | outside turned 0 of 24
+and 40 of 41)	matched_out.txt	marrakesh inside turned 40 of 41 | outside turned 0 of 24
 39 of 41 against 0 of 24	matched_out.txt	kingston  inside turned 39 of 41 | outside turned 0 of 24
 7 of 9 against 0 of 18	matched_out.txt	only one pulsed qubit within 4.3 sites: inside turned 7 of 9 | outside turned 0 of 18
-and one did not	matched_out.txt	3 columns, 0 rows: sets 68 | inside turned 61 of 72 | outside turned 0 of 48
-218 of 291 readings shifted	tones_out.txt	within 100 MHz: turned 218 of 291 | all further off: 101 of 438
+six let some outside readings through	matched_out.txt	3 columns, 0 rows: sets 68 | inside turned 61 of 72 | outside turned 0 of 48
+218 of 291 readings turned	tones_out.txt	within 100 MHz: turned 218 of 291 | all further off: 101 of 438
 101 of 438 did	tones_out.txt	within 100 MHz: turned 218 of 291 | all further off: 101 of 438
 gave −0.11 to 0.05	tones_out.txt	distance held: -0.11
 −0.11 to 0.05	tones_out.txt	distance held: +0.05
-100 neighbors there	tones_out.txt	neighbors 100 |
+100 neighbors gave	tones_out.txt	neighbors 100 |
 gave 0.60 to 0.72 with	tones_out.txt	tone with place held 0.60
 0.60 to 0.72 with	tones_out.txt	tone with place held 0.72
 up to about 0.25 would	tones_out.txt	-0.15 to +0.25
-in none of 51 with both dark	bridges_out.txt	no pulsed qubit in either patch: 0 of 51 loud
-21 of 105 readings	bridges_out.txt	not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud
-21 of 105 readings	bridges_out.txt	wired to a pulsed qubit: 9 of 39 loud
+with neither 0 of 76	patch_of_ten_out.txt	neither: turned 0 of 76
+20 of 47 readings turned	patch_of_ten_out.txt	only above: turned 20 of 47
+0 of 32 did	patch_of_ten_out.txt	only below: turned 0 of 32
 32.8° and 40.5°	gap_power_out.txt	('q121 by q123', 77, -4.5, 40.5, 'control-run ten')

@@ -22,6 +22,10 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.18/near_tone_2.py	near_tone_2.py
 ~/repo/papers/findings/recount_1.18/near_tone.py	near_tone.py
 ~/repo/papers/findings/recount_1.18/qubit_freq.json	qubit_freq.json
+~/repo/papers/findings/recount_1.18/both_ways_1_18.py	both_ways_1_18.py
+~/repo/papers/findings/recount_1.18/live_check_1_18.py	live_check_1_18.py
+~/repo/papers/findings/recount_1.18/six_names.py	six_names.py
+~/repo/papers/findings/recount_1.18/six_floor.py	six_floor.py
 ~/work/reader_check/post_1.18/same_qubit.py	same_qubit_2.py
 ~/work/second check/butwhat/b7.py	b7.py
 ~/work/check_f/last_ride/ll88/after.py	after.py
@@ -74,3 +78,7 @@ where the scripts look for it	where it is
 ~/work/experiments/2026-10-22-reach-run/raw_reach_ibm_marrakesh.npz	runs/raw/reach_run.zip > repo/arxiv_one_readout/reach_run/raw_reach_ibm_marrakesh.npz
 ~/work/reader_check/post_1.18/own87.py	runs/1.18/own87.py
 ~/work/reader_check/post_1.18/hs.py	runs/1.18/hs.py
+~/repo/heuremen.org/runs/raw/reach_run.zip	runs/raw/reach_run.zip
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_fez.json	experiments/2026-10-21-control-run/backend_properties_ibm_fez.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_kingston.json	experiments/2026-10-21-control-run/backend_properties_ibm_kingston.json
+~/repo/arxiv_one_readout/control_run/backend_properties_ibm_marrakesh.json	experiments/2026-10-21-control-run/backend_properties_ibm_marrakesh.json

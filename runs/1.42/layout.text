@@ -12,3 +12,4 @@ where the scripts look for it	where it is
 ~/repo/experts/rigetti/grow32/tone8/tone8.npz	runs/raw/rigetti.zip > repo/experts/rigetti/grow32/tone8/tone8.npz
 ~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json	runs/raw/october_pack.zip > repo/parallax/darkwave_disco/pack/data/rigetti_20261004/cepheus_edges.json
 ~/repo/parallax/darkwave_disco/pack/data/rigetti_20261004/lookTri2.npz	runs/2.34/lookTri2.npz
+~/repo/heuremen.org/runs/1.42/like8.py	runs/1.42/like8.py

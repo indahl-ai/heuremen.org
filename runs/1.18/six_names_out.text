@@ -1,0 +1,77 @@
+155 runs of 21 layouts, 20 of the runs with dark waits as long as the pulses
+tones.json keys: ['what', 'fez', 'marrakesh', 'cepheus']
+
+cubic
+  aachen q19 layout 3: 23.4 (3.0), signal after last pulse 0.06 | along the row pulsed: none (looked at [18]) | tones not published
+  marrakesh q33 layout 4: 3.5 (0.7), signal after last pulse 0.42 | along the row pulsed: [29] (looked at [29]) | nearest tone pulsed q29, 0.2 MHz
+  marrakesh q39 layout 4: 3.1 (1.0), signal after last pulse 0.25 | along the row pulsed: none (looked at [38]) | nearest tone pulsed q70, 63.0 MHz
+  marrakesh q133 layout 4: 4.6 (0.2), signal after last pulse 0.57 | along the row pulsed: [129] (looked at [129]) | nearest tone pulsed q81, 2.8 MHz
+  pittsburgh q57 layout 5: -17.0 (5.6), signal after last pulse 0.07 | along the row pulsed: none (looked at [56, 58]) | tones not published
+  pittsburgh q113 layout 5: 3.7 (0.9), signal after last pulse 0.10 | along the row pulsed: none (looked at [109]) | tones not published
+  pittsburgh q121 layout 5: 4.0 (0.9), signal after last pulse 0.06 | along the row pulsed: none (looked at [125]) | tones not published
+
+bend
+  aachen q19 layout 3: 23.3 (2.9), signal after last pulse 0.06 | along the row pulsed: none (looked at [18]) | tones not published
+  marrakesh q33 layout 4: 3.9 (0.7), signal after last pulse 0.42 | along the row pulsed: [29] (looked at [29]) | nearest tone pulsed q29, 0.2 MHz
+  marrakesh q39 layout 4: 3.1 (0.9), signal after last pulse 0.25 | along the row pulsed: none (looked at [38]) | nearest tone pulsed q70, 63.0 MHz
+  marrakesh q133 layout 4: 4.4 (0.3), signal after last pulse 0.57 | along the row pulsed: [129] (looked at [129]) | nearest tone pulsed q81, 2.8 MHz
+  pittsburgh q57 layout 5: -15.7 (4.7), signal after last pulse 0.07 | along the row pulsed: none (looked at [56, 58]) | tones not published
+  pittsburgh q61 layout 5: 24.0 (1.8), signal after last pulse 0.75 | along the row pulsed: none (looked at [65]) | tones not published
+  pittsburgh q113 layout 5: 5.2 (0.8), signal after last pulse 0.10 | along the row pulsed: none (looked at [109]) | tones not published
+
+turned (3 degrees and three errors) of all dark neighbors in layouts run once
+   ('bend', 'aachen', False) 1 of 18
+   ('bend', 'aachen', True) 0 of 3
+   ('bend', 'marrakesh tone within 10', False) 1 of 4
+   ('bend', 'marrakesh tone within 10', True) 2 of 8
+   ('bend', 'marrakesh', False) 1 of 8
+   ('bend', 'marrakesh', True) 2 of 4
+   ('bend', 'pittsburgh', False) 3 of 50
+   ('bend', 'pittsburgh', True) 0 of 8
+   ('cubic', 'aachen', False) 1 of 18
+   ('cubic', 'aachen', True) 0 of 3
+   ('cubic', 'marrakesh tone within 10', False) 1 of 4
+   ('cubic', 'marrakesh tone within 10', True) 2 of 8
+   ('cubic', 'marrakesh', False) 1 of 8
+   ('cubic', 'marrakesh', True) 2 of 4
+   ('cubic', 'pittsburgh', False) 3 of 50
+   ('cubic', 'pittsburgh', True) 0 of 8
+
+marrakesh layout 4, every dark neighbor: the one along the row if pulsed, its tone gap, and every pulsed tone within 10 MHz
+ cubic
+  q12 0.1 (0.5) left 0.69 | along the row: none | within 10 MHz: ['q92 7.3']
+  q13 1.2 (0.3) left 0.73 | along the row: none | within 10 MHz: ['q81 3.0', 'q49 3.0', 'q125 3.2', 'q89 4.4', 'q129 4.5', 'q121 6.0', 'q45 8.3', 'q85 8.6']
+  q15 0.8 (0.7) left 0.38 | along the row: none | within 10 MHz: none
+  q19 0.1 (0.5) left 0.53 | along the row: none | within 10 MHz: none
+  q33 3.5 (0.7) left 0.42 TURNED | along the row: ['q29 0.2 MHz'] | within 10 MHz: ['q29 0.2', 'q101 0.3', 'q109 1.0', 'q105 1.3', 'q65 3.3', 'q25 4.4', 'q61 5.7', 'q69 9.0']
+  q34 -1.0 (0.7) left 0.48 | along the row: ['q30 1.0 MHz'] | within 10 MHz: ['q102 0.9', 'q30 1.0', 'q70 9.6']
+  q39 3.1 (1.0) left 0.25 TURNED | along the row: none | within 10 MHz: none
+  q133 4.6 (0.2) left 0.57 TURNED | along the row: ['q129 4.3 MHz'] | within 10 MHz: ['q81 2.8', 'q49 2.8', 'q125 3.1', 'q89 4.3', 'q129 4.3', 'q121 5.8', 'q45 8.1', 'q85 8.5']
+  q134 0.2 (0.2) left 0.52 | along the row: ['q130 5.7 MHz'] | within 10 MHz: ['q130 5.7']
+  q139 -0.1 (0.2) left 0.53 | along the row: none | within 10 MHz: none
+  q153 0.2 (0.3) left 0.73 | along the row: none | within 10 MHz: ['q105 0.1', 'q101 1.1', 'q29 1.6', 'q65 1.9', 'q109 2.4', 'q25 5.8', 'q61 7.1', 'q69 7.6']
+  q155 0.5 (0.7) left 0.74 | along the row: none | within 10 MHz: ['q31 0.3', 'q71 9.4']
+ bend
+  q12 -0.0 (0.3) left 0.69 | along the row: none | within 10 MHz: ['q92 7.3']
+  q13 1.0 (0.4) left 0.73 | along the row: none | within 10 MHz: ['q81 3.0', 'q49 3.0', 'q125 3.2', 'q89 4.4', 'q129 4.5', 'q121 6.0', 'q45 8.3', 'q85 8.6']
+  q15 0.3 (0.9) left 0.38 | along the row: none | within 10 MHz: none
+  q19 0.4 (0.3) left 0.53 | along the row: none | within 10 MHz: none
+  q33 3.9 (0.7) left 0.42 TURNED | along the row: ['q29 0.2 MHz'] | within 10 MHz: ['q29 0.2', 'q101 0.3', 'q109 1.0', 'q105 1.3', 'q65 3.3', 'q25 4.4', 'q61 5.7', 'q69 9.0']
+  q34 -0.9 (0.5) left 0.48 | along the row: ['q30 1.0 MHz'] | within 10 MHz: ['q102 0.9', 'q30 1.0', 'q70 9.6']
+  q39 3.1 (0.9) left 0.25 TURNED | along the row: none | within 10 MHz: none
+  q133 4.4 (0.3) left 0.57 TURNED | along the row: ['q129 4.3 MHz'] | within 10 MHz: ['q81 2.8', 'q49 2.8', 'q125 3.1', 'q89 4.3', 'q129 4.3', 'q121 5.8', 'q45 8.1', 'q85 8.5']
+  q134 0.4 (0.2) left 0.52 | along the row: ['q130 5.7 MHz'] | within 10 MHz: ['q130 5.7']
+  q139 -0.0 (0.3) left 0.53 | along the row: none | within 10 MHz: none
+  q153 0.2 (0.4) left 0.73 | along the row: none | within 10 MHz: ['q105 0.1', 'q101 1.1', 'q29 1.6', 'q65 1.9', 'q109 2.4', 'q25 5.8', 'q61 7.1', 'q69 7.6']
+  q155 0.7 (0.5) left 0.74 | along the row: none | within 10 MHz: ['q31 0.3', 'q71 9.4']
+
+AN ASSUMPTION, aachen and pittsburgh read with fez's tones: nearest pulsed tone in MHz
+  aachen q19: q56 0.6, q57 1.8, q46 65.4 | pulsed: [24, 27, 29, 38, 46, 51, 56, 57, 70, 72, 77, 82, 84, 87, 89, 91, 93, 103, 107, 111, 117, 118, 127, 131]
+  pittsburgh q57: q70 76.4, q26 85.5, q30 85.6 | pulsed: [24, 25, 26, 27, 28, 29, 30, 31, 51, 70, 89, 108, 127]
+  pittsburgh q61: q29 9.7, q25 10.8, q31 64.3 | pulsed: [24, 25, 26, 27, 28, 29, 30, 31, 51, 70, 89, 108, 127]
+  pittsburgh q113: q29 11.0, q25 12.0, q31 63.0 | pulsed: [24, 25, 26, 27, 28, 29, 30, 31, 51, 70, 89, 108, 127]
+  pittsburgh q121: q89 11.8, q25 57.6, q29 58.7 | pulsed: [24, 25, 26, 27, 28, 29, 30, 31, 51, 70, 89, 108, 127]
+  aachen cubic: turned 1 of 15 with a fez tone within 10 MHz pulsed, 0 of 6 without
+  aachen bend: turned 1 of 15 with a fez tone within 10 MHz pulsed, 0 of 6 without
+  pittsburgh cubic: turned 0 of 28 with a fez tone within 10 MHz pulsed, 3 of 30 without
+  pittsburgh bend: turned 1 of 28 with a fez tone within 10 MHz pulsed, 2 of 30 without
