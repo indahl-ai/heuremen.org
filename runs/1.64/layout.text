@@ -8,6 +8,7 @@ where the scripts look for it	where it is
 ~/repo/papers/findings/recount_1.64/other_sets.py	other_sets.py
 ~/repo/papers/findings/recount_1.64/delft_gaps.py	delft_gaps.py
 ~/repo/papers/findings/recount_1.64/berkeley_echo_points.txt	berkeley_echo_points.text
+~/repo/papers/findings/recount_1.64/place_or_tone.py	place_or_tone.py
 ~/repo/papers/findings/named_loss/second/mine.py	mine.py
 ~/repo/papers/findings/named_loss/second/mine2.py	mine2.py
 ~/repo/papers/findings/named_loss/second/mine3.py	mine3.py

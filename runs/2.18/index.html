@@ -7,10 +7,12 @@ Source: Our data, IBM fez, one run. Run files.
 
 Scripts
 - analyze_hebrew.py
+- after_light.py
 
 What they printed
 - rerun.text
 - rerun2.text
+- after_light_out.text
 - hebrew_out.text
 - second_check.text
 
@@ -31,6 +33,11 @@ Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
 
+Does a neighbor keep turning once the light is off? (2 January 2027)
+- after_light.py and after_light_out.text: the growth of the turn in the dark microseconds as a share of its growth in the light, neighbor by neighbor, with planted tests. Defined after the data.
+- To run it: unpack ball_run.zip from runs/raw, then python3 after_light.py and the folder that holds job_hebrew.json. It needs numpy.
+- The signal of q27 was nearly gone after 13 pulses with the dark microsecond. It stays in, with its wide error. Without it the answer for the rest is -3%.
+
 The finding: https://heuremen.org/findings.html#f-48fcdb92
 Heuremen LLC. Free to use with attribution, see TERMS.txt.
-</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="analyze_hebrew.py">analyze_hebrew.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="hebrew.py">hebrew.py</a></li><li><a href="hebrew_out.text">hebrew_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>
+</pre><h2>Files</h2><ul><li><a href="README.md.text">README.md.text</a></li><li><a href="numbers.text">numbers.text</a></li><li><a href="SHA256SUMS.text">SHA256SUMS.text</a></li><li><a href="TERMS.txt">TERMS.txt</a></li><li><a href="after_light.py">after_light.py</a></li><li><a href="after_light_out.text">after_light_out.text</a></li><li><a href="analyze_hebrew.py">analyze_hebrew.py</a></li><li><a href="checks.text">checks.text</a></li><li><a href="commands.text">commands.text</a></li><li><a href="hebrew.py">hebrew.py</a></li><li><a href="hebrew_out.text">hebrew_out.text</a></li><li><a href="layout.text">layout.text</a></li><li><a href="rerun.text">rerun.text</a></li><li><a href="rerun2.text">rerun2.text</a></li><li><a href="second_check.text">second_check.text</a></li><li><a href="where.text">where.text</a></li></ul></body></html>

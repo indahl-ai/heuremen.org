@@ -1,0 +1,121 @@
+How the turn falls with the gap between readout tones, when exactly one qubit of the neighbor's own patch is pulsed. 2 January 2027, defined after seeing the data.
+The standard account, stray photons in the neighbor's own resonator, gives a turn that falls as one over the gap squared, a power of 2. Turn in degrees a pulse at eight pulses, against an equal wait in the same job. The usual direction is counted as positive.
+At eight pulses a turn past 22.5 degrees a pulse comes round and reads as something else. The 39-qubit layout of the control run and its repeat on fez have 2 and 4 pulses too, so there it can be undone. Elsewhere it can't be checked.
+Tones: IBM's settings files of January 2025 for fez and marrakesh. Kingston is read with fez's, which is an assumption.
+Range: 95%, percentile, neighbors redrawn 1,000 times, seeds 1 and 2. Needs numpy, tones.json (argument 1) and reach_run.zip (argument 2).
+
+Readings 3159 | with exactly one pulsed in the patch 392
+
+fez: 168 readings on 69 neighbors, 0 with a waiting signal under 0.1
+  power, smallest miss: 1.6 ['0.9 to 3.5', '1.0 to 3.3'] | turn at a 100 MHz gap 1.2 degrees | miss left, against one flat guess: 84%
+  power, middles of five groups: 1.2 ['0.6 to 1.9', '0.6 to 1.9']
+  without the light of q11 and q33: power 2.0 1.3 to 4.0 on 136 readings
+  layouts where the wrap can be undone: power 1.1 0.0 to 2.5 on 32 readings
+     gap   0 to 100 MHz:  31 readings, middle turn 1.71
+     gap 100 to 200 MHz:  31 readings, middle turn 0.73
+     gap 200 to 300 MHz:  20 readings, middle turn 0.19
+     gap 300 to 450 MHz:  32 readings, middle turn 0.11
+     gap 450 to 900 MHz:  54 readings, middle turn 0.17
+  past three errors: 47 the usual way, 1 the other [('q60', 'around q69', -1.1)]
+  planted power 2, scatter 1.2: middle answer 1.8, range held 2 in 98 of 100
+
+marrakesh: 112 readings on 69 neighbors, 2 with a waiting signal under 0.1
+  power, smallest miss: 1.6 ['0.6 to 2.2', '0.6 to 2.2'] | turn at a 100 MHz gap 6.6 degrees | miss left, against one flat guess: 84%
+  power, middles of five groups: 1.5 ['0.5 to 2.0', '0.5 to 1.9']
+  without the light of q11 and q33: power 1.2 0.7 to 2.3 on 88 readings
+  layouts where the wrap can be undone: power 4.0 0.0 to 4.0 on 16 readings
+     gap   0 to 100 MHz:  20 readings, middle turn 9.87
+     gap 100 to 200 MHz:  21 readings, middle turn 3.00
+     gap 200 to 300 MHz:  13 readings, middle turn 2.76
+     gap 300 to 450 MHz:  22 readings, middle turn 0.69
+     gap 450 to 900 MHz:  36 readings, middle turn 0.56
+  past three errors: 62 the usual way, 2 the other [('q85', 'around q71', -12.2), ('q121', 'control-run ten', -4.5)]
+  planted power 2, scatter 1.0: middle answer 1.9, range held 2 in 95 of 100
+
+kingston: 112 readings on 69 neighbors, 0 with a waiting signal under 0.1
+  power, smallest miss: 1.8 ['1.6 to 2.4', '1.6 to 2.4'] | turn at a 100 MHz gap 8.0 degrees | miss left, against one flat guess: 48%
+  power, middles of five groups: 1.7 ['1.2 to 2.2', '1.2 to 2.2']
+  without the light of q11 and q33: power 2.0 1.7 to 2.5 on 88 readings
+  layouts where the wrap can be undone: power 1.9 0.9 to 3.1 on 16 readings
+     gap   0 to 100 MHz:  20 readings, middle turn 14.46
+     gap 100 to 200 MHz:  21 readings, middle turn 3.38
+     gap 200 to 300 MHz:  13 readings, middle turn 2.34
+     gap 300 to 450 MHz:  22 readings, middle turn 1.02
+     gap 450 to 900 MHz:  36 readings, middle turn 0.48
+  past three errors: 76 the usual way, 0 the other []
+  planted power 2, scatter 0.7: middle answer 2.0, range held 2 in 94 of 100
+
+THE SAME PLACE IN THREE PATCHES: q11, q87 and q123, each the only one pulsed in its patch
+  fez       q11  q18 ('between rows',) gap 698: 0.2 (0.2), 0.6 (0.4), 0.2 (0.3) | q8 (0, 0) gap 303: 0.4 (0.2), -0.3 (0.5), 0.5 (0.4) | q9 (0, 1) gap 68: 0.9 (0.4), 0.1 (0.8), 0.6 (0.7) | q10 (0, 2) gap 766: 0.2 (0.3), 1.1 (0.5), 1.0 (0.6) | q28 (1, 0) gap 456: 1.7 (0.2), 2.4 (0.3), 2.4 (0.4) | q29 (1, 1) gap 153: 0.2 (0.2), -0.4 (0.4), 0.8 (0.4) | q30 (1, 2) gap 616: 1.4 (0.2), 2.1 (0.3), 1.9 (0.3) | q31 (1, 3) gap 227: 0.6 (0.2), 0.8 (0.3), -0.1 (0.3)
+  marrakesh q11  q18 ('between rows',) gap 681: 1.9 (0.2), 1.5 (0.4) | q8 (0, 0) gap 315: 1.9 (0.1), 2.3 (0.8) | q9 (0, 1) gap 67: 19.4 (0.1), 26.1 (1.2) | q10 (0, 2) gap 769: 2.0 (0.2), 2.4 (0.3) | q28 (1, 0) gap 462: 5.1 (0.4), 4.2 (0.6) | q29 (1, 1) gap 142: 3.9 (0.3), 3.0 (0.4) | q30 (1, 2) gap 618: 4.8 (0.2), 2.3 (0.5) | q31 (1, 3) gap 223: 2.8 (0.3), 1.2 (0.7)
+  kingston  q11  q18 ('between rows',) gap 698: 1.3 (0.2), 1.2 (0.3) | q8 (0, 0) gap 303: 1.2 (0.2), 0.4 (0.3) | q9 (0, 1) gap 68: 14.6 (0.2), 14.3 (0.5) | q10 (0, 2) gap 766: 0.7 (0.4), 0.7 (0.9) | q28 (1, 0) gap 456: 2.8 (0.2), 4.3 (0.8) | q29 (1, 1) gap 153: 1.9 (0.2), 1.7 (0.5) | q30 (1, 2) gap 616: 3.1 (0.1), 2.9 (0.3) | q31 (1, 3) gap 227: 1.8 (0.1), 2.3 (0.3)
+  fez       q87  q97 ('between rows',) gap 698: -0.3 (0.2) | q84 (0, 0) gap 314: 0.0 (0.1) | q85 (0, 1) gap 81: 1.3 (0.4) | q86 (0, 2) gap 769: -0.2 (0.2) | q104 (1, 0) gap 465: 0.2 (0.1) | q105 (1, 1) gap 155: 0.4 (0.3) | q106 (1, 2) gap 624: -0.5 (0.2) | q107 (1, 3) gap 234: -0.1 (0.3)
+  marrakesh q87  q97 ('between rows',) gap 674: 0.3 (0.2) | q84 (0, 0) gap 309: 2.0 (0.2) | q85 (0, 1) gap 64: -12.2 (0.2) | q86 (0, 2) gap 770: 0.8 (0.4) | q104 (1, 0) gap 459: 0.8 (0.2) | q105 (1, 1) gap 146: 6.5 (0.2) | q106 (1, 2) gap 615: 0.4 (0.3) | q107 (1, 3) gap 215: 3.1 (0.2)
+  kingston  q87  q97 ('between rows',) gap 698: 0.1 (0.2) | q84 (0, 0) gap 314: 0.8 (0.2) | q85 (0, 1) gap 81: 17.5 (0.2) | q86 (0, 2) gap 769: 0.2 (0.3) | q104 (1, 0) gap 465: 0.1 (0.1) | q105 (1, 1) gap 155: 1.0 (0.8) | q106 (1, 2) gap 624: 0.5 (0.2) | q107 (1, 3) gap 234: 1.0 (0.1)
+  fez       q123 q136 ('between rows',) gap 695: 0.6 (0.3), -0.1 (0.3) | q121 (0, 1) gap 78: 1.2 (0.3), 0.4 (0.3) | q122 (0, 2) gap 757: 0.3 (0.3), 0.4 (0.3) | q140 (1, 0) gap 461: 0.0 (0.3), 0.1 (0.3) | q141 (1, 1) gap 151: 0.5 (0.3), 0.3 (0.3) | q143 (1, 3) gap 235: 0.2 (0.3), 0.1 (0.3)
+  marrakesh q123 q136 ('between rows',) gap 686: 1.5 (0.8) | q121 (0, 1) gap 77: -4.5 (0.3) | q122 (0, 2) gap 772: -0.3 (0.7) | q140 (1, 0) gap 461: 0.6 (0.4) | q141 (1, 1) gap 151: 6.1 (0.3) | q143 (1, 3) gap 238: 3.0 (0.5)
+  kingston  q123 q136 ('between rows',) gap 695: 0.1 (0.3) | q121 (0, 1) gap 78: 0.2 (1.1) | q122 (0, 2) gap 757: 0.2 (0.3) | q140 (1, 0) gap 461: 0.3 (0.3) | q141 (1, 1) gap 151: 2.6 (0.3) | q143 (1, 3) gap 235: 0.8 (0.4)
+
+Q34 WITH Q33
+   [('fez', 'around q71', 3.9, 0.2), ('marrakesh', 'around q71', 9.3, 0.1), ('kingston', 'around q71', 3.9, 0.1)]
+
+TURNS THAT HAD COME ROUND: 14 of 468 that can be checked
+   marrakesh q5   control-run 39  read  -22.0, is   68.0 | patch pulsed | signal 0.74 of 0.79
+   marrakesh q9   control-run 39  read  -18.9, is   26.1 | patch pulsed | signal 0.14 of 0.70
+   marrakesh q45  control-run 39  read  -17.8, is   27.2 | patch pulsed | signal 0.52 of 0.61
+   marrakesh q121 control-run 39  read   -2.4, is   42.6 | patch pulsed | signal 0.69 of 0.72
+   marrakesh q131 control-run 39  read    7.7, is   52.7 | patch pulsed | signal 0.49 of 0.74
+   marrakesh q133 control-run 39  read  -15.0, is   30.0 | patch pulsed | signal 0.47 of 0.69
+   kingston  q5   control-run 39  read  -14.4, is   30.6 | patch pulsed | signal 0.76 of 0.77
+   kingston  q87  control-run 39  read   -1.1, is   88.9 | patch pulsed | signal 0.55 of 0.55
+   kingston  q91  control-run 39  read  -21.7, is   23.3 | patch pulsed | signal 0.67 of 0.67
+   kingston  q105 control-run 39  read  -13.0, is   32.0 | patch pulsed | signal 0.76 of 0.79
+   kingston  q125 control-run 39  read  -20.4, is   24.6 | patch pulsed | signal 0.89 of 0.31
+   kingston  q133 control-run 39  read  -12.7, is   32.3 | patch pulsed | signal 0.70 of 0.68
+   kingston  q146 control-run 39  read    5.8, is  -39.2 | patch pulsed | signal 0.02 of 0.03
+   kingston  q147 control-run 39  read  -21.0, is   24.0 | patch pulsed | signal 0.68 of 0.49
+   q40 and q80, which 1.18 names: [('fez', 'control-run 39', 4.2, 4.2), ('fez', 'control-run 39', 3.0, 3.0), ('fez', 'dose-repeat 39', 6.3, 6.3), ('fez', 'dose-repeat 39', 3.3, 3.3), ('marrakesh', 'control-run 39', 20.4, 20.4), ('marrakesh', 'control-run 39', 5.5, 5.5), ('kingston', 'control-run 39', 15.7, 15.7), ('kingston', 'control-run 39', 14.5, 14.5)]
+
+IN SHORT: one pulsed in the patch, 392 readings | q30 with q11 pulsed turned 1.4 to 4.8 degrees in 7 layouts, gaps [616, 618] | q106 with q87 pulsed -0.5 to 0.5 in 3 , gaps [615, 624]
+  pulsed elsewhere within 10 MHz of q30 in those layouts: [(22, 3.6), (22, 5.5), (66, 3.4), (66, 6.4), (70, 8.6), (70, 9.2), (74, 4.7), (74, 6.1)]
+  had come round: 14 of 468 | of those with the patch dark 0 of 0
+
+A CLOSE TONE PULSED IN ANOTHER PATCH, own patch dark. Turned = past 1 degree a pulse and three errors. Qubits between patches are left out here. 10 MHz was picked after looking.
+   fez       close tone within six links   44 readings on  25 neighbors, turned  3 | middle share of the waiting signal kept: turned 0.82, the rest 0.97
+        q103   1.8 (0.2) kept 0.82 | close tones q63 4.8 MHz 8 links, q67 1.0 MHz 8 links, q71 6.1 MHz 12 links, q75 6.4 MHz 16 links, q107 2.1 MHz 4 links | around q69
+        q103   1.8 (0.2) kept 0.77 | close tones q67 1.0 MHz 8 links, q71 6.1 MHz 12 links, q107 2.1 MHz 4 links, q111 2.3 MHz 8 links | around q90
+        q153   1.1 (0.4) kept 0.89 | close tones q149 1.9 MHz 4 links | dose-repeat ten
+   fez       close tone, farther only     278 readings on 117 neighbors, turned  1 | middle share of the waiting signal kept: turned 0.81, the rest 1.00
+        q86    1.0 (0.3) kept 0.81 | close tones q2 8.0 MHz 16 links, q10 7.1 MHz 16 links, q42 5.2 MHz 8 links, q46 5.0 MHz 8 links | third run, ball
+   fez       no close tone                330 readings on 104 neighbors, turned  0 | middle share of the waiting signal kept: turned nan, the rest 1.00
+   marrakesh close tone within six links   30 readings on  22 neighbors, turned  5 | middle share of the waiting signal kept: turned 0.58, the rest 0.96
+        q96  -18.0 (5.6) kept 0.05 | close tones q97 0.6 MHz 6 links, q99 7.4 MHz 14 links | around q90
+        q52    1.5 (0.3) kept 0.58 | close tones q0 7.6 MHz 16 links, q4 1.4 MHz 12 links, q8 9.7 MHz 10 links, q40 5.5 MHz 12 links, q48 2.4 MHz 4 links | third run, ball
+        q104   2.4 (0.7) kept 0.39 | close tones q100 2.1 MHz 4 links | control-run ten
+        q133   3.4 (0.4) kept 0.78 | close tones q53 3.1 MHz 16 links, q89 4.3 MHz 8 links, q129 4.3 MHz 4 links | control-run ten
+        q153   1.6 (0.3) kept 0.84 | close tones q149 3.5 MHz 4 links | control-run ten
+   marrakesh close tone, farther only     310 readings on 124 neighbors, turned  4 | middle share of the waiting signal kept: turned 0.94, the rest 1.00
+        q103   2.5 (0.3) kept 0.96 | close tones q63 7.0 MHz 8 links, q67 1.4 MHz 8 links, q71 8.4 MHz 12 links, q75 8.4 MHz 16 links | around q69
+        q135   1.2 (0.2) kept 0.91 | close tones q47 2.7 MHz 16 links, q51 5.4 MHz 16 links, q87 6.7 MHz 12 links | around q69
+        q135   2.1 (0.2) kept 0.94 | close tones q47 2.7 MHz 16 links, q51 5.4 MHz 16 links, q87 6.7 MHz 12 links, q95 7.0 MHz 8 links | around q71
+        q103   3.1 (0.3) kept 0.94 | close tones q67 1.4 MHz 8 links, q71 8.4 MHz 12 links, q111 6.6 MHz 8 links | around q90
+   marrakesh no close tone                148 readings on 100 neighbors, turned  0 | middle share of the waiting signal kept: turned nan, the rest 1.00
+   kingston  close tone within six links   34 readings on  25 neighbors, turned  4 | middle share of the waiting signal kept: turned 0.54, the rest 0.94
+        q81    2.6 (0.4) kept 0.26 | close tones q45 7.3 MHz 8 links, q49 7.6 MHz 12 links, q53 5.7 MHz 16 links, q85 0.0 MHz 4 links, q89 3.0 MHz 8 links, q93 1.7 MHz 12 links | around q69
+        q83    1.0 (0.2) kept 0.81 | close tones q87 7.6 MHz 4 links, q91 8.0 MHz 8 links, q95 4.3 MHz 12 links | around q71
+        q81    2.1 (0.4) kept 0.29 | close tones q85 0.0 MHz 4 links, q89 3.0 MHz 8 links, q93 1.7 MHz 12 links | around q90
+        q93    1.2 (0.3) kept 0.78 | close tones q53 4.0 MHz 8 links, q89 1.3 MHz 4 links | control-run ten
+   kingston  close tone, farther only     247 readings on 117 neighbors, turned  2 | middle share of the waiting signal kept: turned 0.86, the rest 1.00
+        q42   -1.4 (0.1) kept 0.90 | close tones q86 5.2 MHz 8 links, q90 5.0 MHz 12 links, q94 6.5 MHz 16 links | around q90
+        q86   -2.3 (0.4) kept 0.83 | close tones q2 8.0 MHz 16 links, q10 7.1 MHz 16 links, q42 5.2 MHz 8 links, q46 5.0 MHz 8 links | third run, ball
+   kingston  no close tone                207 readings on 104 neighbors, turned  0 | middle share of the waiting signal kept: turned nan, the rest 1.00
+   all three: {'close tone within six links': 108, 'close tone within six links turned': 12, 'close tone, farther only': 835, 'close tone, farther only turned': 7, 'no close tone': 685, 'no close tone turned': 0}
+   q30 with its own patch dark and q66, q70 and q74 pulsed: [('fez', 'around q69', 0.3), ('fez', 'around q90', -0.3), ('marrakesh', 'around q69', -0.2), ('marrakesh', 'around q90', -0.1), ('kingston', 'around q69', -0.2), ('kingston', 'around q90', -0.1)]
+   q81 and q85, q103 and q107: [('fez', 'around q69', 'q81', -0.5, 'patch dark', 'partner pulsed'), ('fez', 'around q69', 'q103', 1.8, 'patch dark', 'partner pulsed'), ('fez', 'around q71', 'q81', 0.1, 'patch dark', 'partner not'), ('fez', 'around q71', 'q103', 0.0, 'patch dark', 'partner not'), ('fez', 'around q90', 'q81', -0.6, 'patch dark', 'partner pulsed'), ('fez', 'around q90', 'q103', 1.8, 'patch dark', 'partner pulsed'), ('fez', 'third run, ball', 'q81', -0.0, 'patch dark', 'partner not'), ('fez', 'third run, ball', 'q103', 0.2, 'patch dark', 'partner not'), ('fez', 'control-run one', 'q81', -1.0, 'patch dark', 'partner not'), ('fez', 'dose-repeat one', 'q81', 0.0, 'patch dark', 'partner not'), ('marrakesh', 'around q69', 'q81', -0.2, 'patch dark', 'partner pulsed'), ('marrakesh', 'around q69', 'q103', 2.5, 'patch dark', 'partner not'), ('marrakesh', 'around q71', 'q81', 0.5, 'patch dark', 'partner not'), ('marrakesh', 'around q71', 'q103', 0.5, 'patch dark', 'partner not'), ('marrakesh', 'around q90', 'q81', -1.1, 'patch dark', 'partner pulsed'), ('marrakesh', 'around q90', 'q103', 3.1, 'patch dark', 'partner not'), ('marrakesh', 'third run, ball', 'q81', 0.1, 'patch dark', 'partner not'), ('marrakesh', 'third run, ball', 'q103', 0.2, 'patch dark', 'partner not'), ('marrakesh', 'control-run one', 'q81', 3.2, 'patch dark', 'partner not'), ('kingston', 'around q69', 'q81', 2.6, 'patch dark', 'partner pulsed'), ('kingston', 'around q69', 'q103', 0.9, 'patch dark', 'partner pulsed'), ('kingston', 'around q71', 'q81', 0.0, 'patch dark', 'partner not'), ('kingston', 'around q71', 'q103', -0.0, 'patch dark', 'partner not'), ('kingston', 'around q90', 'q81', 2.1, 'patch dark', 'partner pulsed'), ('kingston', 'around q90', 'q103', 0.8, 'patch dark', 'partner pulsed'), ('kingston', 'third run, ball', 'q81', -0.0, 'patch dark', 'partner not'), ('kingston', 'third run, ball', 'q103', -0.1, 'patch dark', 'partner not'), ('kingston', 'control-run one', 'q81', -0.1, 'patch dark', 'partner not')]
+   not counted, almost no signal left to read: marrakesh q56 with q57 pulsed | [('around q71', 'turn 1.4 error 4.8, 0.3 errors, kept 0.05'), ('around q90', 'turn 15.8 error 7.3, 2.2 errors, kept 0.03')]
+
+IF THE BACKWARD NEAR-TONE READINGS HAD COME ROUND: one pulsed in the patch, tone gap under 100 MHz, eight pulses only, turned the other way past three errors. 45 degrees added to each. A likely reading, not a checked one.
+   fez       [] power 1.6 ['0.9 to 3.5', '1.0 to 3.3']
+   marrakesh [('q85 by q87', 64, -12.2, 32.8, 'around q71'), ('q121 by q123', 77, -4.5, 40.5, 'control-run ten')] power 1.9 ['1.0 to 3.0', '1.1 to 2.9']
+   kingston  [] power 1.8 ['1.6 to 2.4', '1.6 to 2.4']
+   fez q80 with q84 pulsed, patch dark: [('around q90', 'turn 0.37 error 0.14, 2.7 errors')]

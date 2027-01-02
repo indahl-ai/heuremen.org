@@ -39,3 +39,4 @@ up to about 0.25 would	tones_out.txt	-0.15 to +0.25
 in none of 51 with both dark	bridges_out.txt	no pulsed qubit in either patch: 0 of 51 loud
 21 of 105 readings	bridges_out.txt	not wired to one, a pulsed qubit in a patch it is wired to: 12 of 66 loud
 21 of 105 readings	bridges_out.txt	wired to a pulsed qubit: 9 of 39 loud
+32.8° and 40.5°	gap_power_out.txt	('q121 by q123', 77, -4.5, 40.5, 'control-run ten')

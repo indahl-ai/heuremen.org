@@ -16,7 +16,7 @@ Data the reading uses
 Where the numbers come from
 - where.text: each number on the page, the file it is in and the line
 
-Numbers on the page that these files do not print as such: 80, 110, 40, 5, 25, 45, 75, 53, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
+Numbers on the page that these files do not print as such: 80, 110, 40, 5, 25, 75, 53, 63, 50, 65, 7. Some are sums, rounded sizes or settings.
 
 Running it
 The scripts look for files in fixed folders. layout.text lists each one and where to get it. https://heuremen.org/runs/get.py fetches them and puts them there:

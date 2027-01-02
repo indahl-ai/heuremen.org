@@ -1,0 +1,61 @@
+Two qubits at the left ends of their rows, q40 and q80, in every eight-pulse layout of 21 and 22 October 2026 where they were neighbors. 2 January 2027, defined after seeing the data.
+The turn is in degrees a pulse, against an equal wait in the same job, with one standard error. Needs numpy and reach_run.zip (argument 1).
+
+q40, own patch pulsed: 14 readings, size 1.86 to 20.41, 0 of them within 0.4
+   fez       around q69         39 pulsed | turn  -3.20, error  0.14 | signal 0.816 of 0.823 | own patch [63]
+   fez       third run, spread  39 pulsed | turn  -4.02, error  0.13 | signal 0.843 of 0.850 | own patch [42, 60, 63]
+   fez       control-run 39     39 pulsed | turn  -4.21, error  0.29 | signal 0.780 of 0.793 | own patch [42, 60, 63]
+   fez       control-run ten    10 pulsed | turn  -1.86, error  0.28 | signal 0.817 of 0.802 | own patch [63]
+   fez       dose-repeat 39     39 pulsed | turn  -6.33, error  0.44 | signal 0.519 of 0.519 | own patch [42, 60, 63]
+   fez       dose-repeat ten    10 pulsed | turn  -3.27, error  0.44 | signal 0.517 of 0.518 | own patch [63]
+   kingston  around q69         39 pulsed | turn -14.74, error  0.14 | signal 0.777 of 0.787 | own patch [63]
+   kingston  third run, spread  39 pulsed | turn -15.77, error  0.14 | signal 0.796 of 0.792 | own patch [42, 60, 63]
+   kingston  control-run 39     39 pulsed | turn -15.70, error  0.28 | signal 0.811 of 0.783 | own patch [42, 60, 63]
+   kingston  control-run ten    10 pulsed | turn -14.26, error  0.29 | signal 0.775 of 0.813 | own patch [63]
+   marrakesh around q69         39 pulsed | turn -18.99, error  0.48 | signal 0.246 of 0.227 | own patch [63]
+   marrakesh third run, spread  39 pulsed | turn -19.92, error  0.18 | signal 0.604 of 0.623 | own patch [42, 60, 63]
+   marrakesh control-run 39     39 pulsed | turn -20.41, error  0.36 | signal 0.634 of 0.640 | own patch [42, 60, 63]
+   marrakesh control-run ten    10 pulsed | turn -18.49, error  0.35 | signal 0.649 of 0.644 | own patch [63]
+
+q40, own patch dark: 10 readings, size 0.00 to 0.87, 9 of them within 0.4
+   fez       around q71         39 pulsed | turn   0.01, error  0.14 | signal 0.811 of 0.824 | own patch dark
+   fez       around q90         39 pulsed | turn  -0.12, error  0.14 | signal 0.819 of 0.813 | own patch dark, q84 pulsed
+   fez       control-run one     1 pulsed | turn  -0.01, error  0.29 | signal 0.789 of 0.785 | own patch dark
+   fez       dose-repeat one     1 pulsed | turn  -0.87, error  0.45 | signal 0.489 of 0.518 | own patch dark
+   kingston  around q71         39 pulsed | turn  -0.16, error  0.14 | signal 0.795 of 0.803 | own patch dark
+   kingston  around q90         39 pulsed | turn   0.00, error  0.15 | signal 0.767 of 0.787 | own patch dark, q84 pulsed
+   kingston  control-run one     1 pulsed | turn   0.37, error  0.30 | signal 0.757 of 0.776 | own patch dark
+   marrakesh around q71         39 pulsed | turn   0.27, error  0.50 | signal 0.221 of 0.232 | own patch dark
+   marrakesh around q90         39 pulsed | turn   0.08, error  0.50 | signal 0.215 of 0.238 | own patch dark, q84 pulsed
+   marrakesh control-run one     1 pulsed | turn   0.36, error  0.34 | signal 0.673 of 0.657 | own patch dark
+
+q80, own patch pulsed: 11 readings, size 2.87 to 14.88, 0 of them within 0.4
+   fez       third run, spread  39 pulsed | turn  -3.12, error  0.14 | signal 0.792 of 0.786 | own patch [82, 100, 103]
+   fez       control-run 39     39 pulsed | turn  -2.97, error  0.33 | signal 0.679 of 0.685 | own patch [82, 100, 103]
+   fez       control-run ten    10 pulsed | turn  -2.87, error  0.32 | signal 0.706 of 0.691 | own patch [100, 103]
+   fez       dose-repeat 39     39 pulsed | turn  -3.29, error  0.27 | signal 0.818 of 0.856 | own patch [82, 100, 103]
+   fez       dose-repeat ten    10 pulsed | turn  -2.97, error  0.27 | signal 0.833 of 0.832 | own patch [100, 103]
+   kingston  third run, spread  39 pulsed | turn -14.88, error  0.14 | signal 0.814 of 0.825 | own patch [82, 100, 103]
+   kingston  control-run 39     39 pulsed | turn -14.47, error  0.26 | signal 0.856 of 0.885 | own patch [82, 100, 103]
+   kingston  control-run ten    10 pulsed | turn -14.29, error  0.26 | signal 0.879 of 0.874 | own patch [100, 103]
+   marrakesh third run, spread  39 pulsed | turn  -5.46, error  0.26 | signal 0.447 of 0.431 | own patch [82, 100, 103]
+   marrakesh control-run 39     39 pulsed | turn  -5.46, error  0.52 | signal 0.427 of 0.436 | own patch [82, 100, 103]
+   marrakesh control-run ten    10 pulsed | turn  -5.64, error  0.49 | signal 0.449 of 0.468 | own patch [100, 103]
+
+q80, own patch dark: 16 readings, size 0.00 to 6.60, 15 of them within 0.4
+   fez       around q69         39 pulsed | turn  -0.12, error  0.14 | signal 0.815 of 0.817 | own patch dark
+   fez       around q71         39 pulsed | turn  -0.08, error  0.14 | signal 0.825 of 0.803 | own patch dark
+   fez       around q90         39 pulsed | turn  -0.37, error  0.14 | signal 0.812 of 0.814 | own patch dark, q84 pulsed
+   fez       third run, ball    39 pulsed | turn  -0.07, error  0.14 | signal 0.788 of 0.780 | own patch dark
+   fez       control-run one     1 pulsed | turn   0.14, error  0.34 | signal 0.670 of 0.653 | own patch dark
+   fez       dose-repeat one     1 pulsed | turn  -0.00, error  0.28 | signal 0.823 of 0.788 | own patch dark
+   kingston  around q69         39 pulsed | turn  -0.02, error  0.14 | signal 0.832 of 0.844 | own patch dark
+   kingston  around q71         39 pulsed | turn   0.14, error  0.13 | signal 0.843 of 0.841 | own patch dark
+   kingston  around q90         39 pulsed | turn  -0.15, error  0.14 | signal 0.820 of 0.858 | own patch dark, q84 pulsed
+   kingston  third run, ball    39 pulsed | turn  -0.01, error  0.14 | signal 0.824 of 0.817 | own patch dark
+   kingston  control-run one     1 pulsed | turn   0.07, error  0.26 | signal 0.855 of 0.860 | own patch dark
+   marrakesh around q69         39 pulsed | turn  -0.04, error  0.24 | signal 0.481 of 0.475 | own patch dark
+   marrakesh around q71         39 pulsed | turn   0.01, error  0.24 | signal 0.475 of 0.470 | own patch dark
+   marrakesh around q90         39 pulsed | turn   6.60, error 18.34 | signal 0.004 of 0.468 | own patch dark, q84 pulsed
+   marrakesh third run, ball    39 pulsed | turn   0.24, error  0.26 | signal 0.433 of 0.439 | own patch dark
+   marrakesh control-run one     1 pulsed | turn  -0.18, error  0.53 | signal 0.430 of 0.421 | own patch dark

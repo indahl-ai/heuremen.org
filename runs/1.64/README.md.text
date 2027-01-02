@@ -10,6 +10,7 @@ Scripts
 - beijing_pitch.py
 - other_sets.py
 - delft_gaps.py
+- place_or_tone.py
 - mine.py
 - mine2.py
 - mine3.py
@@ -26,6 +27,7 @@ What they printed
 - beijing_pitch_out.text
 - other_sets_out.text
 - delft_gaps_out.text
+- place_or_tone_out.text
 
 Data the reading uses
 - tones.json
@@ -57,6 +59,11 @@ archive.text lists every one with its fingerprint. Download the part, unpack it 
 Raw data
 Most October runs: https://heuremen.org/experiments/ (start with 2026-10-21-control-run).
 Daily runs on kingston and marrakesh, 31 October to 11 December: https://heuremen.org/runs/daily/
+
+A matching pitch in the row or anywhere else (2 January 2027)
+- place_or_tone.py and place_or_tone_out.text: who lost more than half the signal, split by whether the row partner was pulsed and whether a pulsed pitch matched. Every reading is in one group only. It prints the counts for matches within 2, 3.5, 5 and 10 MHz, the faint readings apart, and every loss by name.
+- To run it: python3 place_or_tone.py tones.json reach_run.zip. The zip is in runs/raw. It needs numpy.
+- Defined after the data. Kingston is read with fez's pitches, which is an assumption. A second reader with its own code got the same counts.
 
 The finding: https://heuremen.org/findings.html#f-2f4d10cf
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

@@ -1,0 +1,165 @@
+Does a matching readout tone take a neighbor's signal from anywhere on the chip, or only from the qubit four places over in its row? 2 January 2027, defined after the data.
+Kept = a neighbor's signal after eight pulses over its signal after an equal wait, same job. Every neighbor in. The ones whose waiting signal is under 0.1 are counted apart. Each reading is in one line only.
+Row partner = four places over in the same row, or for a bridge the next bridge on the same line. Match = readout tones within 3.5 MHz, a line picked after looking; the counts at 2, 5 and 10 MHz are beside it.
+Tones: IBM's settings files of January 2025 for fez and marrakesh. Kingston's are not published, so fez's are used for it, which is an assumption.
+Needs numpy, tones.json (argument 1) and reach_run.zip (argument 2).
+
+Readings: 3159
+
+OWN PATCH DARK, or between patches
+  match = within 3.5 MHz
+    row partner pulsed, tones match       : 8 of 99 readings lost over half (5 of 56 neighbors)
+    row partner pulsed, tones do not match: 0 of 60 readings lost over half (0 of 42 neighbors)
+    row partner dark, a match elsewhere   : 0 of 472 readings lost over half (0 of 240 neighbors)
+    row partner dark, no match anywhere   : 0 of 1189 readings lost over half (0 of 399 neighbors)
+  match = within 2 MHz
+    row partner pulsed, tones match       : 5 of 53 readings lost over half (3 of 31 neighbors)
+    row partner pulsed, tones do not match: 3 of 106 readings lost over half (2 of 67 neighbors)
+    row partner dark, a match elsewhere   : 0 of 336 readings lost over half (0 of 187 neighbors)
+    row partner dark, no match anywhere   : 0 of 1325 readings lost over half (0 of 419 neighbors)
+  match = within 5 MHz
+    row partner pulsed, tones match       : 8 of 118 readings lost over half (5 of 70 neighbors)
+    row partner pulsed, tones do not match: 0 of 41 readings lost over half (0 of 28 neighbors)
+    row partner dark, a match elsewhere   : 0 of 587 readings lost over half (0 of 284 neighbors)
+    row partner dark, no match anywhere   : 0 of 1074 readings lost over half (0 of 381 neighbors)
+  match = within 10 MHz
+    row partner pulsed, tones match       : 8 of 155 readings lost over half (5 of 95 neighbors)
+    row partner pulsed, tones do not match: 0 of 4 readings lost over half (0 of 3 neighbors)
+    row partner dark, a match elsewhere   : 0 of 930 readings lost over half (0 of 387 neighbors)
+    row partner dark, no match anywhere   : 0 of 731 readings lost over half (0 of 328 neighbors)
+
+OWN PATCH PULSED
+  match = within 3.5 MHz
+    row partner pulsed, tones match       : 19 of 227 readings lost over half (12 of 113 neighbors)
+    row partner pulsed, tones do not match: 4 of 141 readings lost over half (4 of 77 neighbors)
+    row partner dark, a match elsewhere   : 2 of 435 readings lost over half (2 of 190 neighbors)
+    row partner dark, no match anywhere   : 1 of 469 readings lost over half (1 of 217 neighbors)
+  match = within 2 MHz
+    row partner pulsed, tones match       : 13 of 133 readings lost over half (8 of 70 neighbors)
+    row partner pulsed, tones do not match: 10 of 235 readings lost over half (8 of 120 neighbors)
+    row partner dark, a match elsewhere   : 1 of 315 readings lost over half (1 of 138 neighbors)
+    row partner dark, no match anywhere   : 2 of 589 readings lost over half (2 of 258 neighbors)
+  match = within 5 MHz
+    row partner pulsed, tones match       : 22 of 291 readings lost over half (15 of 146 neighbors)
+    row partner pulsed, tones do not match: 1 of 77 readings lost over half (1 of 40 neighbors)
+    row partner dark, a match elsewhere   : 2 of 575 readings lost over half (2 of 240 neighbors)
+    row partner dark, no match anywhere   : 1 of 329 readings lost over half (1 of 156 neighbors)
+  match = within 10 MHz
+    row partner pulsed, tones match       : 23 of 349 readings lost over half (16 of 176 neighbors)
+    row partner pulsed, tones do not match: 0 of 19 readings lost over half (0 of 9 neighbors)
+    row partner dark, a match elsewhere   : 3 of 784 readings lost over half (3 of 309 neighbors)
+    row partner dark, no match anywhere   : 0 of 120 readings lost over half (0 of 74 neighbors)
+
+WAITING SIGNAL UNDER 0.1, patch dark
+  match = within 3.5 MHz
+    row partner pulsed, tones match       : 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner pulsed, tones do not match: 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner dark, a match elsewhere   : 0 of 7 readings lost over half (0 of 6 neighbors)
+    row partner dark, no match anywhere   : 4 of 36 readings lost over half (3 of 15 neighbors)
+  match = within 2 MHz
+    row partner pulsed, tones match       : 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner pulsed, tones do not match: 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner dark, a match elsewhere   : 0 of 6 readings lost over half (0 of 5 neighbors)
+    row partner dark, no match anywhere   : 4 of 37 readings lost over half (3 of 16 neighbors)
+  match = within 5 MHz
+    row partner pulsed, tones match       : 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner pulsed, tones do not match: 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner dark, a match elsewhere   : 1 of 11 readings lost over half (1 of 7 neighbors)
+    row partner dark, no match anywhere   : 3 of 32 readings lost over half (3 of 14 neighbors)
+  match = within 10 MHz
+    row partner pulsed, tones match       : 0 of 2 readings lost over half (0 of 2 neighbors)
+    row partner pulsed, tones do not match: 0 of 0 readings lost over half (0 of 0 neighbors)
+    row partner dark, a match elsewhere   : 1 of 17 readings lost over half (1 of 11 neighbors)
+    row partner dark, no match anywhere   : 3 of 26 readings lost over half (3 of 12 neighbors)
+
+WAITING SIGNAL UNDER 0.1, patch pulsed
+  match = within 3.5 MHz
+    row partner pulsed, tones match       : 0 of 2 readings lost over half (0 of 2 neighbors)
+    row partner pulsed, tones do not match: 0 of 8 readings lost over half (0 of 5 neighbors)
+    row partner dark, a match elsewhere   : 1 of 9 readings lost over half (1 of 5 neighbors)
+    row partner dark, no match anywhere   : 0 of 3 readings lost over half (0 of 2 neighbors)
+  match = within 2 MHz
+    row partner pulsed, tones match       : 0 of 1 readings lost over half (0 of 1 neighbors)
+    row partner pulsed, tones do not match: 0 of 9 readings lost over half (0 of 6 neighbors)
+    row partner dark, a match elsewhere   : 1 of 6 readings lost over half (1 of 4 neighbors)
+    row partner dark, no match anywhere   : 0 of 6 readings lost over half (0 of 4 neighbors)
+  match = within 5 MHz
+    row partner pulsed, tones match       : 0 of 4 readings lost over half (0 of 3 neighbors)
+    row partner pulsed, tones do not match: 0 of 6 readings lost over half (0 of 4 neighbors)
+    row partner dark, a match elsewhere   : 1 of 9 readings lost over half (1 of 5 neighbors)
+    row partner dark, no match anywhere   : 0 of 3 readings lost over half (0 of 2 neighbors)
+  match = within 10 MHz
+    row partner pulsed, tones match       : 0 of 8 readings lost over half (0 of 6 neighbors)
+    row partner pulsed, tones do not match: 0 of 2 readings lost over half (0 of 1 neighbors)
+    row partner dark, a match elsewhere   : 1 of 11 readings lost over half (1 of 6 neighbors)
+    row partner dark, no match anywhere   : 0 of 1 readings lost over half (0 of 1 neighbors)
+
+EVERY READING THAT LOST OVER HALF
+  marrakesh q80  around q90           kept 0.004 of 0.468 | patch dark | row partner q84, 1.7 MHz | closest other tone q88, 4.2 MHz
+  marrakesh q96  around q69           kept 0.005 of 0.267 | patch dark | row partner q97, 0.6 MHz | closest other tone q98, 12.3 MHz
+  marrakesh q56  around q90           kept 0.011 of 0.352 | patch dark | row partner q57, 3.1 MHz | closest other tone q98, 1.8 MHz
+  marrakesh q56  around q69           kept 0.013 of 0.376 | patch pulsed | row partner q57, 3.1 MHz | closest other tone q98, 1.8 MHz
+  marrakesh q136 third run, spread    kept 0.026 of 0.713 | patch pulsed | row partner q137, 1.5 MHz | closest other tone q97, 0.8 MHz
+  marrakesh q56  around q71           kept 0.017 of 0.355 | patch dark | row partner q57, 3.1 MHz | closest other tone q58, 6.3 MHz
+  marrakesh q96  around q90           kept 0.014 of 0.271 | patch dark | row partner q97, 0.6 MHz | closest other tone q99, 7.4 MHz
+  marrakesh q96  third run, spread    kept 0.012 of 0.218 | patch pulsed | row partner q97, 0.6 MHz | closest other tone q137, 1.7 MHz
+  marrakesh q75  around q90           kept 0.045 of 0.726 | patch pulsed | row partner q71, 0.0 MHz | closest other tone q67, 7.0 MHz
+  marrakesh q88  third run, spread    kept 0.055 of 0.697 | patch pulsed | row partner q92, 1.9 MHz | closest other tone q0, 4.2 MHz
+  marrakesh q136 control-run 39       kept 0.028 of 0.324 | patch pulsed | row partner q137, 1.5 MHz | closest other tone q97, 0.8 MHz
+  marrakesh q59  around q90           kept 0.084 of 0.639 | patch pulsed | row partner q58, 0.9 MHz | closest other tone q57, 4.1 MHz
+  marrakesh q59  around q69           kept 0.100 of 0.673 | patch pulsed | row partner q58, 0.9 MHz | closest other tone q57, 4.1 MHz
+  marrakesh q88  control-run 39       kept 0.106 of 0.647 | patch pulsed | row partner q92, 1.9 MHz | closest other tone q0, 4.2 MHz
+  marrakesh q9   control-run 39       kept 0.139 of 0.697 | patch pulsed | row partner dark | closest other tone q89, 2.0 MHz
+  kingston  q81  around q69           kept 0.212 of 0.809 | patch dark | row partner q85, 0.0 MHz | closest other tone q93, 1.7 MHz
+  marrakesh q96  control-run 39       kept 0.062 of 0.227 | patch pulsed | row partner q97, 0.6 MHz | closest other tone q137, 1.7 MHz
+  kingston  q81  control-run 39       kept 0.170 of 0.610 | patch pulsed | row partner q85, 0.0 MHz | closest other tone q89, 3.0 MHz
+  marrakesh q17  around q69           kept 0.007 of 0.025 | patch dark | row partner dark | closest other tone q97, 4.1 MHz
+  kingston  q81  third run, spread    kept 0.236 of 0.824 | patch pulsed | row partner q85, 0.0 MHz | closest other tone q89, 3.0 MHz
+  kingston  q81  around q90           kept 0.236 of 0.813 | patch dark | row partner q85, 0.0 MHz | closest other tone q93, 1.7 MHz
+  marrakesh q95  around q69           kept 0.262 of 0.820 | patch pulsed | row partner q91, 3.5 MHz | closest other tone q87, 0.3 MHz
+  kingston  q115 control-run 39       kept 0.042 of 0.129 | patch pulsed | row partner q111, 6.8 MHz | closest other tone q103, 4.5 MHz
+  kingston  q130 third run, spread    kept 0.079 of 0.225 | patch pulsed | row partner dark | closest other tone q82, 5.2 MHz
+  fez       q75  around q90           kept 0.203 of 0.568 | patch pulsed | row partner q71, 0.3 MHz | closest other tone q111, 4.1 MHz
+  fez       q149 around q69           kept 0.015 of 0.040 | patch dark | row partner dark | closest other tone q69, 11.8 MHz
+  marrakesh q104 control-run ten      kept 0.251 of 0.646 | patch dark | row partner q100, 2.1 MHz | closest other tone q0, 143.0 MHz
+  fez       q3   dose-repeat 39       kept 0.328 of 0.833 | patch pulsed | row partner q7, 2.0 MHz | closest other tone q47, 0.2 MHz
+  fez       q150 control-run 39       kept 0.068 of 0.170 | patch pulsed | row partner q154, 3.9 MHz | closest other tone q142, 15.0 MHz
+  kingston  q88  control-run 39       kept 0.084 of 0.204 | patch pulsed | row partner q92, 2.2 MHz | closest other tone q0, 4.6 MHz
+  kingston  q146 around q69           kept 0.003 of 0.008 | patch dark | row partner dark | closest other tone q70, 21.6 MHz
+  fez       q148 control-run ten      kept 0.035 of 0.085 | patch pulsed | row partner dark | closest other tone q100, 1.4 MHz
+  marrakesh q104 control-run 39       kept 0.257 of 0.609 | patch pulsed | row partner q100, 2.1 MHz | closest other tone q60, 1.5 MHz
+  marrakesh q104 third run, spread    kept 0.217 of 0.510 | patch pulsed | row partner q100, 2.1 MHz | closest other tone q60, 1.5 MHz
+  marrakesh q17  around q71           kept 0.006 of 0.013 | patch dark | row partner dark | closest other tone q57, 10.0 MHz
+  marrakesh q113 control-run 39       kept 0.200 of 0.419 | patch pulsed | row partner dark | closest other tone q145, 2.2 MHz
+  fez       q3   control-run 39       kept 0.391 of 0.805 | patch pulsed | row partner q7, 2.0 MHz | closest other tone q47, 0.2 MHz
+  marrakesh q133 third run, spread    kept 0.357 of 0.726 | patch pulsed | row partner q129, 4.3 MHz | closest other tone q53, 3.1 MHz
+  marrakesh q127 control-run 39       kept 0.088 of 0.176 | patch pulsed | row partner q123, 1.9 MHz | closest other tone q135, 2.3 MHz
+
+Q80 IN EVERY LAYOUT
+  fez       around q69           0.815 after the pulses, 0.817 after the wait, kept 1.00 | row partner dark
+  fez       around q71           0.825 after the pulses, 0.803 after the wait, kept 1.03 | row partner dark
+  fez       around q90           0.812 after the pulses, 0.814 after the wait, kept 1.00 | row partner q84, 5.5 MHz
+  fez       third run, ball      0.788 after the pulses, 0.780 after the wait, kept 1.01 | row partner dark
+  fez       third run, spread    0.792 after the pulses, 0.786 after the wait, kept 1.01 | row partner dark
+  fez       control-run 39       0.679 after the pulses, 0.685 after the wait, kept 0.99 | row partner dark
+  fez       control-run ten      0.706 after the pulses, 0.691 after the wait, kept 1.02 | row partner dark
+  fez       control-run one      0.670 after the pulses, 0.653 after the wait, kept 1.03 | row partner dark
+  fez       dose-repeat 39       0.818 after the pulses, 0.856 after the wait, kept 0.96 | row partner dark
+  fez       dose-repeat ten      0.833 after the pulses, 0.832 after the wait, kept 1.00 | row partner dark
+  fez       dose-repeat one      0.823 after the pulses, 0.788 after the wait, kept 1.04 | row partner dark
+  marrakesh around q69           0.481 after the pulses, 0.475 after the wait, kept 1.01 | row partner dark
+  marrakesh around q71           0.475 after the pulses, 0.470 after the wait, kept 1.01 | row partner dark
+  marrakesh around q90           0.004 after the pulses, 0.468 after the wait, kept 0.01 | row partner q84, 1.7 MHz
+  marrakesh third run, ball      0.433 after the pulses, 0.439 after the wait, kept 0.99 | row partner dark
+  marrakesh third run, spread    0.447 after the pulses, 0.431 after the wait, kept 1.04 | row partner dark
+  marrakesh control-run 39       0.427 after the pulses, 0.436 after the wait, kept 0.98 | row partner dark
+  marrakesh control-run ten      0.449 after the pulses, 0.468 after the wait, kept 0.96 | row partner dark
+  marrakesh control-run one      0.430 after the pulses, 0.421 after the wait, kept 1.02 | row partner dark
+  kingston  around q69           0.832 after the pulses, 0.844 after the wait, kept 0.99 | row partner dark
+  kingston  around q71           0.843 after the pulses, 0.841 after the wait, kept 1.00 | row partner dark
+  kingston  around q90           0.820 after the pulses, 0.858 after the wait, kept 0.96 | row partner q84, 5.5 MHz
+  kingston  third run, ball      0.824 after the pulses, 0.817 after the wait, kept 1.01 | row partner dark
+  kingston  third run, spread    0.814 after the pulses, 0.825 after the wait, kept 0.99 | row partner dark
+  kingston  control-run 39       0.856 after the pulses, 0.885 after the wait, kept 0.97 | row partner dark
+  kingston  control-run ten      0.879 after the pulses, 0.874 after the wait, kept 1.01 | row partner dark
+  kingston  control-run one      0.855 after the pulses, 0.860 after the wait, kept 0.99 | row partner dark
