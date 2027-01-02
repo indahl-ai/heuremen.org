@@ -1,0 +1,121 @@
+Which neighbors lose signal: those that turn most, or those with a near-matching tone pulsed in another patch? 2 January 2027, defined after seeing the data.
+Loss a pulse is -ln(signal after eight pulses over signal after an equal wait) / 8. Clear means past three errors, the error from the shots. Every neighbor with at most one pulsed qubit in its own patch is in.
+Near tone: a qubit pulsed in another patch, eight links away or less, within 10 MHz. Kingston is read with fez's tones, an assumption.
+python3 close_tone_loss.py tones.json reach_run.zip, with gap_power.py beside it. Needs numpy. Ranges: 95%, percentile, names redrawn, seeds 1 and 2.
+1. THE READINGS THAT TURNED PAST 10 DEGREES, one pulsed in the patch
+   marrakesh: 12 readings, loss 0.0060 against 0.0015 under 1 degree, difference 0.0045 ['-0.0028 to 0.0162', '-0.0030 to 0.0162'] | clear: [('q35', 'around q71', 0.019, 'near tone'), ('q85', 'around q71', 0.016, 'near tone'), ('q9', 'control-run 39', 0.202, 'near tone')]
+   kingston: 16 readings, loss 0.0026 against 0.0010 under 1 degree, difference 0.0017 ['-0.0012 to 0.0045', '-0.0012 to 0.0042'] | clear: [('q58', 'third run, spread', 0.018, 'near tone')]
+   fez none
+
+2. CLEAR LOSSES, all 2020 readings; clear gains: 1
+   within 10 MHz and 8 links: with 50 of 755 readings, 36 of 328 names | without 1 of 1265 readings, 1 of 396 names
+   within 5 MHz and 8 links: with 43 of 514 readings, 32 of 243 names | without 8 of 1506 readings, 6 of 410 names
+   within 20 MHz and 8 links: with 51 of 890 readings, 37 of 355 names | without 0 of 1130 readings, 0 of 393 names
+   within 10 MHz and 4 links: with 32 of 195 readings, 25 of 118 names | without 19 of 1825 readings, 13 of 423 names
+   within 10 MHz and 99 links: with 51 of 1238 readings, 37 of 398 names | without 0 of 782 readings, 0 of 327 names
+   fez with 12 of 279 readings, 9 of 110 names | without 0 of 541 readings, 0 of 131 names
+   marrakesh with 17 of 235 readings, 14 of 108 names | without 1 of 365 readings, 1 of 134 names
+   kingston with 21 of 241 readings, 13 of 110 names | without 0 of 359 readings, 0 of 131 names
+   the clear losses without one: [('marrakesh', 'q135', 'around q69', 0.011)]
+   by the nearest tone pulsed in another patch within eight links:
+     0 to 2.5 MHz: 27 of 304 readings, 20 of 156 names
+     2.5 to 5 MHz: 16 of 210 readings, 12 of 116 names
+     5 to 10 MHz: 7 of 241 readings, 5 of 140 names
+     10 to 20 MHz: 1 of 135 readings, 1 of 65 names
+     20 to 50 MHz: 0 of 5 readings, 0 of 5 names
+     50 and more MHz: 0 of 303 readings, 0 of 195 names
+     nothing pulsed that close, no MHz: 0 of 822 readings, 0 of 378 names
+
+3. IS IT JUST BEING CLOSER TO THE LIGHT? same distance to the nearest qubit pulsed in another patch
+   1 to 2 links: with 15 of 158 readings, 13 of 102 names | without 0 of 74 readings, 0 of 48 names
+   3 to 4 links: with 31 of 226 readings, 27 of 172 names | without 0 of 75 readings, 0 of 59 names
+   5 to 6 links: with 2 of 196 readings, 2 of 170 names | without 0 of 163 readings, 0 of 117 names
+   7 to 8 links: with 2 of 175 readings, 2 of 150 names | without 1 of 131 readings, 1 of 104 names
+
+4. THE SAME NEIGHBOR BOTH WAYS, middle loss with a near tone pulsed less middle loss without
+   298 names, 175 lose more with it and 123 less, middle 0.0011 [[0.0004, 0.0018], [0.0004, 0.0018]]
+   the largest: [('marrakesh', 'q96', 0.446), ('marrakesh', 'q56', 0.417), ('marrakesh', 'q104', 0.121), ('kingston', 'q81', 0.074), ('marrakesh', 'q52', 0.072), ('marrakesh', 'q26', 0.052), ('marrakesh', 'q113', 0.049), ('kingston', 'q93', 0.034), ('kingston', 'q83', 0.027), ('fez', 'q103', 0.026), ('fez', 'q148', 0.026), ('marrakesh', 'q91', 0.023)]
+
+5. EVERY CLEAR LOSS BY NAME
+   fez q33: third run, ball 0.009 (0.003), turn 1.5, q25 1.9 MHz 8 links, q29 3.0 MHz 4 links
+   fez q34: third run, ball 0.013 (0.003), turn 0.5, q30 3.6 MHz 4 links, q26 3.7 MHz 8 links
+   fez q42: around q69 0.010 (0.003), turn 0.4, q46 0.2 MHz 4 links, q50 0.4 MHz 8 links, q86 5.2 MHz 8 links
+   fez q60: around q69 0.022 (0.003), turn -1.1, q64 1.4 MHz 4 links, q68 2.4 MHz 8 links
+   fez q82: around q69 0.026 (0.005), turn -0.1, q90 2.2 MHz 8 links, q86 2.4 MHz 4 links; around q90 0.020 (0.005), turn 0.1, q90 2.2 MHz 8 links, q86 2.4 MHz 4 links
+   fez q86: third run, ball 0.027 (0.005), turn 1.0, q46 5.0 MHz 8 links, q42 5.2 MHz 8 links
+   fez q96: around q69 0.009 (0.003), turn 0.3, q97 2.5 MHz 6 links, q57 3.1 MHz 8 links; around q90 0.012 (0.003), turn 0.4, q97 2.5 MHz 6 links, q57 3.1 MHz 8 links
+   fez q103: around q69 0.024 (0.003), turn 1.8, q67 1.0 MHz 8 links, q107 2.1 MHz 4 links, q63 4.8 MHz 8 links; around q90 0.033 (0.003), turn 1.8, q67 1.0 MHz 8 links, q107 2.1 MHz 4 links, q111 2.3 MHz 8 links
+   fez q153: control-run ten 0.023 (0.007), turn 0.5, q149 1.9 MHz 4 links
+   kingston q31: third run, spread 0.012 (0.003), turn 1.8, q35 2.7 MHz 4 links
+   kingston q41: around q69 0.010 (0.003), turn 7.0, q45 0.0 MHz 4 links, q49 0.3 MHz 8 links, q85 7.3 MHz 8 links
+   kingston q42: around q69 0.014 (0.003), turn -0.3, q46 0.2 MHz 4 links, q50 0.4 MHz 8 links, q86 5.2 MHz 8 links; around q90 0.014 (0.003), turn -1.4, q86 5.2 MHz 8 links
+   kingston q56: around q69 0.019 (0.003), turn 0.5, q97 0.6 MHz 8 links, q57 1.1 MHz 6 links; around q71 0.014 (0.003), turn -0.2, q57 1.1 MHz 6 links; around q90 0.014 (0.003), turn -0.2, q97 0.6 MHz 8 links, q57 1.1 MHz 6 links
+   kingston q58: third run, spread 0.018 (0.003), turn 19.3, q97 2.0 MHz 8 links, q99 8.0 MHz 8 links
+   kingston q81: around q69 0.167 (0.007), turn 2.6, q85 0.0 MHz 4 links, q89 3.0 MHz 8 links, q45 7.3 MHz 8 links; around q90 0.154 (0.006), turn 2.1, q85 0.0 MHz 4 links, q89 3.0 MHz 8 links
+   kingston q82: around q69 0.012 (0.002), turn 0.7, q90 2.2 MHz 8 links, q86 2.4 MHz 4 links; around q90 0.017 (0.003), turn 1.0, q90 2.2 MHz 8 links, q86 2.4 MHz 4 links
+   kingston q83: around q69 0.029 (0.003), turn 0.4, q87 7.6 MHz 4 links, q91 8.0 MHz 8 links; around q71 0.026 (0.003), turn 1.0, q87 7.6 MHz 4 links, q91 8.0 MHz 8 links; around q90 0.029 (0.003), turn 0.6, q87 7.6 MHz 4 links, q91 8.0 MHz 8 links
+   kingston q86: third run, ball 0.024 (0.006), turn -2.3, q46 5.0 MHz 8 links, q42 5.2 MHz 8 links
+   kingston q93: control-run ten 0.031 (0.006), turn 1.2, q89 1.3 MHz 4 links, q53 4.0 MHz 8 links
+   kingston q96: around q69 0.027 (0.003), turn 0.0, q97 2.5 MHz 6 links, q57 3.1 MHz 8 links; around q90 0.019 (0.003), turn -0.1, q97 2.5 MHz 6 links, q57 3.1 MHz 8 links
+   kingston q103: around q69 0.009 (0.003), turn 0.9, q67 1.0 MHz 8 links, q107 2.1 MHz 4 links, q63 4.8 MHz 8 links
+   kingston q107: control-run ten 0.017 (0.005), turn 0.7, q103 2.1 MHz 4 links, q63 2.7 MHz 8 links
+   marrakesh q9: control-run 39 0.202 (0.021), turn 26.1, q53 5.4 MHz 8 links
+   marrakesh q10: third run, spread 0.018 (0.003), turn 2.0, q14 3.0 MHz 4 links
+   marrakesh q14: third run, ball 0.018 (0.004), turn 1.5, q10 3.0 MHz 4 links, q6 3.4 MHz 8 links
+   marrakesh q19: third run, ball 0.017 (0.003), turn 5.7, q18 6.9 MHz 6 links
+   marrakesh q31: third run, spread 0.029 (0.005), turn 2.8, q35 0.2 MHz 4 links; control-run 39 0.045 (0.013), turn 1.2, q35 0.2 MHz 4 links
+   marrakesh q33: third run, ball 0.011 (0.003), turn 2.3, q29 0.2 MHz 4 links, q25 4.4 MHz 8 links
+   marrakesh q35: around q71 0.019 (0.005), turn 19.5, q71 8.8 MHz 8 links, q75 8.8 MHz 8 links
+   marrakesh q52: third run, ball 0.069 (0.005), turn 1.5, q48 2.4 MHz 4 links
+   marrakesh q56: around q69 0.423 (0.110), turn -9.7, q57 3.1 MHz 6 links; around q71 0.381 (0.083), turn 1.4, q57 3.1 MHz 6 links; around q90 0.434 (0.128), turn 15.8, q57 3.1 MHz 6 links
+   marrakesh q85: around q71 0.016 (0.004), turn -12.2, q93 3.3 MHz 8 links, q89 4.2 MHz 4 links, q49 5.6 MHz 8 links
+   marrakesh q96: around q90 0.367 (0.097), turn -18.0, q97 0.6 MHz 6 links
+   marrakesh q104: control-run ten 0.118 (0.012), turn 2.4, q100 2.1 MHz 4 links
+   marrakesh q133: control-run ten 0.031 (0.006), turn 3.4, q89 4.3 MHz 8 links, q129 4.3 MHz 4 links
+   marrakesh q135: around q69 0.011 (0.003), turn 1.2, none near
+   marrakesh q153: control-run ten 0.021 (0.006), turn 1.6, q149 3.5 MHz 4 links
+
+6. DOES THE SIZE OF THE TURN MATTER TOO? one pulsed in the patch, or none
+   one pulsed in the patch, turn 0 to 1 degrees: with 4 of 104 readings, 4 of 69 names | without 0 of 105 readings, 0 of 61 names
+   one pulsed in the patch, turn 1 to 3 degrees: with 8 of 64 readings, 7 of 47 names | without 0 of 28 readings, 0 of 21 names
+   one pulsed in the patch, turn 3 to 10 degrees: with 3 of 38 readings, 3 of 33 names | without 0 of 25 readings, 0 of 19 names
+   one pulsed in the patch, turn past 10 degrees: with 4 of 18 readings, 4 of 16 names | without 0 of 10 readings, 0 of 9 names
+   own patch dark, turn 0 to 1 degrees: with 15 of 500 readings, 9 of 276 names | without 0 of 1034 readings, 0 of 384 names
+   own patch dark, turn 1 to 3 degrees: with 13 of 24 readings, 11 of 21 names | without 1 of 47 readings, 1 of 36 names
+   own patch dark, turn 3 to 10 degrees: with 1 of 5 readings, 1 of 5 names | without 0 of 7 readings, 0 of 6 names
+   own patch dark, turn past 10 degrees: with 2 of 2 readings, 2 of 2 names | without 0 of 9 readings, 0 of 3 names
+   the clear gain: [('fez', 'q148', 'around q71', -0.0376, 0.012, -0.2)]
+   among the 224 with one pulsed in the patch and a near tone: 4 of the 18 past 10 degrees are clear; picking 18 at random gives that many or more in 0.050 and 0.059 of draws (two seeds)
+
+7. WHAT THE COUNT ABOVE LEFT OUT
+   two or more pulsed in the patch: with a near tone 94 of 710 readings, 60 of 277 names | without 11 of 192 readings, 9 of 87 names
+   qubits between patches: with a near tone 5 of 137 readings, 3 of 36 names | without 0 of 100 readings, 0 of 33 names
+
+8. CHANCE: the tones dealt out again at random among the qubits of each processor, 200 deals, same losses, own patch kept
+   seed 1: share of the 51 clear losses that have a near tone, middle 0.55, largest 0.73; seen 0.98
+   seed 2: share of the 51 clear losses that have a near tone, middle 0.55, largest 0.71; seen 0.98
+
+9. CLEAR LOSSES WITH NO NEAR TONE AND TWO OR MORE PULSED IN THE PATCH
+   kingston q130, third run, spread: loss 0.130 (0.019), turn -2.7, pulsed in the patch: q129 681 MHz 1 links, q138 65 MHz 2 links, q149 604 MHz 5 links | nearest outside: q82 5.2 MHz 12 links, q42 8.0 MHz 16 links
+   kingston q130, control-run 39: loss 0.079 (0.021), turn 0.3, pulsed in the patch: q129 681 MHz 1 links, q138 65 MHz 2 links, q149 604 MHz 5 links | nearest outside: q82 5.2 MHz 12 links, q42 8.0 MHz 16 links
+   marrakesh q112, third run, spread: loss 0.028 (0.004), turn 8.4, pulsed in the patch: q92 142 MHz 4 links, q99 226 MHz 4 links | nearest outside: q100 1.1 MHz 12 links, q60 4.7 MHz 16 links
+   marrakesh q20, third run, spread: loss 0.026 (0.003), turn 5.9, pulsed in the patch: q0 138 MHz 8 links, q22 161 MHz 2 links | nearest outside: q100 2.4 MHz 18 links, q60 6.0 MHz 10 links
+   marrakesh q114, third run, spread: loss 0.024 (0.003), turn 10.1, pulsed in the patch: q92 313 MHz 6 links, q99 55 MHz 2 links | nearest outside: q66 9.7 MHz 12 links, q74 11.0 MHz 8 links
+   marrakesh q112, control-run 39: loss 0.016 (0.005), turn 5.5, pulsed in the patch: q92 142 MHz 4 links, q99 226 MHz 4 links | nearest outside: q100 1.1 MHz 12 links, q60 4.7 MHz 16 links
+   marrakesh q16, third run, spread: loss 0.012 (0.004), turn 8.4, pulsed in the patch: q0 359 MHz 4 links, q22 60 MHz 2 links | nearest outside: q137 0.7 MHz 24 links, q97 1.5 MHz 16 links
+   kingston q8, around q71: loss 0.012 (0.003), turn 3.2, pulsed in the patch: q28 153 MHz 4 links, q29 150 MHz 5 links | nearest outside: q52 8.8 MHz 10 links, q88 13.3 MHz 16 links
+   marrakesh q115, third run, spread: loss 0.011 (0.003), turn 13.0, pulsed in the patch: q92 82 MHz 5 links, q99 450 MHz 1 links | nearest outside: q103 5.4 MHz 12 links, q35 5.8 MHz 16 links
+   marrakesh q134, third run, spread: loss 0.011 (0.003), turn 1.6, pulsed in the patch: q135 770 MHz 1 links, q154 157 MHz 4 links | nearest outside: q82 1.4 MHz 16 links, q42 7.7 MHz 20 links
+   marrakesh q5, third run, spread: loss 0.008 (0.002), turn 19.1, pulsed in the patch: q4 234 MHz 1 links, q7 71 MHz 2 links, q25 67 MHz 6 links | nearest outside: q53 2.0 MHz 12 links, q89 5.4 MHz 16 links
+   no near tone outside, nearest tone inside the patch 0 to 90 MHz: 6 of 91 readings, 5 of 41 names
+   no near tone outside, nearest tone inside the patch 90 to 200 MHz: 5 of 64 readings, 4 of 33 names
+   no near tone outside, nearest tone inside the patch 200 to 999 MHz: 0 of 37 readings, 0 of 16 names
+   the same with exactly one pulsed in the patch, 0 to 90 MHz: 0 of 32 readings, 0 of 22 names
+   the same with exactly one pulsed in the patch, 90 to 200 MHz: 0 of 30 readings, 0 of 16 names
+   the same with exactly one pulsed in the patch, 200 to 999 MHz: 0 of 106 readings, 0 of 64 names
+   turned past 10 degrees, no near tone: two or more pulsed 3 of 26 readings, 3 of 14 names | one pulsed 0 of 10 readings, 0 of 9 names
+
+10. THE TURNS ACROSS A PATCH EDGE IN FINDING 1.18: 12, of which 11 are clear losses here; the rest: [('fez', 'q153', 'dose-repeat ten', 'loss 0.0141, error 0.0063, 2.2 errors from zero')]
+    turned past 10 degrees with no near tone, at most one pulsed in the patch: 19, clear losses 0
+    in percent, both seeds, 400 deals: seen 98%, by chance 55% in the middle and 73% at most
+    qubits between patches, all together: 5 of 237 readings, 3 of 36 names

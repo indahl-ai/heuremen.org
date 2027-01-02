@@ -1,0 +1,118 @@
+Does a neighbor lose signal in the shots where a pulsed qubit read 1? 2 January 2027, defined after seeing the data.
+The neighbors that clearly lost with two or more pulsed in the patch and no near tone. For each, the shots are split by whether a light read 1 on any of its eight pulses, for every one of the 39 lights. Loss a pulse is -ln(signal after eight pulses over signal after an equal wait) / 8, error from the shots.
+The wait arm has no such readings, so its shots can't be dropped the same way, and that flatters the "without" number. The fairer split drops only shots where the light read 0 at pulse 1 and 1 later.
+python3 light_that_read_1.py tones.json reach_run.zip, with gap_power.py beside it. Needs numpy. The lights are saved in the order of the list E, as the run's own script wrote them.
+
+EACH LOSER WITH NO NEAR TONE, spread and 39-qubit runs. loss a pulse with all shots; then without shots where a light ever read 1: the three lights of all 39 that split the signal most, and every light in its own patch
+  marrakesh spread q5 loss 0.0080 (0.0025) | no patch light ever 1: 0.0079 (0.0026) on 87%
+       q22 1 in 23%: loss 0.0057 (0.0026), keeps 0.72 vs 0.79, split 2.4
+       q74 1 in 4%: loss 0.0074 (0.0025), keeps 0.68 vs 0.78, split 2.2
+       q99 1 in 3%: loss 0.0080 (0.0025), keeps 0.77 vs 0.77, split 2.1
+       q25* 1 in 1%: loss 0.0078 (0.0025), keeps 0.65 vs 0.77, split 1.1
+       q7* 1 in 10%: loss 0.0083 (0.0026), keeps 0.79 vs 0.77, split 0.9
+       q4* 1 in 3%: loss 0.0078 (0.0025), keeps 0.73 vs 0.77, split 0.7
+  marrakesh spread q16 loss 0.0122 (0.0039) | no patch light ever 1: -0.0046 (0.0040) on 72%
+       q22* 1 in 23%: loss -0.0050 (0.0039), keeps 0.28 vs 0.56, split 12.8
+       q7 1 in 10%: loss 0.0132 (0.0040), keeps 0.53 vs 0.48, split 3.4
+       q25 1 in 1%: loss 0.0114 (0.0039), keeps 0.09 vs 0.49, split 3.4
+       q0* 1 in 6%: loss 0.0122 (0.0040), keeps 0.48 vs 0.49, split 0.2
+  marrakesh spread q20 loss 0.0256 (0.0033) | no patch light ever 1: 0.0235 (0.0036) on 72%
+       q119 1 in 32%: loss 0.0288 (0.0038), keeps 0.57 vs 0.53, split 2.8
+       q22* 1 in 23%: loss 0.0237 (0.0036), keeps 0.52 vs 0.55, split 2.5
+       q138 1 in 30%: loss 0.0279 (0.0038), keeps 0.56 vs 0.53, split 2.3
+       q0* 1 in 6%: loss 0.0254 (0.0034), keeps 0.52 vs 0.54, split 1.1
+  marrakesh spread q112 loss 0.0278 (0.0039) | no patch light ever 1: 0.0271 (0.0039) on 95%
+       q119 1 in 32%: loss 0.0132 (0.0041), keeps 0.34 vs 0.52, split 7.7
+       q7 1 in 10%: loss 0.0306 (0.0041), keeps 0.56 vs 0.45, split 2.8
+       q22 1 in 23%: loss 0.0304 (0.0043), keeps 0.49 vs 0.45, split 2.3
+       q92* 1 in 2%: loss 0.0269 (0.0039), keeps 0.31 vs 0.46, split 2.0
+       q99* 1 in 3%: loss 0.0280 (0.0039), keeps 0.50 vs 0.46, split 1.5
+  marrakesh spread q114 loss 0.0242 (0.0029) | no patch light ever 1: 0.0242 (0.0029) on 95%
+       q119 1 in 32%: loss 0.0125 (0.0031), keeps 0.51 vs 0.69, split 9.1
+       q4 1 in 3%: loss 0.0240 (0.0029), keeps 0.62 vs 0.63, split 2.4
+       q137 1 in 1%: loss 0.0246 (0.0029), keeps 0.94 vs 0.63, split 2.1
+       q92* 1 in 2%: loss 0.0243 (0.0029), keeps 0.65 vs 0.63, split 1.1
+       q99* 1 in 3%: loss 0.0241 (0.0029), keeps 0.60 vs 0.63, split 0.5
+  marrakesh spread q115 loss 0.0113 (0.0034) | no patch light ever 1: 0.0107 (0.0034) on 95%
+       q142 1 in 2%: loss 0.0104 (0.0034), keeps 0.36 vs 0.57, split 2.7
+       q11 1 in 46%: loss 0.0164 (0.0042), keeps 0.59 vs 0.54, split 2.4
+       q47 1 in 3%: loss 0.0121 (0.0034), keeps 0.70 vs 0.56, split 2.0
+       q92* 1 in 2%: loss 0.0110 (0.0034), keeps 0.50 vs 0.56, split 1.2
+       q99* 1 in 3%: loss 0.0110 (0.0034), keeps 0.52 vs 0.56, split 0.9
+  marrakesh spread q134 loss 0.0105 (0.0031) | no patch light ever 1: 0.0098 (0.0032) on 83%
+       q119 1 in 32%: loss -0.0015 (0.0032), keeps 0.49 vs 0.68, split 8.5
+       q92 1 in 2%: loss 0.0097 (0.0031), keeps 0.45 vs 0.62, split 3.0
+       q38 1 in 20%: loss 0.0096 (0.0033), keeps 0.60 vs 0.62, split 2.8
+       q135* 1 in 12%: loss 0.0103 (0.0032), keeps 0.62 vs 0.62, split 1.6
+       q154* 1 in 6%: loss 0.0101 (0.0031), keeps 0.59 vs 0.62, split 0.9
+  marrakesh 39 q16 loss 0.0171 (0.0067) | no patch light ever 1: 0.0024 (0.0067) on 76%
+       q22* 1 in 17%: loss 0.0032 (0.0066), keeps 0.28 vs 0.62, split 7.2
+       q117 1 in 4%: loss 0.0194 (0.0068), keeps 0.81 vs 0.55, split 2.4
+       q120 1 in 10%: loss 0.0157 (0.0068), keeps 0.52 vs 0.56, split 2.3
+       q0* 1 in 9%: loss 0.0166 (0.0068), keeps 0.53 vs 0.56, split 0.7
+  marrakesh 39 q112 loss 0.0162 (0.0053) | no patch light ever 1: 0.0161 (0.0054) on 95%
+       q119 1 in 11%: loss 0.0122 (0.0054), keeps 0.52 vs 0.73, split 2.9
+       q32 1 in 10%: loss 0.0152 (0.0054), keeps 0.66 vs 0.71, split 2.0
+       q89 1 in 2%: loss 0.0151 (0.0053), keeps 0.43 vs 0.71, split 1.9
+       q99* 1 in 4%: loss 0.0160 (0.0053), keeps 0.69 vs 0.71, split 0.4
+  kingston spread q130 loss 0.1301 (0.0187) | no patch light ever 1: 0.1303 (0.0203) on 83%
+       q35 1 in 5%: loss 0.1254 (0.0185), keeps 0.15 vs 0.08, split 3.2
+       q42 1 in 1%: loss 0.1343 (0.0193), keeps 0.40 vs 0.08, split 2.6
+       q7 1 in 2%: loss 0.1239 (0.0180), keeps 0.12 vs 0.08, split 2.6
+       q129* 1 in 1%: loss 0.1285 (0.0185), keeps 0.20 vs 0.08, split 1.6
+       q138* 1 in 16%: loss 0.1310 (0.0203), keeps 0.08 vs 0.08, split 0.4
+  kingston 39 q130 loss 0.0786 (0.0214) | no patch light ever 1: 0.0781 (0.0216) on 97%
+       q135 1 in 19%: loss 0.0500 (0.0196), keeps 0.03 vs 0.19, split 3.5
+       q35 1 in 11%: loss 0.0597 (0.0200), keeps 0.07 vs 0.17, split 3.1
+       q4 1 in 2%: loss 0.0862 (0.0227), keeps 0.55 vs 0.14, split 2.8
+
+marrakesh q119, wired to [113, 133] | links to {112: 2, 114: 2, 134: 2} | MHz {112: 92, 114: 80, 134: 216}
+  spread: read 1 at pulse 1 to 8 in [6.6, 9.5, 12.1, 14.6, 17.0, 18.9, 21.0, 22.2] percent of shots; at least once 32%
+    copies (0, 1) q112: loss 0.0278 (0.0039), without those shots 0.0132 (0.0041); those shots keep 0.34 and turn -9 deg more, split 7.7 errors
+    copies (0, 1) q114: loss 0.0242 (0.0029), without those shots 0.0125 (0.0031); those shots keep 0.51 and turn 12 deg more, split 9.1 errors
+    copies (0, 1) q134: loss 0.0105 (0.0031), without those shots -0.0015 (0.0032); those shots keep 0.49 and turn -7 deg more, split 8.5 errors
+    everybody split past 4 errors: [('q133', '1 links', 19.6, 'loss 0.0886 to 0.0483'), ('q113', '1 links', 18.2, 'loss 0.0377 to 0.0965'), ('q132', '2 links', 13.2, 'loss 0.0178 to -0.0014'), ('q114', '2 links', 9.1, 'loss 0.0242 to 0.0125'), ('q134', '2 links', 8.5, 'loss 0.0105 to -0.0015'), ('q112', '2 links', 7.7, 'loss 0.0278 to 0.0132'), ('q131', '3 links', 4.4, 'loss 0.0457 to 0.0367')] | of 117 | by links, middle split: {1: 18.9, 2: 8.8, 3: 3.1, 4: 1.5, 5: 1.5, 6: 1.7, 7: 2.2, 8: 1.2}
+    copies (0,) q112: loss 0.0263 (0.0056), without those shots 0.0108 (0.0058); those shots keep 0.33 and turn -7 deg more, split 5.6 errors
+    copies (0,) q114: loss 0.0221 (0.0041), without those shots 0.0106 (0.0044); those shots keep 0.52 and turn 11 deg more, split 6.2 errors
+    copies (0,) q134: loss 0.0064 (0.0043), without those shots -0.0060 (0.0045); those shots keep 0.50 and turn -7 deg more, split 6.3 errors
+    copies (1,) q112: loss 0.0292 (0.0055), without those shots 0.0155 (0.0058); those shots keep 0.35 and turn -10 deg more, split 5.3 errors
+    copies (1,) q114: loss 0.0262 (0.0041), without those shots 0.0142 (0.0043); those shots keep 0.50 and turn 13 deg more, split 6.7 errors
+    copies (1,) q134: loss 0.0147 (0.0044), without those shots 0.0031 (0.0046); those shots keep 0.48 and turn -6 deg more, split 5.7 errors
+  39: read 1 at pulse 1 to 8 in [2.5, 3.4, 3.9, 4.5, 5.0, 5.4, 5.6, 6.0] percent of shots; at least once 11%
+    copies (0, 1) q112: loss 0.0162 (0.0053), without those shots 0.0122 (0.0054); those shots keep 0.52 and turn -4 deg more, split 2.9 errors
+    copies (0, 1) q114: loss -0.0021 (0.0069), without those shots -0.0055 (0.0070); those shots keep 0.44 and turn 4 deg more, split 2.1 errors
+    copies (0, 1) q134: loss 0.0043 (0.0061), without those shots 0.0026 (0.0063); those shots keep 0.56 and turn -6 deg more, split 1.4 errors
+    everybody split past 4 errors: [] | of 117 | by links, middle split: {1: 3.2, 2: 2.3, 3: 0.7, 4: 1.4, 5: 1.9, 6: 1.0, 7: 1.2, 8: 0.7}
+    copies (0,) q112: loss 0.0207 (0.0075), without those shots 0.0176 (0.0076); those shots keep 0.54 and turn -2 deg more, split 1.7 errors
+    copies (0,) q114: loss -0.0160 (0.0100), without those shots -0.0204 (0.0101); those shots keep 0.42 and turn 8 deg more, split 2.1 errors
+    copies (0,) q134: loss 0.0084 (0.0091), without those shots 0.0059 (0.0093); those shots keep 0.49 and turn 4 deg more, split 1.2 errors
+    copies (1,) q112: loss 0.0118 (0.0075), without those shots 0.0070 (0.0076); those shots keep 0.52 and turn -7 deg more, split 2.4 errors
+    copies (1,) q114: loss 0.0116 (0.0097), without those shots 0.0092 (0.0100); those shots keep 0.47 and turn 1 deg more, split 0.9 errors
+    copies (1,) q134: loss 0.0006 (0.0083), without those shots -0.0006 (0.0085); those shots keep 0.62 and turn -12 deg more, split 1.5 errors
+
+marrakesh q22, wired to [21, 23] | links to {16: 2} | MHz {16: 60}
+  spread: read 1 at pulse 1 to 8 in [6.8, 9.1, 11.5, 13.8, 16.0, 18.2, 20.1, 22.2] percent of shots; at least once 23%
+    copies (0, 1) q16: loss 0.0122 (0.0039), without those shots -0.0050 (0.0039); those shots keep 0.28 and turn 28 deg more, split 12.8 errors
+    everybody split past 4 errors: [('q23', '1 links', 15.7, 'loss 0.0052 to -0.0254'), ('q16', '2 links', 12.8, 'loss 0.0122 to -0.0050'), ('q21', '1 links', 12.0, 'loss 0.0261 to -0.0128'), ('q24', '2 links', 9.5, 'loss 0.0073 to -0.0048'), ('q36', '2 links', 8.9, 'loss 0.0039 to -0.0081'), ('q3', '3 links', 7.9, 'loss 0.0062 to -0.0020'), ('q2', '4 links', 4.0, 'loss -0.0006 to -0.0048')] | of 117 | by links, middle split: {1: 13.9, 2: 9.2, 3: 4.6, 4: 2.0, 5: 2.2, 6: 1.3, 7: 1.4, 8: 0.9}
+    copies (0,) q16: loss 0.0147 (0.0054), without those shots -0.0022 (0.0055); those shots keep 0.28 and turn 26 deg more, split 8.8 errors
+    copies (1,) q16: loss 0.0096 (0.0056), without those shots -0.0079 (0.0055); those shots keep 0.27 and turn 30 deg more, split 9.3 errors
+  39: read 1 at pulse 1 to 8 in [4.1, 5.4, 6.9, 8.5, 10.5, 11.9, 13.8, 14.8] percent of shots; at least once 17%
+    copies (0, 1) q16: loss 0.0171 (0.0067), without those shots 0.0032 (0.0066); those shots keep 0.28 and turn 37 deg more, split 7.2 errors
+    everybody split past 4 errors: [('q23', '1 links', 14.7, 'loss 0.0239 to -0.0046'), ('q21', '1 links', 10.6, 'loss 0.0179 to -0.0053'), ('q16', '2 links', 7.2, 'loss 0.0171 to 0.0032')] | of 117 | by links, middle split: {1: 12.7, 2: 2.6, 3: 2.8, 4: 1.6, 5: 1.0, 6: 1.3, 7: 1.3, 8: 0.9}
+    copies (0,) q16: loss 0.0169 (0.0099), without those shots 0.0005 (0.0097); those shots keep 0.24 and turn 51 deg more, split 5.8 errors
+    copies (1,) q16: loss 0.0175 (0.0090), without those shots 0.0060 (0.0090); those shots keep 0.34 and turn 27 deg more, split 4.4 errors
+
+CHANCE: same split on every light and every watched qubit, marrakesh spread, counted past 7 errors by links
+    {1: '7 of 78', 2: '7 of 108', 3: '1 of 76', 4: '0 of 140', 5: '0 of 3810'} (5 means five or more); four or more together: 0 of 3950
+    [('q119', 'q133', 1, 19.6), ('q119', 'q113', 1, 18.2), ('q22', 'q23', 1, 15.7), ('q14', 'q13', 1, 15.1), ('q119', 'q132', 2, 13.2), ('q22', 'q16', 2, 12.8), ('q22', 'q21', 1, 12.0), ('q14', 'q15', 1, 9.9), ('q22', 'q24', 2, 9.5), ('q119', 'q114', 2, 9.1), ('q22', 'q36', 2, 8.9), ('q119', 'q134', 2, 8.5), ('q142', 'q141', 1, 8.3), ('q22', 'q3', 3, 7.9), ('q119', 'q112', 2, 7.7)]
+
+FAIRER: drop only shots where the light read 0 at pulse 1 and 1 later
+  q119 spread q112: dropped 26%, loss 0.0278 to 0.0180 (0.0041); dropped shots keep 0.36
+  q119 spread q114: dropped 26%, loss 0.0242 to 0.0183 (0.0031); dropped shots keep 0.54
+  q119 spread q134: dropped 26%, loss 0.0105 to 0.0028 (0.0032); dropped shots keep 0.51
+  q119 39 q112: dropped 8%, loss 0.0162 to 0.0133 (0.0053); dropped shots keep 0.53
+  q22 spread q16: dropped 17%, loss 0.0122 to -0.0002 (0.0039); dropped shots keep 0.25
+  q22 39 q16: dropped 13%, loss 0.0171 to 0.0081 (0.0067); dropped shots keep 0.30
+kingston q8, around q71, every light
+  loss 0.0116, lights 39
+   [(2.4, 'q71', '2%', 0.0113), (2.4, 'q53', '7%', 0.0131), (2.2, 'q87', '1%', 0.0113), (2.2, 'q68', '3%', 0.011)]

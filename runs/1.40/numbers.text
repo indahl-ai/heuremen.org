@@ -6,3 +6,5 @@ day and 0.004 the next, and	dose140.txt	loss with 10 read out: +0.0041 [+0.0001,
 typical qubit 0.006 on fez and	dose140.txt	loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
 three errors. Pulsing 39 at once cost	dose140.txt	loss with 39 read out: +0.0061 [+0.0019, +0.0131] ABOVE
 q9 on marrakesh at 0.56	by_name_loss_out.txt	Lost more than three errors: 14 of 117. Gained: 0. Most: q9 0.56
+0.89 to 0.95	thirty_days_out.txt	q134 by q119, 30 days: once or more in 14.2% of shots, keeps 0.98 (0.01); once in 9.7% of shots, keeps 0.99 (0.01); three times or more in 3.0% of shots, keeps 0.95
+0.0278 to 0.0132	light_that_read_1_out.txt	q112: loss 0.0278 (0.0039), without those shots 0.0132

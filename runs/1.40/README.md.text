@@ -1,6 +1,6 @@
 Run files for finding 1.40: Pulsing many qubits at once costs the others some coherence on fez and marrakesh, where pulsing q0 alone does not.
 
-Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Sandia: arXiv:2410.16706, pages 3, 4, 7, 17 and 19. Oxford: arXiv:2412.14853, pages 5 and 6. Run files.
+Source: Our data, IBM fez, kingston and marrakesh, 21 and 22 October 2026. The count by tone adds that month’s layout runs and 30 daily runs, 31 October to 11 December. Chalmers, arXiv:2208.05879, figure 5; Zurich, arXiv:1801.07904, page 6; Sydney and IBM, arXiv:2607.12118, pages 11 to 14. Sandia: arXiv:2410.16706, pages 3, 4, 7, 17 and 19. Oxford: arXiv:2412.14853, pages 5 and 6. Run files.
 
 Scripts
 - check_f_dose_coherence.py
@@ -10,22 +10,29 @@ Scripts
 - light_costs.py
 - readout_reach.py
 - algiers_wait.py
+- close_tone_loss.py
+- light_that_read_1.py
+- near_tone_without_ones.py
+- thirty_days.py
 
 What they printed
 - rerun.text
+- light_that_read_1_out.text
+- thirty_days_out.text
 - by_name_loss_out.text
 - dose140.text
 - two_labs_out.text
 - light_costs_out.text
 - readout_reach_out.text
 - algiers_wait_out.text
+- close_tone_loss_out.text
+- near_tone_without_ones_out.text
+- thirty_days_names.text
 - held_out.text
 
 Where the numbers come from
 - numbers.text: words on the page beside the printout line they come from
 - where.text: each number on the page, the file it is in and the line
-
-Numbers on the page that these files do not print as such: 120, 16. Some are sums, rounded sizes or settings.
 
 Counts with qubits left out
 - held_out.text
@@ -56,6 +63,15 @@ Daily runs on kingston and marrakesh, 31 October to 11 December: https://heureme
 
 Added 30 December 2026: name by name
 by_name_loss.py works out what each of the 117 unread qubits lost past an equal wait, with 1, 10 and 39 pulsed. by_name_loss_out.text is what it printed. It covers finding 1.41 too.
+
+Who loses signal, by readout tone (2 January 2027)
+- close_tone_loss.py: put gap_power.py and tones.json beside it, both from 1.18, and reach_run.zip from runs/raw. Then python3 close_tone_loss.py tones.json reach_run.zip. It needs numpy. Defined after the data.
+- It prints the count at other limits too. Within 5 MHz it is 43 of 514 with a near tone and 8 of 1,506 without. Within 20 MHz it is 51 of 890 and 0 of 1,130.
+- Every clear loss is printed by name with its loss, its error, its turn and the near tones that were pulsed.
+- light_that_read_1.py: the same files, then python3 light_that_read_1.py tones.json reach_run.zip. It splits the shots by what each pulsed qubit read, for the losers with no near tone.
+- near_tone_without_ones.py: the same, with close_tone_loss.py beside it too. It asks whether the near-tone losses come from pulsed qubits that read 1.
+- thirty_days.py: do the losses come back over 30 daily runs? To run it: python3 thirty_days.py tones.json reach_run.zip thirty_days.zip, with gap_power.py and close_tone_loss.py beside it. tones.json is from 1.18 and both zips are in runs/raw. It prints the count and writes thirty_days_names.text, one line for each neighbor on each processor.
+- The 12 qubits that sit between patches are counted apart: 5 of 137 with a near tone, 0 of 100 without.
 
 The finding: https://heuremen.org/findings.html#f-836a4776
 Heuremen LLC. Free to use with attribution, see TERMS.txt.

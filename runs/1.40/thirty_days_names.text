@@ -1,0 +1,235 @@
+processor	neighbor	inside_a_patch	pulsed_in_its_patch	near_tone_lights	days_lost	days_gained	days	average_loss_a_pulse	error	wait_signal_middle_day
+marrakesh	1	yes	2	none	4	0	30	0.0016	0.0007	0.71
+marrakesh	2	yes	2	none	0	0	30	-0.0008	0.0007	0.78
+marrakesh	3	yes	2	7 11 47	0	0	30	0.0014	0.0007	0.77
+marrakesh	5	yes	3	none	1	0	30	0.0023	0.0007	0.78
+marrakesh	6	yes	3	14	0	0	30	-0.0004	0.0007	0.77
+marrakesh	8	yes	1	0	0	0	30	-0.0001	0.0008	0.68
+marrakesh	9	yes	1	53	2	3	30	0.0020	0.0007	0.74
+marrakesh	10	yes	1	14	2	0	30	0.0070	0.0007	0.74
+marrakesh	12	yes	3	none	1	0	30	0.0011	0.0008	0.68
+marrakesh	13	yes	3	53	4	0	30	0.0032	0.0007	0.76
+marrakesh	15	yes	3	7 11	0	0	30	0.0054	0.0012	0.43
+marrakesh	16	yes	2	none	0	0	30	-0.0005	0.0009	0.58
+marrakesh	17	yes	3	none	0	0	30	-0.0020	0.0074	0.03
+marrakesh	18	yes	1	none	0	0	30	-0.0001	0.0010	0.52
+marrakesh	19	yes	3	none	0	0	30	0.0001	0.0008	0.63
+marrakesh	20	yes	2	none	1	0	30	0.0054	0.0009	0.57
+marrakesh	21	yes	2	none	0	0	30	0.0013	0.0009	0.62
+marrakesh	23	yes	2	63	2	2	30	0.0024	0.0009	0.65
+marrakesh	24	yes	3	32	0	0	30	0.0008	0.0010	0.53
+marrakesh	26	yes	3	22 66	0	0	30	0.0022	0.0026	0.11
+marrakesh	27	yes	3	35 63	2	3	30	-0.0001	0.0008	0.65
+marrakesh	28	yes	1	32	0	0	30	0.0031	0.0011	0.43
+marrakesh	29	yes	1	25	0	0	30	0.0009	0.0010	0.56
+marrakesh	30	yes	1	22 66 70	0	0	30	0.0001	0.0009	0.57
+marrakesh	31	yes	1	35	16	0	30	0.0177	0.0011	0.55
+marrakesh	33	yes	3	25	3	1	30	0.0072	0.0008	0.70
+marrakesh	34	yes	3	70 74	0	0	30	0.0009	0.0007	0.74
+marrakesh	36	no	0	none	0	0	30	0.0010	0.0011	0.47
+marrakesh	37	no	0	38	0	0	30	0.0006	0.0016	0.33
+marrakesh	39	no	0	38	0	0	30	-0.0015	0.0011	0.45
+marrakesh	40	yes	3	4	0	2	30	-0.0012	0.0008	0.66
+marrakesh	41	yes	3	85	2	0	30	0.0041	0.0011	0.47
+marrakesh	43	yes	3	47	0	1	30	-0.0006	0.0010	0.52
+marrakesh	44	yes	2	none	0	0	30	-0.0005	0.0008	0.64
+marrakesh	45	yes	2	85 89	3	3	30	-0.0044	0.0009	0.59
+marrakesh	46	yes	2	none	0	0	30	0.0023	0.0009	0.58
+marrakesh	48	yes	1	none	0	0	30	0.0013	0.0014	0.09
+marrakesh	49	yes	1	53 85 89	0	0	30	0.0016	0.0009	0.62
+marrakesh	50	yes	1	none	0	0	30	-0.0009	0.0008	0.68
+marrakesh	51	yes	1	7 11 47	0	0	30	0.0008	0.0008	0.65
+marrakesh	52	yes	2	92	0	0	30	-0.0003	0.0009	0.60
+marrakesh	54	yes	2	14	0	0	30	0.0003	0.0007	0.81
+marrakesh	55	yes	2	11 47	0	0	30	0.0000	0.0014	0.36
+marrakesh	56	yes	3	none	0	0	30	0.0009	0.0010	0.52
+marrakesh	57	yes	2	none	0	0	30	0.0009	0.0009	0.58
+marrakesh	58	yes	1	99	0	0	30	0.0008	0.0008	0.70
+marrakesh	59	yes	2	none	0	0	30	0.0006	0.0009	0.64
+marrakesh	61	yes	3	25	1	0	30	-0.0001	0.0010	0.49
+marrakesh	62	yes	3	22 66 70	1	0	30	0.0019	0.0011	0.45
+marrakesh	64	yes	2	60	3	0	30	0.0094	0.0009	0.57
+marrakesh	65	yes	2	25	0	0	30	0.0027	0.0010	0.55
+marrakesh	67	yes	2	63 103 111	0	0	30	0.0023	0.0009	0.58
+marrakesh	68	yes	1	none	0	0	30	-0.0016	0.0015	0.30
+marrakesh	69	yes	1	none	0	0	30	0.0008	0.0009	0.58
+marrakesh	71	yes	1	35	0	0	30	0.0004	0.0009	0.62
+marrakesh	72	yes	2	32	0	0	30	-0.0029	0.0012	0.42
+marrakesh	73	yes	2	none	1	0	30	0.0014	0.0009	0.59
+marrakesh	75	yes	2	35	0	0	30	-0.0004	0.0007	0.76
+marrakesh	76	no	0	117	0	0	30	0.0025	0.0014	0.36
+marrakesh	77	no	0	38 117	0	0	30	0.0003	0.0009	0.55
+marrakesh	78	no	0	38 117 119	0	0	30	0.0005	0.0008	0.67
+marrakesh	79	no	0	38 119	0	0	30	-0.0008	0.0014	0.37
+marrakesh	80	yes	3	none	0	1	30	-0.0002	0.0013	0.42
+marrakesh	81	yes	3	85 89	0	0	30	-0.0026	0.0049	0.06
+marrakesh	83	yes	3	47 123	0	1	30	-0.0001	0.0011	0.51
+marrakesh	84	yes	2	92 120	0	0	30	0.0008	0.0007	0.75
+marrakesh	86	yes	2	82	0	0	30	-0.0012	0.0011	0.46
+marrakesh	87	yes	2	47	1	0	30	0.0001	0.0007	0.72
+marrakesh	88	yes	2	92	30	0	30	0.1551	0.0020	0.73
+marrakesh	90	yes	2	82	0	0	30	0.0005	0.0008	0.63
+marrakesh	91	yes	2	47	0	0	30	-0.0000	0.0007	0.74
+marrakesh	93	yes	2	53 85 89 129	5	0	30	0.0081	0.0007	0.73
+marrakesh	94	yes	2	none	0	0	30	-0.0016	0.0034	0.14
+marrakesh	95	yes	2	135	0	0	30	0.0006	0.0006	0.83
+marrakesh	96	yes	3	97 137	27	0	30	0.1815	0.0075	0.39
+marrakesh	98	yes	2	99 138	1	0	30	0.0021	0.0009	0.61
+marrakesh	101	yes	3	145	1	0	30	-0.0006	0.0008	0.63
+marrakesh	102	yes	3	66	0	0	30	-0.0001	0.0010	0.53
+marrakesh	104	yes	2	60 100	30	0	30	0.0502	0.0009	0.72
+marrakesh	105	yes	2	145 149	0	0	30	0.0011	0.0008	0.69
+marrakesh	106	yes	2	66 70 142	0	0	30	-0.0002	0.0008	0.63
+marrakesh	107	yes	2	63 111	0	0	30	0.0013	0.0007	0.76
+marrakesh	108	yes	2	100	0	0	30	0.0013	0.0010	0.53
+marrakesh	109	yes	2	145 149	0	0	30	0.0009	0.0008	0.64
+marrakesh	110	yes	2	70 74	0	0	30	0.0011	0.0007	0.71
+marrakesh	112	yes	2	none	1	0	30	0.0026	0.0007	0.73
+marrakesh	113	yes	2	149	28	0	30	0.1102	0.0030	0.60
+marrakesh	114	yes	2	none	0	0	30	0.0006	0.0007	0.72
+marrakesh	115	yes	2	none	0	0	30	0.0009	0.0008	0.62
+marrakesh	116	no	0	117	1	0	30	0.0017	0.0011	0.47
+marrakesh	118	no	0	117 119	17	0	30	0.0190	0.0010	0.58
+marrakesh	121	yes	3	85 129	1	7	30	-0.0014	0.0007	0.70
+marrakesh	122	yes	3	82	0	0	30	-0.0013	0.0014	0.33
+marrakesh	124	yes	2	none	0	0	30	0.0018	0.0008	0.64
+marrakesh	125	yes	2	85 89 129	4	0	30	0.0023	0.0011	0.47
+marrakesh	126	yes	2	82	0	0	30	-0.0002	0.0013	0.31
+marrakesh	127	yes	2	123 135	0	0	30	0.0192	0.0041	0.13
+marrakesh	128	yes	3	120	0	0	30	-0.0003	0.0007	0.76
+marrakesh	130	yes	3	none	0	0	30	-0.0059	0.0048	0.05
+marrakesh	131	yes	3	123 135	30	0	30	0.0395	0.0009	0.70
+marrakesh	132	yes	2	92	1	0	30	0.0013	0.0008	0.67
+marrakesh	133	yes	2	89 129	23	0	30	0.0163	0.0008	0.75
+marrakesh	134	yes	2	none	0	0	30	-0.0012	0.0007	0.70
+marrakesh	136	yes	3	97 137	30	0	30	0.2138	0.0039	0.60
+marrakesh	139	yes	2	99 138	6	0	30	0.0099	0.0007	0.77
+marrakesh	140	yes	3	none	0	0	30	0.0001	0.0009	0.53
+marrakesh	141	yes	3	145 149	1	0	30	0.0019	0.0007	0.78
+marrakesh	143	yes	3	103	1	0	30	0.0028	0.0012	0.44
+marrakesh	144	yes	2	100	0	0	30	0.0005	0.0012	0.40
+marrakesh	146	yes	2	142 154	0	0	30	0.0010	0.0009	0.59
+marrakesh	147	yes	2	103 111	0	0	30	0.0005	0.0008	0.68
+marrakesh	148	yes	3	none	0	0	30	0.0007	0.0008	0.65
+marrakesh	150	yes	3	142 154	0	1	30	-0.0001	0.0008	0.70
+marrakesh	151	yes	3	111	1	1	30	0.0009	0.0009	0.57
+marrakesh	152	yes	2	none	0	0	30	0.0005	0.0008	0.67
+marrakesh	153	yes	2	145 149	22	0	30	0.0140	0.0007	0.77
+marrakesh	155	yes	2	111	3	0	30	0.0090	0.0008	0.73
+kingston	1	yes	2	none	0	0	30	0.0002	0.0006	0.90
+kingston	2	yes	2	42	0	0	30	-0.0001	0.0007	0.77
+kingston	3	yes	2	7 11 47	0	0	30	0.0022	0.0006	0.83
+kingston	5	yes	3	none	0	0	30	0.0015	0.0008	0.71
+kingston	6	yes	3	14	0	0	30	0.0003	0.0007	0.78
+kingston	8	yes	1	0 4	0	0	30	0.0005	0.0007	0.70
+kingston	9	yes	1	none	0	0	30	0.0018	0.0009	0.55
+kingston	10	yes	1	14	0	0	30	0.0005	0.0020	0.26
+kingston	12	yes	3	4	2	1	30	0.0019	0.0006	0.82
+kingston	13	yes	3	53	0	0	30	0.0006	0.0006	0.90
+kingston	15	yes	3	7 11	0	0	30	-0.0002	0.0006	0.88
+kingston	16	yes	2	none	0	1	30	-0.0006	0.0006	0.82
+kingston	17	yes	3	none	0	0	30	-0.0007	0.0006	0.80
+kingston	18	yes	1	none	0	0	30	-0.0011	0.0009	0.59
+kingston	19	yes	3	none	0	0	30	0.0010	0.0006	0.86
+kingston	20	yes	2	none	0	0	30	-0.0025	0.0011	0.42
+kingston	21	yes	2	25	0	0	30	0.0003	0.0006	0.85
+kingston	23	yes	2	63	0	0	30	0.0008	0.0008	0.66
+kingston	24	yes	3	32	0	0	30	0.0009	0.0007	0.71
+kingston	26	yes	3	22 66	0	0	30	0.0004	0.0007	0.79
+kingston	27	yes	3	35 63	0	2	30	-0.0026	0.0008	0.69
+kingston	28	yes	1	32	0	0	30	0.0000	0.0006	0.84
+kingston	29	yes	1	25	0	0	30	0.0005	0.0011	0.46
+kingston	30	yes	1	22 66 70	0	0	30	0.0004	0.0007	0.75
+kingston	31	yes	1	35	8	0	30	0.0096	0.0007	0.81
+kingston	33	yes	3	25	0	1	30	0.0005	0.0006	0.85
+kingston	34	yes	3	74	0	0	30	0.0012	0.0006	0.83
+kingston	36	no	0	none	0	0	30	0.0010	0.0006	0.81
+kingston	37	no	0	38	0	0	30	-0.0007	0.0010	0.49
+kingston	39	no	0	38	0	0	30	-0.0001	0.0007	0.78
+kingston	40	yes	3	4	0	0	30	0.0016	0.0007	0.73
+kingston	41	yes	3	85	0	0	30	0.0002	0.0008	0.67
+kingston	43	yes	3	7 47	0	0	30	0.0014	0.0008	0.65
+kingston	44	yes	2	4	0	0	30	-0.0004	0.0007	0.80
+kingston	45	yes	2	53 85 89	0	0	30	0.0027	0.0008	0.66
+kingston	46	yes	2	42	0	0	30	-0.0000	0.0007	0.72
+kingston	48	yes	1	none	0	0	30	-0.0007	0.0018	0.28
+kingston	49	yes	1	53 85 89	0	0	30	0.0008	0.0007	0.74
+kingston	50	yes	1	42	0	0	30	0.0011	0.0006	0.82
+kingston	51	yes	1	7 11 47	0	0	30	0.0012	0.0007	0.77
+kingston	52	yes	2	92	0	0	30	0.0009	0.0009	0.60
+kingston	54	yes	2	14	0	0	30	-0.0008	0.0006	0.84
+kingston	55	yes	2	11 47	5	0	30	0.0060	0.0008	0.70
+kingston	56	yes	3	97	0	0	30	-0.0005	0.0009	0.58
+kingston	57	yes	2	97	0	0	30	0.0012	0.0006	0.83
+kingston	58	yes	1	97 99	5	0	30	0.0069	0.0007	0.78
+kingston	59	yes	2	99	0	0	30	-0.0006	0.0006	0.84
+kingston	61	yes	3	none	0	0	30	0.0009	0.0007	0.70
+kingston	62	yes	3	22 66 70	0	0	30	0.0004	0.0006	0.79
+kingston	64	yes	2	60	0	0	30	0.0030	0.0006	0.83
+kingston	65	yes	2	25	0	0	30	-0.0002	0.0006	0.80
+kingston	67	yes	2	63 103 111	18	0	30	0.0121	0.0007	0.81
+kingston	68	yes	1	60	0	0	30	0.0009	0.0007	0.74
+kingston	69	yes	1	25	0	0	30	0.0014	0.0007	0.77
+kingston	71	yes	1	35 63 111	0	0	30	0.0030	0.0007	0.76
+kingston	72	yes	2	32	0	0	30	0.0011	0.0007	0.72
+kingston	73	yes	2	none	1	0	30	0.0006	0.0007	0.79
+kingston	75	yes	2	35 111	0	0	30	-0.0005	0.0006	0.80
+kingston	76	no	0	117	0	0	30	-0.0008	0.0008	0.65
+kingston	77	no	0	38 117	0	0	30	0.0015	0.0006	0.85
+kingston	78	no	0	38 117 119	0	0	30	0.0001	0.0010	0.50
+kingston	79	no	0	38 119	0	0	30	0.0002	0.0007	0.72
+kingston	80	yes	3	none	0	0	30	-0.0009	0.0006	0.85
+kingston	81	yes	3	85 89	30	0	30	0.1606	0.0017	0.81
+kingston	83	yes	3	123	0	0	30	0.0015	0.0007	0.73
+kingston	84	yes	2	92 120	0	0	30	0.0026	0.0008	0.65
+kingston	86	yes	2	42 82	29	0	30	0.0740	0.0021	0.36
+kingston	87	yes	2	47	9	0	30	0.0131	0.0010	0.59
+kingston	88	yes	2	92	21	0	30	0.0649	0.0034	0.21
+kingston	90	yes	2	82	0	0	30	-0.0002	0.0006	0.83
+kingston	91	yes	2	47	0	0	30	0.0012	0.0007	0.73
+kingston	93	yes	2	53 85 89	30	0	30	0.0374	0.0008	0.79
+kingston	94	yes	2	none	0	0	30	0.0007	0.0007	0.82
+kingston	95	yes	2	135	0	0	30	0.0000	0.0007	0.78
+kingston	96	yes	3	97 137	29	0	30	0.0326	0.0008	0.79
+kingston	98	yes	2	97 99 137 138	29	0	30	0.0312	0.0009	0.68
+kingston	101	yes	3	145	0	0	30	-0.0001	0.0006	0.83
+kingston	102	yes	3	66 142	0	0	30	0.0012	0.0007	0.75
+kingston	104	yes	2	60 100	20	0	30	0.0126	0.0007	0.83
+kingston	105	yes	2	none	2	0	30	0.0036	0.0007	0.80
+kingston	106	yes	2	66 70 142	0	0	30	0.0002	0.0007	0.79
+kingston	107	yes	2	63 103 111	22	0	30	0.0131	0.0007	0.80
+kingston	108	yes	2	100	0	0	30	0.0001	0.0006	0.79
+kingston	109	yes	2	145	0	0	30	-0.0005	0.0007	0.78
+kingston	110	yes	2	70 74	0	0	30	0.0009	0.0007	0.76
+kingston	112	yes	2	none	3	1	30	0.0072	0.0027	0.13
+kingston	113	yes	2	149	4	1	30	0.0171	0.0028	0.19
+kingston	114	yes	2	74	0	0	30	-0.0006	0.0010	0.52
+kingston	115	yes	2	111	0	0	30	0.0047	0.0050	0.07
+kingston	116	no	0	117	20	0	30	0.0152	0.0008	0.65
+kingston	118	no	0	117 119	0	0	30	0.0004	0.0006	0.82
+kingston	121	yes	3	85 129	0	1	30	0.0017	0.0024	0.14
+kingston	122	yes	3	82	0	0	30	-0.0006	0.0006	0.86
+kingston	124	yes	2	120	29	0	30	0.0186	0.0007	0.81
+kingston	125	yes	2	129	5	2	30	0.0017	0.0007	0.79
+kingston	126	yes	2	82	0	0	30	-0.0001	0.0006	0.83
+kingston	127	yes	2	123 135	2	1	30	0.0040	0.0007	0.77
+kingston	128	yes	3	120	0	0	30	0.0004	0.0008	0.64
+kingston	130	yes	3	none	12	2	30	0.0160	0.0038	0.16
+kingston	131	yes	3	123 135	2	4	30	-0.0276	0.0047	0.08
+kingston	132	yes	2	none	0	0	30	-0.0001	0.0006	0.83
+kingston	133	yes	2	129	0	0	30	0.0039	0.0007	0.71
+kingston	134	yes	2	none	0	0	30	0.0003	0.0007	0.78
+kingston	136	yes	3	97 137	30	0	30	0.0167	0.0006	0.88
+kingston	139	yes	2	99 138	4	0	30	0.0225	0.0022	0.27
+kingston	140	yes	3	none	0	0	30	-0.0008	0.0006	0.90
+kingston	141	yes	3	145 149	0	0	30	0.0010	0.0007	0.69
+kingston	143	yes	3	103	0	0	30	0.0004	0.0010	0.53
+kingston	144	yes	2	100	0	0	30	0.0038	0.0006	0.87
+kingston	146	yes	2	154	0	0	30	0.0045	0.0291	0.01
+kingston	147	yes	2	103	0	26	30	-0.0350	0.0008	0.54
+kingston	148	yes	3	none	0	0	30	0.0003	0.0006	0.88
+kingston	150	yes	3	154	28	0	30	0.0258	0.0007	0.86
+kingston	151	yes	3	111	0	0	30	-0.0001	0.0006	0.81
+kingston	152	yes	2	none	0	0	30	0.0003	0.0007	0.75
+kingston	153	yes	2	145 149	0	0	30	0.0008	0.0006	0.84
+kingston	155	yes	2	111	0	0	30	-0.0003	0.0006	0.80

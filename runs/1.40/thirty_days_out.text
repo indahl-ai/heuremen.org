@@ -1,0 +1,44 @@
+Do the losses come back? The same 39 pulsed qubits on marrakesh and kingston, run again on 30 days, 31 October to 11 December 2026. Read 2 January 2027, defined after seeing the data.
+Loss a pulse is -ln(signal after eight pulses over signal after an equal wait) / 8, error from the shots, 4,000 a setting. Clear means past three errors. Near tone: a qubit pulsed in another patch, eight links away or less, within 10 MHz; both limits were picked on the October runs. Kingston is read with fez's tones, an assumption.
+python3 thirty_days.py tones.json reach_run.zip thirty_days.zip, with gap_power.py and close_tone_loss.py beside it. Needs numpy. Averages are weighted by one over the error squared.
+marrakesh: 30 days, 20261031 to 20261211, 39 pulsed, 117 watched
+kingston: 30 days, 20261031 to 20261211, 39 pulsed, 117 watched
+
+1. CLEAR LOSS ON MORE THAN HALF OF THE DAYS, neighbors inside a patch
+near tone: 21 of 164 neighbors | single readings 648 of 4,920 lost clearly, 64 gained clearly | lost clearly on 10 days or more 21 | by processor marrakesh 9 of 77, kingston 12 of 87 | with at most one pulsed in the patch 1 of 24
+no near tone: 0 of 52 neighbors | single readings 27 of 1,560 lost clearly, 5 gained clearly | lost clearly on 10 days or more 1 | by processor marrakesh 0 of 31, kingston 0 of 21 | with at most one pulsed in the patch 0 of 8
+the 21 by name: marrakesh q88 30 days, 0.155 a pulse (0.0020); marrakesh q104 30 days, 0.050 a pulse (0.0009); marrakesh q131 30 days, 0.040 a pulse (0.0009); marrakesh q136 30 days, 0.214 a pulse (0.0039); kingston q81 30 days, 0.161 a pulse (0.0017); kingston q93 30 days, 0.037 a pulse (0.0008); kingston q136 30 days, 0.017 a pulse (0.0006); kingston q86 29 days, 0.074 a pulse (0.0021); kingston q96 29 days, 0.033 a pulse (0.0008); kingston q98 29 days, 0.031 a pulse (0.0009); kingston q124 29 days, 0.019 a pulse (0.0007); marrakesh q113 28 days, 0.110 a pulse (0.0030); kingston q150 28 days, 0.026 a pulse (0.0007); marrakesh q96 27 days, 0.181 a pulse (0.0075); marrakesh q133 23 days, 0.016 a pulse (0.0008); marrakesh q153 22 days, 0.014 a pulse (0.0007); kingston q107 22 days, 0.013 a pulse (0.0007); kingston q88 21 days, 0.065 a pulse (0.0034); kingston q104 20 days, 0.013 a pulse (0.0007); kingston q67 18 days, 0.012 a pulse (0.0007); marrakesh q31 16 days, 0.018 a pulse (0.0011)
+two or more pulsed in the patch: 20 of the 21, and 140 of all 164 with a near tone
+among neighbors with two or more pulsed in the patch: near tone 20 of 140, no near tone 0 of 44
+no near tone, by days lost: kingston q130 12; marrakesh q1 4; kingston q112 3; kingston q105 2; marrakesh q5 1; marrakesh q12 1; marrakesh q20 1; marrakesh q73 1; marrakesh q112 1; kingston q73 1
+the qubits between patches: marrakesh q36 0 days, none; marrakesh q37 0 days, near tone; marrakesh q39 0 days, near tone; marrakesh q76 0 days, near tone; marrakesh q77 0 days, near tone; marrakesh q78 0 days, near tone; marrakesh q79 0 days, near tone; marrakesh q116 1 days, near tone; marrakesh q118 17 days, near tone; kingston q36 0 days, none; kingston q37 0 days, near tone; kingston q39 0 days, near tone; kingston q76 0 days, near tone; kingston q77 0 days, near tone; kingston q78 0 days, near tone; kingston q79 0 days, near tone; kingston q116 20 days, near tone; kingston q118 0 days, near tone
+
+1b. THE SAME LAYOUT IN OCTOBER: who clearly lost then, and on how many of the 30 days since (neighbors inside a patch)
+marrakesh, near tone: 16 lost in October, 9 of them lost again on more than half of the days: q136 30; q131 30; q104 30; q88 30; q113 28; q96 27; q133 23; q153 22; q31 16; q139 6; q155 3; q45 3; q33 3; q10 2; q132 1; q15 0
+marrakesh, no near tone: 7 lost in October, 0 of them lost again on more than half of the days: q112 1; q20 1; q5 1; q134 0; q115 0; q114 0; q16 0
+kingston, near tone: 16 lost in October, 12 of them lost again on more than half of the days: q136 30; q93 30; q81 30; q124 29; q98 29; q96 29; q86 29; q150 28; q107 22; q88 21; q104 20; q67 18; q87 9; q31 8; q125 5; q58 5
+kingston, no near tone: 1 lost in October, 0 of them lost again on more than half of the days: q130 12
+both processors: near tone 21 of 32 came back, no near tone 0 of 8
+no clear loss in October, near tone: 132 neighbors, 0 of them lost on more than half of the days since; the most is 5 days: marrakesh q93, kingston q55
+no clear loss in October, no near tone: 44 neighbors, 0 of them lost on more than half of the days since; the most is 4 days: marrakesh q1
+
+2. THE OCTOBER LOSERS WITH NO NEAR TONE, over the 30 days
+marrakesh q5: average 0.0023 (0.0007), lost clearly on 1 of 30 days, gained on 0
+marrakesh q16: average -0.0005 (0.0009), lost clearly on 0 of 30 days, gained on 0
+marrakesh q20: average 0.0054 (0.0009), lost clearly on 1 of 30 days, gained on 0
+marrakesh q112: average 0.0026 (0.0007), lost clearly on 1 of 30 days, gained on 0
+marrakesh q114: average 0.0006 (0.0007), lost clearly on 0 of 30 days, gained on 0
+marrakesh q115: average 0.0009 (0.0008), lost clearly on 0 of 30 days, gained on 0
+marrakesh q134: average -0.0012 (0.0007), lost clearly on 0 of 30 days, gained on 0
+the seven together: 3 of 210 readings
+kingston q130: lost clearly on 12 of 30 days, gained on 2, signal after the wait alone 0.16 on the middle day
+
+3. HOW LONG THE LIGHT STAYED AT 1. Signal kept in those shots, next to the shots where it never read 1; the direction is kept
+q16 by q22, October: once or more in 23.4% of shots, keeps 0.44 (0.04); once in 2.3% of shots, keeps 0.46 (0.13); three times or more in 18.7% of shots, keeps 0.43 (0.05)
+q16 by q22, 30 days: once or more in 1.9% of shots, keeps 0.91 (0.04); once in 1.5% of shots, keeps 0.94 (0.04); three times or more in 0.4% of shots, keeps 0.82 (0.08)
+q134 by q119, October: once or more in 32.2% of shots, keeps 0.71 (0.03); once in 8.5% of shots, keeps 0.90 (0.06); three times or more in 19.2% of shots, keeps 0.63 (0.04)
+q134 by q119, 30 days: once or more in 14.2% of shots, keeps 0.98 (0.01); once in 9.7% of shots, keeps 0.99 (0.01); three times or more in 3.0% of shots, keeps 0.95 (0.02)
+q112 by q119, October: once or more in 32.2% of shots, keeps 0.65 (0.04); once in 8.5% of shots, keeps 0.85 (0.07); three times or more in 19.2% of shots, keeps 0.61 (0.05)
+q112 by q119, 30 days: once or more in 14.2% of shots, keeps 0.98 (0.01); once in 9.7% of shots, keeps 1.01 (0.01); three times or more in 3.0% of shots, keeps 0.90 (0.03)
+q114 by q119, October: once or more in 32.2% of shots, keeps 0.72 (0.03); once in 8.5% of shots, keeps 0.91 (0.06); three times or more in 19.2% of shots, keeps 0.62 (0.04)
+q114 by q119, 30 days: once or more in 14.2% of shots, keeps 0.97 (0.01); once in 9.7% of shots, keeps 0.99 (0.01); three times or more in 3.0% of shots, keeps 0.89 (0.03)

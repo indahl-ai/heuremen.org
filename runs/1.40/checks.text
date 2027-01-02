@@ -1,6 +1,8 @@
 file	sha256 of our original	fingerprints named in it, when we post a stand-in instead of the file
 ~/repo/arxiv_one_readout/control_run/check_f_dose_coherence.py	b40604385f1c2e54309463d0a1a4573241816db09898b8228cf8f958faf02541	
 ~/repo/papers/findings/reruns/1.40.txt	82491a5b9e6a602f82868199f0f9ad538db49130eeba26a5b4d6ab55d8c6ec50	
+~/repo/papers/findings/recount_1.40/light_that_read_1_out.txt	a2b323bcf875bc72a74d6cceb5bc2309d7987ba830704d5b84ace82bd88e23b6	
+~/repo/papers/findings/recount_1.40/thirty_days_out.txt	447a6252a75fb24399b11542a356ef344e6a33a7608edc559930bbcb82c7382a	
 ~/repo/papers/findings/section1_second_read/by_name_loss_out.txt	778d3fb176b84d7934b14cf515cc625af31a376f10ccc79d57f14f86d8c72dff	
 ~/work/second check/held_back_in/twelve/dose140.txt	310f8e1f175ed6e9157b88bcf64665cef3d2bf222f63d85205e7ca9b464b8ff9	
 ~/repo/papers/findings/section1_second_read/by_name_loss.py	efbaec2984950b86949e9fe1bf49c59bb0682263ae2e078e17d62a9f6a03a19a	
@@ -13,6 +15,13 @@ file	sha256 of our original	fingerprints named in it, when we post a stand-in in
 ~/repo/papers/findings/recount_1.21/readout_reach_out.txt	7d33232b0f7e3160c51d5b0e590dad18f78dc66f77526046cebdc2e4067299f9	
 ~/repo/papers/findings/recount_1.40/algiers_wait.py	8800a5141f54d18221e7d6c834bc2d2b4342aa938aeea53c7e98a22906781991	
 ~/repo/papers/findings/recount_1.40/algiers_wait_out.txt	e04584142419c42ebc1bfc9df33c46ed847a2c3953cd0cfcfcafe63980c7064a	
+~/repo/papers/findings/recount_1.40/close_tone_loss.py	173849e5d6e5be870f5a6ddd755da8d14a03400106fe8311b864398ad28f54fa	
+~/repo/papers/findings/recount_1.40/close_tone_loss_out.txt	e76cf281bf01e1540df367654768496a54b947b3b2f8a03f7b521d2115118995	
+~/repo/papers/findings/recount_1.40/light_that_read_1.py	99d81942aefa8678dca687cf2ce49919ffe092ec6dbbea75f352157ae181b9bd	
+~/repo/papers/findings/recount_1.40/near_tone_without_ones.py	ee2cffaf841d4e7cfada387fc02aca0599881149d349cb409adb7e41ebf47982	
+~/repo/papers/findings/recount_1.40/near_tone_without_ones_out.txt	19b6ce4b9ae2037c00d59e187556aa7b1ba60b4ee5485c1e822dc3a1b56cc131	
+~/repo/papers/findings/recount_1.40/thirty_days.py	ae82999f60fed7b51b4883ef8fac9ba7d3047b06b3fa8c4c6f483f746ef74719	
+~/repo/papers/findings/recount_1.40/thirty_days_names.txt	c852a73307828a6956dc0108840668cb94748d43942c85307df6f82b2b79cde7	
 ~/work/check_c/last_ride/r/held_out.txt	c17d200cedf4b34f20b80e64e309dd6100168cbfd9f18f2ef54953f812527441	
 ~/repo/arxiv_one_readout/control_run/job_ibm_fez.json	1f5b5157875dae1bbd3a30524ab86ba92ee8168b7df2557c872f5fc01f682237	
 ~/repo/arxiv_one_readout/control_run/job_ibm_kingston.json	e3521f21ab2c75e5cd9bb279de6e4d4738c2cf7b001e099a60eb08fb20d247d9	
